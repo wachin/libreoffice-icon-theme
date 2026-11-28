@@ -486,38 +486,38 @@ Each application-specific folder contains icons for that particular LibreOffice 
 
 ### chart2/ – Charts – 138 SVG files
 
-| File name | Path | Description |
-|-----------|------|-------------|
-| `areas3d_52x60.svg` | `chart2/res/areas3d_52x60.svg` | 3D area chart |
-| `areas_52x60.svg` | `chart2/res/areas_52x60.svg` | Area chart |
-| `areasfull3d_52x60.svg` | `chart2/res/areasfull3d_52x60.svg` | 3D full area chart |
-| `areasfull_52x60.svg` | `chart2/res/areasfull_52x60.svg` | Full area chart |
-| `areaspiled3d_52x60.svg` | `chart2/res/areaspiled3d_52x60.svg` | 3D piled area chart |
-| `areaspiled_52x60.svg` | `chart2/res/areaspiled_52x60.svg` | Piled area chart |
-| `bar3d_52x60.svg` | `chart2/res/bar3d_52x60.svg` | 3D bar chart |
-| `bar3ddeep_52x60.svg` | `chart2/res/bar3ddeep_52x60.svg` | 3D deep bar chart |
-| `bar_52x60.svg` | `chart2/res/bar_52x60.svg` | Bar chart |
-| `barofpie_52x60.svg` | `chart2/res/barofpie_52x60.svg` | Bar of pie chart |
-| `barpercent3d_52x60.svg` | `chart2/res/barpercent3d_52x60.svg` | 3D percent bar chart |
-| `barpercent_52x60.svg` | `chart2/res/barpercent_52x60.svg` | Percent bar chart |
-| `barstack3d_52x60.svg` | `chart2/res/barstack3d_52x60.svg` | 3D stacked bar chart |
-| `barstack_52x60.svg` | `chart2/res/barstack_52x60.svg` | Stacked bar chart |
-| `bubble_52x60.svg` | `chart2/res/bubble_52x60.svg` | Bubble chart |
-| `columnline_52x60.svg` | `chart2/res/columnline_52x60.svg` | Column line chart |
-| `columnpercent3d_52x60.svg` | `chart2/res/columnpercent3d_52x60.svg` | 3D percent column chart |
-| `columnpercent_52x60.svg` | `chart2/res/columnpercent_52x60.svg` | Percent column chart |
-| `columns3d_52x60.svg` | `chart2/res/columns3d_52x60.svg` | 3D columns chart |
-| `columns3ddeep_52x60.svg` | `chart2/res/columns3ddeep_52x60.svg` | 3D deep columns chart |
-| `columns_52x60.svg` | `chart2/res/columns_52x60.svg` | Columns chart |
-| `columnstack3d_52x60.svg` | `chart2/res/columnstack3d_52x60.svg` | 3D stacked columns chart |
-| `columnstack_52x60.svg` | `chart2/res/columnstack_52x60.svg` | Stacked columns chart |
-| `columnstackline_52x60.svg` | `chart2/res/columnstackline_52x60.svg` | Stacked column line chart |
-| `cone_52x60.svg` | `chart2/res/cone_52x60.svg` | Cone chart |
-| `conedeep_52x60.svg` | `chart2/res/conedeep_52x60.svg` | Deep cone chart |
-| `conehori_52x60.svg` | `chart2/res/conehori_52x60.svg` | Horizontal cone chart |
-| `conehorideep_52x60.svg` | `chart2/res/conehorideep_52x60.svg` | Deep horizontal cone chart |
-| `conehoripercent_52x60.svg` | `chart2/res/conehoripercent_52x60.svg` | Horizontal percent cone chart |
-| `conehoristack_52x60.svg` | `chart2/res/conehoristack_52x60.svg` | Horizontal stacked cone chart |
+| File name | Path | Description | Typical Menu Location |
+|-----------|------|-------------|-----------------------|
+| `areas3d_52x60.svg` | `chart2/res/areas3d_52x60.svg` | 3D area chart | Insert → Chart → Area → 3D |
+| `areas_52x60.svg` | `chart2/res/areas_52x60.svg` | Area chart | Insert → Chart → Area |
+| `areasfull3d_52x60.svg` | `chart2/res/areasfull3d_52x60.svg` | 3D full area chart | Insert → Chart → Area → Full → 3D |
+| `areasfull_52x60.svg` | `chart2/res/areasfull_52x60.svg` | Full area chart | Insert → Chart → Area → Full |
+| `areaspiled3d_52x60.svg` | `chart2/res/areaspiled3d_52x60.svg` | 3D piled area chart | Insert → Chart → Area → Piled → 3D |
+| `areaspiled_52x60.svg` | `chart2/res/areaspiled_52x60.svg` | Piled area chart | Insert → Chart → Area → Piled |
+| `bar3d_52x60.svg` | `chart2/res/bar3d_52x60.svg` | 3D bar chart | Insert → Chart → Bar → 3D |
+| `bar3ddeep_52x60.svg` | `chart2/res/bar3ddeep_52x60.svg` | 3D deep bar chart | Insert → Chart → Bar → Deep → 3D |
+| `bar_52x60.svg` | `chart2/res/bar_52x60.svg` | Bar chart | Insert → Chart → Bar |
+| `barofpie_52x60.svg` | `chart2/res/barofpie_52x60.svg` | Bar of pie chart | Insert → Chart → Bar of Pie |
+| `barpercent3d_52x60.svg` | `chart2/res/barpercent3d_52x60.svg` | 3D percent bar chart | Insert → Chart → Bar → Percent → 3D |
+| `barpercent_52x60.svg` | `chart2/res/barpercent_52x60.svg` | Percent bar chart | Insert → Chart → Bar → Percent |
+| `barstack3d_52x60.svg` | `chart2/res/barstack3d_52x60.svg` | 3D stacked bar chart | Insert → Chart → Bar → Stacked → 3D |
+| `barstack_52x60.svg` | `chart2/res/barstack_52x60.svg` | Stacked bar chart | Insert → Chart → Bar → Stacked |
+| `bubble_52x60.svg` | `chart2/res/bubble_52x60.svg` | Bubble chart | Insert → Chart → Bubble |
+| `columnline_52x60.svg` | `chart2/res/columnline_52x60.svg` | Column line chart | Insert → Chart → Column Line |
+| `columnpercent3d_52x60.svg` | `chart2/res/columnpercent3d_52x60.svg` | 3D percent column chart | Insert → Chart → Column → Percent → 3D |
+| `columnpercent_52x60.svg` | `chart2/res/columnpercent_52x60.svg` | Percent column chart | Insert → Chart → Column → Percent |
+| `columns3d_52x60.svg` | `chart2/res/columns3d_52x60.svg` | 3D columns chart | Insert → Chart → Columns → 3D |
+| `columns3ddeep_52x60.svg` | `chart2/res/columns3ddeep_52x60.svg` | 3D deep columns chart | Insert → Chart → Columns → Deep → 3D |
+| `columns_52x60.svg` | `chart2/res/columns_52x60.svg` | Columns chart | Insert → Chart → Columns |
+| `columnstack3d_52x60.svg` | `chart2/res/columnstack3d_52x60.svg` | 3D stacked columns chart | Insert → Chart → Columns → Stacked → 3D |
+| `columnstack_52x60.svg` | `chart2/res/columnstack_52x60.svg` | Stacked columns chart | Insert → Chart → Columns → Stacked |
+| `columnstackline_52x60.svg` | `chart2/res/columnstackline_52x60.svg` | Stacked column line chart | Insert → Chart → Columns → Stacked Line |
+| `cone_52x60.svg` | `chart2/res/cone_52x60.svg` | Cone chart | Insert → Chart → Cone |
+| `conedeep_52x60.svg` | `chart2/res/conedeep_52x60.svg` | Deep cone chart | Insert → Chart → Cone → Deep |
+| `conehori_52x60.svg` | `chart2/res/conehori_52x60.svg` | Horizontal cone chart | Insert → Chart → Cone → Horizontal |
+| `conehorideep_52x60.svg` | `chart2/res/conehorideep_52x60.svg` | Deep horizontal cone chart | Insert → Chart → Cone → Horizontal → Deep |
+| `conehoripercent_52x60.svg` | `chart2/res/conehoripercent_52x60.svg` | Horizontal percent cone chart | Insert → Chart → Cone → Horizontal → Percent |
+| `conehoristack_52x60.svg` | `chart2/res/conehoristack_52x60.svg` | Horizontal stacked cone chart | Insert → Chart → Cone → Horizontal → Stacked |
 
 ### starmath/ – Math (Formula Editor) – 202 SVG files
 
