@@ -852,13 +852,13 @@ Each application-specific folder contains icons for that particular LibreOffice 
 
 ### xmlsecurity/ – XML Security – 5 SVG files
 
-| File name | Path | Description |
-|-----------|------|-------------|
-| `certificate_16.svg` | `xmlsecurity/res/certificate_16.svg` | Certificate 16×16 |
-| `certificate_40x56.svg` | `xmlsecurity/res/certificate_40x56.svg` | Certificate 40×56 |
-| `notcertificate_16.svg` | `xmlsecurity/res/notcertificate_16.svg` | Not certificate 16×16 |
-| `notcertificate_40x56.svg` | `xmlsecurity/res/notcertificate_40x56.svg` | Not certificate 40×56 |
-| `signet_11x16.svg` | `xmlsecurity/res/signet_11x16.svg` | Signet 11×16 |
+| File name | Path | Description | Typical Menu Location |
+|-----------|------|-------------|-----------------------|
+| `certificate_16.svg` | `xmlsecurity/res/certificate_16.svg` | Certificate 16×16 | Tools → XML Security → Certificate → 16×16 |
+| `certificate_40x56.svg` | `xmlsecurity/res/certificate_40x56.svg` | Certificate 40×56 | Tools → XML Security → Certificate → 40×56 |
+| `notcertificate_16.svg` | `xmlsecurity/res/notcertificate_16.svg` | Not certificate 16×16 | Tools → XML Security → Not Certificate → 16×16 |
+| `notcertificate_40x56.svg` | `xmlsecurity/res/notcertificate_40x56.svg` | Not certificate 40×56 | Tools → XML Security → Not Certificate → 40×56 |
+| `signet_11x16.svg` | `xmlsecurity/res/signet_11x16.svg` | Signet 11×16 | Tools → XML Security → Signet → 11×16 |
 
 ### extensions/ – Extensions – 1 SVG file + 2 folders
 
