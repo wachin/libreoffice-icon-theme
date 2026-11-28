@@ -776,16 +776,16 @@ Each application-specific folder contains icons for that particular LibreOffice 
 
 ### dbaccess/ – Base Database – 8 SVG files
 
-| File name | Path | Description |
-|-----------|------|-------------|
-| `exwarning.svg` | `dbaccess/res/exwarning.svg` | External warning |
-| `jo02.svg` | `dbaccess/res/jo02.svg` | Join icon |
-| `lc039.svg` | `dbaccess/res/lc039.svg` | Large command 039 |
-| `lc040.svg` | `dbaccess/res/lc040.svg` | Large command 040 |
-| `linked_text_table.svg` | `dbaccess/res/linked_text_table.svg` | Linked text table |
-| `pkey.svg` | `dbaccess/res/pkey.svg` | Primary key |
-| `sc039.svg` | `dbaccess/res/sc039.svg` | Small command 039 |
-| `sc040.svg` | `dbaccess/res/sc040.svg` | Small command 040 |
+| File name | Path | Description | Typical Menu Location |
+|-----------|------|-------------|-----------------------|
+| `exwarning.svg` | `dbaccess/res/exwarning.svg` | External warning | Tools → External Data → Warning |
+| `jo02.svg` | `dbaccess/res/jo02.svg` | Join icon | Insert → Table → Join |
+| `lc039.svg` | `dbaccess/res/lc039.svg` | Large command 039 | Insert → Form → Command 039 |
+| `lc040.svg` | `dbaccess/res/lc040.svg` | Large command 040 | Insert → Form → Command 040 |
+| `linked_text_table.svg` | `dbaccess/res/linked_text_table.svg` | Linked text table | Insert → Table → Linked Text |
+| `pkey.svg` | `dbaccess/res/pkey.svg` | Primary key | Table → Primary Key |
+| `sc039.svg` | `dbaccess/res/sc039.svg` | Small command 039 | Insert → Form → Command 039 |
+| `sc040.svg` | `dbaccess/res/sc040.svg` | Small command 040 | Insert → Form → Command 040 |
 
 ### desktop/ – Desktop Environment – 2 SVG files
 
