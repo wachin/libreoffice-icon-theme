@@ -556,48 +556,48 @@ Each application-specific folder contains icons for that particular LibreOffice 
 
 ### vcl/ – Visual Component Layer – 164 SVG files
 
-| File name | Path | Description |
-|-----------|------|-------------|
-| `autoscroll_e.svg` | `vcl/res/autoscroll_e.svg` | Auto-scroll east |
-| `autoscroll_ne.svg` | `vcl/res/autoscroll_ne.svg` | Auto-scroll north-east |
-| `autoscroll_ns.svg` | `vcl/res/autoscroll_ns.svg` | Auto-scroll north-south |
-| `autoscroll_n.svg` | `vcl/res/autoscroll_n.svg` | Auto-scroll north |
-| `autoscroll_nswe.svg` | `vcl/res/autoscroll_nswe.svg` | Auto-scroll all directions |
-| `autoscroll_nw.svg` | `vcl/res/autoscroll_nw.svg` | Auto-scroll north-west |
-| `autoscroll_se.svg` | `vcl/res/autoscroll_se.svg` | Auto-scroll south-east |
-| `autoscroll_s.svg` | `vcl/res/autoscroll_s.svg` | Auto-scroll south |
-| `autoscroll_sw.svg` | `vcl/res/autoscroll_sw.svg` | Auto-scroll south-west |
-| `autoscroll_we.svg` | `vcl/res/autoscroll_we.svg` | Auto-scroll west-east |
-| `autoscroll_w.svg` | `vcl/res/autoscroll_w.svg` | Auto-scroll west |
-| `chain_not_allowed.svg` | `vcl/res/chain_not_allowed.svg` | Chain not allowed |
-| `chain.svg` | `vcl/res/chain.svg` | Chain link |
-| `chart.svg` | `vcl/res/chart.svg` | Chart |
-| `check1.svg` | `vcl/res/check1.svg` | Check mark 1 |
-| `check2.svg` | `vcl/res/check2.svg` | Check mark 2 |
-| `check3.svg` | `vcl/res/check3.svg` | Check mark 3 |
-| `check4.svg` | `vcl/res/check4.svg` | Check mark 4 |
-| `check5.svg` | `vcl/res/check5.svg` | Check mark 5 |
-| `check6.svg` | `vcl/res/check6.svg` | Check mark 6 |
-| `check7.svg` | `vcl/res/check7.svg` | Check mark 7 |
-| `check8.svg` | `vcl/res/check8.svg` | Check mark 8 |
-| `check9.svg` | `vcl/res/check9.svg` | Check mark 9 |
-| `checkmono1.svg` | `vcl/res/checkmono1.svg` | Check mark monochrome 1 |
-| `checkmono2.svg` | `vcl/res/checkmono2.svg` | Check mark monochrome 2 |
-| `checkmono3.svg` | `vcl/res/checkmono3.svg` | Check mark monochrome 3 |
-| `checkmono4.svg` | `vcl/res/checkmono4.svg` | Check mark monochrome 4 |
-| `checkmono5.svg` | `vcl/res/checkmono5.svg` | Check mark monochrome 5 |
-| `checkmono6.svg` | `vcl/res/checkmono6.svg` | Check mark monochrome 6 |
-| `checkmono7.svg` | `vcl/res/checkmono7.svg` | Check mark monochrome 7 |
-| `checkmono8.svg` | `vcl/res/checkmono8.svg` | Check mark monochrome 8 |
-| `checkmono9.svg` | `vcl/res/checkmono9.svg` | Check mark monochrome 9 |
-| `closedoc.svg` | `vcl/res/closedoc.svg` | Close document |
-| `collate.svg` | `vcl/res/collate.svg` | Collate |
-| `copy_data_link.svg` | `vcl/res/copy_data_link.svg` | Copy data link |
-| `copy_data.svg` | `vcl/res/copy_data.svg` | Copy data |
-| `copy_file_link.svg` | `vcl/res/copy_file_link.svg` | Copy file link |
-| `copy_files.svg` | `vcl/res/copy_files.svg` | Copy files |
-| `copy_file.svg` | `vcl/res/copy_file.svg` | Copy file |
-| `crook.svg` | `vcl/res/crook.svg` | Crook tool |
+| File name | Path | Description | Typical Menu Location |
+|-----------|------|-------------|-----------------------|
+| `autoscroll_e.svg` | `vcl/res/autoscroll_e.svg` | Auto-scroll east | View → Scroll → East |
+| `autoscroll_ne.svg` | `vcl/res/autoscroll_ne.svg` | Auto-scroll north-east | View → Scroll → North-East |
+| `autoscroll_ns.svg` | `vcl/res/autoscroll_ns.svg` | Auto-scroll north-south | View → Scroll → North-South |
+| `autoscroll_n.svg` | `vcl/res/autoscroll_n.svg` | Auto-scroll north | View → Scroll → North |
+| `autoscroll_nswe.svg` | `vcl/res/autoscroll_nswe.svg` | Auto-scroll all directions | View → Scroll → All Directions |
+| `autoscroll_nw.svg` | `vcl/res/autoscroll_nw.svg` | Auto-scroll north-west | View → Scroll → North-West |
+| `autoscroll_se.svg` | `vcl/res/autoscroll_se.svg` | Auto-scroll south-east | View → Scroll → South-East |
+| `autoscroll_s.svg` | `vcl/res/autoscroll_s.svg` | Auto-scroll south | View → Scroll → South |
+| `autoscroll_sw.svg` | `vcl/res/autoscroll_sw.svg` | Auto-scroll south-west | View → Scroll → South-West |
+| `autoscroll_we.svg` | `vcl/res/autoscroll_we.svg` | Auto-scroll west-east | View → Scroll → West-East |
+| `autoscroll_w.svg` | `vcl/res/autoscroll_w.svg` | Auto-scroll west | View → Scroll → West |
+| `chain_not_allowed.svg` | `vcl/res/chain_not_allowed.svg` | Chain not allowed | Draw → Format → Object → Chain → Not Allowed |
+| `chain.svg` | `vcl/res/chain.svg` | Chain link | Draw → Format → Object → Chain |
+| `chart.svg` | `vcl/res/chart.svg` | Chart | Insert → Chart |
+| `check1.svg` | `vcl/res/check1.svg` | Check mark 1 | Format → Bullets and Numbering → Check Mark 1 |
+| `check2.svg` | `vcl/res/check2.svg` | Check mark 2 | Format → Bullets and Numbering → Check Mark 2 |
+| `check3.svg` | `vcl/res/check3.svg` | Check mark 3 | Format → Bullets and Numbering → Check Mark 3 |
+| `check4.svg` | `vcl/res/check4.svg` | Check mark 4 | Format → Bullets and Numbering → Check Mark 4 |
+| `check5.svg` | `vcl/res/check5.svg` | Check mark 5 | Format → Bullets and Numbering → Check Mark 5 |
+| `check6.svg` | `vcl/res/check6.svg` | Check mark 6 | Format → Bullets and Numbering → Check Mark 6 |
+| `check7.svg` | `vcl/res/check7.svg` | Check mark 7 | Format → Bullets and Numbering → Check Mark 7 |
+| `check8.svg` | `vcl/res/check8.svg` | Check mark 8 | Format → Bullets and Numbering → Check Mark 8 |
+| `check9.svg` | `vcl/res/check9.svg` | Check mark 9 | Format → Bullets and Numbering → Check Mark 9 |
+| `checkmono1.svg` | `vcl/res/checkmono1.svg` | Check mark monochrome 1 | Format → Bullets and Numbering → Check Mark Mono 1 |
+| `checkmono2.svg` | `vcl/res/checkmono2.svg` | Check mark monochrome 2 | Format → Bullets and Numbering → Check Mark Mono 2 |
+| `checkmono3.svg` | `vcl/res/checkmono3.svg` | Check mark monochrome 3 | Format → Bullets and Numbering → Check Mark Mono 3 |
+| `checkmono4.svg` | `vcl/res/checkmono4.svg` | Check mark monochrome 4 | Format → Bullets and Numbering → Check Mark Mono 4 |
+| `checkmono5.svg` | `vcl/res/checkmono5.svg` | Check mark monochrome 5 | Format → Bullets and Numbering → Check Mark Mono 5 |
+| `checkmono6.svg` | `vcl/res/checkmono6.svg` | Check mark monochrome 6 | Format → Bullets and Numbering → Check Mark Mono 6 |
+| `checkmono7.svg` | `vcl/res/checkmono7.svg` | Check mark monochrome 7 | Format → Bullets and Numbering → Check Mark Mono 7 |
+| `checkmono8.svg` | `vcl/res/checkmono8.svg` | Check mark monochrome 8 | Format → Bullets and Numbering → Check Mark Mono 8 |
+| `checkmono9.svg` | `vcl/res/checkmono9.svg` | Check mark monochrome 9 | Format → Bullets and Numbering → Check Mark Mono 9 |
+| `closedoc.svg` | `vcl/res/closedoc.svg` | Close document | File → Close |
+| `collate.svg` | `vcl/res/collate.svg` | Collate | File → Print → Collate |
+| `copy_data_link.svg` | `vcl/res/copy_data_link.svg` | Copy data link | Edit → Copy → Data Link |
+| `copy_data.svg` | `vcl/res/copy_data.svg` | Copy data | Edit → Copy → Data |
+| `copy_file_link.svg` | `vcl/res/copy_file_link.svg` | Copy file link | Edit → Copy → File Link |
+| `copy_files.svg` | `vcl/res/copy_files.svg` | Copy files | Edit → Copy → Files |
+| `copy_file.svg` | `vcl/res/copy_file.svg` | Copy file | Edit → Copy → File |
+| `crook.svg` | `vcl/res/crook.svg` | Crook tool | Draw → Tools → Crook |
 | `crop.svg` | `vcl/res/crop.svg` | Crop |
 | `detective.svg` | `vcl/res/detective.svg` | Detective |
 | `draw_arc.svg` | `vcl/res/draw_arc.svg` | Draw arc |
