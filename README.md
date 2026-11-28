@@ -412,42 +412,42 @@ Each application-specific folder contains icons for that particular LibreOffice 
 | `image.svg` | `sd/res/image.svg` | Image object | Draw/Impress → Insert → Image |
 | `layout_empty.svg` | `sd/res/layout_empty.svg` | Empty layout | Draw/Impress → Slide → Master Slide → Empty |
 | `layout_head01.svg` | `sd/res/layout_head01.svg` | Heading layout 01 | Draw/Impress → Slide → Master Slide → Heading 01 |
-| `transition-box.svg` | `sd/cmd/transition-box.svg` | Box slide transition |
-| `transition-checkerboard.svg` | `sd/cmd/transition-checkerboard.svg` | Checkerboard slide transition |
-| `transition-comb.svg` | `sd/cmd/transition-comb.svg` | Comb slide transition |
-| `transition-cover.svg` | `sd/cmd/transition-cover.svg` | Cover slide transition |
-| `transition-cube-turning.svg` | `sd/cmd/transition-cube-turning.svg` | Cube turning slide transition |
-| `transition-cut.svg` | `sd/cmd/transition-cut.svg` | Cut slide transition |
-| `transition-diagonal-squares.svg` | `sd/cmd/transition-diagonal-squares.svg` | Diagonal squares slide transition |
-| `transition-dissolve.svg` | `sd/cmd/transition-dissolve.svg` | Dissolve slide transition |
-| `transition-fade.svg` | `sd/cmd/transition-fade.svg` | Fade slide transition |
-| `transition-fall.svg` | `sd/cmd/transition-fall.svg` | Fall slide transition |
-| `transition-finedissolve.svg` | `sd/cmd/transition-finedissolve.svg` | Fine dissolve slide transition |
-| `transition-glitter.svg` | `sd/cmd/transition-glitter.svg` | Glitter slide transition |
-| `transition-honeycomb.svg` | `sd/cmd/transition-honeycomb.svg` | Honeycomb slide transition |
-| `transition-iris.svg` | `sd/cmd/transition-iris.svg` | Iris slide transition |
-| `transition-newsflash.svg` | `sd/cmd/transition-newsflash.svg` | Newsflash slide transition |
-| `transition-none.svg` | `sd/cmd/transition-none.svg` | No slide transition |
-| `transition-push.svg` | `sd/cmd/transition-push.svg` | Push slide transition |
-| `transition-random-bars.svg` | `sd/cmd/transition-random-bars.svg` | Random bars slide transition |
-| `transition-random.svg` | `sd/cmd/transition-random.svg` | Random slide transition |
-| `transition-revolving-circles.svg` | `sd/cmd/transition-revolving-circles.svg` | Revolving circles slide transition |
-| `transition-ripple.svg` | `sd/cmd/transition-ripple.svg` | Ripple slide transition |
-| `transition-rochade.svg` | `sd/cmd/transition-rochade.svg` | Rochade slide transition |
-| `transition-shape.svg` | `sd/cmd/transition-shape.svg` | Shape slide transition |
-| `transition-split.svg` | `sd/cmd/transition-split.svg` | Split slide transition |
-| `transition-static.svg` | `sd/cmd/transition-static.svg` | Static slide transition |
-| `transition-tile-flip.svg` | `sd/cmd/transition-tile-flip.svg` | Tile flip slide transition |
-| `transition-turn-around.svg` | `sd/cmd/transition-turn-around.svg` | Turn around slide transition |
-| `transition-turn-down.svg` | `sd/cmd/transition-turn-down.svg` | Turn down slide transition |
-| `transition-turning-helix.svg` | `sd/cmd/transition-turning-helix.svg` | Turning helix slide transition |
-| `transition-uncover.svg` | `sd/cmd/transition-uncover.svg` | Uncover slide transition |
-| `transition-venetian-blinds-3d.svg` | `sd/cmd/transition-venetian-blinds-3d.svg` | Venetian blinds 3D slide transition |
-| `transition-venetian-blinds.svg` | `sd/cmd/transition-venetian-blinds.svg` | Venetian blinds slide transition |
-| `transition-vortex.svg` | `sd/cmd/transition-vortex.svg` | Vortex slide transition |
-| `transition-wedge.svg` | `sd/cmd/transition-wedge.svg` | Wedge slide transition |
-| `transition-wheel.svg` | `sd/cmd/transition-wheel.svg` | Wheel slide transition |
-| `transition-wipe.svg` | `sd/cmd/transition-wipe.svg` | Wipe slide transition |
+| `transition-box.svg` | `sd/cmd/transition-box.svg` | Box slide transition | Draw/Impress → Slide → Slide Transition → Box |
+| `transition-checkerboard.svg` | `sd/cmd/transition-checkerboard.svg` | Checkerboard slide transition | Draw/Impress → Slide → Slide Transition → Checkerboard |
+| `transition-comb.svg` | `sd/cmd/transition-comb.svg` | Comb slide transition | Draw/Impress → Slide → Slide Transition → Comb |
+| `transition-cover.svg` | `sd/cmd/transition-cover.svg` | Cover slide transition | Draw/Impress → Slide → Slide Transition → Cover |
+| `transition-cube-turning.svg` | `sd/cmd/transition-cube-turning.svg` | Cube turning slide transition | Draw/Impress → Slide → Slide Transition → Cube Turning |
+| `transition-cut.svg` | `sd/cmd/transition-cut.svg` | Cut slide transition | Draw/Impress → Slide → Slide Transition → Cut |
+| `transition-diagonal-squares.svg` | `sd/cmd/transition-diagonal-squares.svg` | Diagonal squares slide transition | Draw/Impress → Slide → Slide Transition → Diagonal Squares |
+| `transition-dissolve.svg` | `sd/cmd/transition-dissolve.svg` | Dissolve slide transition | Draw/Impress → Slide → Slide Transition → Dissolve |
+| `transition-fade.svg` | `sd/cmd/transition-fade.svg` | Fade slide transition | Draw/Impress → Slide → Slide Transition → Fade |
+| `transition-fall.svg` | `sd/cmd/transition-fall.svg` | Fall slide transition | Draw/Impress → Slide → Slide Transition → Fall |
+| `transition-finedissolve.svg` | `sd/cmd/transition-finedissolve.svg` | Fine dissolve slide transition | Draw/Impress → Slide → Slide Transition → Fine Dissolve |
+| `transition-glitter.svg` | `sd/cmd/transition-glitter.svg` | Glitter slide transition | Draw/Impress → Slide → Slide Transition → Glitter |
+| `transition-honeycomb.svg` | `sd/cmd/transition-honeycomb.svg` | Honeycomb slide transition | Draw/Impress → Slide → Slide Transition → Honeycomb |
+| `transition-iris.svg` | `sd/cmd/transition-iris.svg` | Iris slide transition | Draw/Impress → Slide → Slide Transition → Iris |
+| `transition-newsflash.svg` | `sd/cmd/transition-newsflash.svg` | Newsflash slide transition | Draw/Impress → Slide → Slide Transition → Newsflash |
+| `transition-none.svg` | `sd/cmd/transition-none.svg` | No slide transition | Draw/Impress → Slide → Slide Transition → None |
+| `transition-push.svg` | `sd/cmd/transition-push.svg` | Push slide transition | Draw/Impress → Slide → Slide Transition → Push |
+| `transition-random-bars.svg` | `sd/cmd/transition-random-bars.svg` | Random bars slide transition | Draw/Impress → Slide → Slide Transition → Random Bars |
+| `transition-random.svg` | `sd/cmd/transition-random.svg` | Random slide transition | Draw/Impress → Slide → Slide Transition → Random |
+| `transition-revolving-circles.svg` | `sd/cmd/transition-revolving-circles.svg` | Revolving circles slide transition | Draw/Impress → Slide → Slide Transition → Revolving Circles |
+| `transition-ripple.svg` | `sd/cmd/transition-ripple.svg` | Ripple slide transition | Draw/Impress → Slide → Slide Transition → Ripple |
+| `transition-rochade.svg` | `sd/cmd/transition-rochade.svg` | Rochade slide transition | Draw/Impress → Slide → Slide Transition → Rochade |
+| `transition-shape.svg` | `sd/cmd/transition-shape.svg` | Shape slide transition | Draw/Impress → Slide → Slide Transition → Shape |
+| `transition-split.svg` | `sd/cmd/transition-split.svg` | Split slide transition | Draw/Impress → Slide → Slide Transition → Split |
+| `transition-static.svg` | `sd/cmd/transition-static.svg` | Static slide transition | Draw/Impress → Slide → Slide Transition → Static |
+| `transition-tile-flip.svg` | `sd/cmd/transition-tile-flip.svg` | Tile flip slide transition | Draw/Impress → Slide → Slide Transition → Tile Flip |
+| `transition-turn-around.svg` | `sd/cmd/transition-turn-around.svg` | Turn around slide transition | Draw/Impress → Slide → Slide Transition → Turn Around |
+| `transition-turn-down.svg` | `sd/cmd/transition-turn-down.svg` | Turn down slide transition | Draw/Impress → Slide → Slide Transition → Turn Down |
+| `transition-turning-helix.svg` | `sd/cmd/transition-turning-helix.svg` | Turning helix slide transition | Draw/Impress → Slide → Slide Transition → Turning Helix |
+| `transition-uncover.svg` | `sd/cmd/transition-uncover.svg` | Uncover slide transition | Draw/Impress → Slide → Slide Transition → Uncover |
+| `transition-venetian-blinds-3d.svg` | `sd/cmd/transition-venetian-blinds-3d.svg` | Venetian blinds 3D slide transition | Draw/Impress → Slide → Slide Transition → Venetian Blinds 3D |
+| `transition-venetian-blinds.svg` | `sd/cmd/transition-venetian-blinds.svg` | Venetian blinds slide transition | Draw/Impress → Slide → Slide Transition → Venetian Blinds |
+| `transition-vortex.svg` | `sd/cmd/transition-vortex.svg` | Vortex slide transition | Draw/Impress → Slide → Slide Transition → Vortex |
+| `transition-wedge.svg` | `sd/cmd/transition-wedge.svg` | Wedge slide transition | Draw/Impress → Slide → Slide Transition → Wedge |
+| `transition-wheel.svg` | `sd/cmd/transition-wheel.svg` | Wheel slide transition | Draw/Impress → Slide → Slide Transition → Wheel |
+| `transition-wipe.svg` | `sd/cmd/transition-wipe.svg` | Wipe slide transition | Draw/Impress → Slide → Slide Transition → Wipe |
 
 ### svx/ – Shared Drawing Module – 350 SVG files
 
