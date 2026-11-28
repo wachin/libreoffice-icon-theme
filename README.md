@@ -841,14 +841,14 @@ Each application-specific folder contains icons for that particular LibreOffice 
 
 ### wizards/ – Setup Wizards – 6 SVG files
 
-| File name | Path | Description |
-|-----------|------|-------------|
-| `formarrangefree_42.svg` | `wizards/res/formarrangefree_42.svg` | Form arrange free 42×42 |
-| `formarrangelistside_42.svg` | `wizards/res/formarrangelistside_42.svg` | Form arrange list side 42×42 |
-| `formarrangelisttop_42.svg` | `wizards/res/formarrangelisttop_42.svg` | Form arrange list top 42×42 |
-| `formarrangetable_42.svg` | `wizards/res/formarrangetable_42.svg` | Form arrange table 42×42 |
-| `landscape_32.svg` | `wizards/res/landscape_32.svg` | Landscape orientation 32×32 |
-| `portrait_32.svg` | `wizards/res/portrait_32.svg` | Portrait orientation 32×32 |
+| File name | Path | Description | Typical Menu Location |
+|-----------|------|-------------|-----------------------|
+| `formarrangefree_42.svg` | `wizards/res/formarrangefree_42.svg` | Form arrange free 42×42 | Insert → Form → Arrange → Free |
+| `formarrangelistside_42.svg` | `wizards/res/formarrangelistside_42.svg` | Form arrange list side 42×42 | Insert → Form → Arrange → List Side |
+| `formarrangelisttop_42.svg` | `wizards/res/formarrangelisttop_42.svg` | Form arrange list top 42×42 | Insert → Form → Arrange → List Top |
+| `formarrangetable_42.svg` | `wizards/res/formarrangetable_42.svg` | Form arrange table 42×42 | Insert → Form → Arrange → Table |
+| `landscape_32.svg` | `wizards/res/landscape_32.svg` | Landscape orientation 32×32 | Format → Page → Landscape |
+| `portrait_32.svg` | `wizards/res/portrait_32.svg` | Portrait orientation 32×32 | Format → Page → Portrait |
 
 ### xmlsecurity/ – XML Security – 5 SVG files
 
