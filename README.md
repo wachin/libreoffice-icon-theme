@@ -789,10 +789,10 @@ Each application-specific folder contains icons for that particular LibreOffice 
 
 ### desktop/ – Desktop Environment – 2 SVG files
 
-| File name | Path | Description |
-|-----------|------|-------------|
-| `caution_12.svg` | `desktop/res/caution_12.svg` | Caution icon 12×12 |
-| `shared_16.svg` | `desktop/res/shared_16.svg` | Shared icon 16×16 |
+| File name | Path | Description | Typical Menu Location |
+|-----------|------|-------------|-----------------------|
+| `caution_12.svg` | `desktop/res/caution_12.svg` | Caution icon 12×12 | Tools → Caution → 12×12 |
+| `shared_16.svg` | `desktop/res/shared_16.svg` | Shared icon 16×16 | File → Shared → 16×16 |
 
 ### formula/ – Formula Editor – 2 SVG files
 
