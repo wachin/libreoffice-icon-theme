@@ -335,48 +335,48 @@ Each application-specific folder contains icons for that particular LibreOffice 
 
 ### sw/ – Writer (Word Processor) – 95 SVG files
 
-| File name | Path | Description |
-|-----------|------|-------------|
-| `doublepage_a.svg` | `sw/res/doublepage_a.svg` | Double page view |
-| `doublepage.svg` | `sw/res/doublepage.svg` | Double page layout |
-| `emptypage_a.svg` | `sw/res/emptypage_a.svg` | Empty page view |
-| `emptypage.svg` | `sw/res/emptypage.svg` | Empty page layout |
-| `envhc_l.svg` | `sw/res/envhc_l.svg` | Horizontal envelope (large) |
-| `envhc_u.svg` | `sw/res/envhc_u.svg` | Horizontal envelope (unfolded) |
-| `envhl_l.svg` | `sw/res/envhl_l.svg` | Horizontal envelope left (large) |
-| `envhl_u.svg` | `sw/res/envhl_u.svg` | Horizontal envelope left (unfolded) |
-| `envhr_l.svg` | `sw/res/envhr_l.svg` | Horizontal envelope right (large) |
-| `envhr_u.svg` | `sw/res/envhr_u.svg` | Horizontal envelope right (unfolded) |
-| `envvc_l.svg` | `sw/res/envvc_l.svg` | Vertical envelope (large) |
-| `envvc_u.svg` | `sw/res/envvc_u.svg` | Vertical envelope (unfolded) |
-| `envvl_l.svg` | `sw/res/envvl_l.svg` | Vertical envelope left (large) |
-| `envvl_u.svg` | `sw/res/envvl_u.svg` | Vertical envelope left (unfolded) |
-| `envvr_l.svg` | `sw/res/envvr_l.svg` | Vertical envelope right (large) |
-| `envvr_u.svg` | `sw/res/envvr_u.svg` | Vertical envelope right (unfolded) |
-| `image-example.svg` | `sw/res/image-example.svg` | Image example |
-| `nc20000.svg` | `sw/res/nc20000.svg` | Navigator container |
-| `page-shadow-mask.svg` | `sw/res/page-shadow-mask.svg` | Page shadow mask |
-| `re01.svg` | `sw/res/re01.svg` | Redline insertion |
-| `re02.svg` | `sw/res/re02.svg` | Redline deletion |
-| `re03.svg` | `sw/res/re03.svg` | Redline format change |
-| `re04.svg` | `sw/res/re04.svg` | Redline table change |
-| `redline_deleted.svg` | `sw/res/redline_deleted.svg` | Redline deleted text |
-| `redline_fmtcollset.svg` | `sw/res/redline_fmtcollset.svg` | Redline format collection set |
-| `redline_formatted.svg` | `sw/res/redline_formatted.svg` | Redline formatted text |
-| `redline_inserted.svg` | `sw/res/redline_inserted.svg` | Redline inserted text |
-| `redline_tablechg.svg` | `sw/res/redline_tablechg.svg` | Redline table change |
-| `sc20171.svg` | `sw/res/sc20171.svg` | Style category icon |
-| `sc20172.svg` | `sw/res/sc20172.svg` | Style category icon |
-| `sc20173.svg` | `sw/res/sc20173.svg` | Style category icon |
-| `sc20174.svg` | `sw/res/sc20174.svg` | Style category icon |
-| `sc20234.svg` | `sw/res/sc20234.svg` | Style category icon |
-| `sc20236.svg` | `sw/res/sc20236.svg` | Style category icon |
-| `sc20244.svg` | `sw/res/sc20244.svg` | Style category icon |
-| `sc20245.svg` | `sw/res/sc20245.svg` | Style category icon |
-| `sc20246.svg` | `sw/res/sc20246.svg` | Style category icon |
-| `sc20248.svg` | `sw/res/sc20248.svg` | Style category icon |
-| `sf01.svg` | `sw/res/sf01.svg` | Style icon 1 |
-| `sf03.svg` | `sw/res/sf03.svg` | Style icon 3 |
+| File name | Path | Description | Typical Menu Location |
+|-----------|------|-------------|-----------------------|
+| `doublepage_a.svg` | `sw/res/doublepage_a.svg` | Double page view | Writer → View → Page Layout → Two Pages |
+| `doublepage.svg` | `sw/res/doublepage.svg` | Double page layout | Writer → View → Page Layout → Two Pages |
+| `emptypage_a.svg` | `sw/res/emptypage_a.svg` | Empty page view | Writer → Insert → Page Break / View → Page Layout |
+| `emptypage.svg` | `sw/res/emptypage.svg` | Empty page layout | Writer → Insert → Page Break / View → Page Layout |
+| `envhc_l.svg` | `sw/res/envhc_l.svg` | Horizontal envelope (large) | Writer → Insert → Envelope |
+| `envhc_u.svg` | `sw/res/envhc_u.svg` | Horizontal envelope (unfolded) | Writer → Insert → Envelope |
+| `envhl_l.svg` | `sw/res/envhl_l.svg` | Horizontal envelope left (large) | Writer → Insert → Envelope |
+| `envhl_u.svg` | `sw/res/envhl_u.svg` | Horizontal envelope left (unfolded) | Writer → Insert → Envelope |
+| `envhr_l.svg` | `sw/res/envhr_l.svg` | Horizontal envelope right (large) | Writer → Insert → Envelope |
+| `envhr_u.svg` | `sw/res/envhr_u.svg` | Horizontal envelope right (unfolded) | Writer → Insert → Envelope |
+| `envvc_l.svg` | `sw/res/envvc_l.svg` | Vertical envelope (large) | Writer → Insert → Envelope |
+| `envvc_u.svg` | `sw/res/envvc_u.svg` | Vertical envelope (unfolded) | Writer → Insert → Envelope |
+| `envvl_l.svg` | `sw/res/envvl_l.svg` | Vertical envelope left (large) | Writer → Insert → Envelope |
+| `envvl_u.svg` | `sw/res/envvl_u.svg` | Vertical envelope left (unfolded) | Writer → Insert → Envelope |
+| `envvr_l.svg` | `sw/res/envvr_l.svg` | Vertical envelope right (large) | Writer → Insert → Envelope |
+| `envvr_u.svg` | `sw/res/envvr_u.svg` | Vertical envelope right (unfolded) | Writer → Insert → Envelope |
+| `image-example.svg` | `sw/res/image-example.svg` | Image example | Writer → Insert → Image |
+| `nc20000.svg` | `sw/res/nc20000.svg` | Navigator container | Writer → View → Navigator |
+| `page-shadow-mask.svg` | `sw/res/page-shadow-mask.svg` | Page shadow mask | Writer → Format → Page → Shadow |
+| `re01.svg` | `sw/res/re01.svg` | Redline insertion | Writer → Edit → Track Changes → Insert |
+| `re02.svg` | `sw/res/re02.svg` | Redline deletion | Writer → Edit → Track Changes → Delete |
+| `re03.svg` | `sw/res/re03.svg` | Redline format change | Writer → Edit → Track Changes → Format |
+| `re04.svg` | `sw/res/re04.svg` | Redline table change | Writer → Edit → Track Changes → Table |
+| `redline_deleted.svg` | `sw/res/redline_deleted.svg` | Redline deleted text | Writer → Edit → Track Changes |
+| `redline_fmtcollset.svg` | `sw/res/redline_fmtcollset.svg` | Redline format collection set | Writer → Edit → Track Changes |
+| `redline_formatted.svg` | `sw/res/redline_formatted.svg` | Redline formatted text | Writer → Edit → Track Changes |
+| `redline_inserted.svg` | `sw/res/redline_inserted.svg` | Redline inserted text | Writer → Edit → Track Changes |
+| `redline_tablechg.svg` | `sw/res/redline_tablechg.svg` | Redline table change | Writer → Edit → Track Changes |
+| `sc20171.svg` | `sw/res/sc20171.svg` | Style category icon | Writer → Format → Styles |
+| `sc20172.svg` | `sw/res/sc20172.svg` | Style category icon | Writer → Format → Styles |
+| `sc20173.svg` | `sw/res/sc20173.svg` | Style category icon | Writer → Format → Styles |
+| `sc20174.svg` | `sw/res/sc20174.svg` | Style category icon | Writer → Format → Styles |
+| `sc20234.svg` | `sw/res/sc20234.svg` | Style category icon | Writer → Format → Styles |
+| `sc20236.svg` | `sw/res/sc20236.svg` | Style category icon | Writer → Format → Styles |
+| `sc20244.svg` | `sw/res/sc20244.svg` | Style category icon | Writer → Format → Styles |
+| `sc20245.svg` | `sw/res/sc20245.svg` | Style category icon | Writer → Format → Styles |
+| `sc20246.svg` | `sw/res/sc20246.svg` | Style category icon | Writer → Format → Styles |
+| `sc20248.svg` | `sw/res/sc20248.svg` | Style category icon | Writer → Format → Styles |
+| `sf01.svg` | `sw/res/sf01.svg` | Style icon 1 | Writer → Format → Styles |
+| `sf03.svg` | `sw/res/sf03.svg` | Style icon 3 | Writer → Format → Styles |
 
 ### sd/ – Draw / Impress (Drawing and Presentation) – 226 SVG files
 
