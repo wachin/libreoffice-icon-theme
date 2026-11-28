@@ -817,14 +817,14 @@ Each application-specific folder contains icons for that particular LibreOffice 
 
 ### help/ – Help System – 6 SVG files
 
-| File name | Path | Description |
-|-----------|------|-------------|
-| `note_small.svg` | `help/note_small.svg` | Note small |
-| `note.svg` | `help/note.svg` | Note |
-| `tip_small.svg` | `help/tip_small.svg` | Tip small |
-| `tip.svg` | `help/tip.svg` | Tip |
-| `warning_small.svg` | `help/warning_small.svg` | Warning small |
-| `warning.svg` | `help/warning.svg` | Warning |
+| File name | Path | Description | Typical Menu Location |
+|-----------|------|-------------|-----------------------|
+| `note_small.svg` | `help/note_small.svg` | Note small | Help → Note → Small |
+| `note.svg` | `help/note.svg` | Note | Help → Note |
+| `tip_small.svg` | `help/tip_small.svg` | Tip small | Help → Tip → Small |
+| `tip.svg` | `help/tip.svg` | Tip | Help → Tip |
+| `warning_small.svg` | `help/warning_small.svg` | Warning small | Help → Warning → Small |
+| `warning.svg` | `help/warning.svg` | Warning | Help → Warning |
 
 ### reportdesign/ – Report Designer – 8 SVG files
 
