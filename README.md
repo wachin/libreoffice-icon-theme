@@ -521,38 +521,38 @@ Each application-specific folder contains icons for that particular LibreOffice 
 
 ### starmath/ – Math (Formula Editor) – 202 SVG files
 
-| File name | Path | Description |
-|-----------|------|-------------|
-| `al21801.svg` | `starmath/res/al21801.svg` | Math symbol (alignment) |
-| `al21802.svg` | `starmath/res/al21802.svg` | Math symbol (alignment) |
-| `al21803.svg` | `starmath/res/al21803.svg` | Math symbol (alignment) |
-| `al21804.svg` | `starmath/res/al21804.svg` | Math symbol (alignment) |
-| `al21805.svg` | `starmath/res/al21805.svg` | Math symbol (alignment) |
-| `al21806.svg` | `starmath/res/al21806.svg` | Math symbol (alignment) |
-| `al21808.svg` | `starmath/res/al21808.svg` | Math symbol (alignment) |
-| `al21809.svg` | `starmath/res/al21809.svg` | Math symbol (alignment) |
-| `al21810.svg` | `starmath/res/al21810.svg` | Math symbol (alignment) |
-| `al21811.svg` | `starmath/res/al21811.svg` | Math symbol (alignment) |
-| `al21812.svg` | `starmath/res/al21812.svg` | Math symbol (alignment) |
-| `al21813.svg` | `starmath/res/al21813.svg` | Math symbol (alignment) |
-| `al21814.svg` | `starmath/res/al21814.svg` | Math symbol (alignment) |
-| `al21821.svg` | `starmath/res/al21821.svg` | Math symbol (alignment) |
-| `al21822.svg` | `starmath/res/al21822.svg` | Math symbol (alignment) |
-| `al21823.svg` | `starmath/res/al21823.svg` | Math symbol (alignment) |
-| `al21824.svg` | `starmath/res/al21824.svg` | Math symbol (alignment) |
-| `al21825.svg` | `starmath/res/al21825.svg` | Math symbol (alignment) |
-| `al21826.svg` | `starmath/res/al21826.svg` | Math symbol (alignment) |
-| `ar_right.svg` | `starmath/res/ar_right.svg` | Right arrow symbol |
-| `at21701.svg` | `starmath/res/at21701.svg` | Math symbol |
-| `at21702.svg` | `starmath/res/at21702.svg` | Math symbol |
-| `at21703.svg` | `starmath/res/at21703.svg` | Math symbol |
-| `at21704.svg` | `starmath/res/at21704.svg` | Math symbol |
-| `at21705.svg` | `starmath/res/at21705.svg` | Math symbol |
-| `at21706.svg` | `starmath/res/at21706.svg` | Math symbol |
-| `at21707.svg` | `starmath/res/at21707.svg` | Math symbol |
-| `at21708.svg` | `starmath/res/at21708.svg` | Math symbol |
-| `at21709.svg` | `starmath/res/at21709.svg` | Math symbol |
-| `at21710.svg` | `starmath/res/at21710.svg` | Math symbol |
+| File name | Path | Description | Typical Menu Location |
+|-----------|------|-------------|-----------------------|
+| `al21801.svg` | `starmath/res/al21801.svg` | Math symbol (alignment) | Insert → Object → Formula → Alignment → Left |
+| `al21802.svg` | `starmath/res/al21802.svg` | Math symbol (alignment) | Insert → Object → Formula → Alignment → Center |
+| `al21803.svg` | `starmath/res/al21803.svg` | Math symbol (alignment) | Insert → Object → Formula → Alignment → Right |
+| `al21804.svg` | `starmath/res/al21804.svg` | Math symbol (alignment) | Insert → Object → Formula → Alignment → Top |
+| `al21805.svg` | `starmath/res/al21805.svg` | Math symbol (alignment) | Insert → Object → Formula → Alignment → Bottom |
+| `al21806.svg` | `starmath/res/al21806.svg` | Math symbol (alignment) | Insert → Object → Formula → Alignment → Centered |
+| `al21808.svg` | `starmath/res/al21808.svg` | Math symbol (alignment) | Insert → Object → Formula → Alignment → Decimal |
+| `al21809.svg` | `starmath/res/al21809.svg` | Math symbol (alignment) | Insert → Object → Formula → Alignment → Character |
+| `al21810.svg` | `starmath/res/al21810.svg` | Math symbol (alignment) | Insert → Object → Formula → Alignment → Word |
+| `al21811.svg` | `starmath/res/al21811.svg` | Math symbol (alignment) | Insert → Object → Formula → Alignment → Justify |
+| `al21812.svg` | `starmath/res/al21812.svg` | Math symbol (alignment) | Insert → Object → Formula → Alignment → Distributed |
+| `al21813.svg` | `starmath/res/al21813.svg` | Math symbol (alignment) | Insert → Object → Formula → Alignment → Justify All |
+| `al21814.svg` | `starmath/res/al21814.svg` | Math symbol (alignment) | Insert → Object → Formula → Alignment → Block |
+| `al21821.svg` | `starmath/res/al21821.svg` | Math symbol (alignment) | Insert → Object → Formula → Alignment → Baseline |
+| `al21822.svg` | `starmath/res/al21822.svg` | Math symbol (alignment) | Insert → Object → Formula → Alignment → Superscript |
+| `al21823.svg` | `starmath/res/al21823.svg` | Math symbol (alignment) | Insert → Object → Formula → Alignment → Subscript |
+| `al21824.svg` | `starmath/res/al21824.svg` | Math symbol (alignment) | Insert → Object → Formula → Alignment → Superscript Left |
+| `al21825.svg` | `starmath/res/al21825.svg` | Math symbol (alignment) | Insert → Object → Formula → Alignment → Subscript Left |
+| `al21826.svg` | `starmath/res/al21826.svg` | Math symbol (alignment) | Insert → Object → Formula → Alignment → Center Line |
+| `ar_right.svg` | `starmath/res/ar_right.svg` | Right arrow symbol | Insert → Object → Formula → Operators → Right Arrow |
+| `at21701.svg` | `starmath/res/at21701.svg` | Math symbol | Insert → Object → Formula → Operators → Plus |
+| `at21702.svg` | `starmath/res/at21702.svg` | Math symbol | Insert → Object → Formula → Operators → Minus |
+| `at21703.svg` | `starmath/res/at21703.svg` | Math symbol | Insert → Object → Formula → Operators → Multiplication |
+| `at21704.svg` | `starmath/res/at21704.svg` | Math symbol | Insert → Object → Formula → Operators → Division |
+| `at21705.svg` | `starmath/res/at21705.svg` | Math symbol | Insert → Object → Formula → Operators → Plus-Minus |
+| `at21706.svg` | `starmath/res/at21706.svg` | Math symbol | Insert → Object → Formula → Operators → Minus-Plus |
+| `at21707.svg` | `starmath/res/at21707.svg` | Math symbol | Insert → Object → Formula → Operators → Dot |
+| `at21708.svg` | `starmath/res/at21708.svg` | Math symbol | Insert → Object → Formula → Operators → Circle Dot |
+| `at21709.svg` | `starmath/res/at21709.svg` | Math symbol | Insert → Object → Formula → Operators → Circle Plus |
+| `at21710.svg` | `starmath/res/at21710.svg` | Math symbol | Insert → Object → Formula → Operators → Circle Minus |
 
 ### vcl/ – Visual Component Layer – 164 SVG files
 
