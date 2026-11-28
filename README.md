@@ -828,16 +828,16 @@ Each application-specific folder contains icons for that particular LibreOffice 
 
 ### reportdesign/ – Report Designer – 8 SVG files
 
-| File name | Path | Description |
-|-----------|------|-------------|
-| `sx10454.svg` | `reportdesign/res/sx10454.svg` | Report design icon sx10454 |
-| `sx10928.svg` | `reportdesign/res/sx10928.svg` | Report design icon sx10928 |
-| `sx10929.svg` | `reportdesign/res/sx10929.svg` | Report design icon sx10929 |
-| `sx12452.svg` | `reportdesign/res/sx12452.svg` | Report design icon sx12452 |
-| `sx12453.svg` | `reportdesign/res/sx12453.svg` | Report design icon sx12453 |
-| `sx12466.svg` | `reportdesign/res/sx12466.svg` | Report design icon sx12466 |
-| `sx12468.svg` | `reportdesign/res/sx12468.svg` | Report design icon sx12468 |
-| `sx12603.svg` | `reportdesign/res/sx12603.svg` | Report design icon sx12603 |
+| File name | Path | Description | Typical Menu Location |
+|-----------|------|-------------|-----------------------|
+| `sx10454.svg` | `reportdesign/res/sx10454.svg` | Report design icon sx10454 | Insert → Report → sx10454 |
+| `sx10928.svg` | `reportdesign/res/sx10928.svg` | Report design icon sx10928 | Insert → Report → sx10928 |
+| `sx10929.svg` | `reportdesign/res/sx10929.svg` | Report design icon sx10929 | Insert → Report → sx10929 |
+| `sx12452.svg` | `reportdesign/res/sx12452.svg` | Report design icon sx12452 | Insert → Report → sx12452 |
+| `sx12453.svg` | `reportdesign/res/sx12453.svg` | Report design icon sx12453 | Insert → Report → sx12453 |
+| `sx12466.svg` | `reportdesign/res/sx12466.svg` | Report design icon sx12466 | Insert → Report → sx12466 |
+| `sx12468.svg` | `reportdesign/res/sx12468.svg` | Report design icon sx12468 | Insert → Report → sx12468 |
+| `sx12603.svg` | `reportdesign/res/sx12603.svg` | Report design icon sx12603 | Insert → Report → sx12603 |
 
 ### wizards/ – Setup Wizards – 6 SVG files
 
