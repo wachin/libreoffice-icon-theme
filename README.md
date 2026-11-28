@@ -803,9 +803,9 @@ Each application-specific folder contains icons for that particular LibreOffice 
 
 ### fpicker/ – File Picker – 1 SVG file
 
-| File name | Path | Description |
-|-----------|------|-------------|
-| `fp015.svg` | `fpicker/res/fp015.svg` | File picker icon 015 |
+| File name | Path | Description | Typical Menu Location |
+|-----------|------|-------------|-----------------------|
+| `fp015.svg` | `fpicker/res/fp015.svg` | File picker icon 015 | File → Open → File Picker |
 
 ### framework/ – Application Framework – 3 SVG files
 
