@@ -862,8 +862,8 @@ Each application-specific folder contains icons for that particular LibreOffice 
 
 ### extensions/ – Extensions – 1 SVG file + 2 folders
 
-| File name | Path | Description |
-|-----------|------|-------------|
-| `addresspilot.svg` | `extensions/res/addresspilot.svg` | Address pilot |
-| `scanner.svg` | `extensions/scanner.svg` | Scanner |
-| `update.svg` | `extensions/update.svg` | Update |
+| File name | Path | Description | Typical Menu Location |
+|-----------|------|-------------|-----------------------|
+| `addresspilot.svg` | `extensions/res/addresspilot.svg` | Address pilot | Tools → Extensions → Address Pilot |
+| `scanner.svg` | `extensions/scanner.svg` | Scanner | Tools → Extensions → Scanner |
+| `update.svg` | `extensions/update.svg` | Update | Tools → Extensions → Update |
