@@ -380,38 +380,38 @@ Each application-specific folder contains icons for that particular LibreOffice 
 
 ### sd/ – Draw / Impress (Drawing and Presentation) – 226 SVG files
 
-| File name | Path | Description |
-|-----------|------|-------------|
-| `chart.svg` | `sd/res/chart.svg` | Chart object |
-| `click_16.svg` | `sd/res/click_16.svg` | Click effect |
-| `del1bmp.svg` | `sd/res/del1bmp.svg` | Delete bitmap |
-| `delall.svg` | `sd/res/delall.svg` | Delete all |
-| `docclose.svg` | `sd/res/docclose.svg` | Close document |
-| `docopen.svg` | `sd/res/docopen.svg` | Open document |
-| `doctext.svg` | `sd/res/doctext.svg` | Text document |
-| `effect_16.svg` | `sd/res/effect_16.svg` | Effect |
-| `effectfade_16.svg` | `sd/res/effectfade_16.svg` | Fade effect |
-| `effectole_16.svg` | `sd/res/effectole_16.svg` | OLE effect |
-| `effectpath_16.svg` | `sd/res/effectpath_16.svg` | Path effect |
-| `effectshape_16.svg` | `sd/res/effectshape_16.svg` | Shape effect |
-| `fade_effect_indicator.svg` | `sd/res/fade_effect_indicator.svg` | Fade effect indicator |
-| `foilh01.svg` | `sd/res/foilh01.svg` | Slide layout H01 |
-| `foilh02.svg` | `sd/res/foilh02.svg` | Slide layout H02 |
-| `foilh03.svg` | `sd/res/foilh03.svg` | Slide layout H03 |
-| `foilh04.svg` | `sd/res/foilh04.svg` | Slide layout H04 |
-| `foilh06.svg` | `sd/res/foilh06.svg` | Slide layout H06 |
-| `foilh09.svg` | `sd/res/foilh09.svg` | Slide layout H09 |
-| `foiln01.svg` | `sd/res/foiln01.svg` | Slide layout N01 |
-| `foilnone.svg` | `sd/res/foilnone.svg` | Slide layout None |
-| `get1obj.svg` | `sd/res/get1obj.svg` | Get one object |
-| `getallob.svg` | `sd/res/getallob.svg` | Get all objects |
-| `graphic.svg` | `sd/res/graphic.svg` | Graphic object |
-| `hlplhorz.svg` | `sd/res/hlplhorz.svg` | Horizontal guide |
-| `hlplvert.svg` | `sd/res/hlplvert.svg` | Vertical guide |
-| `hlppoint.svg` | `sd/res/hlppoint.svg` | Point guide |
-| `image.svg` | `sd/res/image.svg` | Image object |
-| `layout_empty.svg` | `sd/res/layout_empty.svg` | Empty layout |
-| `layout_head01.svg` | `sd/res/layout_head01.svg` | Heading layout 01 |
+| File name | Path | Description | Typical Menu Location |
+|-----------|------|-------------|-----------------------|
+| `chart.svg` | `sd/res/chart.svg` | Chart object | Draw/Impress → Insert → Chart |
+| `click_16.svg` | `sd/res/click_16.svg` | Click effect | Draw/Impress → Slide Show → Custom Animation → Click |
+| `del1bmp.svg` | `sd/res/del1bmp.svg` | Delete bitmap | Draw/Impress → Edit → Delete → Bitmap |
+| `delall.svg` | `sd/res/delall.svg` | Delete all | Draw/Impress → Edit → Delete All |
+| `docclose.svg` | `sd/res/docclose.svg` | Close document | Draw/Impress → File → Close |
+| `docopen.svg` | `sd/res/docopen.svg` | Open document | Draw/Impress → File → Open |
+| `doctext.svg` | `sd/res/doctext.svg` | Text document | Draw/Impress → Insert → Text Box |
+| `effect_16.svg` | `sd/res/effect_16.svg` | Effect | Draw/Impress → Slide Show → Custom Animation → Effects |
+| `effectfade_16.svg` | `sd/res/effectfade_16.svg` | Fade effect | Draw/Impress → Slide Show → Custom Animation → Fade |
+| `effectole_16.svg` | `sd/res/effectole_16.svg` | OLE effect | Draw/Impress → Slide Show → Custom Animation → OLE |
+| `effectpath_16.svg` | `sd/res/effectpath_16.svg` | Path effect | Draw/Impress → Slide Show → Custom Animation → Path |
+| `effectshape_16.svg` | `sd/res/effectshape_16.svg` | Shape effect | Draw/Impress → Slide Show → Custom Animation → Shape |
+| `fade_effect_indicator.svg` | `sd/res/fade_effect_indicator.svg` | Fade effect indicator | Draw/Impress → Slide Show → Slide Transition → Fade |
+| `foilh01.svg` | `sd/res/foilh01.svg` | Slide layout H01 | Draw/Impress → Slide → Slide Layout → H01 |
+| `foilh02.svg` | `sd/res/foilh02.svg` | Slide layout H02 | Draw/Impress → Slide → Slide Layout → H02 |
+| `foilh03.svg` | `sd/res/foilh03.svg` | Slide layout H03 | Draw/Impress → Slide → Slide Layout → H03 |
+| `foilh04.svg` | `sd/res/foilh04.svg` | Slide layout H04 | Draw/Impress → Slide → Slide Layout → H04 |
+| `foilh06.svg` | `sd/res/foilh06.svg` | Slide layout H06 | Draw/Impress → Slide → Slide Layout → H06 |
+| `foilh09.svg` | `sd/res/foilh09.svg` | Slide layout H09 | Draw/Impress → Slide → Slide Layout → H09 |
+| `foiln01.svg` | `sd/res/foiln01.svg` | Slide layout N01 | Draw/Impress → Slide → Slide Layout → N01 |
+| `foilnone.svg` | `sd/res/foilnone.svg` | Slide layout None | Draw/Impress → Slide → Slide Layout → None |
+| `get1obj.svg` | `sd/res/get1obj.svg` | Get one object | Draw/Impress → Edit → Select Object |
+| `getallob.svg` | `sd/res/getallob.svg` | Get all objects | Draw/Impress → Edit → Select All Objects |
+| `graphic.svg` | `sd/res/graphic.svg` | Graphic object | Draw/Impress → Insert → Graphic |
+| `hlplhorz.svg` | `sd/res/hlplhorz.svg` | Horizontal guide | Draw/Impress → View → Guides → Horizontal |
+| `hlplvert.svg` | `sd/res/hlplvert.svg` | Vertical guide | Draw/Impress → View → Guides → Vertical |
+| `hlppoint.svg` | `sd/res/hlppoint.svg` | Point guide | Draw/Impress → View → Guides → Point |
+| `image.svg` | `sd/res/image.svg` | Image object | Draw/Impress → Insert → Image |
+| `layout_empty.svg` | `sd/res/layout_empty.svg` | Empty layout | Draw/Impress → Slide → Master Slide → Empty |
+| `layout_head01.svg` | `sd/res/layout_head01.svg` | Heading layout 01 | Draw/Impress → Slide → Master Slide → Heading 01 |
 | `transition-box.svg` | `sd/cmd/transition-box.svg` | Box slide transition |
 | `transition-checkerboard.svg` | `sd/cmd/transition-checkerboard.svg` | Checkerboard slide transition |
 | `transition-comb.svg` | `sd/cmd/transition-comb.svg` | Comb slide transition |
