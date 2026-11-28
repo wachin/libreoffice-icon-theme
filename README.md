@@ -451,38 +451,38 @@ Each application-specific folder contains icons for that particular LibreOffice 
 
 ### svx/ – Shared Drawing Module – 350 SVG files
 
-| File name | Path | Description |
-|-----------|------|-------------|
-| `3dgeo.svg` | `svx/res/3dgeo.svg` | 3D geometry object |
-| `a11y_check_issues_found.svg` | `svx/res/a11y_check_issues_found.svg` | Accessibility issues found |
-| `a11y_check_issues_not_found.svg` | `svx/res/a11y_check_issues_not_found.svg` | Accessibility issues not found |
-| `adding-selection.svg` | `svx/res/adding-selection.svg` | Adding to selection |
-| `blend3d.svg` | `svx/res/blend3d.svg` | 3D blend |
-| `block-selection.svg` | `svx/res/block-selection.svg` | Block selection |
-| `border_cell_all_32.svg` | `svx/res/border_cell_all_32.svg` | Border all cells |
-| `border_cell_diag_32.svg` | `svx/res/border_cell_diag_32.svg` | Border diagonal cells |
-| `border_cell_l_32.svg` | `svx/res/border_cell_l_32.svg` | Border left cell |
-| `border_cell_lr_32.svg` | `svx/res/border_cell_lr_32.svg` | Border left-right cell |
-| `border_cell_none_32.svg` | `svx/res/border_cell_none_32.svg` | Border none cell |
-| `border_cell_tb_32.svg` | `svx/res/border_cell_tb_32.svg` | Border top-bottom cell |
-| `brightlit_16.svg` | `svx/res/brightlit_16.svg` | Bright lit |
-| `cd02.svg` | `svx/res/cd02.svg` | CD icon |
-| `cropmarkers.svg` | `svx/res/cropmarkers.svg` | Crop markers |
-| `dimlit_16.svg` | `svx/res/dimlit_16.svg` | Dim lit |
-| `directioneast_22.svg` | `svx/res/directioneast_22.svg` | Direction east |
-| `directionnorth_22.svg` | `svx/res/directionnorth_22.svg` | Direction north |
-| `directionnortheast_22.svg` | `svx/res/directionnortheast_22.svg` | Direction northeast |
-| `directionnorthwest_22.svg` | `svx/res/directionnorthwest_22.svg` | Direction northwest |
-| `directionsouth_22.svg` | `svx/res/directionsouth_22.svg` | Direction south |
-| `directionsoutheast_22.svg` | `svx/res/directionsoutheast_22.svg` | Direction southeast |
-| `directionsouthwest_22.svg` | `svx/res/directionsouthwest_22.svg` | Direction southwest |
-| `directionstraight_22.svg` | `svx/res/directionstraight_22.svg` | Direction straight |
-| `directionwest_22.svg` | `svx/res/directionwest_22.svg` | Direction west |
-| `doc_modified_feedback.svg` | `svx/res/doc_modified_feedback.svg` | Document modified feedback |
-| `doc_modified_no.svg` | `svx/res/doc_modified_no.svg` | Document not modified |
-| `doc_modified_yes.svg` | `svx/res/doc_modified_yes.svg` | Document modified |
-| `doublesi.svg` | `svx/res/doublesi.svg` | Double spacing |
-| `extending-selection.svg` | `svx/res/extending-selection.svg` | Extending selection |
+| File name | Path | Description | Typical Menu Location |
+|-----------|------|-------------|-----------------------|
+| `3dgeo.svg` | `svx/res/3dgeo.svg` | 3D geometry object | Draw/Impress → Insert → Shape → 3D |
+| `a11y_check_issues_found.svg` | `svx/res/a11y_check_issues_found.svg` | Accessibility issues found | Tools → Accessibility Check |
+| `a11y_check_issues_not_found.svg` | `svx/res/a11y_check_issues_not_found.svg` | Accessibility issues not found | Tools → Accessibility Check |
+| `adding-selection.svg` | `svx/res/adding-selection.svg` | Adding to selection | Draw → Edit → Select → Add to Selection |
+| `blend3d.svg` | `svx/res/blend3d.svg` | 3D blend | Draw → Format → Object → 3D Effects |
+| `block-selection.svg` | `svx/res/block-selection.svg` | Block selection | Draw → Edit → Select → Block Selection |
+| `border_cell_all_32.svg` | `svx/res/border_cell_all_32.svg` | Border all cells | Table → Format → Borders → All |
+| `border_cell_diag_32.svg` | `svx/res/border_cell_diag_32.svg` | Border diagonal cells | Table → Format → Borders → Diagonal |
+| `border_cell_l_32.svg` | `svx/res/border_cell_l_32.svg` | Border left cell | Table → Format → Borders → Left |
+| `border_cell_lr_32.svg` | `svx/res/border_cell_lr_32.svg` | Border left-right cell | Table → Format → Borders → Left-Right |
+| `border_cell_none_32.svg` | `svx/res/border_cell_none_32.svg` | Border none cell | Table → Format → Borders → None |
+| `border_cell_tb_32.svg` | `svx/res/border_cell_tb_32.svg` | Border top-bottom cell | Table → Format → Borders → Top-Bottom |
+| `brightlit_16.svg` | `svx/res/brightlit_16.svg` | Bright lit | Draw → Format → Fill → Bright |
+| `cd02.svg` | `svx/res/cd02.svg` | CD icon | Insert → Object → CD |
+| `cropmarkers.svg` | `svx/res/cropmarkers.svg` | Crop markers | Draw → Format → Picture → Crop Markers |
+| `dimlit_16.svg` | `svx/res/dimlit_16.svg` | Dim lit | Draw → Format → Fill → Dim |
+| `directioneast_22.svg` | `svx/res/directioneast_22.svg` | Direction east | Draw → Format → Position → East |
+| `directionnorth_22.svg` | `svx/res/directionnorth_22.svg` | Direction north | Draw → Format → Position → North |
+| `directionnortheast_22.svg` | `svx/res/directionnortheast_22.svg` | Direction northeast | Draw → Format → Position → Northeast |
+| `directionnorthwest_22.svg` | `svx/res/directionnorthwest_22.svg` | Direction northwest | Draw → Format → Position → Northwest |
+| `directionsouth_22.svg` | `svx/res/directionsouth_22.svg` | Direction south | Draw → Format → Position → South |
+| `directionsoutheast_22.svg` | `svx/res/directionsoutheast_22.svg` | Direction southeast | Draw → Format → Position → Southeast |
+| `directionsouthwest_22.svg` | `svx/res/directionsouthwest_22.svg` | Direction southwest | Draw → Format → Position → Southwest |
+| `directionstraight_22.svg` | `svx/res/directionstraight_22.svg` | Direction straight | Draw → Format → Position → Straight |
+| `directionwest_22.svg` | `svx/res/directionwest_22.svg` | Direction west | Draw → Format → Position → West |
+| `doc_modified_feedback.svg` | `svx/res/doc_modified_feedback.svg` | Document modified feedback | Status Bar → Document Modified |
+| `doc_modified_no.svg` | `svx/res/doc_modified_no.svg` | Document not modified | Status Bar → Document Modified |
+| `doc_modified_yes.svg` | `svx/res/doc_modified_yes.svg` | Document modified | Status Bar → Document Modified |
+| `doublesi.svg` | `svx/res/doublesi.svg` | Double spacing | Format → Paragraph → Line Spacing → Double |
+| `extending-selection.svg` | `svx/res/extending-selection.svg` | Extending selection | Edit → Select → Extend Selection |
 
 ### chart2/ – Charts – 138 SVG files
 
