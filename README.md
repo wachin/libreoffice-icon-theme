@@ -796,10 +796,10 @@ Each application-specific folder contains icons for that particular LibreOffice 
 
 ### formula/ – Formula Editor – 2 SVG files
 
-| File name | Path | Description |
-|-----------|------|-------------|
-| `refinp1.svg` | `formula/res/refinp1.svg` | Reference input 1 |
-| `refinp2.svg` | `formula/res/refinp2.svg` | Reference input 2 |
+| File name | Path | Description | Typical Menu Location |
+|-----------|------|-------------|-----------------------|
+| `refinp1.svg` | `formula/res/refinp1.svg` | Reference input 1 | Insert → Object → Formula → Reference Input 1 |
+| `refinp2.svg` | `formula/res/refinp2.svg` | Reference input 2 | Insert → Object → Formula → Reference Input 2 |
 
 ### fpicker/ – File Picker – 1 SVG file
 
