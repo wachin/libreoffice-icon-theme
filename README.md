@@ -749,30 +749,30 @@ Each application-specific folder contains icons for that particular LibreOffice 
 
 ### svtools/ – Shared Tools – 22 SVG files
 
-| File name | Path | Description |
-|-----------|------|-------------|
-| `closer.svg` | `svtools/res/closer.svg` | Closer |
-| `ed01.svg` | `svtools/res/ed01.svg` | Editor icon 01 |
-| `ed02.svg` | `svtools/res/ed02.svg` | Editor icon 02 |
-| `ed03.svg` | `svtools/res/ed03.svg` | Editor icon 03 |
-| `ed04.svg` | `svtools/res/ed04.svg` | Editor icon 04 |
-| `ed05.svg` | `svtools/res/ed05.svg` | Editor icon 05 |
-| `ed07.svg` | `svtools/res/ed07.svg` | Editor icon 07 |
-| `ed08.svg` | `svtools/res/ed08.svg` | Editor icon 08 |
-| `ed09.svg` | `svtools/res/ed09.svg` | Editor icon 09 |
-| `folder.svg` | `svtools/res/folder.svg` | Folder |
-| `info_large.svg` | `svtools/res/info_large.svg` | Info large |
-| `info_small.svg` | `svtools/res/info_small.svg` | Info small |
-| `list_add.svg` | `svtools/res/list_add.svg` | List add |
-| `preview_large.svg` | `svtools/res/preview_large.svg` | Preview large |
-| `preview_small.svg` | `svtools/res/preview_small.svg` | Preview small |
-| `prnfont.svg` | `svtools/res/prnfont.svg` | Print font |
-| `samples.svg` | `svtools/res/samples.svg` | Samples |
-| `scalfont.svg` | `svtools/res/scalfont.svg` | Scale font |
-| `triangle_down.svg` | `svtools/res/triangle_down.svg` | Triangle down |
-| `triangle_right.svg` | `svtools/res/triangle_right.svg` | Triangle right |
-| `up_large.svg` | `svtools/res/up_large.svg` | Up large |
-| `up_small.svg` | `svtools/res/up_small.svg` | Up small |
+| File name | Path | Description | Typical Menu Location |
+|-----------|------|-------------|-----------------------|
+| `closer.svg` | `svtools/res/closer.svg` | Closer | File → Close |
+| `ed01.svg` | `svtools/res/ed01.svg` | Editor icon 01 | Format → Editor → 01 |
+| `ed02.svg` | `svtools/res/ed02.svg` | Editor icon 02 | Format → Editor → 02 |
+| `ed03.svg` | `svtools/res/ed03.svg` | Editor icon 03 | Format → Editor → 03 |
+| `ed04.svg` | `svtools/res/ed04.svg` | Editor icon 04 | Format → Editor → 04 |
+| `ed05.svg` | `svtools/res/ed05.svg` | Editor icon 05 | Format → Editor → 05 |
+| `ed07.svg` | `svtools/res/ed07.svg` | Editor icon 07 | Format → Editor → 07 |
+| `ed08.svg` | `svtools/res/ed08.svg` | Editor icon 08 | Format → Editor → 08 |
+| `ed09.svg` | `svtools/res/ed09.svg` | Editor icon 09 | Format → Editor → 09 |
+| `folder.svg` | `svtools/res/folder.svg` | Folder | File → Open → Folder |
+| `info_large.svg` | `svtools/res/info_large.svg` | Info large | Tools → Info → Large |
+| `info_small.svg` | `svtools/res/info_small.svg` | Info small | Tools → Info → Small |
+| `list_add.svg` | `svtools/res/list_add.svg` | List add | Format → List → Add |
+| `preview_large.svg` | `svtools/res/preview_large.svg` | Preview large | File → Print Preview → Large |
+| `preview_small.svg` | `svtools/res/preview_small.svg` | Preview small | File → Print Preview → Small |
+| `prnfont.svg` | `svtools/res/prnfont.svg` | Print font | Format → Print Font |
+| `samples.svg` | `svtools/res/samples.svg` | Samples | Format → Samples |
+| `scalfont.svg` | `svtools/res/scalfont.svg` | Scale font | Format → Font → Scale |
+| `triangle_down.svg` | `svtools/res/triangle_down.svg` | Triangle down | Insert → Shape → Triangle Down |
+| `triangle_right.svg` | `svtools/res/triangle_right.svg` | Triangle right | Insert → Shape → Triangle Right |
+| `up_large.svg` | `svtools/res/up_large.svg` | Up large | Format → Align → Up → Large |
+| `up_small.svg` | `svtools/res/up_small.svg` | Up small | Format → Align → Up → Small |
 
 ### dbaccess/ – Base Database – 8 SVG files
 
