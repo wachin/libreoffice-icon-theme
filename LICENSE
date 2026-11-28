@@ -1,0 +1,24 @@
+Mozilla Public License, version 2.0
+====================================
+
+Los archivos de este repositorio son temas de iconos procedentes del proyecto
+LibreOffice (The Document Foundation). Se distribuyen bajo la Mozilla Public
+License, version 2.0 (MPL-2.0).
+
+Texto completo de la licencia:
+https://www.mozilla.org/en-US/MPL/2.0/
+
+Identificador SPDX: MPL-2.0
+
+Resumen de obligaciones principales al redistribuir o usar estos iconos:
+
+- Debe incluir una copia de la MPL-2.0 (este archivo LICENSE) en su distribución.
+- Debe conservar los avisos de copyright y los avisos de licencia originales.
+- Si modifica un archivo cubierto por MPL-2.0, debe hacer disponible el código
+  fuente (los archivos de imagen originales) de esos archivos modificados bajo
+  MPL-2.0.
+- Puede combinar obras bajo MPL-2.0 con obras bajo GPL-3.0 (son compatibles),
+  pero debe seguir respetando la MPL-2.0 para los archivos de iconos cubiertos.
+
+Este repositorio NO es un producto oficial de The Document Foundation ni de
+LibreOffice. "LibreOffice" es una marca registrada de The Document Foundation.

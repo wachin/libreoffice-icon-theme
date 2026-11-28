@@ -1,0 +1,30 @@
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos temporales y de copia de seguridad
+*.log
+*.tmp
+*.bak
+*~
+
+# Archivos comprimidos
+*.zip
+*.tar.gz
+*.tar.bz2
+
+# Carpetas de construcción / build
+build/
+dist/
+target/
+out/
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+__MACOSX/
