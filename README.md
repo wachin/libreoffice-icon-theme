@@ -725,27 +725,27 @@ Each application-specific folder contains icons for that particular LibreOffice 
 
 ### sfx2/ – Application Framework – 22 SVG files
 
-| File name | Path | Description |
-|-----------|------|-------------|
-| `128x128_calc_doc-p.svg` | `sfx2/res/128x128_calc_doc-p.svg` | Calc document icon 128×128 |
-| `128x128_draw_doc-p.svg` | `sfx2/res/128x128_draw_doc-p.svg` | Draw document icon 128×128 |
-| `128x128_impress_doc-p.svg` | `sfx2/res/128x128_impress_doc-p.svg` | Impress document icon 128×128 |
-| `128x128_math_doc-p.svg` | `sfx2/res/128x128_math_doc-p.svg` | Math document icon 128×128 |
-| `128x128_writer_doc-p.svg` | `sfx2/res/128x128_writer_doc-p.svg` | Writer document icon 128×128 |
-| `actiontemplates017.svg` | `sfx2/res/actiontemplates017.svg` | Action template 017 |
-| `actionview029.svg` | `sfx2/res/actionview029.svg` | Action view 029 |
-| `chevron.svg` | `sfx2/res/chevron.svg` | Chevron |
-| `grip.svg` | `sfx2/res/grip.svg` | Grip handle |
-| `hlpbookclosed.svg` | `sfx2/res/hlpbookclosed.svg` | Help book closed |
-| `hlpbookopen.svg` | `sfx2/res/hlpbookopen.svg` | Help book open |
-| `indexoff_big.svg` | `sfx2/res/indexoff_big.svg` | Index off big |
-| `indexoff_small.svg` | `sfx2/res/indexoff_small.svg` | Index off small |
-| `indexon_big.svg` | `sfx2/res/indexon_big.svg` | Index on big |
-| `indexon_small.svg` | `sfx2/res/indexon_small.svg` | Index on small |
-| `menu.svg` | `sfx2/res/menu.svg` | Menu |
-| `placeholder.svg` | `sfx2/res/placeholder.svg` | Placeholder |
-| `signet.svg` | `sfx2/res/signet.svg` | Signet |
-| `vendor01.svg` | `sfx2/res/vendor01.svg` | Vendor 01 |
+| File name | Path | Description | Typical Menu Location |
+|-----------|------|-------------|-----------------------|
+| `128x128_calc_doc-p.svg` | `sfx2/res/128x128_calc_doc-p.svg` | Calc document icon 128×128 | File → New → Calc Document |
+| `128x128_draw_doc-p.svg` | `sfx2/res/128x128_draw_doc-p.svg` | Draw document icon 128×128 | File → New → Draw Document |
+| `128x128_impress_doc-p.svg` | `sfx2/res/128x128_impress_doc-p.svg` | Impress document icon 128×128 | File → New → Impress Document |
+| `128x128_math_doc-p.svg` | `sfx2/res/128x128_math_doc-p.svg` | Math document icon 128×128 | File → New → Math Document |
+| `128x128_writer_doc-p.svg` | `sfx2/res/128x128_writer_doc-p.svg` | Writer document icon 128×128 | File → New → Writer Document |
+| `actiontemplates017.svg` | `sfx2/res/actiontemplates017.svg` | Action template 017 | Tools → Action Templates |
+| `actionview029.svg` | `sfx2/res/actionview029.svg` | Action view 029 | Tools → Action View |
+| `chevron.svg` | `sfx2/res/chevron.svg` | Chevron | Format → Border → Chevron |
+| `grip.svg` | `sfx2/res/grip.svg` | Grip handle | Format → Object → Grip |
+| `hlpbookclosed.svg` | `sfx2/res/hlpbookclosed.svg` | Help book closed | Help → Book → Closed |
+| `hlpbookopen.svg` | `sfx2/res/hlpbookopen.svg` | Help book open | Help → Book → Open |
+| `indexoff_big.svg` | `sfx2/res/indexoff_big.svg` | Index off big | Insert → Index → Off → Big |
+| `indexoff_small.svg` | `sfx2/res/indexoff_small.svg` | Index off small | Insert → Index → Off → Small |
+| `indexon_big.svg` | `sfx2/res/indexon_big.svg` | Index on big | Insert → Index → On → Big |
+| `indexon_small.svg` | `sfx2/res/indexon_small.svg` | Index on small | Insert → Index → On → Small |
+| `menu.svg` | `sfx2/res/menu.svg` | Menu | Insert → Menu |
+| `placeholder.svg` | `sfx2/res/placeholder.svg` | Placeholder | Insert → Placeholder |
+| `signet.svg` | `sfx2/res/signet.svg` | Signet | Format → Signet |
+| `vendor01.svg` | `sfx2/res/vendor01.svg` | Vendor 01 | Tools → Vendor |
 
 ### svtools/ – Shared Tools – 22 SVG files
 
