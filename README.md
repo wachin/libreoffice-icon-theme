@@ -550,4 +550,316 @@ Each application-specific folder contains icons for that particular LibreOffice 
 | `at21709.svg` | `starmath/res/at21709.svg` | Math symbol |
 | `at21710.svg` | `starmath/res/at21710.svg` | Math symbol |
 
-> **Note:** `starmath/` contains **202 SVG files** total, mostly mathematical symbols with numeric names. The remaining folders (`vcl/`, `sfx2/`, `svtools/`, `dbaccess/`, `desktop/`, `formula/`, `fpicker/`, `framework/`, `help/`, `reportdesign/`, `wizards/`, `xmlsecurity/`, `extensions/`) contain smaller numbers of icons (2–164 files each) that follow the same naming convention. You can find the exact description of any icon by searching for its `.uno:` command name in the LibreOffice source code `.xcu` files as described above.
+### vcl/ – Visual Component Layer – 164 SVG files
+
+| File name | Path | Description |
+|-----------|------|-------------|
+| `autoscroll_e.svg` | `vcl/res/autoscroll_e.svg` | Auto-scroll east |
+| `autoscroll_ne.svg` | `vcl/res/autoscroll_ne.svg` | Auto-scroll north-east |
+| `autoscroll_ns.svg` | `vcl/res/autoscroll_ns.svg` | Auto-scroll north-south |
+| `autoscroll_n.svg` | `vcl/res/autoscroll_n.svg` | Auto-scroll north |
+| `autoscroll_nswe.svg` | `vcl/res/autoscroll_nswe.svg` | Auto-scroll all directions |
+| `autoscroll_nw.svg` | `vcl/res/autoscroll_nw.svg` | Auto-scroll north-west |
+| `autoscroll_se.svg` | `vcl/res/autoscroll_se.svg` | Auto-scroll south-east |
+| `autoscroll_s.svg` | `vcl/res/autoscroll_s.svg` | Auto-scroll south |
+| `autoscroll_sw.svg` | `vcl/res/autoscroll_sw.svg` | Auto-scroll south-west |
+| `autoscroll_we.svg` | `vcl/res/autoscroll_we.svg` | Auto-scroll west-east |
+| `autoscroll_w.svg` | `vcl/res/autoscroll_w.svg` | Auto-scroll west |
+| `chain_not_allowed.svg` | `vcl/res/chain_not_allowed.svg` | Chain not allowed |
+| `chain.svg` | `vcl/res/chain.svg` | Chain link |
+| `chart.svg` | `vcl/res/chart.svg` | Chart |
+| `check1.svg` | `vcl/res/check1.svg` | Check mark 1 |
+| `check2.svg` | `vcl/res/check2.svg` | Check mark 2 |
+| `check3.svg` | `vcl/res/check3.svg` | Check mark 3 |
+| `check4.svg` | `vcl/res/check4.svg` | Check mark 4 |
+| `check5.svg` | `vcl/res/check5.svg` | Check mark 5 |
+| `check6.svg` | `vcl/res/check6.svg` | Check mark 6 |
+| `check7.svg` | `vcl/res/check7.svg` | Check mark 7 |
+| `check8.svg` | `vcl/res/check8.svg` | Check mark 8 |
+| `check9.svg` | `vcl/res/check9.svg` | Check mark 9 |
+| `checkmono1.svg` | `vcl/res/checkmono1.svg` | Check mark monochrome 1 |
+| `checkmono2.svg` | `vcl/res/checkmono2.svg` | Check mark monochrome 2 |
+| `checkmono3.svg` | `vcl/res/checkmono3.svg` | Check mark monochrome 3 |
+| `checkmono4.svg` | `vcl/res/checkmono4.svg` | Check mark monochrome 4 |
+| `checkmono5.svg` | `vcl/res/checkmono5.svg` | Check mark monochrome 5 |
+| `checkmono6.svg` | `vcl/res/checkmono6.svg` | Check mark monochrome 6 |
+| `checkmono7.svg` | `vcl/res/checkmono7.svg` | Check mark monochrome 7 |
+| `checkmono8.svg` | `vcl/res/checkmono8.svg` | Check mark monochrome 8 |
+| `checkmono9.svg` | `vcl/res/checkmono9.svg` | Check mark monochrome 9 |
+| `closedoc.svg` | `vcl/res/closedoc.svg` | Close document |
+| `collate.svg` | `vcl/res/collate.svg` | Collate |
+| `copy_data_link.svg` | `vcl/res/copy_data_link.svg` | Copy data link |
+| `copy_data.svg` | `vcl/res/copy_data.svg` | Copy data |
+| `copy_file_link.svg` | `vcl/res/copy_file_link.svg` | Copy file link |
+| `copy_files.svg` | `vcl/res/copy_files.svg` | Copy files |
+| `copy_file.svg` | `vcl/res/copy_file.svg` | Copy file |
+| `crook.svg` | `vcl/res/crook.svg` | Crook tool |
+| `crop.svg` | `vcl/res/crop.svg` | Crop |
+| `detective.svg` | `vcl/res/detective.svg` | Detective |
+| `draw_arc.svg` | `vcl/res/draw_arc.svg` | Draw arc |
+| `draw_bezier.svg` | `vcl/res/draw_bezier.svg` | Draw Bézier curve |
+| `draw_caption.svg` | `vcl/res/draw_caption.svg` | Draw caption |
+| `draw_circle_cut.svg` | `vcl/res/draw_circle_cut.svg` | Draw circle cut |
+| `draw_connect.svg` | `vcl/res/draw_connect.svg` | Draw connector |
+| `draw_ellipse.svg` | `vcl/res/draw_ellipse.svg` | Draw ellipse |
+| `draw_freehand.svg` | `vcl/res/draw_freehand.svg` | Draw freehand |
+| `draw_line.svg` | `vcl/res/draw_line.svg` | Draw line |
+| `draw_pie.svg` | `vcl/res/draw_pie.svg` | Draw pie |
+| `draw_polygon.svg` | `vcl/res/draw_polygon.svg` | Draw polygon |
+| `draw_rect.svg` | `vcl/res/draw_rect.svg` | Draw rectangle |
+| `draw_text.svg` | `vcl/res/draw_text.svg` | Draw text |
+| `errorbox.svg` | `vcl/res/errorbox.svg` | Error box |
+| `error.svg` | `vcl/res/error.svg` | Error |
+| `fatcross.svg` | `vcl/res/fatcross.svg` | Fat cross |
+| `fill.svg` | `vcl/res/fill.svg` | Fill |
+| `help.svg` | `vcl/res/help.svg` | Help |
+| `hide_whitespace.svg` | `vcl/res/hide_whitespace.svg` | Hide whitespace |
+| `h_shear.svg` | `vcl/res/h_shear.svg` | Horizontal shear |
+| `infobox.svg` | `vcl/res/infobox.svg` | Info box |
+| `information.svg` | `vcl/res/information.svg` | Information |
+| `link_data.svg` | `vcl/res/link_data.svg` | Link data |
+| `link_file.svg` | `vcl/res/link_file.svg` | Link file |
+| `magnify.svg` | `vcl/res/magnify.svg` | Magnify |
+| `MergeEmptyHidden.svg` | `vcl/res/MergeEmptyHidden.svg` | Merge empty hidden |
+| `MergeFirstCell.svg` | `vcl/res/MergeFirstCell.svg` | Merge first cell |
+| `MergeKeepHidden.svg` | `vcl/res/MergeKeepHidden.svg` | Merge keep hidden |
+| `mirror.svg` | `vcl/res/mirror.svg` | Mirror |
+| `move_bezier_weight.svg` | `vcl/res/move_bezier_weight.svg` | Move Bézier weight |
+| `move_data_link.svg` | `vcl/res/move_data_link.svg` | Move data link |
+| `move_data.svg` | `vcl/res/move_data.svg` | Move data |
+| `move_file_link.svg` | `vcl/res/move_file_link.svg` | Move file link |
+| `move_files.svg` | `vcl/res/move_files.svg` | Move files |
+| `move_file.svg` | `vcl/res/move_file.svg` | Move file |
+| `move_point.svg` | `vcl/res/move_point.svg` | Move point |
+| `ncollate.svg` | `vcl/res/ncollate.svg` | No collate |
+| `nesize.svg` | `vcl/res/nesize.svg` | Resize north-east |
+| `neswsize.svg` | `vcl/res/neswsize.svg` | Resize north-east-south-west |
+| `not_allowed.svg` | `vcl/res/not_allowed.svg` | Not allowed |
+| `null.svg` | `vcl/res/null.svg` | Null |
+| `nwsesize.svg` | `vcl/res/nwsesize.svg` | Resize north-west-south-east |
+| `nwsize.svg` | `vcl/res/nwsize.svg` | Resize north-west |
+| `pen.svg` | `vcl/res/pen.svg` | Pen |
+| `pin.svg` | `vcl/res/pin.svg` | Pin |
+| `pivot_column.svg` | `vcl/res/pivot_column.svg` | Pivot column |
+| `pivot_delete.svg` | `vcl/res/pivot_delete.svg` | Pivot delete |
+| `pivot_field.svg` | `vcl/res/pivot_field.svg` | Pivot field |
+| `pivot_row.svg` | `vcl/res/pivot_row.svg` | Pivot row |
+| `querybox.svg` | `vcl/res/querybox.svg` | Query box |
+| `radio1.svg` | `vcl/res/radio1.svg` | Radio button 1 |
+| `radio2.svg` | `vcl/res/radio2.svg` | Radio button 2 |
+| `radio3.svg` | `vcl/res/radio3.svg` | Radio button 3 |
+| `radio4.svg` | `vcl/res/radio4.svg` | Radio button 4 |
+| `radio5.svg` | `vcl/res/radio5.svg` | Radio button 5 |
+| `radio6.svg` | `vcl/res/radio6.svg` | Radio button 6 |
+| `radiomono1.svg` | `vcl/res/radiomono1.svg` | Radio button monochrome 1 |
+| `radiomono2.svg` | `vcl/res/radiomono2.svg` | Radio button monochrome 2 |
+| `radiomono3.svg` | `vcl/res/radiomono3.svg` | Radio button monochrome 3 |
+| `radiomono4.svg` | `vcl/res/radiomono4.svg` | Radio button monochrome 4 |
+| `radiomono5.svg` | `vcl/res/radiomono5.svg` | Radio button monochrome 5 |
+| `radiomono6.svg` | `vcl/res/radiomono6.svg` | Radio button monochrome 6 |
+| `rotate.svg` | `vcl/res/rotate.svg` | Rotate |
+| `scrbmp.svg` | `vcl/res/scrbmp.svg` | Screen bitmap |
+| `scrmsk.svg` | `vcl/res/scrmsk.svg` | Screen mask |
+| `scrollh.svg` | `vcl/res/scrollh.svg` | Scroll horizontal |
+| `scrollvh.svg` | `vcl/res/scrollvh.svg` | Scroll vertical-horizontal |
+| `scrollv.svg` | `vcl/res/scrollv.svg` | Scroll vertical |
+| `sesize.svg` | `vcl/res/sesize.svg` | Resize south-east |
+| `show_whitespace.svg` | `vcl/res/show_whitespace.svg` | Show whitespace |
+| `spinner-16-01.svg` | `vcl/res/spinner-16-01.svg` | Spinner 16px frame 1 |
+| `spinner-16-02.svg` | `vcl/res/spinner-16-02.svg` | Spinner 16px frame 2 |
+| `spinner-16-03.svg` | `vcl/res/spinner-16-03.svg` | Spinner 16px frame 3 |
+| `spinner-16-04.svg` | `vcl/res/spinner-16-04.svg` | Spinner 16px frame 4 |
+| `spinner-16-05.svg` | `vcl/res/spinner-16-05.svg` | Spinner 16px frame 5 |
+| `spinner-16-06.svg` | `vcl/res/spinner-16-06.svg` | Spinner 16px frame 6 |
+| `spinner-32-01.svg` | `vcl/res/spinner-32-01.svg` | Spinner 32px frame 1 |
+| `spinner-32-02.svg` | `vcl/res/spinner-32-02.svg` | Spinner 32px frame 2 |
+| `spinner-32-03.svg` | `vcl/res/spinner-32-03.svg` | Spinner 32px frame 3 |
+| `spinner-32-04.svg` | `vcl/res/spinner-32-04.svg` | Spinner 32px frame 4 |
+| `spinner-32-05.svg` | `vcl/res/spinner-32-05.svg` | Spinner 32px frame 5 |
+| `spinner-32-06.svg` | `vcl/res/spinner-32-06.svg` | Spinner 32px frame 6 |
+| `spinner-32-07.svg` | `vcl/res/spinner-32-07.svg` | Spinner 32px frame 7 |
+| `spinner-32-08.svg` | `vcl/res/spinner-32-08.svg` | Spinner 32px frame 8 |
+| `spinner-32-09.svg` | `vcl/res/spinner-32-09.svg` | Spinner 32px frame 9 |
+| `spinner-32-10.svg` | `vcl/res/spinner-32-10.svg` | Spinner 32px frame 10 |
+| `spinner-32-11.svg` | `vcl/res/spinner-32-11.svg` | Spinner 32px frame 11 |
+| `spinner-32-12.svg` | `vcl/res/spinner-32-12.svg` | Spinner 32px frame 12 |
+| `spinner-64-01.svg` | `vcl/res/spinner-64-01.svg` | Spinner 64px frame 1 |
+| `spinner-64-02.svg` | `vcl/res/spinner-64-02.svg` | Spinner 64px frame 2 |
+| `spinner-64-03.svg` | `vcl/res/spinner-64-03.svg` | Spinner 64px frame 3 |
+| `spinner-64-04.svg` | `vcl/res/spinner-64-04.svg` | Spinner 64px frame 4 |
+| `spinner-64-05.svg` | `vcl/res/spinner-64-05.svg` | Spinner 64px frame 5 |
+| `spinner-64-06.svg` | `vcl/res/spinner-64-06.svg` | Spinner 64px frame 6 |
+| `spinner-64-07.svg` | `vcl/res/spinner-64-07.svg` | Spinner 64px frame 7 |
+| `spinner-64-08.svg` | `vcl/res/spinner-64-08.svg` | Spinner 64px frame 8 |
+| `spinner-64-09.svg` | `vcl/res/spinner-64-09.svg` | Spinner 64px frame 9 |
+| `spinner-64-10.svg` | `vcl/res/spinner-64-10.svg` | Spinner 64px frame 10 |
+| `spinner-64-11.svg` | `vcl/res/spinner-64-11.svg` | Spinner 64px frame 11 |
+| `spinner-64-12.svg` | `vcl/res/spinner-64-12.svg` | Spinner 64px frame 12 |
+| `splharw.svg` | `vcl/res/splharw.svg` | Split horizontal arrow |
+| `splhpin.svg` | `vcl/res/splhpin.svg` | Split horizontal pin |
+| `splvarw.svg` | `vcl/res/splvarw.svg` | Split vertical arrow |
+| `splvpin.svg` | `vcl/res/splvpin.svg` | Split vertical pin |
+| `successbox.svg` | `vcl/res/successbox.svg` | Success box |
+| `swsize.svg` | `vcl/res/swsize.svg` | Resize south-west |
+| `tab_select_e.svg` | `vcl/res/tab_select_e.svg` | Tab select east |
+| `tab_select_se.svg` | `vcl/res/tab_select_se.svg` | Tab select south-east |
+| `tab_select_s.svg` | `vcl/res/tab_select_s.svg` | Tab select south |
+| `tab_select_sw.svg` | `vcl/res/tab_select_sw.svg` | Tab select south-west |
+| `tab_select_w.svg` | `vcl/res/tab_select_w.svg` | Tab select west |
+| `text_vertical.svg` | `vcl/res/text_vertical.svg` | Text vertical |
+| `v_shear.svg` | `vcl/res/v_shear.svg` | Vertical shear |
+| `wait.svg` | `vcl/res/wait.svg` | Wait cursor |
+| `warningbox.svg` | `vcl/res/warningbox.svg` | Warning box |
+| `warning.svg` | `vcl/res/warning.svg` | Warning |
+| `wheelh.svg` | `vcl/res/wheelh.svg` | Wheel horizontal |
+| `wheelvh.svg` | `vcl/res/wheelvh.svg` | Wheel vertical-horizontal |
+| `wheelv.svg` | `vcl/res/wheelv.svg` | Wheel vertical |
+| `window_nesize.svg` | `vcl/res/window_nesize.svg` | Window resize north-east |
+| `window_nwsize.svg` | `vcl/res/window_nwsize.svg` | Window resize north-west |
+| `window_sesize.svg` | `vcl/res/window_sesize.svg` | Window resize south-east |
+| `window_swsize.svg` | `vcl/res/window_swsize.svg` | Window resize south-west |
+
+### sfx2/ – Application Framework – 22 SVG files
+
+| File name | Path | Description |
+|-----------|------|-------------|
+| `128x128_calc_doc-p.svg` | `sfx2/res/128x128_calc_doc-p.svg` | Calc document icon 128×128 |
+| `128x128_draw_doc-p.svg` | `sfx2/res/128x128_draw_doc-p.svg` | Draw document icon 128×128 |
+| `128x128_impress_doc-p.svg` | `sfx2/res/128x128_impress_doc-p.svg` | Impress document icon 128×128 |
+| `128x128_math_doc-p.svg` | `sfx2/res/128x128_math_doc-p.svg` | Math document icon 128×128 |
+| `128x128_writer_doc-p.svg` | `sfx2/res/128x128_writer_doc-p.svg` | Writer document icon 128×128 |
+| `actiontemplates017.svg` | `sfx2/res/actiontemplates017.svg` | Action template 017 |
+| `actionview029.svg` | `sfx2/res/actionview029.svg` | Action view 029 |
+| `chevron.svg` | `sfx2/res/chevron.svg` | Chevron |
+| `grip.svg` | `sfx2/res/grip.svg` | Grip handle |
+| `hlpbookclosed.svg` | `sfx2/res/hlpbookclosed.svg` | Help book closed |
+| `hlpbookopen.svg` | `sfx2/res/hlpbookopen.svg` | Help book open |
+| `indexoff_big.svg` | `sfx2/res/indexoff_big.svg` | Index off big |
+| `indexoff_small.svg` | `sfx2/res/indexoff_small.svg` | Index off small |
+| `indexon_big.svg` | `sfx2/res/indexon_big.svg` | Index on big |
+| `indexon_small.svg` | `sfx2/res/indexon_small.svg` | Index on small |
+| `menu.svg` | `sfx2/res/menu.svg` | Menu |
+| `placeholder.svg` | `sfx2/res/placeholder.svg` | Placeholder |
+| `signet.svg` | `sfx2/res/signet.svg` | Signet |
+| `vendor01.svg` | `sfx2/res/vendor01.svg` | Vendor 01 |
+
+### svtools/ – Shared Tools – 22 SVG files
+
+| File name | Path | Description |
+|-----------|------|-------------|
+| `closer.svg` | `svtools/res/closer.svg` | Closer |
+| `ed01.svg` | `svtools/res/ed01.svg` | Editor icon 01 |
+| `ed02.svg` | `svtools/res/ed02.svg` | Editor icon 02 |
+| `ed03.svg` | `svtools/res/ed03.svg` | Editor icon 03 |
+| `ed04.svg` | `svtools/res/ed04.svg` | Editor icon 04 |
+| `ed05.svg` | `svtools/res/ed05.svg` | Editor icon 05 |
+| `ed07.svg` | `svtools/res/ed07.svg` | Editor icon 07 |
+| `ed08.svg` | `svtools/res/ed08.svg` | Editor icon 08 |
+| `ed09.svg` | `svtools/res/ed09.svg` | Editor icon 09 |
+| `folder.svg` | `svtools/res/folder.svg` | Folder |
+| `info_large.svg` | `svtools/res/info_large.svg` | Info large |
+| `info_small.svg` | `svtools/res/info_small.svg` | Info small |
+| `list_add.svg` | `svtools/res/list_add.svg` | List add |
+| `preview_large.svg` | `svtools/res/preview_large.svg` | Preview large |
+| `preview_small.svg` | `svtools/res/preview_small.svg` | Preview small |
+| `prnfont.svg` | `svtools/res/prnfont.svg` | Print font |
+| `samples.svg` | `svtools/res/samples.svg` | Samples |
+| `scalfont.svg` | `svtools/res/scalfont.svg` | Scale font |
+| `triangle_down.svg` | `svtools/res/triangle_down.svg` | Triangle down |
+| `triangle_right.svg` | `svtools/res/triangle_right.svg` | Triangle right |
+| `up_large.svg` | `svtools/res/up_large.svg` | Up large |
+| `up_small.svg` | `svtools/res/up_small.svg` | Up small |
+
+### dbaccess/ – Base Database – 8 SVG files
+
+| File name | Path | Description |
+|-----------|------|-------------|
+| `exwarning.svg` | `dbaccess/res/exwarning.svg` | External warning |
+| `jo02.svg` | `dbaccess/res/jo02.svg` | Join icon |
+| `lc039.svg` | `dbaccess/res/lc039.svg` | Large command 039 |
+| `lc040.svg` | `dbaccess/res/lc040.svg` | Large command 040 |
+| `linked_text_table.svg` | `dbaccess/res/linked_text_table.svg` | Linked text table |
+| `pkey.svg` | `dbaccess/res/pkey.svg` | Primary key |
+| `sc039.svg` | `dbaccess/res/sc039.svg` | Small command 039 |
+| `sc040.svg` | `dbaccess/res/sc040.svg` | Small command 040 |
+
+### desktop/ – Desktop Environment – 2 SVG files
+
+| File name | Path | Description |
+|-----------|------|-------------|
+| `caution_12.svg` | `desktop/res/caution_12.svg` | Caution icon 12×12 |
+| `shared_16.svg` | `desktop/res/shared_16.svg` | Shared icon 16×16 |
+
+### formula/ – Formula Editor – 2 SVG files
+
+| File name | Path | Description |
+|-----------|------|-------------|
+| `refinp1.svg` | `formula/res/refinp1.svg` | Reference input 1 |
+| `refinp2.svg` | `formula/res/refinp2.svg` | Reference input 2 |
+
+### fpicker/ – File Picker – 1 SVG file
+
+| File name | Path | Description |
+|-----------|------|-------------|
+| `fp015.svg` | `fpicker/res/fp015.svg` | File picker icon 015 |
+
+### framework/ – Application Framework – 3 SVG files
+
+| File name | Path | Description |
+|-----------|------|-------------|
+| `folder_32.svg` | `framework/res/folder_32.svg` | Folder 32×32 |
+| `recent-documents.svg` | `framework/res/recent-documents.svg` | Recent documents |
+| `remote-documents.svg` | `framework/res/remote-documents.svg` | Remote documents |
+
+### help/ – Help System – 6 SVG files
+
+| File name | Path | Description |
+|-----------|------|-------------|
+| `note_small.svg` | `help/note_small.svg` | Note small |
+| `note.svg` | `help/note.svg` | Note |
+| `tip_small.svg` | `help/tip_small.svg` | Tip small |
+| `tip.svg` | `help/tip.svg` | Tip |
+| `warning_small.svg` | `help/warning_small.svg` | Warning small |
+| `warning.svg` | `help/warning.svg` | Warning |
+
+### reportdesign/ – Report Designer – 8 SVG files
+
+| File name | Path | Description |
+|-----------|------|-------------|
+| `sx10454.svg` | `reportdesign/res/sx10454.svg` | Report design icon sx10454 |
+| `sx10928.svg` | `reportdesign/res/sx10928.svg` | Report design icon sx10928 |
+| `sx10929.svg` | `reportdesign/res/sx10929.svg` | Report design icon sx10929 |
+| `sx12452.svg` | `reportdesign/res/sx12452.svg` | Report design icon sx12452 |
+| `sx12453.svg` | `reportdesign/res/sx12453.svg` | Report design icon sx12453 |
+| `sx12466.svg` | `reportdesign/res/sx12466.svg` | Report design icon sx12466 |
+| `sx12468.svg` | `reportdesign/res/sx12468.svg` | Report design icon sx12468 |
+| `sx12603.svg` | `reportdesign/res/sx12603.svg` | Report design icon sx12603 |
+
+### wizards/ – Setup Wizards – 6 SVG files
+
+| File name | Path | Description |
+|-----------|------|-------------|
+| `formarrangefree_42.svg` | `wizards/res/formarrangefree_42.svg` | Form arrange free 42×42 |
+| `formarrangelistside_42.svg` | `wizards/res/formarrangelistside_42.svg` | Form arrange list side 42×42 |
+| `formarrangelisttop_42.svg` | `wizards/res/formarrangelisttop_42.svg` | Form arrange list top 42×42 |
+| `formarrangetable_42.svg` | `wizards/res/formarrangetable_42.svg` | Form arrange table 42×42 |
+| `landscape_32.svg` | `wizards/res/landscape_32.svg` | Landscape orientation 32×32 |
+| `portrait_32.svg` | `wizards/res/portrait_32.svg` | Portrait orientation 32×32 |
+
+### xmlsecurity/ – XML Security – 5 SVG files
+
+| File name | Path | Description |
+|-----------|------|-------------|
+| `certificate_16.svg` | `xmlsecurity/res/certificate_16.svg` | Certificate 16×16 |
+| `certificate_40x56.svg` | `xmlsecurity/res/certificate_40x56.svg` | Certificate 40×56 |
+| `notcertificate_16.svg` | `xmlsecurity/res/notcertificate_16.svg` | Not certificate 16×16 |
+| `notcertificate_40x56.svg` | `xmlsecurity/res/notcertificate_40x56.svg` | Not certificate 40×56 |
+| `signet_11x16.svg` | `xmlsecurity/res/signet_11x16.svg` | Signet 11×16 |
+
+### extensions/ – Extensions – 1 SVG file + 2 folders
+
+| File name | Path | Description |
+|-----------|------|-------------|
+| `addresspilot.svg` | `extensions/res/addresspilot.svg` | Address pilot |
+| `scanner.svg` | `extensions/scanner.svg` | Scanner |
+| `update.svg` | `extensions/update.svg` | Update |
