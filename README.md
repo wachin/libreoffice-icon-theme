@@ -286,48 +286,52 @@ Each application-specific folder contains icons for that particular LibreOffice 
 
 ### sc/ – Calc (Spreadsheet) – 113 SVG files
 
-| File name | Path | Description |
-|-----------|------|-------------|
-| `calculator_red.svg` | `sc/res/calculator_red.svg` | Calculator function |
-| `icon-set-bars-empty.svg` | `sc/res/icon-set-bars-empty.svg` | Empty bar indicator set |
-| `icon-set-bars-full.svg` | `sc/res/icon-set-bars-full.svg` | Full bar indicator set |
-| `icon-set-bars-half.svg` | `sc/res/icon-set-bars-half.svg` | Half bar indicator set |
-| `icon-set-bars-one-quarter.svg` | `sc/res/icon-set-bars-one-quarter.svg` | One-quarter bar indicator set |
-| `icon-set-bars-three-quarters.svg` | `sc/res/icon-set-bars-three-quarters.svg` | Three-quarter bar indicator set |
-| `icon-set-circles1-gray.svg` | `sc/res/icon-set-circles1-gray.svg` | Gray circle indicator set 1 |
-| `icon-set-circles1-green.svg` | `sc/res/icon-set-circles1-green.svg` | Green circle indicator set 1 |
-| `icon-set-circles1-red.svg` | `sc/res/icon-set-circles1-red.svg` | Red circle indicator set 1 |
-| `icon-set-circles1-yellow.svg` | `sc/res/icon-set-circles1-yellow.svg` | Yellow circle indicator set 1 |
+| File name | Path | Description | Typical Menu Location |
+|-----------|------|-------------|-----------------------|
+| `calculator_red.svg` | `sc/res/calculator_red.svg` | Calculator function | Calc → Tools → Calculator |
+| `icon-set-bars-empty.svg` | `sc/res/icon-set-bars-empty.svg` | Empty bar indicator set | Calc → Format → Conditional Formatting → Data Bars |
+| `icon-set-bars-full.svg` | `sc/res/icon-set-bars-full.svg` | Full bar indicator set | Calc → Format → Conditional Formatting → Data Bars |
+| `icon-set-bars-half.svg` | `sc/res/icon-set-bars-half.svg` | Half bar indicator set | Calc → Format → Conditional Formatting → Data Bars |
+| `icon-set-bars-one-quarter.svg` | `sc/res/icon-set-bars-one-quarter.svg` | One-quarter bar indicator set | Calc → Format → Conditional Formatting → Data Bars |
+| `icon-set-bars-three-quarters.svg` | `sc/res/icon-set-bars-three-quarters.svg` | Three-quarter bar indicator set | Calc → Format → Conditional Formatting → Data Bars |
+| `icon-set-circles1-gray.svg` | `sc/res/icon-set-circles1-gray.svg` | Gray circle indicator set 1 | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-circles1-green.svg` | `sc/res/icon-set-circles1-green.svg` | Green circle indicator set 1 | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-circles1-red.svg` | `sc/res/icon-set-circles1-red.svg` | Red circle indicator set 1 | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-circles1-yellow.svg` | `sc/res/icon-set-circles1-yellow.svg` | Yellow circle indicator set 1 | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-circles2-dark-gray.svg` | `sc/res/icon-set-circles2-dark-gray.svg` | Dark gray circle indicator set 2 | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-circles2-dark-red.svg` | `sc/res/icon-set-circles2-dark-red.svg` | Dark red circle indicator set 2 | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-circles2-light-gray.svg` | `sc/res/icon-set-circles2-light-gray.svg` | Light gray circle indicator set 2 | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-circles2-light-red.svg` | `sc/res/icon-set-circles2-light-red.svg` | Light red circle indicator set 2 | Calc → Format → Conditional Formatting → Icon Sets |
 | `icon-set-circles2-dark-gray.svg` | `sc/res/icon-set-circles2-dark-gray.svg` | Dark gray circle indicator set 2 |
 | `icon-set-circles2-dark-red.svg` | `sc/res/icon-set-circles2-dark-red.svg` | Dark red circle indicator set 2 |
 | `icon-set-circles2-light-gray.svg` | `sc/res/icon-set-circles2-light-gray.svg` | Light gray circle indicator set 2 |
 | `icon-set-circles2-light-red.svg` | `sc/res/icon-set-circles2-light-red.svg` | Light red circle indicator set 2 |
-| `icon-set-colorarrows-down.svg` | `sc/res/icon-set-colorarrows-down.svg` | Color arrow pointing down |
-| `icon-set-colorarrows-same.svg` | `sc/res/icon-set-colorarrows-same.svg` | Color arrow same level |
-| `icon-set-colorarrows-slightly-down.svg` | `sc/res/icon-set-colorarrows-slightly-down.svg` | Color arrow slightly down |
-| `icon-set-colorarrows-slightly-up.svg` | `sc/res/icon-set-colorarrows-slightly-up.svg` | Color arrow slightly up |
-| `icon-set-colorarrows-up.svg` | `sc/res/icon-set-colorarrows-up.svg` | Color arrow pointing up |
-| `icon-set-flags-green.svg` | `sc/res/icon-set-flags-green.svg` | Green flag indicator |
-| `icon-set-flags-red.svg` | `sc/res/icon-set-flags-red.svg` | Red flag indicator |
-| `icon-set-flags-yellow.svg` | `sc/res/icon-set-flags-yellow.svg` | Yellow flag indicator |
-| `icon-set-grayarrows-down.svg` | `sc/res/icon-set-grayarrows-down.svg` | Gray arrow pointing down |
-| `icon-set-grayarrows-same.svg` | `sc/res/icon-set-grayarrows-same.svg` | Gray arrow same level |
-| `icon-set-grayarrows-slightly-down.svg` | `sc/res/icon-set-grayarrows-slightly-down.svg` | Gray arrow slightly down |
-| `icon-set-grayarrows-slightly-up.svg` | `sc/res/icon-set-grayarrows-slightly-up.svg` | Gray arrow slightly up |
-| `icon-set-grayarrows-up.svg` | `sc/res/icon-set-grayarrows-up.svg` | Gray arrow pointing up |
-| `icon-set-negative-red-smilie.svg` | `sc/res/icon-set-negative-red-smilie.svg` | Negative red smiley indicator |
-| `icon-set-negative-yellow-smilie.svg` | `sc/res/icon-set-negative-yellow-smilie.svg` | Negative yellow smiley indicator |
-| `icon-set-neutral-yellow-smilie.svg` | `sc/res/icon-set-neutral-yellow-smilie.svg` | Neutral yellow smiley indicator |
-| `icon-set-pies-empty.svg` | `sc/res/icon-set-pies-empty.svg` | Empty pie chart indicator |
-| `icon-set-pies-full.svg` | `sc/res/icon-set-pies-full.svg` | Full pie chart indicator |
-| `icon-set-pies-half.svg` | `sc/res/icon-set-pies-half.svg` | Half pie chart indicator |
-| `icon-set-pies-one-quarter.svg` | `sc/res/icon-set-pies-one-quarter.svg` | One-quarter pie chart indicator |
-| `icon-set-pies-three-quarters.svg` | `sc/res/icon-set-pies-three-quarters.svg` | Three-quarter pie chart indicator |
-| `icon-set-positive-green-smilie.svg` | `sc/res/icon-set-positive-green-smilie.svg` | Positive green smiley indicator |
-| `icon-set-positive-yellow-smilie.svg` | `sc/res/icon-set-positive-yellow-smilie.svg` | Positive yellow smiley indicator |
-| `icon-set-shapes-circle.svg` | `sc/res/icon-set-shapes-circle.svg` | Circle shape indicator |
-| `icon-set-shapes-diamond.svg` | `sc/res/icon-set-shapes-diamond.svg` | Diamond shape indicator |
-| `icon-set-shapes-triangle.svg` | `sc/res/icon-set-shapes-triangle.svg` | Triangle shape indicator |
+| `icon-set-colorarrows-down.svg` | `sc/res/icon-set-colorarrows-down.svg` | Color arrow pointing down | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-colorarrows-same.svg` | `sc/res/icon-set-colorarrows-same.svg` | Color arrow same level | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-colorarrows-slightly-down.svg` | `sc/res/icon-set-colorarrows-slightly-down.svg` | Color arrow slightly down | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-colorarrows-slightly-up.svg` | `sc/res/icon-set-colorarrows-slightly-up.svg` | Color arrow slightly up | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-colorarrows-up.svg` | `sc/res/icon-set-colorarrows-up.svg` | Color arrow pointing up | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-flags-green.svg` | `sc/res/icon-set-flags-green.svg` | Green flag indicator | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-flags-red.svg` | `sc/res/icon-set-flags-red.svg` | Red flag indicator | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-flags-yellow.svg` | `sc/res/icon-set-flags-yellow.svg` | Yellow flag indicator | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-grayarrows-down.svg` | `sc/res/icon-set-grayarrows-down.svg` | Gray arrow pointing down | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-grayarrows-same.svg` | `sc/res/icon-set-grayarrows-same.svg` | Gray arrow same level | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-grayarrows-slightly-down.svg` | `sc/res/icon-set-grayarrows-slightly-down.svg` | Gray arrow slightly down | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-grayarrows-slightly-up.svg` | `sc/res/icon-set-grayarrows-slightly-up.svg` | Gray arrow slightly up | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-grayarrows-up.svg` | `sc/res/icon-set-grayarrows-up.svg` | Gray arrow pointing up | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-negative-red-smilie.svg` | `sc/res/icon-set-negative-red-smilie.svg` | Negative red smiley indicator | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-negative-yellow-smilie.svg` | `sc/res/icon-set-negative-yellow-smilie.svg` | Negative yellow smiley indicator | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-neutral-yellow-smilie.svg` | `sc/res/icon-set-neutral-yellow-smilie.svg` | Neutral yellow smiley indicator | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-pies-empty.svg` | `sc/res/icon-set-pies-empty.svg` | Empty pie chart indicator | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-pies-full.svg` | `sc/res/icon-set-pies-full.svg` | Full pie chart indicator | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-pies-half.svg` | `sc/res/icon-set-pies-half.svg` | Half pie chart indicator | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-pies-one-quarter.svg` | `sc/res/icon-set-pies-one-quarter.svg` | One-quarter pie chart indicator | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-pies-three-quarters.svg` | `sc/res/icon-set-pies-three-quarters.svg` | Three-quarter pie chart indicator | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-positive-green-smilie.svg` | `sc/res/icon-set-positive-green-smilie.svg` | Positive green smiley indicator | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-positive-yellow-smilie.svg` | `sc/res/icon-set-positive-yellow-smilie.svg` | Positive yellow smiley indicator | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-shapes-circle.svg` | `sc/res/icon-set-shapes-circle.svg` | Circle shape indicator | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-shapes-diamond.svg` | `sc/res/icon-set-shapes-diamond.svg` | Diamond shape indicator | Calc → Format → Conditional Formatting → Icon Sets |
+| `icon-set-shapes-triangle.svg` | `sc/res/icon-set-shapes-triangle.svg` | Triangle shape indicator | Calc → Format → Conditional Formatting → Icon Sets |
 
 ### sw/ – Writer (Word Processor) – 95 SVG files
 
