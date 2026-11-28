@@ -1,27 +1,27 @@
-# Iconos de LibreOffice para reutilizar en mis programas (GPL 3)
+# LibreOffice Icon Themes – Reuse in My GPLv3 Programs
 
-## Propósito de este repositorio
+## Purpose of this repository
 
-Este repositorio contiene una copia de los **temas de iconos de LibreOffice** (The Document Foundation). Los he copiado aquí porque quiero reutilizarlos en varios programas que estoy desarrollando, los cuales están bajo la licencia **GPL v3**.
+This repository contains a copy of the **LibreOffice icon themes** (The Document Foundation). I have copied them here because I want to reuse them in several programs I am developing, which are licensed under **GPL v3**.
 
-## Licencia de los iconos
+## License of the icons
 
-Los iconos de este repositorio se distribuyen bajo la **Mozilla Public License 2.0 (MPL-2.0)**, que es la misma licencia del proyecto LibreOffice.
+The icons in this repository are distributed under the **Mozilla Public License 2.0 (MPL-2.0)**, the same license used by the LibreOffice project.
 
-**MPL-2.0 es compatible con GPL-3.0**, por lo que puedes usar estos iconos en programas bajo GPLv3 sin conflicto de licencias.
+**MPL-2.0 is compatible with GPL-3.0**, so you can use these icons in GPLv3 programs without license conflicts.
 
-### Obligaciones al usar estos iconos
+### Obligations when using these icons
 
-Cuando uses o distribuyas estos iconos en tus propios programas, debes cumplir siempre lo siguiente:
+When you use or distribute these icons in your own programs, you must always comply with the following:
 
-1. **Incluye siempre la licencia**: Debe acompañar una copia de la MPL-2.0 (archivo `LICENSE`) junto con los iconos en tu distribución.
-2. **Conserva los avisos originales**: No elimines los avisos de copyright ni los avisos de licencia de los archivos de iconos.
-3. **Incluye el archivo NOTICE**: Mantén el archivo `NOTICE` con la atribución a The Document Foundation.
-4. **No reclames autoría**: No afirmés que los iconos son tuyos ni que los creaste tú.
-5. **No uses la marca indebidamente**: "LibreOffice" es una marca registrada de The Document Foundation. No uses el nombre de forma que sugiera que tu programa es oficial o está endorsado por ellos.
-6. **Si modificas un icono**: Si alterás algún archivo de imagen cubierto por MPL-2.0, debés poner esa versión modificada a disposición bajo MPL-2.0.
+1. **Always include the license**: A copy of the MPL-2.0 (`LICENSE` file) must accompany the icons in your distribution.
+2. **Preserve original notices**: Do not remove the copyright notices or license notices contained in the icon files.
+3. **Include the NOTICE file**: Keep the `NOTICE` file with attribution to The Document Foundation.
+4. **Do not claim authorship**: Do not claim the icons are yours or that you created them.
+5. **Do not misuse the trademark**: "LibreOffice" is a registered trademark of The Document Foundation. Do not use the name in a way that suggests your program is official or endorsed by them.
+6. **If you modify an icon**: If you alter any image file covered by MPL-2.0, you must make that modified version available under MPL-2.0.
 
-## Temas incluidos
+## Themes included
 
 - `breeze`, `breeze_dark`, `breeze_svg`, `breeze_dark_svg`
 - `colibre`, `colibre_dark`, `colibre_svg`, `colibre_dark_svg`
@@ -30,14 +30,14 @@ Cuando uses o distribuyas estos iconos en tus propios programas, debes cumplir s
 - `sifr`, `sifr_dark`, `sifr_svg`, `sifr_dark_svg`
 - `sukapura`, `sukapura_dark`, `sukapura_svg`, `sukapura_dark_svg`
 
-Cada tema está organizado por aplicación (calc, writer, impress, draw, base, framework, etc.) y contiene iconos en tamaños 16×16 px (`sc_*`), 24×24 px (`lc_*`) y 32 px (`cmd/`).
+Each theme is organized by application (calc, writer, impress, draw, base, framework, etc.) and contains icons in sizes 16×16 px (`sc_*`), 24×24 px (`lc_*`), and 32 px (`cmd/`).
 
-## Estructura del repositorio
+## Repository structure
 
 ```
 libreoffice-icon-theme/
-├── LICENSE          (MPL-2.0, incluir siempre al distribuir)
-├── NOTICE           (atribución a The Document Foundation)
+├── LICENSE          (MPL-2.0, always include when distributing)
+├── NOTICE           (attribution to The Document Foundation)
 ├── README.md
 ├── breeze/
 ├── colibre/
@@ -45,33 +45,35 @@ libreoffice-icon-theme/
 ├── ...
 ```
 
-## Procedimiento para usar estos iconos en tus programas (GPL 3)
+## Procedure to use these icons in your programs (GPLv3)
 
-Sigue estos pasos para incorporar los iconos de forma correcta y legal:
+Follow these steps to incorporate the icons correctly and legally:
 
-1. **Copia el tema que necesites**
-   Copia la carpeta del tema deseado (por ejemplo, `colibre/` o `breeze/`) dentro de tu propio proyecto, por ejemplo en `resources/icons/colibre/`.
+1. **Copy the theme you need**
+   Copy the folder of the desired theme (for example, `colibre/` or `breeze/`) into your own project, e.g. `resources/icons/colibre/`.
 
-2. **Agrega el archivo LICENSE**
-   Incluye una copia del archivo `LICENSE` de este repositorio en tu proyecto, junto con los iconos. Esto es obligatorio bajo MPL-2.0.
+2. **Add the LICENSE file**
+   Include a copy of the `LICENSE` file from this repository in your project, together with the icons. This is mandatory under MPL-2.0.
 
-3. **Agrega el archivo NOTICE**
-   Copia también el archivo `NOTICE` para dar la atribución correspondiente a The Document Foundation.
+3. **Add the NOTICE file**
+   Copy the `NOTICE` file as well to give proper attribution to The Document Foundation.
 
-4. **Conserva los nombres y avisos originales**
-   No cambies los nombres de los archivos de icono ni elimines comentarios internos o avisos de licencia que contengan.
+4. **Preserve original names and notices**
+   Do not rename the icon files or remove internal comments or license notices they contain.
 
-5. **Indica la origen en la documentación**
-   En el README o la documentación de tu programa, indica que usa iconos de LibreOffice bajo MPL-2.0, por ejemplo:
+5. **Indicate the origin in your documentation**
+   In your program's README or documentation, state that it uses LibreOffice icons under MPL-2.0, for example:
 
-   > Este programa utiliza temas de iconos de LibreOffice (The Document Foundation), distribuidos bajo la Mozilla Public License 2.0 (MPL-2.0).
+   > This program uses icon themes from LibreOffice (The Document Foundation), distributed under the Mozilla Public License 2.0 (MPL-2.0).
 
-6. **Licencia tu programa bajo GPLv3**
-   Como MPL-2.0 es compatible con GPL-3.0, podés licenciar todo tu programa bajo GPLv3, siempre que cumplas los puntos anteriores respecto a los iconos.
+6. **License your program under GPLv3**
+   Since MPL-2.0 is compatible with GPL-3.0, you may license your entire program under GPLv3, provided you comply with the points above regarding the icons.
 
-7. **No uses la marca LibreOffice**
-   No publiques tu programa diciendo "LibreOffice" en el nombre ni de forma que confunda a los usuarios sobre un respaldo oficial de The Document Foundation.
+7. **Do not use the LibreOffice trademark**
+   Do not publish your program with "LibreOffice" in its name or in a way that confuses users about official endorsement by The Document Foundation.
 
-## Aviso de marca
+## Trademark notice
 
-"LibreOffice" es una marca registrada de The Document Foundation. Este repositorio no es un producto oficial ni está afiliado con The Document Foundation ni con LibreOffice.
+"LibreOffice" is a registered trademark of The Document Foundation. This repository is not an official product and is not affiliated with The Document Foundation or LibreOffice.
+
+Source: https://github.com/LibreOffice/core/tree/master/icon-themes
