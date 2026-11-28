@@ -809,11 +809,11 @@ Each application-specific folder contains icons for that particular LibreOffice 
 
 ### framework/ – Application Framework – 3 SVG files
 
-| File name | Path | Description |
-|-----------|------|-------------|
-| `folder_32.svg` | `framework/res/folder_32.svg` | Folder 32×32 |
-| `recent-documents.svg` | `framework/res/recent-documents.svg` | Recent documents |
-| `remote-documents.svg` | `framework/res/remote-documents.svg` | Remote documents |
+| File name | Path | Description | Typical Menu Location |
+|-----------|------|-------------|-----------------------|
+| `folder_32.svg` | `framework/res/folder_32.svg` | Folder 32×32 | File → Open → Folder |
+| `recent-documents.svg` | `framework/res/recent-documents.svg` | Recent documents | File → Recent Documents |
+| `remote-documents.svg` | `framework/res/remote-documents.svg` | Remote documents | File → Remote Documents |
 
 ### help/ – Help System – 6 SVG files
 
