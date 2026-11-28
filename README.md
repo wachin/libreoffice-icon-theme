@@ -598,130 +598,130 @@ Each application-specific folder contains icons for that particular LibreOffice 
 | `copy_files.svg` | `vcl/res/copy_files.svg` | Copy files | Edit → Copy → Files |
 | `copy_file.svg` | `vcl/res/copy_file.svg` | Copy file | Edit → Copy → File |
 | `crook.svg` | `vcl/res/crook.svg` | Crook tool | Draw → Tools → Crook |
-| `crop.svg` | `vcl/res/crop.svg` | Crop |
-| `detective.svg` | `vcl/res/detective.svg` | Detective |
-| `draw_arc.svg` | `vcl/res/draw_arc.svg` | Draw arc |
-| `draw_bezier.svg` | `vcl/res/draw_bezier.svg` | Draw Bézier curve |
-| `draw_caption.svg` | `vcl/res/draw_caption.svg` | Draw caption |
-| `draw_circle_cut.svg` | `vcl/res/draw_circle_cut.svg` | Draw circle cut |
-| `draw_connect.svg` | `vcl/res/draw_connect.svg` | Draw connector |
-| `draw_ellipse.svg` | `vcl/res/draw_ellipse.svg` | Draw ellipse |
-| `draw_freehand.svg` | `vcl/res/draw_freehand.svg` | Draw freehand |
-| `draw_line.svg` | `vcl/res/draw_line.svg` | Draw line |
-| `draw_pie.svg` | `vcl/res/draw_pie.svg` | Draw pie |
-| `draw_polygon.svg` | `vcl/res/draw_polygon.svg` | Draw polygon |
-| `draw_rect.svg` | `vcl/res/draw_rect.svg` | Draw rectangle |
-| `draw_text.svg` | `vcl/res/draw_text.svg` | Draw text |
-| `errorbox.svg` | `vcl/res/errorbox.svg` | Error box |
-| `error.svg` | `vcl/res/error.svg` | Error |
-| `fatcross.svg` | `vcl/res/fatcross.svg` | Fat cross |
-| `fill.svg` | `vcl/res/fill.svg` | Fill |
-| `help.svg` | `vcl/res/help.svg` | Help |
-| `hide_whitespace.svg` | `vcl/res/hide_whitespace.svg` | Hide whitespace |
-| `h_shear.svg` | `vcl/res/h_shear.svg` | Horizontal shear |
-| `infobox.svg` | `vcl/res/infobox.svg` | Info box |
-| `information.svg` | `vcl/res/information.svg` | Information |
-| `link_data.svg` | `vcl/res/link_data.svg` | Link data |
-| `link_file.svg` | `vcl/res/link_file.svg` | Link file |
-| `magnify.svg` | `vcl/res/magnify.svg` | Magnify |
-| `MergeEmptyHidden.svg` | `vcl/res/MergeEmptyHidden.svg` | Merge empty hidden |
-| `MergeFirstCell.svg` | `vcl/res/MergeFirstCell.svg` | Merge first cell |
-| `MergeKeepHidden.svg` | `vcl/res/MergeKeepHidden.svg` | Merge keep hidden |
-| `mirror.svg` | `vcl/res/mirror.svg` | Mirror |
-| `move_bezier_weight.svg` | `vcl/res/move_bezier_weight.svg` | Move Bézier weight |
-| `move_data_link.svg` | `vcl/res/move_data_link.svg` | Move data link |
-| `move_data.svg` | `vcl/res/move_data.svg` | Move data |
-| `move_file_link.svg` | `vcl/res/move_file_link.svg` | Move file link |
-| `move_files.svg` | `vcl/res/move_files.svg` | Move files |
-| `move_file.svg` | `vcl/res/move_file.svg` | Move file |
-| `move_point.svg` | `vcl/res/move_point.svg` | Move point |
-| `ncollate.svg` | `vcl/res/ncollate.svg` | No collate |
-| `nesize.svg` | `vcl/res/nesize.svg` | Resize north-east |
-| `neswsize.svg` | `vcl/res/neswsize.svg` | Resize north-east-south-west |
-| `not_allowed.svg` | `vcl/res/not_allowed.svg` | Not allowed |
-| `null.svg` | `vcl/res/null.svg` | Null |
-| `nwsesize.svg` | `vcl/res/nwsesize.svg` | Resize north-west-south-east |
-| `nwsize.svg` | `vcl/res/nwsize.svg` | Resize north-west |
-| `pen.svg` | `vcl/res/pen.svg` | Pen |
-| `pin.svg` | `vcl/res/pin.svg` | Pin |
-| `pivot_column.svg` | `vcl/res/pivot_column.svg` | Pivot column |
-| `pivot_delete.svg` | `vcl/res/pivot_delete.svg` | Pivot delete |
-| `pivot_field.svg` | `vcl/res/pivot_field.svg` | Pivot field |
-| `pivot_row.svg` | `vcl/res/pivot_row.svg` | Pivot row |
-| `querybox.svg` | `vcl/res/querybox.svg` | Query box |
-| `radio1.svg` | `vcl/res/radio1.svg` | Radio button 1 |
-| `radio2.svg` | `vcl/res/radio2.svg` | Radio button 2 |
-| `radio3.svg` | `vcl/res/radio3.svg` | Radio button 3 |
-| `radio4.svg` | `vcl/res/radio4.svg` | Radio button 4 |
-| `radio5.svg` | `vcl/res/radio5.svg` | Radio button 5 |
-| `radio6.svg` | `vcl/res/radio6.svg` | Radio button 6 |
-| `radiomono1.svg` | `vcl/res/radiomono1.svg` | Radio button monochrome 1 |
-| `radiomono2.svg` | `vcl/res/radiomono2.svg` | Radio button monochrome 2 |
-| `radiomono3.svg` | `vcl/res/radiomono3.svg` | Radio button monochrome 3 |
-| `radiomono4.svg` | `vcl/res/radiomono4.svg` | Radio button monochrome 4 |
-| `radiomono5.svg` | `vcl/res/radiomono5.svg` | Radio button monochrome 5 |
-| `radiomono6.svg` | `vcl/res/radiomono6.svg` | Radio button monochrome 6 |
-| `rotate.svg` | `vcl/res/rotate.svg` | Rotate |
-| `scrbmp.svg` | `vcl/res/scrbmp.svg` | Screen bitmap |
-| `scrmsk.svg` | `vcl/res/scrmsk.svg` | Screen mask |
-| `scrollh.svg` | `vcl/res/scrollh.svg` | Scroll horizontal |
-| `scrollvh.svg` | `vcl/res/scrollvh.svg` | Scroll vertical-horizontal |
-| `scrollv.svg` | `vcl/res/scrollv.svg` | Scroll vertical |
-| `sesize.svg` | `vcl/res/sesize.svg` | Resize south-east |
-| `show_whitespace.svg` | `vcl/res/show_whitespace.svg` | Show whitespace |
-| `spinner-16-01.svg` | `vcl/res/spinner-16-01.svg` | Spinner 16px frame 1 |
-| `spinner-16-02.svg` | `vcl/res/spinner-16-02.svg` | Spinner 16px frame 2 |
-| `spinner-16-03.svg` | `vcl/res/spinner-16-03.svg` | Spinner 16px frame 3 |
-| `spinner-16-04.svg` | `vcl/res/spinner-16-04.svg` | Spinner 16px frame 4 |
-| `spinner-16-05.svg` | `vcl/res/spinner-16-05.svg` | Spinner 16px frame 5 |
-| `spinner-16-06.svg` | `vcl/res/spinner-16-06.svg` | Spinner 16px frame 6 |
-| `spinner-32-01.svg` | `vcl/res/spinner-32-01.svg` | Spinner 32px frame 1 |
-| `spinner-32-02.svg` | `vcl/res/spinner-32-02.svg` | Spinner 32px frame 2 |
-| `spinner-32-03.svg` | `vcl/res/spinner-32-03.svg` | Spinner 32px frame 3 |
-| `spinner-32-04.svg` | `vcl/res/spinner-32-04.svg` | Spinner 32px frame 4 |
-| `spinner-32-05.svg` | `vcl/res/spinner-32-05.svg` | Spinner 32px frame 5 |
-| `spinner-32-06.svg` | `vcl/res/spinner-32-06.svg` | Spinner 32px frame 6 |
-| `spinner-32-07.svg` | `vcl/res/spinner-32-07.svg` | Spinner 32px frame 7 |
-| `spinner-32-08.svg` | `vcl/res/spinner-32-08.svg` | Spinner 32px frame 8 |
-| `spinner-32-09.svg` | `vcl/res/spinner-32-09.svg` | Spinner 32px frame 9 |
-| `spinner-32-10.svg` | `vcl/res/spinner-32-10.svg` | Spinner 32px frame 10 |
-| `spinner-32-11.svg` | `vcl/res/spinner-32-11.svg` | Spinner 32px frame 11 |
-| `spinner-32-12.svg` | `vcl/res/spinner-32-12.svg` | Spinner 32px frame 12 |
-| `spinner-64-01.svg` | `vcl/res/spinner-64-01.svg` | Spinner 64px frame 1 |
-| `spinner-64-02.svg` | `vcl/res/spinner-64-02.svg` | Spinner 64px frame 2 |
-| `spinner-64-03.svg` | `vcl/res/spinner-64-03.svg` | Spinner 64px frame 3 |
-| `spinner-64-04.svg` | `vcl/res/spinner-64-04.svg` | Spinner 64px frame 4 |
-| `spinner-64-05.svg` | `vcl/res/spinner-64-05.svg` | Spinner 64px frame 5 |
-| `spinner-64-06.svg` | `vcl/res/spinner-64-06.svg` | Spinner 64px frame 6 |
-| `spinner-64-07.svg` | `vcl/res/spinner-64-07.svg` | Spinner 64px frame 7 |
-| `spinner-64-08.svg` | `vcl/res/spinner-64-08.svg` | Spinner 64px frame 8 |
-| `spinner-64-09.svg` | `vcl/res/spinner-64-09.svg` | Spinner 64px frame 9 |
-| `spinner-64-10.svg` | `vcl/res/spinner-64-10.svg` | Spinner 64px frame 10 |
-| `spinner-64-11.svg` | `vcl/res/spinner-64-11.svg` | Spinner 64px frame 11 |
-| `spinner-64-12.svg` | `vcl/res/spinner-64-12.svg` | Spinner 64px frame 12 |
-| `splharw.svg` | `vcl/res/splharw.svg` | Split horizontal arrow |
-| `splhpin.svg` | `vcl/res/splhpin.svg` | Split horizontal pin |
-| `splvarw.svg` | `vcl/res/splvarw.svg` | Split vertical arrow |
-| `splvpin.svg` | `vcl/res/splvpin.svg` | Split vertical pin |
-| `successbox.svg` | `vcl/res/successbox.svg` | Success box |
-| `swsize.svg` | `vcl/res/swsize.svg` | Resize south-west |
-| `tab_select_e.svg` | `vcl/res/tab_select_e.svg` | Tab select east |
-| `tab_select_se.svg` | `vcl/res/tab_select_se.svg` | Tab select south-east |
-| `tab_select_s.svg` | `vcl/res/tab_select_s.svg` | Tab select south |
-| `tab_select_sw.svg` | `vcl/res/tab_select_sw.svg` | Tab select south-west |
-| `tab_select_w.svg` | `vcl/res/tab_select_w.svg` | Tab select west |
-| `text_vertical.svg` | `vcl/res/text_vertical.svg` | Text vertical |
-| `v_shear.svg` | `vcl/res/v_shear.svg` | Vertical shear |
-| `wait.svg` | `vcl/res/wait.svg` | Wait cursor |
-| `warningbox.svg` | `vcl/res/warningbox.svg` | Warning box |
-| `warning.svg` | `vcl/res/warning.svg` | Warning |
-| `wheelh.svg` | `vcl/res/wheelh.svg` | Wheel horizontal |
-| `wheelvh.svg` | `vcl/res/wheelvh.svg` | Wheel vertical-horizontal |
-| `wheelv.svg` | `vcl/res/wheelv.svg` | Wheel vertical |
-| `window_nesize.svg` | `vcl/res/window_nesize.svg` | Window resize north-east |
-| `window_nwsize.svg` | `vcl/res/window_nwsize.svg` | Window resize north-west |
-| `window_sesize.svg` | `vcl/res/window_sesize.svg` | Window resize south-east |
-| `window_swsize.svg` | `vcl/res/window_swsize.svg` | Window resize south-west |
+| `crop.svg` | `vcl/res/crop.svg` | Crop | Draw → Format → Picture → Crop |
+| `detective.svg` | `vcl/res/detective.svg` | Detective | Tools → Detective |
+| `draw_arc.svg` | `vcl/res/draw_arc.svg` | Draw arc | Draw → Insert → Arc |
+| `draw_bezier.svg` | `vcl/res/draw_bezier.svg` | Draw Bézier curve | Draw → Insert → Bézier Curve |
+| `draw_caption.svg` | `vcl/res/draw_caption.svg` | Draw caption | Draw → Insert → Caption |
+| `draw_circle_cut.svg` | `vcl/res/draw_circle_cut.svg` | Draw circle cut | Draw → Insert → Circle Cut |
+| `draw_connect.svg` | `vcl/res/draw_connect.svg` | Draw connector | Draw → Insert → Connector |
+| `draw_ellipse.svg` | `vcl/res/draw_ellipse.svg` | Draw ellipse | Draw → Insert → Ellipse |
+| `draw_freehand.svg` | `vcl/res/draw_freehand.svg` | Draw freehand | Draw → Insert → Freehand |
+| `draw_line.svg` | `vcl/res/draw_line.svg` | Draw line | Draw → Insert → Line |
+| `draw_pie.svg` | `vcl/res/draw_pie.svg` | Draw pie | Draw → Insert → Pie |
+| `draw_polygon.svg` | `vcl/res/draw_polygon.svg` | Draw polygon | Draw → Insert → Polygon |
+| `draw_rect.svg` | `vcl/res/draw_rect.svg` | Draw rectangle | Draw → Insert → Rectangle |
+| `draw_text.svg` | `vcl/res/draw_text.svg` | Draw text | Draw → Insert → Text |
+| `errorbox.svg` | `vcl/res/errorbox.svg` | Error box | Tools → Error |
+| `error.svg` | `vcl/res/error.svg` | Error | Tools → Error |
+| `fatcross.svg` | `vcl/res/fatcross.svg` | Fat cross | Draw → Insert → Fat Cross |
+| `fill.svg` | `vcl/res/fill.svg` | Fill | Format → Fill |
+| `help.svg` | `vcl/res/help.svg` | Help | F1 / Help |
+| `hide_whitespace.svg` | `vcl/res/hide_whitespace.svg` | Hide whitespace | View → Whitespace → Hide |
+| `h_shear.svg` | `vcl/res/h_shear.svg` | Horizontal shear | Draw → Format → Object → Shear → Horizontal |
+| `infobox.svg` | `vcl/res/infobox.svg` | Info box | Tools → Info |
+| `information.svg` | `vcl/res/information.svg` | Information | Tools → Information |
+| `link_data.svg` | `vcl/res/link_data.svg` | Link data | Edit → Link → Data |
+| `link_file.svg` | `vcl/res/link_file.svg` | Link file | Edit → Link → File |
+| `magnify.svg` | `vcl/res/magnify.svg` | Magnify | View → Zoom → Magnify |
+| `MergeEmptyHidden.svg` | `vcl/res/MergeEmptyHidden.svg` | Merge empty hidden | Table → Merge → Empty Hidden |
+| `MergeFirstCell.svg` | `vcl/res/MergeFirstCell.svg` | Merge first cell | Table → Merge → First Cell |
+| `MergeKeepHidden.svg` | `vcl/res/MergeKeepHidden.svg` | Merge keep hidden | Table → Merge → Keep Hidden |
+| `mirror.svg` | `vcl/res/mirror.svg` | Mirror | Draw → Format → Object → Mirror |
+| `move_bezier_weight.svg` | `vcl/res/move_bezier_weight.svg` | Move Bézier weight | Draw → Format → Object → Bézier Weight |
+| `move_data_link.svg` | `vcl/res/move_data_link.svg` | Move data link | Edit → Move → Data Link |
+| `move_data.svg` | `vcl/res/move_data.svg` | Move data | Edit → Move → Data |
+| `move_file_link.svg` | `vcl/res/move_file_link.svg` | Move file link | Edit → Move → File Link |
+| `move_files.svg` | `vcl/res/move_files.svg` | Move files | Edit → Move → Files |
+| `move_file.svg` | `vcl/res/move_file.svg` | Move file | Edit → Move → File |
+| `move_point.svg` | `vcl/res/move_point.svg` | Move point | Draw → Edit → Move Point |
+| `ncollate.svg` | `vcl/res/ncollate.svg` | No collate | File → Print → No Collate |
+| `nesize.svg` | `vcl/res/nesize.svg` | Resize north-east | View → Resize → North-East |
+| `neswsize.svg` | `vcl/res/neswsize.svg` | Resize north-east-south-west | View → Resize → North-East-South-West |
+| `not_allowed.svg` | `vcl/res/not_allowed.svg` | Not allowed | Tools → Not Allowed |
+| `null.svg` | `vcl/res/null.svg` | Null | Tools → Null |
+| `nwsesize.svg` | `vcl/res/nwsesize.svg` | Resize north-west-south-east | View → Resize → North-West-South-East |
+| `nwsize.svg` | `vcl/res/nwsize.svg` | Resize north-west | View → Resize → North-West |
+| `pen.svg` | `vcl/res/pen.svg` | Pen | Draw → Insert → Pen |
+| `pin.svg` | `vcl/res/pin.svg` | Pin | Draw → Format → Object → Pin |
+| `pivot_column.svg` | `vcl/res/pivot_column.svg` | Pivot column | Data → Pivot Table → Column |
+| `pivot_delete.svg` | `vcl/res/pivot_delete.svg` | Pivot delete | Data → Pivot Table → Delete |
+| `pivot_field.svg` | `vcl/res/pivot_field.svg` | Pivot field | Data → Pivot Table → Field |
+| `pivot_row.svg` | `vcl/res/pivot_row.svg` | Pivot row | Data → Pivot Table → Row |
+| `querybox.svg` | `vcl/res/querybox.svg` | Query box | Tools → Query |
+| `radio1.svg` | `vcl/res/radio1.svg` | Radio button 1 | Form → Radio Button → 1 |
+| `radio2.svg` | `vcl/res/radio2.svg` | Radio button 2 | Form → Radio Button → 2 |
+| `radio3.svg` | `vcl/res/radio3.svg` | Radio button 3 | Form → Radio Button → 3 |
+| `radio4.svg` | `vcl/res/radio4.svg` | Radio button 4 | Form → Radio Button → 4 |
+| `radio5.svg` | `vcl/res/radio5.svg` | Radio button 5 | Form → Radio Button → 5 |
+| `radio6.svg` | `vcl/res/radio6.svg` | Radio button 6 | Form → Radio Button → 6 |
+| `radiomono1.svg` | `vcl/res/radiomono1.svg` | Radio button monochrome 1 | Form → Radio Button → Mono 1 |
+| `radiomono2.svg` | `vcl/res/radiomono2.svg` | Radio button monochrome 2 | Form → Radio Button → Mono 2 |
+| `radiomono3.svg` | `vcl/res/radiomono3.svg` | Radio button monochrome 3 | Form → Radio Button → Mono 3 |
+| `radiomono4.svg` | `vcl/res/radiomono4.svg` | Radio button monochrome 4 | Form → Radio Button → Mono 4 |
+| `radiomono5.svg` | `vcl/res/radiomono5.svg` | Radio button monochrome 5 | Form → Radio Button → Mono 5 |
+| `radiomono6.svg` | `vcl/res/radiomono6.svg` | Radio button monochrome 6 | Form → Radio Button → Mono 6 |
+| `rotate.svg` | `vcl/res/rotate.svg` | Rotate | Draw → Format → Object → Rotate |
+| `scrbmp.svg` | `vcl/res/scrbmp.svg` | Screen bitmap | Draw → Insert → Screen Bitmap |
+| `scrmsk.svg` | `vcl/res/scrmsk.svg` | Screen mask | Draw → Insert → Screen Mask |
+| `scrollh.svg` | `vcl/res/scrollh.svg` | Scroll horizontal | View → Scroll → Horizontal |
+| `scrollvh.svg` | `vcl/res/scrollvh.svg` | Scroll vertical-horizontal | View → Scroll → Vertical-Horizontal |
+| `scrollv.svg` | `vcl/res/scrollv.svg` | Scroll vertical | View → Scroll → Vertical |
+| `sesize.svg` | `vcl/res/sesize.svg` | Resize south-east | View → Resize → South-East |
+| `show_whitespace.svg` | `vcl/res/show_whitespace.svg` | Show whitespace | View → Whitespace → Show |
+| `spinner-16-01.svg` | `vcl/res/spinner-16-01.svg` | Spinner 16px frame 1 | View → Spinner → 16px → Frame 1 |
+| `spinner-16-02.svg` | `vcl/res/spinner-16-02.svg` | Spinner 16px frame 2 | View → Spinner → 16px → Frame 2 |
+| `spinner-16-03.svg` | `vcl/res/spinner-16-03.svg` | Spinner 16px frame 3 | View → Spinner → 16px → Frame 3 |
+| `spinner-16-04.svg` | `vcl/res/spinner-16-04.svg` | Spinner 16px frame 4 | View → Spinner → 16px → Frame 4 |
+| `spinner-16-05.svg` | `vcl/res/spinner-16-05.svg` | Spinner 16px frame 5 | View → Spinner → 16px → Frame 5 |
+| `spinner-16-06.svg` | `vcl/res/spinner-16-06.svg` | Spinner 16px frame 6 | View → Spinner → 16px → Frame 6 |
+| `spinner-32-01.svg` | `vcl/res/spinner-32-01.svg` | Spinner 32px frame 1 | View → Spinner → 32px → Frame 1 |
+| `spinner-32-02.svg` | `vcl/res/spinner-32-02.svg` | Spinner 32px frame 2 | View → Spinner → 32px → Frame 2 |
+| `spinner-32-03.svg` | `vcl/res/spinner-32-03.svg` | Spinner 32px frame 3 | View → Spinner → 32px → Frame 3 |
+| `spinner-32-04.svg` | `vcl/res/spinner-32-04.svg` | Spinner 32px frame 4 | View → Spinner → 32px → Frame 4 |
+| `spinner-32-05.svg` | `vcl/res/spinner-32-05.svg` | Spinner 32px frame 5 | View → Spinner → 32px → Frame 5 |
+| `spinner-32-06.svg` | `vcl/res/spinner-32-06.svg` | Spinner 32px frame 6 | View → Spinner → 32px → Frame 6 |
+| `spinner-32-07.svg` | `vcl/res/spinner-32-07.svg` | Spinner 32px frame 7 | View → Spinner → 32px → Frame 7 |
+| `spinner-32-08.svg` | `vcl/res/spinner-32-08.svg` | Spinner 32px frame 8 | View → Spinner → 32px → Frame 8 |
+| `spinner-32-09.svg` | `vcl/res/spinner-32-09.svg` | Spinner 32px frame 9 | View → Spinner → 32px → Frame 9 |
+| `spinner-32-10.svg` | `vcl/res/spinner-32-10.svg` | Spinner 32px frame 10 | View → Spinner → 32px → Frame 10 |
+| `spinner-32-11.svg` | `vcl/res/spinner-32-11.svg` | Spinner 32px frame 11 | View → Spinner → 32px → Frame 11 |
+| `spinner-32-12.svg` | `vcl/res/spinner-32-12.svg` | Spinner 32px frame 12 | View → Spinner → 32px → Frame 12 |
+| `spinner-64-01.svg` | `vcl/res/spinner-64-01.svg` | Spinner 64px frame 1 | View → Spinner → 64px → Frame 1 |
+| `spinner-64-02.svg` | `vcl/res/spinner-64-02.svg` | Spinner 64px frame 2 | View → Spinner → 64px → Frame 2 |
+| `spinner-64-03.svg` | `vcl/res/spinner-64-03.svg` | Spinner 64px frame 3 | View → Spinner → 64px → Frame 3 |
+| `spinner-64-04.svg` | `vcl/res/spinner-64-04.svg` | Spinner 64px frame 4 | View → Spinner → 64px → Frame 4 |
+| `spinner-64-05.svg` | `vcl/res/spinner-64-05.svg` | Spinner 64px frame 5 | View → Spinner → 64px → Frame 5 |
+| `spinner-64-06.svg` | `vcl/res/spinner-64-06.svg` | Spinner 64px frame 6 | View → Spinner → 64px → Frame 6 |
+| `spinner-64-07.svg` | `vcl/res/spinner-64-07.svg` | Spinner 64px frame 7 | View → Spinner → 64px → Frame 7 |
+| `spinner-64-08.svg` | `vcl/res/spinner-64-08.svg` | Spinner 64px frame 8 | View → Spinner → 64px → Frame 8 |
+| `spinner-64-09.svg` | `vcl/res/spinner-64-09.svg` | Spinner 64px frame 9 | View → Spinner → 64px → Frame 9 |
+| `spinner-64-10.svg` | `vcl/res/spinner-64-10.svg` | Spinner 64px frame 10 | View → Spinner → 64px → Frame 10 |
+| `spinner-64-11.svg` | `vcl/res/spinner-64-11.svg` | Spinner 64px frame 11 | View → Spinner → 64px → Frame 11 |
+| `spinner-64-12.svg` | `vcl/res/spinner-64-12.svg` | Spinner 64px frame 12 | View → Spinner → 64px → Frame 12 |
+| `splharw.svg` | `vcl/res/splharw.svg` | Split horizontal arrow | Draw → Format → Line → Split Horizontal Arrow |
+| `splhpin.svg` | `vcl/res/splhpin.svg` | Split horizontal pin | Draw → Format → Line → Split Horizontal Pin |
+| `splvarw.svg` | `vcl/res/splvarw.svg` | Split vertical arrow | Draw → Format → Line → Split Vertical Arrow |
+| `splvpin.svg` | `vcl/res/splvpin.svg` | Split vertical pin | Draw → Format → Line → Split Vertical Pin |
+| `successbox.svg` | `vcl/res/successbox.svg` | Success box | Tools → Success |
+| `swsize.svg` | `vcl/res/swsize.svg` | Resize south-west | View → Resize → South-West |
+| `tab_select_e.svg` | `vcl/res/tab_select_e.svg` | Tab select east | View → Tabs → Select East |
+| `tab_select_se.svg` | `vcl/res/tab_select_se.svg` | Tab select south-east | View → Tabs → Select South-East |
+| `tab_select_s.svg` | `vcl/res/tab_select_s.svg` | Tab select south | View → Tabs → Select South |
+| `tab_select_sw.svg` | `vcl/res/tab_select_sw.svg` | Tab select south-west | View → Tabs → Select South-West |
+| `tab_select_w.svg` | `vcl/res/tab_select_w.svg` | Tab select west | View → Tabs → Select West |
+| `text_vertical.svg` | `vcl/res/text_vertical.svg` | Text vertical | Format → Text → Vertical |
+| `v_shear.svg` | `vcl/res/v_shear.svg` | Vertical shear | Draw → Format → Object → Shear → Vertical |
+| `wait.svg` | `vcl/res/wait.svg` | Wait cursor | Status Bar → Wait |
+| `warningbox.svg` | `vcl/res/warningbox.svg` | Warning box | Tools → Warning |
+| `warning.svg` | `vcl/res/warning.svg` | Warning | Tools → Warning |
+| `wheelh.svg` | `vcl/res/wheelh.svg` | Wheel horizontal | View → Scroll → Wheel Horizontal |
+| `wheelvh.svg` | `vcl/res/wheelvh.svg` | Wheel vertical-horizontal | View → Scroll → Wheel Vertical-Horizontal |
+| `wheelv.svg` | `vcl/res/wheelv.svg` | Wheel vertical | View → Scroll → Wheel Vertical |
+| `window_nesize.svg` | `vcl/res/window_nesize.svg` | Window resize north-east | Window → Resize → North-East |
+| `window_nwsize.svg` | `vcl/res/window_nwsize.svg` | Window resize north-west | Window → Resize → North-West |
+| `window_sesize.svg` | `vcl/res/window_sesize.svg` | Window resize south-east | Window → Resize → South-East |
+| `window_swsize.svg` | `vcl/res/window_swsize.svg` | Window resize south-west | Window → Resize → South-West |
 
 ### sfx2/ – Application Framework – 22 SVG files
 
