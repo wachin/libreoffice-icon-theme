@@ -125,6 +125,21 @@ El `<name>` del archivo (sin `lc_` o `sc_`) corresponde generalmente a un comand
 
 Below is a selection of the most commonly used command icons in `colibre_svg/cmd/`:
 
+### What is the `cmd/` folder?
+
+The `cmd/` folder contains **command icons** — SVG files associated with each executable command in LibreOffice (Open File, Save, Bold, Insert Table, Print, etc.). These icons are used in toolbars, menus, the formatting bar, the notebook bar, and contextual menus throughout the application.
+
+| Characteristic | Details |
+|----------------|---------|
+| **What they are** | Icons associated with each LibreOffice command |
+| **Prefix `lc_`** | Large icon (24×24 px) — used in toolbars and notebook bar |
+| **Prefix `sc_`** | Small icon (16×16 px) — used in dropdown menus |
+| **Naming convention** | The file name (without `lc_` or `sc_`) corresponds to the `.uno:<name>` command. Example: `lc_bold.svg` → `.uno:Bold` |
+| **Where they are used** | Toolbars, menus, formatting bar, notebook bar, contextual menus |
+| **Total in `colibre_svg/cmd/`** | **3,333 SVG files** |
+
+Each `.uno:` command is defined in `.xcu` files inside `/home/wachin/Dev4/LibreOffice-Dev/core/officecfg/registry/data/` (for example, `CalcCommands.xcu`, `WriterCommands.xcu`), where you can find the menu text (`Label`) and the exact menu location.
+
 | File name | Path | .uno: Command | Description | Typical Menu Location |
 |-----------|------|---------------|-------------|----------------------|
 | `lc_newdocument.svg` | `cmd/lc_newdocument.svg` | `.uno:NewDocument` | New document | File → New |
