@@ -867,3 +867,15 @@ Each application-specific folder contains icons for that particular LibreOffice 
 | `addresspilot.svg` | `extensions/res/addresspilot.svg` | Address pilot | Tools → Extensions → Address Pilot |
 | `scanner.svg` | `extensions/scanner.svg` | Scanner | Tools → Extensions → Scanner |
 | `update.svg` | `extensions/update.svg` | Update | Tools → Extensions → Update |
+
+---
+
+## Complete Icon Reference (All 4,883 Icons)
+
+For the **complete list of all 4,883 SVG icons** with their file names, paths, `.uno:` commands, descriptions, and typical menu locations in LibreOffice, see:
+
+**[ALL_ICONS_REFERENCE.md](./ALL_ICONS_REFERENCE.md)**
+
+This file was generated directly from the LibreOffice source code (`core/icon-themes/colibre_svg/`) and the `.xcu` command definition files in `core/officecfg/registry/data/`. It includes every icon with its associated `.uno:` command and menu location where available.
+
+Icons in `res/` subfolders use cryptic numeric names (e.g., `fu21516.svg`, `mi22016.svg`) and are internal LibreOffice resources. Their exact menu location requires reviewing the C++ source code of the corresponding LibreOffice module.
