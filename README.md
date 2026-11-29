@@ -138,7 +138,7 @@ The `cmd/` folder contains **command icons** — SVG files associated with each 
 | **Where they are used** | Toolbars, menus, formatting bar, notebook bar, contextual menus |
 | **Total in `colibre_svg/cmd/`** | **3,333 SVG files** |
 
-Each `.uno:` command is defined in `.xcu` files inside `/home/wachin/Dev4/LibreOffice-Dev/core/officecfg/registry/data/` (for example, `CalcCommands.xcu`, `WriterCommands.xcu`), where you can find the menu text (`Label`) and the exact menu location.
+Each `.uno:` command is defined in `.xcu` files in the LibreOffice source repository (for example, `CalcCommands.xcu`, `WriterCommands.xcu`), where you can find the menu text (`Label`) and the exact menu location. Source: https://github.com/LibreOffice/core/tree/master/officecfg/registry/data
 
 | File name | Path | .uno: Command | Description | Typical Menu Location |
 |-----------|------|---------------|-------------|----------------------|
@@ -228,13 +228,15 @@ Each `.uno:` command is defined in `.xcu` files inside `/home/wachin/Dev4/LibreO
 
 > **Note:** This table shows a selection of the most common icons. `cmd/` contains **3,333 SVG files** in total. For any icon not listed here, the file name (without the `lc_` or `sc_` prefix) is the `.uno:<name>` command name that you can search for in the LibreOffice `.xcu` files.
 
-## How to find the exact description of any icon in the source code
+## How to find the exact description of any icon
 
 If you need to know what a specific icon is for and where it appears in the LibreOffice menu:
 
 1. **Identify the command**: The SVG file name (without the `lc_` or `sc_` prefix) is the suffix of the `.uno:<name>` command. For example, `lc_bold.svg` → `.uno:Bold`.
 
-2. **Search in `officecfg/registry/data/`**: The `.xcu` files define the Label (visible name) and location of each command. The main files are:
+2. **Search in the LibreOffice source repository**: The `.xcu` files define the Label (visible name) and location of each command. You can browse them at: https://github.com/LibreOffice/core/tree/master/officecfg/registry/data
+
+   The main command files are:
    - `CalcCommands.xcu` – Calc commands (spreadsheet)
    - `WriterCommands.xcu` / `SwCommands.xcu` – Writer commands (word processor)
    - `DrawImpressCommands.xcu` – Draw and Impress commands
@@ -243,11 +245,9 @@ If you need to know what a specific icon is for and where it appears in the Libr
    - `ChartCommands.xcu` – chart commands
    - `DbCommands.xcu` – Base commands (database)
 
-3. **Busca el patrón**: En cualquier archivo `.xcu`, busca `<node oor:name=".uno:<name>"` para encontrar la definición del comando, incluyendo su `Label` (texto del menú) y `TooltipLabel` (texto de ayuda).
-
-4. **Example terminal search**:
-   ```bash
-   grep -r ".uno:Bold" /home/wachin/Dev4/LibreOffice-Dev/core/officecfg/registry/data/
+3. **Search for the pattern**: In any `.xcu` file, search for `<node oor:name=".uno:<name>"` to find the command definition, including its `Label` (menu text) and `TooltipLabel` (tooltip text).
+4. **Example**:
+   Search for `.uno:Bold` in the LibreOffice source repository at https://github.com/LibreOffice/core/tree/master/officecfg/registry/data to find its menu label and location.
    ```
 
 5. **Structure of a typical definition**:
@@ -276,7 +276,7 @@ sc/
     └── ...
 ```
 
-Files in `res/` use cryptic numeric names (such as `fu21516`, `mi22016`, `op21416`) that correspond to LibreOffice internal resources. For these, the exact description requires reviewing the C++ source code of the corresponding module, as there is no direct mapping from file name to `.uno:` command.
+Files in `res/` use cryptic numeric names (such as `fu21516`, `mi22016`, `op21416`) that correspond to LibreOffice internal resources. For these, browse https://github.com/LibreOffice/core/tree/master/icon-themes to find more details, as there is no direct mapping from file name to `.uno:` command.
 
 ---
 
@@ -876,6 +876,6 @@ For the **complete list of all 4,883 SVG icons** with their file names, paths, `
 
 **[ALL_ICONS_REFERENCE.md](./ALL_ICONS_REFERENCE.md)**
 
-This file was generated directly from the LibreOffice source code (`core/icon-themes/colibre_svg/`) and the `.xcu` command definition files in `core/officecfg/registry/data/`. It includes every icon with its associated `.uno:` command and menu location where available.
+This file was generated directly from the LibreOffice source code available at https://github.com/LibreOffice/core/tree/master/icon-themes/colibre_svg/ and the `.xcu` command definition files at https://github.com/LibreOffice/core/tree/master/officecfg/registry/data/. It includes every icon with its associated `.uno:` command and menu location where available.
 
-Icons in `res/` subfolders use cryptic numeric names (e.g., `fu21516.svg`, `mi22016.svg`) and are internal LibreOffice resources. Their exact menu location requires reviewing the C++ source code of the corresponding LibreOffice module.
+Icons in `res/` subfolders use cryptic numeric names (e.g., `fu21516.svg`, `mi22016.svg`) and are internal LibreOffice resources. For more details, browse https://github.com/LibreOffice/core/tree/master/icon-themes.
