@@ -19,7 +19,7 @@ These icons are distributed under the Mozilla Public License 2.0 (MPL-2.0), the 
 | **Description** | What the icon represents |
 | **Typical Menu Location** | Where this icon appears in the LibreOffice UI menu |
 
-> **Note:** Icons in `res/` subfolders use cryptic numeric names (e.g., `fu21516.svg`, `mi22016.svg`) and are internal LibreOffice resources. Their exact menu location requires reviewing the C++ source code of the corresponding module.
+> **Note:** Icons in `res/` subfolders use cryptic numeric names (e.g., `fu21516.svg`, `mi22016.svg`) and are internal LibreOffice resources. Their exact menu location requires For more details, browse https://github.com/LibreOffice/core/tree/master/icon-themes.
 
 ---
 
@@ -1324,1113 +1324,1113 @@ These icons are distributed under the Mozilla Public License 2.0 (MPL-2.0), the 
 | `lc06303.svg` | `res/lc06303.svg` | `N/A` | Recurso interno - lc06303 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
 | `lc10854.svg` | `res/lc10854.svg` | `N/A` | Recurso interno - lc10854 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
 | `lc26049.svg` | `sc/res/lc26049.svg` | `N/A` | Recurso interno - lc26049 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
-| `lc_absoluterecord.svg` | `cmd/ar/lc_absoluterecord.svg` | `.uno:absoluterecord` | absoluterecord | Comando .uno:absoluterecord (ver código fuente) |
-| `lc_absoluterecord.svg` | `cmd/lc_absoluterecord.svg` | `.uno:absoluterecord` | absoluterecord | Comando .uno:absoluterecord (ver código fuente) |
-| `lc_acceptalltrackedchanges.svg` | `cmd/lc_acceptalltrackedchanges.svg` | `.uno:acceptalltrackedchanges` | acceptalltrackedchanges | Comando .uno:acceptalltrackedchanges (ver código fuente) |
-| `lc_accepttrackedchange.svg` | `cmd/lc_accepttrackedchange.svg` | `.uno:accepttrackedchange` | accepttrackedchange | Comando .uno:accepttrackedchange (ver código fuente) |
-| `lc_accepttrackedchanges.svg` | `cmd/lc_accepttrackedchanges.svg` | `.uno:accepttrackedchanges` | accepttrackedchanges | Comando .uno:accepttrackedchanges (ver código fuente) |
-| `lc_accepttrackedchangetonext.svg` | `cmd/lc_accepttrackedchangetonext.svg` | `.uno:accepttrackedchangetonext` | accepttrackedchangetonext | Comando .uno:accepttrackedchangetonext (ver código fuente) |
-| `lc_actionmode.svg` | `cmd/lc_actionmode.svg` | `.uno:actionmode` | actionmode | Comando .uno:actionmode (ver código fuente) |
-| `lc_adddirect.svg` | `cmd/lc_adddirect.svg` | `.uno:adddirect` | adddirect | Comando .uno:adddirect (ver código fuente) |
-| `lc_addfield.svg` | `cmd/lc_addfield.svg` | `.uno:addfield` | addfield | Comando .uno:addfield (ver código fuente) |
-| `lc_additionsdialog.svg` | `cmd/lc_additionsdialog.svg` | `.uno:additionsdialog` | additionsdialog | Comando .uno:additionsdialog (ver código fuente) |
-| `lc_addprintarea.svg` | `cmd/lc_addprintarea.svg` | `.uno:addprintarea` | addprintarea | Comando .uno:addprintarea (ver código fuente) |
-| `lc_addressbooksource.svg` | `cmd/lc_addressbooksource.svg` | `.uno:addressbooksource` | addressbooksource | Comando .uno:addressbooksource (ver código fuente) |
-| `lc_addwatch.svg` | `cmd/lc_addwatch.svg` | `.uno:addwatch` | addwatch | Comando .uno:addwatch (ver código fuente) |
-| `lc_advancedmode.svg` | `cmd/lc_advancedmode.svg` | `.uno:advancedmode` | advancedmode | Comando .uno:advancedmode (ver código fuente) |
-| `lc_alignblock.svg` | `cmd/lc_alignblock.svg` | `.uno:alignblock` | alignblock | Comando .uno:alignblock (ver código fuente) |
-| `lc_alignbottom.svg` | `cmd/lc_alignbottom.svg` | `.uno:alignbottom` | alignbottom | Comando .uno:alignbottom (ver código fuente) |
-| `lc_aligncenter.svg` | `cmd/lc_aligncenter.svg` | `.uno:aligncenter` | aligncenter | Comando .uno:aligncenter (ver código fuente) |
-| `lc_aligndown.svg` | `cmd/lc_aligndown.svg` | `.uno:aligndown` | aligndown | Comando .uno:aligndown (ver código fuente) |
-| `lc_alignhorizontalcenter.svg` | `cmd/lc_alignhorizontalcenter.svg` | `.uno:alignhorizontalcenter` | alignhorizontalcenter | Comando .uno:alignhorizontalcenter (ver código fuente) |
-| `lc_alignleft.svg` | `cmd/lc_alignleft.svg` | `.uno:alignleft` | alignleft | Comando .uno:alignleft (ver código fuente) |
-| `lc_alignmiddle.svg` | `cmd/lc_alignmiddle.svg` | `.uno:alignmiddle` | alignmiddle | Comando .uno:alignmiddle (ver código fuente) |
-| `lc_alignright.svg` | `cmd/lc_alignright.svg` | `.uno:alignright` | alignright | Comando .uno:alignright (ver código fuente) |
-| `lc_aligntop.svg` | `cmd/lc_aligntop.svg` | `.uno:aligntop` | aligntop | Comando .uno:aligntop (ver código fuente) |
-| `lc_alignup.svg` | `cmd/lc_alignup.svg` | `.uno:alignup` | alignup | Comando .uno:alignup (ver código fuente) |
-| `lc_alignverticalcenter.svg` | `cmd/lc_alignverticalcenter.svg` | `.uno:alignverticalcenter` | alignverticalcenter | Comando .uno:alignverticalcenter (ver código fuente) |
-| `lc_alphaliststyle.svg` | `cmd/ar/lc_alphaliststyle.svg` | `.uno:alphaliststyle` | alphaliststyle | Comando .uno:alphaliststyle (ver código fuente) |
-| `lc_alphaliststyle.svg` | `cmd/lc_alphaliststyle.svg` | `.uno:alphaliststyle` | alphaliststyle | Comando .uno:alphaliststyle (ver código fuente) |
-| `lc_alphalowliststyle.svg` | `cmd/ar/lc_alphalowliststyle.svg` | `.uno:alphalowliststyle` | alphalowliststyle | Comando .uno:alphalowliststyle (ver código fuente) |
-| `lc_alphalowliststyle.svg` | `cmd/lc_alphalowliststyle.svg` | `.uno:alphalowliststyle` | alphalowliststyle | Comando .uno:alphalowliststyle (ver código fuente) |
-| `lc_animationeffects.svg` | `cmd/lc_animationeffects.svg` | `.uno:animationeffects` | animationeffects | Comando .uno:animationeffects (ver código fuente) |
-| `lc_animationmode.svg` | `cmd/lc_animationmode.svg` | `.uno:animationmode` | animationmode | Comando .uno:animationmode (ver código fuente) |
-| `lc_animationobjects.svg` | `cmd/lc_animationobjects.svg` | `.uno:animationobjects` | animationobjects | Comando .uno:animationobjects (ver código fuente) |
-| `lc_arc.svg` | `cmd/lc_arc.svg` | `.uno:arc` | arc | Comando .uno:arc (ver código fuente) |
-| `lc_arrowshapes.chevron.svg` | `cmd/lc_arrowshapes.chevron.svg` | `.uno:arrowshapes.chevron` | arrowshapes.chevron | Comando .uno:arrowshapes.chevron (ver código fuente) |
-| `lc_arrowshapes.circular-arrow.svg` | `cmd/lc_arrowshapes.circular-arrow.svg` | `.uno:arrowshapes.circular-arrow` | arrowshapes.circular-arrow | Comando .uno:arrowshapes.circular-arrow (ver código fuente) |
-| `lc_arrowshapes.corner-right-arrow.svg` | `cmd/lc_arrowshapes.corner-right-arrow.svg` | `.uno:arrowshapes.corner-right-arrow` | arrowshapes.corner-right-arrow | Comando .uno:arrowshapes.corner-right-arrow (ver código fuente) |
-| `lc_arrowshapes.down-arrow-callout.svg` | `cmd/lc_arrowshapes.down-arrow-callout.svg` | `.uno:arrowshapes.down-arrow-callout` | arrowshapes.down-arrow-callout | Comando .uno:arrowshapes.down-arrow-callout (ver código fuente) |
-| `lc_arrowshapes.down-arrow.svg` | `cmd/lc_arrowshapes.down-arrow.svg` | `.uno:arrowshapes.down-arrow` | arrowshapes.down-arrow | Comando .uno:arrowshapes.down-arrow (ver código fuente) |
-| `lc_arrowshapes.left-arrow-callout.svg` | `cmd/lc_arrowshapes.left-arrow-callout.svg` | `.uno:arrowshapes.left-arrow-callout` | arrowshapes.left-arrow-callout | Comando .uno:arrowshapes.left-arrow-callout (ver código fuente) |
-| `lc_arrowshapes.left-arrow.svg` | `cmd/lc_arrowshapes.left-arrow.svg` | `.uno:arrowshapes.left-arrow` | arrowshapes.left-arrow | Comando .uno:arrowshapes.left-arrow (ver código fuente) |
-| `lc_arrowshapes.left-right-arrow-callout.svg` | `cmd/lc_arrowshapes.left-right-arrow-callout.svg` | `.uno:arrowshapes.left-right-arrow-callout` | arrowshapes.left-right-arrow-callout | Comando .uno:arrowshapes.left-right-arrow-callout (ver código fuente) |
-| `lc_arrowshapes.notched-right-arrow.svg` | `cmd/lc_arrowshapes.notched-right-arrow.svg` | `.uno:arrowshapes.notched-right-arrow` | arrowshapes.notched-right-arrow | Comando .uno:arrowshapes.notched-right-arrow (ver código fuente) |
-| `lc_arrowshapes.pentagon-right.svg` | `cmd/lc_arrowshapes.pentagon-right.svg` | `.uno:arrowshapes.pentagon-right` | arrowshapes.pentagon-right | Comando .uno:arrowshapes.pentagon-right (ver código fuente) |
-| `lc_arrowshapes.quad-arrow-callout.svg` | `cmd/lc_arrowshapes.quad-arrow-callout.svg` | `.uno:arrowshapes.quad-arrow-callout` | arrowshapes.quad-arrow-callout | Comando .uno:arrowshapes.quad-arrow-callout (ver código fuente) |
-| `lc_arrowshapes.quad-arrow.svg` | `cmd/lc_arrowshapes.quad-arrow.svg` | `.uno:arrowshapes.quad-arrow` | arrowshapes.quad-arrow | Comando .uno:arrowshapes.quad-arrow (ver código fuente) |
-| `lc_arrowshapes.right-arrow-callout.svg` | `cmd/lc_arrowshapes.right-arrow-callout.svg` | `.uno:arrowshapes.right-arrow-callout` | arrowshapes.right-arrow-callout | Comando .uno:arrowshapes.right-arrow-callout (ver código fuente) |
-| `lc_arrowshapes.right-arrow.svg` | `cmd/lc_arrowshapes.right-arrow.svg` | `.uno:arrowshapes.right-arrow` | arrowshapes.right-arrow | Comando .uno:arrowshapes.right-arrow (ver código fuente) |
-| `lc_arrowshapes.s-sharped-arrow.svg` | `cmd/lc_arrowshapes.s-sharped-arrow.svg` | `.uno:arrowshapes.s-sharped-arrow` | arrowshapes.s-sharped-arrow | Comando .uno:arrowshapes.s-sharped-arrow (ver código fuente) |
-| `lc_arrowshapes.split-arrow.svg` | `cmd/lc_arrowshapes.split-arrow.svg` | `.uno:arrowshapes.split-arrow` | arrowshapes.split-arrow | Comando .uno:arrowshapes.split-arrow (ver código fuente) |
-| `lc_arrowshapes.split-round-arrow.svg` | `cmd/lc_arrowshapes.split-round-arrow.svg` | `.uno:arrowshapes.split-round-arrow` | arrowshapes.split-round-arrow | Comando .uno:arrowshapes.split-round-arrow (ver código fuente) |
-| `lc_arrowshapes.striped-right-arrow.svg` | `cmd/lc_arrowshapes.striped-right-arrow.svg` | `.uno:arrowshapes.striped-right-arrow` | arrowshapes.striped-right-arrow | Comando .uno:arrowshapes.striped-right-arrow (ver código fuente) |
-| `lc_arrowshapes.svg` | `cmd/lc_arrowshapes.svg` | `.uno:arrowshapes` | arrowshapes | Comando .uno:arrowshapes (ver código fuente) |
-| `lc_arrowshapes.up-arrow-callout.svg` | `cmd/lc_arrowshapes.up-arrow-callout.svg` | `.uno:arrowshapes.up-arrow-callout` | arrowshapes.up-arrow-callout | Comando .uno:arrowshapes.up-arrow-callout (ver código fuente) |
-| `lc_arrowshapes.up-arrow.svg` | `cmd/lc_arrowshapes.up-arrow.svg` | `.uno:arrowshapes.up-arrow` | arrowshapes.up-arrow | Comando .uno:arrowshapes.up-arrow (ver código fuente) |
-| `lc_arrowshapes.up-down-arrow-callout.svg` | `cmd/lc_arrowshapes.up-down-arrow-callout.svg` | `.uno:arrowshapes.up-down-arrow-callout` | arrowshapes.up-down-arrow-callout | Comando .uno:arrowshapes.up-down-arrow-callout (ver código fuente) |
-| `lc_arrowshapes.up-down-arrow.svg` | `cmd/lc_arrowshapes.up-down-arrow.svg` | `.uno:arrowshapes.up-down-arrow` | arrowshapes.up-down-arrow | Comando .uno:arrowshapes.up-down-arrow (ver código fuente) |
-| `lc_arrowshapes.up-right-arrow-callout.svg` | `cmd/lc_arrowshapes.up-right-arrow-callout.svg` | `.uno:arrowshapes.up-right-arrow-callout` | arrowshapes.up-right-arrow-callout | Comando .uno:arrowshapes.up-right-arrow-callout (ver código fuente) |
-| `lc_arrowshapes.up-right-arrow.svg` | `cmd/lc_arrowshapes.up-right-arrow.svg` | `.uno:arrowshapes.up-right-arrow` | arrowshapes.up-right-arrow | Comando .uno:arrowshapes.up-right-arrow (ver código fuente) |
-| `lc_arrowshapes.up-right-down-arrow.svg` | `cmd/lc_arrowshapes.up-right-down-arrow.svg` | `.uno:arrowshapes.up-right-down-arrow` | arrowshapes.up-right-down-arrow | Comando .uno:arrowshapes.up-right-down-arrow (ver código fuente) |
-| `lc_assignlayout.svg` | `cmd/lc_assignlayout.svg` | `.uno:assignlayout` | assignlayout | Comando .uno:assignlayout (ver código fuente) |
-| `lc_assignmacro.svg` | `cmd/lc_assignmacro.svg` | `.uno:assignmacro` | assignmacro | Comando .uno:assignmacro (ver código fuente) |
-| `lc_attributepagesize.svg` | `cmd/lc_attributepagesize.svg` | `.uno:attributepagesize` | attributepagesize | Comando .uno:attributepagesize (ver código fuente) |
-| `lc_auditingfillmode.svg` | `cmd/lc_auditingfillmode.svg` | `.uno:auditingfillmode` | auditingfillmode | Comando .uno:auditingfillmode (ver código fuente) |
-| `lc_auditmenu.svg` | `cmd/lc_auditmenu.svg` | `.uno:auditmenu` | auditmenu | Comando .uno:auditmenu (ver código fuente) |
-| `lc_autocontrolfocus.svg` | `cmd/lc_autocontrolfocus.svg` | `.uno:autocontrolfocus` | autocontrolfocus | Comando .uno:autocontrolfocus (ver código fuente) |
-| `lc_autocorrectdlg.svg` | `cmd/lc_autocorrectdlg.svg` | `.uno:autocorrectdlg` | autocorrectdlg | Comando .uno:autocorrectdlg (ver código fuente) |
-| `lc_autoformat.svg` | `cmd/lc_autoformat.svg` | `.uno:autoformat` | autoformat | Comando .uno:autoformat (ver código fuente) |
-| `lc_autooutline.svg` | `cmd/lc_autooutline.svg` | `.uno:autooutline` | autooutline | Comando .uno:autooutline (ver código fuente) |
-| `lc_autopilotmenu.svg` | `cmd/lc_autopilotmenu.svg` | `.uno:autopilotmenu` | autopilotmenu | Comando .uno:autopilotmenu (ver código fuente) |
-| `lc_autoredactdoc.svg` | `cmd/lc_autoredactdoc.svg` | `.uno:autoredactdoc` | autoredactdoc | Comando .uno:autoredactdoc (ver código fuente) |
-| `lc_autosum.svg` | `cmd/lc_autosum.svg` | `.uno:autosum` | autosum | Comando .uno:autosum (ver código fuente) |
-| `lc_avmediaplayer.svg` | `cmd/lc_avmediaplayer.svg` | `.uno:avmediaplayer` | avmediaplayer | Comando .uno:avmediaplayer (ver código fuente) |
-| `lc_backcolor.svg` | `cmd/lc_backcolor.svg` | `.uno:backcolor` | backcolor | Comando .uno:backcolor (ver código fuente) |
-| `lc_backgroundcolor.svg` | `cmd/lc_backgroundcolor.svg` | `.uno:backgroundcolor` | backgroundcolor | Comando .uno:backgroundcolor (ver código fuente) |
-| `lc_backward.svg` | `cmd/lc_backward.svg` | `.uno:backward` | backward | Comando .uno:backward (ver código fuente) |
-| `lc_badcellstyles.svg` | `cmd/lc_badcellstyles.svg` | `.uno:badcellstyles` | badcellstyles | Comando .uno:badcellstyles (ver código fuente) |
-| `lc_basicideappear.svg` | `cmd/lc_basicideappear.svg` | `.uno:basicideappear` | basicideappear | Comando .uno:basicideappear (ver código fuente) |
-| `lc_basicshapes.block-arc.svg` | `cmd/lc_basicshapes.block-arc.svg` | `.uno:basicshapes.block-arc` | basicshapes.block-arc | Comando .uno:basicshapes.block-arc (ver código fuente) |
-| `lc_basicshapes.can.svg` | `cmd/lc_basicshapes.can.svg` | `.uno:basicshapes.can` | basicshapes.can | Comando .uno:basicshapes.can (ver código fuente) |
-| `lc_basicshapes.cross.svg` | `cmd/lc_basicshapes.cross.svg` | `.uno:basicshapes.cross` | basicshapes.cross | Comando .uno:basicshapes.cross (ver código fuente) |
-| `lc_basicshapes.cube.svg` | `cmd/lc_basicshapes.cube.svg` | `.uno:basicshapes.cube` | basicshapes.cube | Comando .uno:basicshapes.cube (ver código fuente) |
-| `lc_basicshapes.diamond.svg` | `cmd/lc_basicshapes.diamond.svg` | `.uno:basicshapes.diamond` | basicshapes.diamond | Comando .uno:basicshapes.diamond (ver código fuente) |
-| `lc_basicshapes.frame.svg` | `cmd/lc_basicshapes.frame.svg` | `.uno:basicshapes.frame` | basicshapes.frame | Comando .uno:basicshapes.frame (ver código fuente) |
-| `lc_basicshapes.hexagon.svg` | `cmd/lc_basicshapes.hexagon.svg` | `.uno:basicshapes.hexagon` | basicshapes.hexagon | Comando .uno:basicshapes.hexagon (ver código fuente) |
-| `lc_basicshapes.isosceles-triangle.svg` | `cmd/lc_basicshapes.isosceles-triangle.svg` | `.uno:basicshapes.isosceles-triangle` | basicshapes.isosceles-triangle | Comando .uno:basicshapes.isosceles-triangle (ver código fuente) |
-| `lc_basicshapes.octagon.svg` | `cmd/lc_basicshapes.octagon.svg` | `.uno:basicshapes.octagon` | basicshapes.octagon | Comando .uno:basicshapes.octagon (ver código fuente) |
-| `lc_basicshapes.paper.svg` | `cmd/lc_basicshapes.paper.svg` | `.uno:basicshapes.paper` | basicshapes.paper | Comando .uno:basicshapes.paper (ver código fuente) |
-| `lc_basicshapes.pentagon.svg` | `cmd/lc_basicshapes.pentagon.svg` | `.uno:basicshapes.pentagon` | basicshapes.pentagon | Comando .uno:basicshapes.pentagon (ver código fuente) |
-| `lc_basicshapes.right-triangle.svg` | `cmd/lc_basicshapes.right-triangle.svg` | `.uno:basicshapes.right-triangle` | basicshapes.right-triangle | Comando .uno:basicshapes.right-triangle (ver código fuente) |
-| `lc_basicshapes.ring.svg` | `cmd/lc_basicshapes.ring.svg` | `.uno:basicshapes.ring` | basicshapes.ring | Comando .uno:basicshapes.ring (ver código fuente) |
-| `lc_basicshapes.round-quadrat.svg` | `cmd/lc_basicshapes.round-quadrat.svg` | `.uno:basicshapes.round-quadrat` | basicshapes.round-quadrat | Comando .uno:basicshapes.round-quadrat (ver código fuente) |
-| `lc_basicshapes.trapezoid.svg` | `cmd/lc_basicshapes.trapezoid.svg` | `.uno:basicshapes.trapezoid` | basicshapes.trapezoid | Comando .uno:basicshapes.trapezoid (ver código fuente) |
-| `lc_basicstepinto.svg` | `cmd/lc_basicstepinto.svg` | `.uno:basicstepinto` | basicstepinto | Comando .uno:basicstepinto (ver código fuente) |
-| `lc_basicstepout.svg` | `cmd/lc_basicstepout.svg` | `.uno:basicstepout` | basicstepout | Comando .uno:basicstepout (ver código fuente) |
-| `lc_basicstepover.svg` | `cmd/lc_basicstepover.svg` | `.uno:basicstepover` | basicstepover | Comando .uno:basicstepover (ver código fuente) |
-| `lc_basicstop.svg` | `cmd/lc_basicstop.svg` | `.uno:basicstop` | basicstop | Comando .uno:basicstop (ver código fuente) |
-| `lc_beforeobject.svg` | `cmd/lc_beforeobject.svg` | `.uno:beforeobject` | beforeobject | Comando .uno:beforeobject (ver código fuente) |
-| `lc_behindobject.svg` | `cmd/lc_behindobject.svg` | `.uno:behindobject` | behindobject | Comando .uno:behindobject (ver código fuente) |
-| `lc_bezier_unfilled.svg` | `cmd/lc_bezier_unfilled.svg` | `.uno:bezier_unfilled` | bezier_unfilled | Comando .uno:bezier_unfilled (ver código fuente) |
-| `lc_bezierappend.svg` | `cmd/lc_bezierappend.svg` | `.uno:bezierappend` | bezierappend | Comando .uno:bezierappend (ver código fuente) |
-| `lc_bezierclose.svg` | `cmd/lc_bezierclose.svg` | `.uno:bezierclose` | bezierclose | Comando .uno:bezierclose (ver código fuente) |
-| `lc_bezierconvert.svg` | `cmd/lc_bezierconvert.svg` | `.uno:bezierconvert` | bezierconvert | Comando .uno:bezierconvert (ver código fuente) |
-| `lc_beziercutline.svg` | `cmd/lc_beziercutline.svg` | `.uno:beziercutline` | beziercutline | Comando .uno:beziercutline (ver código fuente) |
-| `lc_bezierdelete.svg` | `cmd/lc_bezierdelete.svg` | `.uno:bezierdelete` | bezierdelete | Comando .uno:bezierdelete (ver código fuente) |
-| `lc_bezieredge.svg` | `cmd/lc_bezieredge.svg` | `.uno:bezieredge` | bezieredge | Comando .uno:bezieredge (ver código fuente) |
-| `lc_beziereliminatepoints.svg` | `cmd/lc_beziereliminatepoints.svg` | `.uno:beziereliminatepoints` | beziereliminatepoints | Comando .uno:beziereliminatepoints (ver código fuente) |
-| `lc_bezierfill.svg` | `cmd/lc_bezierfill.svg` | `.uno:bezierfill` | bezierfill | Comando .uno:bezierfill (ver código fuente) |
-| `lc_bezierinsert.svg` | `cmd/lc_bezierinsert.svg` | `.uno:bezierinsert` | bezierinsert | Comando .uno:bezierinsert (ver código fuente) |
-| `lc_beziermove.svg` | `cmd/lc_beziermove.svg` | `.uno:beziermove` | beziermove | Comando .uno:beziermove (ver código fuente) |
-| `lc_beziersmooth.svg` | `cmd/lc_beziersmooth.svg` | `.uno:beziersmooth` | beziersmooth | Comando .uno:beziersmooth (ver código fuente) |
-| `lc_beziersymmetric.svg` | `cmd/lc_beziersymmetric.svg` | `.uno:beziersymmetric` | beziersymmetric | Comando .uno:beziersymmetric (ver código fuente) |
-| `lc_bibliographycomponent.svg` | `cmd/lc_bibliographycomponent.svg` | `.uno:bibliographycomponent` | bibliographycomponent | Comando .uno:bibliographycomponent (ver código fuente) |
-| `lc_bmpmask.svg` | `cmd/lc_bmpmask.svg` | `.uno:bmpmask` | bmpmask | Comando .uno:bmpmask (ver código fuente) |
-| `lc_bold.svg` | `cmd/de/lc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (ver código fuente) |
-| `lc_bold.svg` | `cmd/es/lc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (ver código fuente) |
-| `lc_bold.svg` | `cmd/fr/lc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (ver código fuente) |
-| `lc_bold.svg` | `cmd/km/lc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (ver código fuente) |
-| `lc_bold.svg` | `cmd/ko/lc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (ver código fuente) |
-| `lc_bold.svg` | `cmd/lc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (ver código fuente) |
-| `lc_bold.svg` | `cmd/nl/lc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (ver código fuente) |
-| `lc_bold.svg` | `cmd/ru/lc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (ver código fuente) |
-| `lc_bold.svg` | `cmd/sl/lc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (ver código fuente) |
-| `lc_borderdialog.svg` | `cmd/lc_borderdialog.svg` | `.uno:borderdialog` | borderdialog | Comando .uno:borderdialog (ver código fuente) |
-| `lc_break.svg` | `cmd/lc_break.svg` | `.uno:break` | break | Comando .uno:break (ver código fuente) |
-| `lc_bringtofront.svg` | `cmd/lc_bringtofront.svg` | `.uno:bringtofront` | bringtofront | Comando .uno:bringtofront (ver código fuente) |
-| `lc_browseview.svg` | `cmd/lc_browseview.svg` | `.uno:browseview` | browseview | Comando .uno:browseview (ver código fuente) |
-| `lc_bullet.svg` | `cmd/lc_bullet.svg` | `.uno:bullet` | bullet | Comando .uno:bullet (ver código fuente) |
-| `lc_bulletsandnumberingdialog.svg` | `cmd/lc_bulletsandnumberingdialog.svg` | `.uno:bulletsandnumberingdialog` | bulletsandnumberingdialog | Comando .uno:bulletsandnumberingdialog (ver código fuente) |
-| `lc_bulletsandnumberingdialog.svg` | `cmd/rltb/lc_bulletsandnumberingdialog.svg` | `.uno:bulletsandnumberingdialog` | bulletsandnumberingdialog | Comando .uno:bulletsandnumberingdialog (ver código fuente) |
-| `lc_calculate.svg` | `cmd/lc_calculate.svg` | `.uno:calculate` | calculate | Comando .uno:calculate (ver código fuente) |
-| `lc_calloutshapes.cloud-callout.svg` | `cmd/lc_calloutshapes.cloud-callout.svg` | `.uno:calloutshapes.cloud-callout` | calloutshapes.cloud-callout | Comando .uno:calloutshapes.cloud-callout (ver código fuente) |
-| `lc_calloutshapes.line-callout-1.svg` | `cmd/lc_calloutshapes.line-callout-1.svg` | `.uno:calloutshapes.line-callout-1` | calloutshapes.line-callout-1 | Comando .uno:calloutshapes.line-callout-1 (ver código fuente) |
-| `lc_calloutshapes.line-callout-2.svg` | `cmd/lc_calloutshapes.line-callout-2.svg` | `.uno:calloutshapes.line-callout-2` | calloutshapes.line-callout-2 | Comando .uno:calloutshapes.line-callout-2 (ver código fuente) |
-| `lc_calloutshapes.line-callout-3.svg` | `cmd/lc_calloutshapes.line-callout-3.svg` | `.uno:calloutshapes.line-callout-3` | calloutshapes.line-callout-3 | Comando .uno:calloutshapes.line-callout-3 (ver código fuente) |
-| `lc_calloutshapes.rectangular-callout.svg` | `cmd/lc_calloutshapes.rectangular-callout.svg` | `.uno:calloutshapes.rectangular-callout` | calloutshapes.rectangular-callout | Comando .uno:calloutshapes.rectangular-callout (ver código fuente) |
-| `lc_calloutshapes.round-callout.svg` | `cmd/lc_calloutshapes.round-callout.svg` | `.uno:calloutshapes.round-callout` | calloutshapes.round-callout | Comando .uno:calloutshapes.round-callout (ver código fuente) |
-| `lc_calloutshapes.svg` | `cmd/lc_calloutshapes.svg` | `.uno:calloutshapes` | calloutshapes | Comando .uno:calloutshapes (ver código fuente) |
-| `lc_cancel.svg` | `cmd/lc_cancel.svg` | `.uno:cancel` | cancel | Comando .uno:cancel (ver código fuente) |
-| `lc_capturepoint.svg` | `cmd/lc_capturepoint.svg` | `.uno:capturepoint` | capturepoint | Comando .uno:capturepoint (ver código fuente) |
-| `lc_chainframes.svg` | `cmd/lc_chainframes.svg` | `.uno:chainframes` | chainframes | Comando .uno:chainframes (ver código fuente) |
-| `lc_changebezier.svg` | `cmd/lc_changebezier.svg` | `.uno:changebezier` | changebezier | Comando .uno:changebezier (ver código fuente) |
-| `lc_changecasetolower.svg` | `cmd/lc_changecasetolower.svg` | `.uno:changecasetolower` | changecasetolower | Comando .uno:changecasetolower (ver código fuente) |
-| `lc_changecasetoupper.svg` | `cmd/lc_changecasetoupper.svg` | `.uno:changecasetoupper` | changecasetoupper | Comando .uno:changecasetoupper (ver código fuente) |
-| `lc_changedatabasefield.svg` | `cmd/lc_changedatabasefield.svg` | `.uno:changedatabasefield` | changedatabasefield | Comando .uno:changedatabasefield (ver código fuente) |
-| `lc_changepicture.svg` | `cmd/lc_changepicture.svg` | `.uno:changepicture` | changepicture | Comando .uno:changepicture (ver código fuente) |
-| `lc_changepolygon.svg` | `cmd/lc_changepolygon.svg` | `.uno:changepolygon` | changepolygon | Comando .uno:changepolygon (ver código fuente) |
-| `lc_chapternumberingdialog.svg` | `cmd/ar/lc_chapternumberingdialog.svg` | `.uno:chapternumberingdialog` | chapternumberingdialog | Comando .uno:chapternumberingdialog (ver código fuente) |
-| `lc_chapternumberingdialog.svg` | `cmd/lc_chapternumberingdialog.svg` | `.uno:chapternumberingdialog` | chapternumberingdialog | Comando .uno:chapternumberingdialog (ver código fuente) |
-| `lc_charfontname.svg` | `cmd/ko/lc_charfontname.svg` | `.uno:charfontname` | charfontname | Comando .uno:charfontname (ver código fuente) |
-| `lc_charfontname.svg` | `cmd/lc_charfontname.svg` | `.uno:charfontname` | charfontname | Comando .uno:charfontname (ver código fuente) |
-| `lc_charmapcontrol.svg` | `cmd/lc_charmapcontrol.svg` | `.uno:charmapcontrol` | charmapcontrol | Comando .uno:charmapcontrol (ver código fuente) |
-| `lc_chart2restypefunnel_16.svg` | `cmd/lc_chart2restypefunnel_16.svg` | `.uno:chart2restypefunnel_16` | chart2restypefunnel_16 | Comando .uno:chart2restypefunnel_16 (ver código fuente) |
-| `lc_checkbox.svg` | `cmd/lc_checkbox.svg` | `.uno:checkbox` | checkbox | Comando .uno:checkbox (ver código fuente) |
-| `lc_choosecontrols.svg` | `cmd/lc_choosecontrols.svg` | `.uno:choosecontrols` | choosecontrols | Comando .uno:choosecontrols (ver código fuente) |
-| `lc_choosedesign.svg` | `cmd/lc_choosedesign.svg` | `.uno:choosedesign` | choosedesign | Comando .uno:choosedesign (ver código fuente) |
-| `lc_choosemacro.svg` | `cmd/lc_choosemacro.svg` | `.uno:choosemacro` | choosemacro | Comando .uno:choosemacro (ver código fuente) |
-| `lc_choosepolygon.svg` | `cmd/lc_choosepolygon.svg` | `.uno:choosepolygon` | choosepolygon | Comando .uno:choosepolygon (ver código fuente) |
-| `lc_circle.svg` | `cmd/lc_circle.svg` | `.uno:circle` | circle | Comando .uno:circle (ver código fuente) |
-| `lc_circle_unfilled.svg` | `cmd/lc_circle_unfilled.svg` | `.uno:circle_unfilled` | circle_unfilled | Comando .uno:circle_unfilled (ver código fuente) |
-| `lc_circlearc.svg` | `cmd/lc_circlearc.svg` | `.uno:circlearc` | circlearc | Comando .uno:circlearc (ver código fuente) |
-| `lc_circlecut.svg` | `cmd/lc_circlecut.svg` | `.uno:circlecut` | circlecut | Comando .uno:circlecut (ver código fuente) |
-| `lc_circlecut_unfilled.svg` | `cmd/lc_circlecut_unfilled.svg` | `.uno:circlecut_unfilled` | circlecut_unfilled | Comando .uno:circlecut_unfilled (ver código fuente) |
-| `lc_circlepie.svg` | `cmd/lc_circlepie.svg` | `.uno:circlepie` | circlepie | Comando .uno:circlepie (ver código fuente) |
-| `lc_circlepie_unfilled.svg` | `cmd/lc_circlepie_unfilled.svg` | `.uno:circlepie_unfilled` | circlepie_unfilled | Comando .uno:circlepie_unfilled (ver código fuente) |
-| `lc_cleararrowdependents.svg` | `cmd/lc_cleararrowdependents.svg` | `.uno:cleararrowdependents` | cleararrowdependents | Comando .uno:cleararrowdependents (ver código fuente) |
-| `lc_cleararrowprecedents.svg` | `cmd/lc_cleararrowprecedents.svg` | `.uno:cleararrowprecedents` | cleararrowprecedents | Comando .uno:cleararrowprecedents (ver código fuente) |
-| `lc_cleararrows.svg` | `cmd/lc_cleararrows.svg` | `.uno:cleararrows` | cleararrows | Comando .uno:cleararrows (ver código fuente) |
-| `lc_closedoc.svg` | `cmd/lc_closedoc.svg` | `.uno:closedoc` | closedoc | Comando .uno:closedoc (ver código fuente) |
-| `lc_closemasterview.svg` | `cmd/lc_closemasterview.svg` | `.uno:closemasterview` | closemasterview | Comando .uno:closemasterview (ver código fuente) |
-| `lc_closepreview.svg` | `cmd/lc_closepreview.svg` | `.uno:closepreview` | closepreview | Comando .uno:closepreview (ver código fuente) |
-| `lc_color.svg` | `cmd/ko/lc_color.svg` | `.uno:color` | color | Comando .uno:color (ver código fuente) |
-| `lc_color.svg` | `cmd/lc_color.svg` | `.uno:color` | color | Comando .uno:color (ver código fuente) |
-| `lc_colorscaleformatdialog.svg` | `cmd/lc_colorscaleformatdialog.svg` | `.uno:colorscaleformatdialog` | colorscaleformatdialog | Comando .uno:colorscaleformatdialog (ver código fuente) |
-| `lc_colorsettings.svg` | `cmd/lc_colorsettings.svg` | `.uno:colorsettings` | colorsettings | Comando .uno:colorsettings (ver código fuente) |
-| `lc_combine.svg` | `cmd/lc_combine.svg` | `.uno:combine` | combine | Comando .uno:combine (ver código fuente) |
-| `lc_combobox.svg` | `cmd/lc_combobox.svg` | `.uno:combobox` | combobox | Comando .uno:combobox (ver código fuente) |
-| `lc_commentchangetracking.svg` | `cmd/lc_commentchangetracking.svg` | `.uno:commentchangetracking` | commentchangetracking | Comando .uno:commentchangetracking (ver código fuente) |
-| `lc_comparedocuments.svg` | `cmd/lc_comparedocuments.svg` | `.uno:comparedocuments` | comparedocuments | Comando .uno:comparedocuments (ver código fuente) |
-| `lc_compilebasic.svg` | `cmd/lc_compilebasic.svg` | `.uno:compilebasic` | compilebasic | Comando .uno:compilebasic (ver código fuente) |
-| `lc_compressgraphic.svg` | `cmd/lc_compressgraphic.svg` | `.uno:compressgraphic` | compressgraphic | Comando .uno:compressgraphic (ver código fuente) |
-| `lc_conddateformatdialog.svg` | `cmd/lc_conddateformatdialog.svg` | `.uno:conddateformatdialog` | conddateformatdialog | Comando .uno:conddateformatdialog (ver código fuente) |
-| `lc_conditionalformatdialog.svg` | `cmd/lc_conditionalformatdialog.svg` | `.uno:conditionalformatdialog` | conditionalformatdialog | Comando .uno:conditionalformatdialog (ver código fuente) |
-| `lc_cone.svg` | `cmd/lc_cone.svg` | `.uno:cone` | cone | Comando .uno:cone (ver código fuente) |
-| `lc_configuredialog.svg` | `cmd/lc_configuredialog.svg` | `.uno:configuredialog` | configuredialog | Comando .uno:configuredialog (ver código fuente) |
-| `lc_connect.svg` | `cmd/lc_connect.svg` | `.uno:connect` | connect | Comando .uno:connect (ver código fuente) |
-| `lc_connector.svg` | `cmd/lc_connector.svg` | `.uno:connector` | connector | Comando .uno:connector (ver código fuente) |
-| `lc_connectorarrowend.svg` | `cmd/lc_connectorarrowend.svg` | `.uno:connectorarrowend` | connectorarrowend | Comando .uno:connectorarrowend (ver código fuente) |
-| `lc_connectorarrows.svg` | `cmd/lc_connectorarrows.svg` | `.uno:connectorarrows` | connectorarrows | Comando .uno:connectorarrows (ver código fuente) |
-| `lc_connectorarrowstart.svg` | `cmd/lc_connectorarrowstart.svg` | `.uno:connectorarrowstart` | connectorarrowstart | Comando .uno:connectorarrowstart (ver código fuente) |
-| `lc_connectorcircleend.svg` | `cmd/lc_connectorcircleend.svg` | `.uno:connectorcircleend` | connectorcircleend | Comando .uno:connectorcircleend (ver código fuente) |
-| `lc_connectorcircles.svg` | `cmd/lc_connectorcircles.svg` | `.uno:connectorcircles` | connectorcircles | Comando .uno:connectorcircles (ver código fuente) |
-| `lc_connectorcirclestart.svg` | `cmd/lc_connectorcirclestart.svg` | `.uno:connectorcirclestart` | connectorcirclestart | Comando .uno:connectorcirclestart (ver código fuente) |
-| `lc_connectorcurve.svg` | `cmd/lc_connectorcurve.svg` | `.uno:connectorcurve` | connectorcurve | Comando .uno:connectorcurve (ver código fuente) |
-| `lc_connectorcurvearrowend.svg` | `cmd/lc_connectorcurvearrowend.svg` | `.uno:connectorcurvearrowend` | connectorcurvearrowend | Comando .uno:connectorcurvearrowend (ver código fuente) |
-| `lc_connectorcurvearrows.svg` | `cmd/lc_connectorcurvearrows.svg` | `.uno:connectorcurvearrows` | connectorcurvearrows | Comando .uno:connectorcurvearrows (ver código fuente) |
-| `lc_connectorcurvearrowstart.svg` | `cmd/lc_connectorcurvearrowstart.svg` | `.uno:connectorcurvearrowstart` | connectorcurvearrowstart | Comando .uno:connectorcurvearrowstart (ver código fuente) |
-| `lc_connectorcurvecircleend.svg` | `cmd/lc_connectorcurvecircleend.svg` | `.uno:connectorcurvecircleend` | connectorcurvecircleend | Comando .uno:connectorcurvecircleend (ver código fuente) |
-| `lc_connectorcurvecircles.svg` | `cmd/lc_connectorcurvecircles.svg` | `.uno:connectorcurvecircles` | connectorcurvecircles | Comando .uno:connectorcurvecircles (ver código fuente) |
-| `lc_connectorcurvecirclestart.svg` | `cmd/lc_connectorcurvecirclestart.svg` | `.uno:connectorcurvecirclestart` | connectorcurvecirclestart | Comando .uno:connectorcurvecirclestart (ver código fuente) |
-| `lc_connectorline.svg` | `cmd/lc_connectorline.svg` | `.uno:connectorline` | connectorline | Comando .uno:connectorline (ver código fuente) |
-| `lc_connectorlinearrowend.svg` | `cmd/lc_connectorlinearrowend.svg` | `.uno:connectorlinearrowend` | connectorlinearrowend | Comando .uno:connectorlinearrowend (ver código fuente) |
-| `lc_connectorlinearrows.svg` | `cmd/lc_connectorlinearrows.svg` | `.uno:connectorlinearrows` | connectorlinearrows | Comando .uno:connectorlinearrows (ver código fuente) |
-| `lc_connectorlinearrowstart.svg` | `cmd/lc_connectorlinearrowstart.svg` | `.uno:connectorlinearrowstart` | connectorlinearrowstart | Comando .uno:connectorlinearrowstart (ver código fuente) |
-| `lc_connectorlinecircleend.svg` | `cmd/lc_connectorlinecircleend.svg` | `.uno:connectorlinecircleend` | connectorlinecircleend | Comando .uno:connectorlinecircleend (ver código fuente) |
-| `lc_connectorlinecirclestart.svg` | `cmd/lc_connectorlinecirclestart.svg` | `.uno:connectorlinecirclestart` | connectorlinecirclestart | Comando .uno:connectorlinecirclestart (ver código fuente) |
-| `lc_connectorlines.svg` | `cmd/lc_connectorlines.svg` | `.uno:connectorlines` | connectorlines | Comando .uno:connectorlines (ver código fuente) |
-| `lc_connectorlinesarrowend.svg` | `cmd/lc_connectorlinesarrowend.svg` | `.uno:connectorlinesarrowend` | connectorlinesarrowend | Comando .uno:connectorlinesarrowend (ver código fuente) |
-| `lc_connectorlinesarrows.svg` | `cmd/lc_connectorlinesarrows.svg` | `.uno:connectorlinesarrows` | connectorlinesarrows | Comando .uno:connectorlinesarrows (ver código fuente) |
-| `lc_connectorlinesarrowstart.svg` | `cmd/lc_connectorlinesarrowstart.svg` | `.uno:connectorlinesarrowstart` | connectorlinesarrowstart | Comando .uno:connectorlinesarrowstart (ver código fuente) |
-| `lc_connectorlinescircleend.svg` | `cmd/lc_connectorlinescircleend.svg` | `.uno:connectorlinescircleend` | connectorlinescircleend | Comando .uno:connectorlinescircleend (ver código fuente) |
-| `lc_connectorlinescirclestart.svg` | `cmd/lc_connectorlinescirclestart.svg` | `.uno:connectorlinescirclestart` | connectorlinescirclestart | Comando .uno:connectorlinescirclestart (ver código fuente) |
-| `lc_continuenumbering.svg` | `cmd/ar/lc_continuenumbering.svg` | `.uno:continuenumbering` | continuenumbering | Comando .uno:continuenumbering (ver código fuente) |
-| `lc_continuenumbering.svg` | `cmd/lc_continuenumbering.svg` | `.uno:continuenumbering` | continuenumbering | Comando .uno:continuenumbering (ver código fuente) |
-| `lc_contourdialog.svg` | `cmd/lc_contourdialog.svg` | `.uno:contourdialog` | contourdialog | Comando .uno:contourdialog (ver código fuente) |
-| `lc_controlcodes.svg` | `cmd/lc_controlcodes.svg` | `.uno:controlcodes` | controlcodes | Comando .uno:controlcodes (ver código fuente) |
-| `lc_controlproperties.svg` | `cmd/lc_controlproperties.svg` | `.uno:controlproperties` | controlproperties | Comando .uno:controlproperties (ver código fuente) |
-| `lc_convertinto3d.svg` | `cmd/lc_convertinto3d.svg` | `.uno:convertinto3d` | convertinto3d | Comando .uno:convertinto3d (ver código fuente) |
-| `lc_convertinto3dlathe.svg` | `cmd/lc_convertinto3dlathe.svg` | `.uno:convertinto3dlathe` | convertinto3dlathe | Comando .uno:convertinto3dlathe (ver código fuente) |
-| `lc_copy.svg` | `cmd/lc_copy.svg` | `.uno:copy` | copy | Comando .uno:copy (ver código fuente) |
-| `lc_copyobjects.svg` | `cmd/lc_copyobjects.svg` | `.uno:copyobjects` | copyobjects | Comando .uno:copyobjects (ver código fuente) |
-| `lc_crookrotate.svg` | `cmd/lc_crookrotate.svg` | `.uno:crookrotate` | crookrotate | Comando .uno:crookrotate (ver código fuente) |
-| `lc_crookslant.svg` | `cmd/lc_crookslant.svg` | `.uno:crookslant` | crookslant | Comando .uno:crookslant (ver código fuente) |
-| `lc_crop.svg` | `cmd/lc_crop.svg` | `.uno:crop` | crop | Comando .uno:crop (ver código fuente) |
-| `lc_cube.svg` | `cmd/lc_cube.svg` | `.uno:cube` | cube | Comando .uno:cube (ver código fuente) |
-| `lc_currencyfield.svg` | `cmd/lc_currencyfield.svg` | `.uno:currencyfield` | currencyfield | Comando .uno:currencyfield (ver código fuente) |
-| `lc_customshowdialog.svg` | `cmd/lc_customshowdialog.svg` | `.uno:customshowdialog` | customshowdialog | Comando .uno:customshowdialog (ver código fuente) |
-| `lc_cut.svg` | `cmd/lc_cut.svg` | `.uno:cut` | cut | Comando .uno:cut (ver código fuente) |
-| `lc_cylinder.svg` | `cmd/lc_cylinder.svg` | `.uno:cylinder` | cylinder | Comando .uno:cylinder (ver código fuente) |
-| `lc_cyramid.svg` | `cmd/lc_cyramid.svg` | `.uno:cyramid` | cyramid | Comando .uno:cyramid (ver código fuente) |
-| `lc_dataarearefresh.svg` | `cmd/lc_dataarearefresh.svg` | `.uno:dataarearefresh` | dataarearefresh | Comando .uno:dataarearefresh (ver código fuente) |
-| `lc_databarformatdialog.svg` | `cmd/lc_databarformatdialog.svg` | `.uno:databarformatdialog` | databarformatdialog | Comando .uno:databarformatdialog (ver código fuente) |
-| `lc_dataconsolidate.svg` | `cmd/lc_dataconsolidate.svg` | `.uno:dataconsolidate` | dataconsolidate | Comando .uno:dataconsolidate (ver código fuente) |
-| `lc_datadatapilotrun.svg` | `cmd/lc_datadatapilotrun.svg` | `.uno:datadatapilotrun` | datadatapilotrun | Comando .uno:datadatapilotrun (ver código fuente) |
-| `lc_datafilterautofilter.svg` | `cmd/lc_datafilterautofilter.svg` | `.uno:datafilterautofilter` | datafilterautofilter | Comando .uno:datafilterautofilter (ver código fuente) |
-| `lc_datafilterspecialfilter.svg` | `cmd/lc_datafilterspecialfilter.svg` | `.uno:datafilterspecialfilter` | datafilterspecialfilter | Comando .uno:datafilterspecialfilter (ver código fuente) |
-| `lc_datafilterstandardfilter.svg` | `cmd/lc_datafilterstandardfilter.svg` | `.uno:datafilterstandardfilter` | datafilterstandardfilter | Comando .uno:datafilterstandardfilter (ver código fuente) |
-| `lc_dataimport.svg` | `cmd/lc_dataimport.svg` | `.uno:dataimport` | dataimport | Comando .uno:dataimport (ver código fuente) |
-| `lc_dataincolumns.svg` | `cmd/lc_dataincolumns.svg` | `.uno:dataincolumns` | dataincolumns | Comando .uno:dataincolumns (ver código fuente) |
-| `lc_datainrows.svg` | `cmd/lc_datainrows.svg` | `.uno:datainrows` | datainrows | Comando .uno:datainrows (ver código fuente) |
-| `lc_dataprovider.svg` | `cmd/lc_dataprovider.svg` | `.uno:dataprovider` | dataprovider | Comando .uno:dataprovider (ver código fuente) |
-| `lc_dataproviderrefresh.svg` | `cmd/lc_dataproviderrefresh.svg` | `.uno:dataproviderrefresh` | dataproviderrefresh | Comando .uno:dataproviderrefresh (ver código fuente) |
-| `lc_dataranges.svg` | `cmd/lc_dataranges.svg` | `.uno:dataranges` | dataranges | Comando .uno:dataranges (ver código fuente) |
-| `lc_datasort.svg` | `cmd/ko/lc_datasort.svg` | `.uno:datasort` | datasort | Comando .uno:datasort (ver código fuente) |
-| `lc_datasort.svg` | `cmd/lc_datasort.svg` | `.uno:datasort` | datasort | Comando .uno:datasort (ver código fuente) |
-| `lc_datastreams.svg` | `cmd/lc_datastreams.svg` | `.uno:datastreams` | datastreams | Comando .uno:datastreams (ver código fuente) |
-| `lc_datasubtotals.svg` | `cmd/lc_datasubtotals.svg` | `.uno:datasubtotals` | datasubtotals | Comando .uno:datasubtotals (ver código fuente) |
-| `lc_datefield.svg` | `cmd/lc_datefield.svg` | `.uno:datefield` | datefield | Comando .uno:datefield (ver código fuente) |
-| `lc_dbaddrelation.svg` | `cmd/lc_dbaddrelation.svg` | `.uno:dbaddrelation` | dbaddrelation | Comando .uno:dbaddrelation (ver código fuente) |
-| `lc_dbchangedesignmode.svg` | `cmd/lc_dbchangedesignmode.svg` | `.uno:dbchangedesignmode` | dbchangedesignmode | Comando .uno:dbchangedesignmode (ver código fuente) |
-| `lc_dbclearquery.svg` | `cmd/lc_dbclearquery.svg` | `.uno:dbclearquery` | dbclearquery | Comando .uno:dbclearquery (ver código fuente) |
-| `lc_dbdistinctvalues.svg` | `cmd/lc_dbdistinctvalues.svg` | `.uno:dbdistinctvalues` | dbdistinctvalues | Comando .uno:dbdistinctvalues (ver código fuente) |
-| `lc_dbformdelete.svg` | `cmd/lc_dbformdelete.svg` | `.uno:dbformdelete` | dbformdelete | Comando .uno:dbformdelete (ver código fuente) |
-| `lc_dbformedit.svg` | `cmd/lc_dbformedit.svg` | `.uno:dbformedit` | dbformedit | Comando .uno:dbformedit (ver código fuente) |
-| `lc_dbformopen.svg` | `cmd/lc_dbformopen.svg` | `.uno:dbformopen` | dbformopen | Comando .uno:dbformopen (ver código fuente) |
-| `lc_dbformrename.svg` | `cmd/lc_dbformrename.svg` | `.uno:dbformrename` | dbformrename | Comando .uno:dbformrename (ver código fuente) |
-| `lc_dbindexdesign.svg` | `cmd/lc_dbindexdesign.svg` | `.uno:dbindexdesign` | dbindexdesign | Comando .uno:dbindexdesign (ver código fuente) |
-| `lc_dbnewform.svg` | `cmd/lc_dbnewform.svg` | `.uno:dbnewform` | dbnewform | Comando .uno:dbnewform (ver código fuente) |
-| `lc_dbnewformautopilot.svg` | `cmd/lc_dbnewformautopilot.svg` | `.uno:dbnewformautopilot` | dbnewformautopilot | Comando .uno:dbnewformautopilot (ver código fuente) |
-| `lc_dbnewquery.svg` | `cmd/lc_dbnewquery.svg` | `.uno:dbnewquery` | dbnewquery | Comando .uno:dbnewquery (ver código fuente) |
-| `lc_dbnewqueryautopilot.svg` | `cmd/lc_dbnewqueryautopilot.svg` | `.uno:dbnewqueryautopilot` | dbnewqueryautopilot | Comando .uno:dbnewqueryautopilot (ver código fuente) |
-| `lc_dbnewquerysql.svg` | `cmd/lc_dbnewquerysql.svg` | `.uno:dbnewquerysql` | dbnewquerysql | Comando .uno:dbnewquerysql (ver código fuente) |
-| `lc_dbnewreport.svg` | `cmd/lc_dbnewreport.svg` | `.uno:dbnewreport` | dbnewreport | Comando .uno:dbnewreport (ver código fuente) |
-| `lc_dbnewreportautopilot.svg` | `cmd/lc_dbnewreportautopilot.svg` | `.uno:dbnewreportautopilot` | dbnewreportautopilot | Comando .uno:dbnewreportautopilot (ver código fuente) |
-| `lc_dbnewtable.svg` | `cmd/lc_dbnewtable.svg` | `.uno:dbnewtable` | dbnewtable | Comando .uno:dbnewtable (ver código fuente) |
-| `lc_dbnewtableautopilot.svg` | `cmd/lc_dbnewtableautopilot.svg` | `.uno:dbnewtableautopilot` | dbnewtableautopilot | Comando .uno:dbnewtableautopilot (ver código fuente) |
-| `lc_dbnewview.svg` | `cmd/lc_dbnewview.svg` | `.uno:dbnewview` | dbnewview | Comando .uno:dbnewview (ver código fuente) |
-| `lc_dbnewviewsql.svg` | `cmd/lc_dbnewviewsql.svg` | `.uno:dbnewviewsql` | dbnewviewsql | Comando .uno:dbnewviewsql (ver código fuente) |
-| `lc_dbquerydelete.svg` | `cmd/lc_dbquerydelete.svg` | `.uno:dbquerydelete` | dbquerydelete | Comando .uno:dbquerydelete (ver código fuente) |
-| `lc_dbqueryedit.svg` | `cmd/lc_dbqueryedit.svg` | `.uno:dbqueryedit` | dbqueryedit | Comando .uno:dbqueryedit (ver código fuente) |
-| `lc_dbqueryopen.svg` | `cmd/lc_dbqueryopen.svg` | `.uno:dbqueryopen` | dbqueryopen | Comando .uno:dbqueryopen (ver código fuente) |
-| `lc_dbquerypropertiesdialog.svg` | `cmd/lc_dbquerypropertiesdialog.svg` | `.uno:dbquerypropertiesdialog` | dbquerypropertiesdialog | Comando .uno:dbquerypropertiesdialog (ver código fuente) |
-| `lc_dbqueryrename.svg` | `cmd/lc_dbqueryrename.svg` | `.uno:dbqueryrename` | dbqueryrename | Comando .uno:dbqueryrename (ver código fuente) |
-| `lc_dbrelationdesign.svg` | `cmd/lc_dbrelationdesign.svg` | `.uno:dbrelationdesign` | dbrelationdesign | Comando .uno:dbrelationdesign (ver código fuente) |
-| `lc_dbreportdelete.svg` | `cmd/lc_dbreportdelete.svg` | `.uno:dbreportdelete` | dbreportdelete | Comando .uno:dbreportdelete (ver código fuente) |
-| `lc_dbreportedit.svg` | `cmd/lc_dbreportedit.svg` | `.uno:dbreportedit` | dbreportedit | Comando .uno:dbreportedit (ver código fuente) |
-| `lc_dbreportopen.svg` | `cmd/lc_dbreportopen.svg` | `.uno:dbreportopen` | dbreportopen | Comando .uno:dbreportopen (ver código fuente) |
-| `lc_dbreportrename.svg` | `cmd/lc_dbreportrename.svg` | `.uno:dbreportrename` | dbreportrename | Comando .uno:dbreportrename (ver código fuente) |
-| `lc_dbsortingandgrouping.svg` | `cmd/lc_dbsortingandgrouping.svg` | `.uno:dbsortingandgrouping` | dbsortingandgrouping | Comando .uno:dbsortingandgrouping (ver código fuente) |
-| `lc_dbtabledelete.svg` | `cmd/lc_dbtabledelete.svg` | `.uno:dbtabledelete` | dbtabledelete | Comando .uno:dbtabledelete (ver código fuente) |
-| `lc_dbtableedit.svg` | `cmd/lc_dbtableedit.svg` | `.uno:dbtableedit` | dbtableedit | Comando .uno:dbtableedit (ver código fuente) |
-| `lc_dbtableopen.svg` | `cmd/lc_dbtableopen.svg` | `.uno:dbtableopen` | dbtableopen | Comando .uno:dbtableopen (ver código fuente) |
-| `lc_dbtablerename.svg` | `cmd/lc_dbtablerename.svg` | `.uno:dbtablerename` | dbtablerename | Comando .uno:dbtablerename (ver código fuente) |
-| `lc_dbviewaliases.svg` | `cmd/lc_dbviewaliases.svg` | `.uno:dbviewaliases` | dbviewaliases | Comando .uno:dbviewaliases (ver código fuente) |
-| `lc_dbviewforms.svg` | `cmd/lc_dbviewforms.svg` | `.uno:dbviewforms` | dbviewforms | Comando .uno:dbviewforms (ver código fuente) |
-| `lc_dbviewfunctions.svg` | `cmd/lc_dbviewfunctions.svg` | `.uno:dbviewfunctions` | dbviewfunctions | Comando .uno:dbviewfunctions (ver código fuente) |
-| `lc_dbviewqueries.svg` | `cmd/lc_dbviewqueries.svg` | `.uno:dbviewqueries` | dbviewqueries | Comando .uno:dbviewqueries (ver código fuente) |
-| `lc_dbviewreports.svg` | `cmd/lc_dbviewreports.svg` | `.uno:dbviewreports` | dbviewreports | Comando .uno:dbviewreports (ver código fuente) |
-| `lc_dbviewtablenames.svg` | `cmd/lc_dbviewtablenames.svg` | `.uno:dbviewtablenames` | dbviewtablenames | Comando .uno:dbviewtablenames (ver código fuente) |
-| `lc_dbviewtables.svg` | `cmd/lc_dbviewtables.svg` | `.uno:dbviewtables` | dbviewtables | Comando .uno:dbviewtables (ver código fuente) |
-| `lc_decrementindent.svg` | `cmd/lc_decrementindent.svg` | `.uno:decrementindent` | decrementindent | Comando .uno:decrementindent (ver código fuente) |
-| `lc_decrementlevel.svg` | `cmd/lc_decrementlevel.svg` | `.uno:decrementlevel` | decrementlevel | Comando .uno:decrementlevel (ver código fuente) |
-| `lc_decrementsublevels.svg` | `cmd/lc_decrementsublevels.svg` | `.uno:decrementsublevels` | decrementsublevels | Comando .uno:decrementsublevels (ver código fuente) |
-| `lc_defaultbullet.svg` | `cmd/lc_defaultbullet.svg` | `.uno:defaultbullet` | defaultbullet | Comando .uno:defaultbullet (ver código fuente) |
-| `lc_defaultbullet.svg` | `cmd/rltb/lc_defaultbullet.svg` | `.uno:defaultbullet` | defaultbullet | Comando .uno:defaultbullet (ver código fuente) |
-| `lc_defaultcharstyle.svg` | `cmd/lc_defaultcharstyle.svg` | `.uno:defaultcharstyle` | defaultcharstyle | Comando .uno:defaultcharstyle (ver código fuente) |
-| `lc_defaultnumbering.svg` | `cmd/lc_defaultnumbering.svg` | `.uno:defaultnumbering` | defaultnumbering | Comando .uno:defaultnumbering (ver código fuente) |
-| `lc_defaultnumbering.svg` | `cmd/rltb/lc_defaultnumbering.svg` | `.uno:defaultnumbering` | defaultnumbering | Comando .uno:defaultnumbering (ver código fuente) |
-| `lc_definedbname.svg` | `cmd/lc_definedbname.svg` | `.uno:definedbname` | definedbname | Comando .uno:definedbname (ver código fuente) |
-| `lc_definename.svg` | `cmd/lc_definename.svg` | `.uno:definename` | definename | Comando .uno:definename (ver código fuente) |
-| `lc_defineprintarea.svg` | `cmd/lc_defineprintarea.svg` | `.uno:defineprintarea` | defineprintarea | Comando .uno:defineprintarea (ver código fuente) |
-| `lc_delete.svg` | `cmd/lc_delete.svg` | `.uno:delete` | delete | Comando .uno:delete (ver código fuente) |
-| `lc_deleteallannotation.svg` | `cmd/lc_deleteallannotation.svg` | `.uno:deleteallannotation` | deleteallannotation | Comando .uno:deleteallannotation (ver código fuente) |
-| `lc_deleteallbreaks.svg` | `cmd/lc_deleteallbreaks.svg` | `.uno:deleteallbreaks` | deleteallbreaks | Comando .uno:deleteallbreaks (ver código fuente) |
-| `lc_deleteannotation.svg` | `cmd/lc_deleteannotation.svg` | `.uno:deleteannotation` | deleteannotation | Comando .uno:deleteannotation (ver código fuente) |
-| `lc_deletecell.svg` | `cmd/lc_deletecell.svg` | `.uno:deletecell` | deletecell | Comando .uno:deletecell (ver código fuente) |
-| `lc_deletecolumns.svg` | `cmd/lc_deletecolumns.svg` | `.uno:deletecolumns` | deletecolumns | Comando .uno:deletecolumns (ver código fuente) |
-| `lc_deletemasterpage.svg` | `cmd/lc_deletemasterpage.svg` | `.uno:deletemasterpage` | deletemasterpage | Comando .uno:deletemasterpage (ver código fuente) |
-| `lc_deletepage.svg` | `cmd/lc_deletepage.svg` | `.uno:deletepage` | deletepage | Comando .uno:deletepage (ver código fuente) |
-| `lc_deletepivottable.svg` | `cmd/lc_deletepivottable.svg` | `.uno:deletepivottable` | deletepivottable | Comando .uno:deletepivottable (ver código fuente) |
-| `lc_deleteprintarea.svg` | `cmd/lc_deleteprintarea.svg` | `.uno:deleteprintarea` | deleteprintarea | Comando .uno:deleteprintarea (ver código fuente) |
-| `lc_deleterecord.svg` | `cmd/ar/lc_deleterecord.svg` | `.uno:deleterecord` | deleterecord | Comando .uno:deleterecord (ver código fuente) |
-| `lc_deleterecord.svg` | `cmd/lc_deleterecord.svg` | `.uno:deleterecord` | deleterecord | Comando .uno:deleterecord (ver código fuente) |
-| `lc_deleterows.svg` | `cmd/lc_deleterows.svg` | `.uno:deleterows` | deleterows | Comando .uno:deleterows (ver código fuente) |
-| `lc_deleteslide.svg` | `cmd/lc_deleteslide.svg` | `.uno:deleteslide` | deleteslide | Comando .uno:deleteslide (ver código fuente) |
-| `lc_deletetable.svg` | `cmd/lc_deletetable.svg` | `.uno:deletetable` | deletetable | Comando .uno:deletetable (ver código fuente) |
-| `lc_designerdialog.svg` | `cmd/ko/lc_designerdialog.svg` | `.uno:designerdialog` | designerdialog | Comando .uno:designerdialog (ver código fuente) |
-| `lc_designerdialog.svg` | `cmd/lc_designerdialog.svg` | `.uno:designerdialog` | designerdialog | Comando .uno:designerdialog (ver código fuente) |
-| `lc_developmenttoolsdockingwindow.svg` | `cmd/lc_developmenttoolsdockingwindow.svg` | `.uno:developmenttoolsdockingwindow` | developmenttoolsdockingwindow | Comando .uno:developmenttoolsdockingwindow (ver código fuente) |
-| `lc_dia.svg` | `cmd/lc_dia.svg` | `.uno:dia` | dia | Comando .uno:dia (ver código fuente) |
-| `lc_diaeffect.svg` | `cmd/lc_diaeffect.svg` | `.uno:diaeffect` | diaeffect | Comando .uno:diaeffect (ver código fuente) |
-| `lc_diagramarea.svg` | `cmd/lc_diagramarea.svg` | `.uno:diagramarea` | diagramarea | Comando .uno:diagramarea (ver código fuente) |
-| `lc_diagramaxis.svg` | `cmd/lc_diagramaxis.svg` | `.uno:diagramaxis` | diagramaxis | Comando .uno:diagramaxis (ver código fuente) |
-| `lc_diagramaxisx.svg` | `cmd/lc_diagramaxisx.svg` | `.uno:diagramaxisx` | diagramaxisx | Comando .uno:diagramaxisx (ver código fuente) |
-| `lc_diagramaxisxyz.svg` | `cmd/lc_diagramaxisxyz.svg` | `.uno:diagramaxisxyz` | diagramaxisxyz | Comando .uno:diagramaxisxyz (ver código fuente) |
-| `lc_diagramaxisy.svg` | `cmd/lc_diagramaxisy.svg` | `.uno:diagramaxisy` | diagramaxisy | Comando .uno:diagramaxisy (ver código fuente) |
-| `lc_diagramaxisz.svg` | `cmd/lc_diagramaxisz.svg` | `.uno:diagramaxisz` | diagramaxisz | Comando .uno:diagramaxisz (ver código fuente) |
-| `lc_diagramdata.svg` | `cmd/lc_diagramdata.svg` | `.uno:diagramdata` | diagramdata | Comando .uno:diagramdata (ver código fuente) |
-| `lc_diagramtype.svg` | `cmd/lc_diagramtype.svg` | `.uno:diagramtype` | diagramtype | Comando .uno:diagramtype (ver código fuente) |
-| `lc_diagramwall.svg` | `cmd/lc_diagramwall.svg` | `.uno:diagramwall` | diagramwall | Comando .uno:diagramwall (ver código fuente) |
-| `lc_diamode.svg` | `cmd/lc_diamode.svg` | `.uno:diamode` | diamode | Comando .uno:diamode (ver código fuente) |
-| `lc_diaspeed.svg` | `cmd/lc_diaspeed.svg` | `.uno:diaspeed` | diaspeed | Comando .uno:diaspeed (ver código fuente) |
-| `lc_diatime.svg` | `cmd/lc_diatime.svg` | `.uno:diatime` | diatime | Comando .uno:diatime (ver código fuente) |
-| `lc_dismantle.svg` | `cmd/lc_dismantle.svg` | `.uno:dismantle` | dismantle | Comando .uno:dismantle (ver código fuente) |
-| `lc_displaymasterbackground.svg` | `cmd/lc_displaymasterbackground.svg` | `.uno:displaymasterbackground` | displaymasterbackground | Comando .uno:displaymasterbackground (ver código fuente) |
-| `lc_displaymasterobjects.svg` | `cmd/lc_displaymasterobjects.svg` | `.uno:displaymasterobjects` | displaymasterobjects | Comando .uno:displaymasterobjects (ver código fuente) |
-| `lc_displaymode.svg` | `cmd/lc_displaymode.svg` | `.uno:displaymode` | displaymode | Comando .uno:displaymode (ver código fuente) |
-| `lc_distributecolumns.svg` | `cmd/lc_distributecolumns.svg` | `.uno:distributecolumns` | distributecolumns | Comando .uno:distributecolumns (ver código fuente) |
-| `lc_distributehorzcenter.svg` | `cmd/lc_distributehorzcenter.svg` | `.uno:distributehorzcenter` | distributehorzcenter | Comando .uno:distributehorzcenter (ver código fuente) |
-| `lc_distributehorzdistance.svg` | `cmd/lc_distributehorzdistance.svg` | `.uno:distributehorzdistance` | distributehorzdistance | Comando .uno:distributehorzdistance (ver código fuente) |
-| `lc_distributehorzleft.svg` | `cmd/lc_distributehorzleft.svg` | `.uno:distributehorzleft` | distributehorzleft | Comando .uno:distributehorzleft (ver código fuente) |
-| `lc_distributehorzright.svg` | `cmd/lc_distributehorzright.svg` | `.uno:distributehorzright` | distributehorzright | Comando .uno:distributehorzright (ver código fuente) |
-| `lc_distributerows.svg` | `cmd/lc_distributerows.svg` | `.uno:distributerows` | distributerows | Comando .uno:distributerows (ver código fuente) |
-| `lc_distributeselection.svg` | `cmd/lc_distributeselection.svg` | `.uno:distributeselection` | distributeselection | Comando .uno:distributeselection (ver código fuente) |
-| `lc_distributevertbottom.svg` | `cmd/lc_distributevertbottom.svg` | `.uno:distributevertbottom` | distributevertbottom | Comando .uno:distributevertbottom (ver código fuente) |
-| `lc_distributevertcenter.svg` | `cmd/lc_distributevertcenter.svg` | `.uno:distributevertcenter` | distributevertcenter | Comando .uno:distributevertcenter (ver código fuente) |
-| `lc_distributevertdistance.svg` | `cmd/lc_distributevertdistance.svg` | `.uno:distributevertdistance` | distributevertdistance | Comando .uno:distributevertdistance (ver código fuente) |
-| `lc_distributeverttop.svg` | `cmd/lc_distributeverttop.svg` | `.uno:distributeverttop` | distributeverttop | Comando .uno:distributeverttop (ver código fuente) |
-| `lc_doubleclicktextedit.svg` | `cmd/lc_doubleclicktextedit.svg` | `.uno:doubleclicktextedit` | doubleclicktextedit | Comando .uno:doubleclicktextedit (ver código fuente) |
-| `lc_downsearch.svg` | `cmd/lc_downsearch.svg` | `.uno:downsearch` | downsearch | Comando .uno:downsearch (ver código fuente) |
-| `lc_drawcaption.svg` | `cmd/lc_drawcaption.svg` | `.uno:drawcaption` | drawcaption | Comando .uno:drawcaption (ver código fuente) |
-| `lc_drawchart.svg` | `cmd/lc_drawchart.svg` | `.uno:drawchart` | drawchart | Comando .uno:drawchart (ver código fuente) |
-| `lc_dsbformletter.svg` | `cmd/lc_dsbformletter.svg` | `.uno:dsbformletter` | dsbformletter | Comando .uno:dsbformletter (ver código fuente) |
-| `lc_dsbinsertcontent.svg` | `cmd/lc_dsbinsertcontent.svg` | `.uno:dsbinsertcontent` | dsbinsertcontent | Comando .uno:dsbinsertcontent (ver código fuente) |
-| `lc_dsbrowserexplorer.svg` | `cmd/lc_dsbrowserexplorer.svg` | `.uno:dsbrowserexplorer` | dsbrowserexplorer | Comando .uno:dsbrowserexplorer (ver código fuente) |
-| `lc_duplicatepage.svg` | `cmd/lc_duplicatepage.svg` | `.uno:duplicatepage` | duplicatepage | Comando .uno:duplicatepage (ver código fuente) |
-| `lc_duplicatesheet.svg` | `cmd/lc_duplicatesheet.svg` | `.uno:duplicatesheet` | duplicatesheet | Comando .uno:duplicatesheet (ver código fuente) |
-| `lc_duplicateslide.svg` | `cmd/lc_duplicateslide.svg` | `.uno:duplicateslide` | duplicateslide | Comando .uno:duplicateslide (ver código fuente) |
-| `lc_edit.svg` | `cmd/lc_edit.svg` | `.uno:edit` | edit | Comando .uno:edit (ver código fuente) |
-| `lc_editannotation.svg` | `cmd/lc_editannotation.svg` | `.uno:editannotation` | editannotation | Comando .uno:editannotation (ver código fuente) |
-| `lc_editcurindex.svg` | `cmd/lc_editcurindex.svg` | `.uno:editcurindex` | editcurindex | Comando .uno:editcurindex (ver código fuente) |
-| `lc_editdoc.svg` | `cmd/lc_editdoc.svg` | `.uno:editdoc` | editdoc | Comando .uno:editdoc (ver código fuente) |
-| `lc_editframeset.svg` | `cmd/lc_editframeset.svg` | `.uno:editframeset` | editframeset | Comando .uno:editframeset (ver código fuente) |
-| `lc_editglossary.svg` | `cmd/lc_editglossary.svg` | `.uno:editglossary` | editglossary | Comando .uno:editglossary (ver código fuente) |
-| `lc_editheaderandfooter.svg` | `cmd/lc_editheaderandfooter.svg` | `.uno:editheaderandfooter` | editheaderandfooter | Comando .uno:editheaderandfooter (ver código fuente) |
-| `lc_editprintarea.svg` | `cmd/lc_editprintarea.svg` | `.uno:editprintarea` | editprintarea | Comando .uno:editprintarea (ver código fuente) |
-| `lc_editstyle.svg` | `cmd/ko/lc_editstyle.svg` | `.uno:editstyle` | editstyle | Comando .uno:editstyle (ver código fuente) |
-| `lc_editstyle.svg` | `cmd/lc_editstyle.svg` | `.uno:editstyle` | editstyle | Comando .uno:editstyle (ver código fuente) |
-| `lc_ellipse.svg` | `cmd/lc_ellipse.svg` | `.uno:ellipse` | ellipse | Comando .uno:ellipse (ver código fuente) |
-| `lc_ellipse_unfilled.svg` | `cmd/lc_ellipse_unfilled.svg` | `.uno:ellipse_unfilled` | ellipse_unfilled | Comando .uno:ellipse_unfilled (ver código fuente) |
-| `lc_ellipsecut.svg` | `cmd/lc_ellipsecut.svg` | `.uno:ellipsecut` | ellipsecut | Comando .uno:ellipsecut (ver código fuente) |
-| `lc_ellipsecut_unfilled.svg` | `cmd/lc_ellipsecut_unfilled.svg` | `.uno:ellipsecut_unfilled` | ellipsecut_unfilled | Comando .uno:ellipsecut_unfilled (ver código fuente) |
-| `lc_emphasischarstyle.svg` | `cmd/lc_emphasischarstyle.svg` | `.uno:emphasischarstyle` | emphasischarstyle | Comando .uno:emphasischarstyle (ver código fuente) |
-| `lc_entergroup.svg` | `cmd/lc_entergroup.svg` | `.uno:entergroup` | entergroup | Comando .uno:entergroup (ver código fuente) |
-| `lc_entirecell.svg` | `cmd/lc_entirecell.svg` | `.uno:entirecell` | entirecell | Comando .uno:entirecell (ver código fuente) |
-| `lc_entirecolumn.svg` | `cmd/lc_entirecolumn.svg` | `.uno:entirecolumn` | entirecolumn | Comando .uno:entirecolumn (ver código fuente) |
-| `lc_entirerow.svg` | `cmd/lc_entirerow.svg` | `.uno:entirerow` | entirerow | Comando .uno:entirerow (ver código fuente) |
-| `lc_equalizeheight.svg` | `cmd/lc_equalizeheight.svg` | `.uno:equalizeheight` | equalizeheight | Comando .uno:equalizeheight (ver código fuente) |
-| `lc_equalizewidth.svg` | `cmd/lc_equalizewidth.svg` | `.uno:equalizewidth` | equalizewidth | Comando .uno:equalizewidth (ver código fuente) |
-| `lc_euroconverter.svg` | `cmd/lc_euroconverter.svg` | `.uno:euroconverter` | euroconverter | Comando .uno:euroconverter (ver código fuente) |
-| `lc_executereport.svg` | `cmd/lc_executereport.svg` | `.uno:executereport` | executereport | Comando .uno:executereport (ver código fuente) |
-| `lc_expandpage.svg` | `cmd/lc_expandpage.svg` | `.uno:expandpage` | expandpage | Comando .uno:expandpage (ver código fuente) |
-| `lc_exportdialog.svg` | `cmd/lc_exportdialog.svg` | `.uno:exportdialog` | exportdialog | Comando .uno:exportdialog (ver código fuente) |
-| `lc_exportdirecttoepub.svg` | `cmd/lc_exportdirecttoepub.svg` | `.uno:exportdirecttoepub` | exportdirecttoepub | Comando .uno:exportdirecttoepub (ver código fuente) |
-| `lc_exportdirecttopdf.svg` | `cmd/lc_exportdirecttopdf.svg` | `.uno:exportdirecttopdf` | exportdirecttopdf | Comando .uno:exportdirecttopdf (ver código fuente) |
-| `lc_exportto.svg` | `cmd/lc_exportto.svg` | `.uno:exportto` | exportto | Comando .uno:exportto (ver código fuente) |
-| `lc_extendedhelp.svg` | `cmd/lc_extendedhelp.svg` | `.uno:extendedhelp` | extendedhelp | Comando .uno:extendedhelp (ver código fuente) |
-| `lc_extrusion3dcolor.svg` | `cmd/lc_extrusion3dcolor.svg` | `.uno:extrusion3dcolor` | extrusion3dcolor | Comando .uno:extrusion3dcolor (ver código fuente) |
-| `lc_extrusiondepthfloater.svg` | `cmd/lc_extrusiondepthfloater.svg` | `.uno:extrusiondepthfloater` | extrusiondepthfloater | Comando .uno:extrusiondepthfloater (ver código fuente) |
-| `lc_extrusiondirectionfloater.svg` | `cmd/lc_extrusiondirectionfloater.svg` | `.uno:extrusiondirectionfloater` | extrusiondirectionfloater | Comando .uno:extrusiondirectionfloater (ver código fuente) |
-| `lc_extrusionlightingfloater.svg` | `cmd/lc_extrusionlightingfloater.svg` | `.uno:extrusionlightingfloater` | extrusionlightingfloater | Comando .uno:extrusionlightingfloater (ver código fuente) |
-| `lc_extrusionsurfacefloater.svg` | `cmd/lc_extrusionsurfacefloater.svg` | `.uno:extrusionsurfacefloater` | extrusionsurfacefloater | Comando .uno:extrusionsurfacefloater (ver código fuente) |
-| `lc_extrusiontiltdown.svg` | `cmd/lc_extrusiontiltdown.svg` | `.uno:extrusiontiltdown` | extrusiontiltdown | Comando .uno:extrusiontiltdown (ver código fuente) |
-| `lc_extrusiontiltleft.svg` | `cmd/lc_extrusiontiltleft.svg` | `.uno:extrusiontiltleft` | extrusiontiltleft | Comando .uno:extrusiontiltleft (ver código fuente) |
-| `lc_extrusiontiltright.svg` | `cmd/lc_extrusiontiltright.svg` | `.uno:extrusiontiltright` | extrusiontiltright | Comando .uno:extrusiontiltright (ver código fuente) |
-| `lc_extrusiontiltup.svg` | `cmd/lc_extrusiontiltup.svg` | `.uno:extrusiontiltup` | extrusiontiltup | Comando .uno:extrusiontiltup (ver código fuente) |
-| `lc_fields.svg` | `cmd/lc_fields.svg` | `.uno:fields` | fields | Comando .uno:fields (ver código fuente) |
-| `lc_filecontrol.svg` | `cmd/lc_filecontrol.svg` | `.uno:filecontrol` | filecontrol | Comando .uno:filecontrol (ver código fuente) |
-| `lc_filefield.svg` | `cmd/lc_filefield.svg` | `.uno:filefield` | filefield | Comando .uno:filefield (ver código fuente) |
-| `lc_filldown.svg` | `cmd/lc_filldown.svg` | `.uno:filldown` | filldown | Comando .uno:filldown (ver código fuente) |
-| `lc_fillleft.svg` | `cmd/lc_fillleft.svg` | `.uno:fillleft` | fillleft | Comando .uno:fillleft (ver código fuente) |
-| `lc_fillright.svg` | `cmd/lc_fillright.svg` | `.uno:fillright` | fillright | Comando .uno:fillright (ver código fuente) |
-| `lc_fillshadow.svg` | `cmd/lc_fillshadow.svg` | `.uno:fillshadow` | fillshadow | Comando .uno:fillshadow (ver código fuente) |
-| `lc_fillup.svg` | `cmd/lc_fillup.svg` | `.uno:fillup` | fillup | Comando .uno:fillup (ver código fuente) |
-| `lc_firstrecord.svg` | `cmd/lc_firstrecord.svg` | `.uno:firstrecord` | firstrecord | Comando .uno:firstrecord (ver código fuente) |
-| `lc_flowchartshapes.flowchart-card.svg` | `cmd/lc_flowchartshapes.flowchart-card.svg` | `.uno:flowchartshapes.flowchart-card` | flowchartshapes.flowchart-card | Comando .uno:flowchartshapes.flowchart-card (ver código fuente) |
-| `lc_flowchartshapes.flowchart-collate.svg` | `cmd/lc_flowchartshapes.flowchart-collate.svg` | `.uno:flowchartshapes.flowchart-collate` | flowchartshapes.flowchart-collate | Comando .uno:flowchartshapes.flowchart-collate (ver código fuente) |
-| `lc_flowchartshapes.flowchart-data.svg` | `cmd/lc_flowchartshapes.flowchart-data.svg` | `.uno:flowchartshapes.flowchart-data` | flowchartshapes.flowchart-data | Comando .uno:flowchartshapes.flowchart-data (ver código fuente) |
-| `lc_flowchartshapes.flowchart-decision.svg` | `cmd/lc_flowchartshapes.flowchart-decision.svg` | `.uno:flowchartshapes.flowchart-decision` | flowchartshapes.flowchart-decision | Comando .uno:flowchartshapes.flowchart-decision (ver código fuente) |
-| `lc_flowchartshapes.flowchart-delay.svg` | `cmd/lc_flowchartshapes.flowchart-delay.svg` | `.uno:flowchartshapes.flowchart-delay` | flowchartshapes.flowchart-delay | Comando .uno:flowchartshapes.flowchart-delay (ver código fuente) |
-| `lc_flowchartshapes.flowchart-direct-access-storage.svg` | `cmd/lc_flowchartshapes.flowchart-direct-access-storage.svg` | `.uno:flowchartshapes.flowchart-direct-access-storage` | flowchartshapes.flowchart-direct-access-storage | Comando .uno:flowchartshapes.flowchart-direct-access-storage (ver código fuente) |
-| `lc_flowchartshapes.flowchart-display.svg` | `cmd/lc_flowchartshapes.flowchart-display.svg` | `.uno:flowchartshapes.flowchart-display` | flowchartshapes.flowchart-display | Comando .uno:flowchartshapes.flowchart-display (ver código fuente) |
-| `lc_flowchartshapes.flowchart-document.svg` | `cmd/lc_flowchartshapes.flowchart-document.svg` | `.uno:flowchartshapes.flowchart-document` | flowchartshapes.flowchart-document | Comando .uno:flowchartshapes.flowchart-document (ver código fuente) |
-| `lc_flowchartshapes.flowchart-internal-storage.svg` | `cmd/lc_flowchartshapes.flowchart-internal-storage.svg` | `.uno:flowchartshapes.flowchart-internal-storage` | flowchartshapes.flowchart-internal-storage | Comando .uno:flowchartshapes.flowchart-internal-storage (ver código fuente) |
-| `lc_flowchartshapes.flowchart-manual-input.svg` | `cmd/lc_flowchartshapes.flowchart-manual-input.svg` | `.uno:flowchartshapes.flowchart-manual-input` | flowchartshapes.flowchart-manual-input | Comando .uno:flowchartshapes.flowchart-manual-input (ver código fuente) |
-| `lc_flowchartshapes.flowchart-multidocument.svg` | `cmd/lc_flowchartshapes.flowchart-multidocument.svg` | `.uno:flowchartshapes.flowchart-multidocument` | flowchartshapes.flowchart-multidocument | Comando .uno:flowchartshapes.flowchart-multidocument (ver código fuente) |
-| `lc_flowchartshapes.flowchart-off-page-connector.svg` | `cmd/lc_flowchartshapes.flowchart-off-page-connector.svg` | `.uno:flowchartshapes.flowchart-off-page-connector` | flowchartshapes.flowchart-off-page-connector | Comando .uno:flowchartshapes.flowchart-off-page-connector (ver código fuente) |
-| `lc_flowchartshapes.flowchart-or.svg` | `cmd/lc_flowchartshapes.flowchart-or.svg` | `.uno:flowchartshapes.flowchart-or` | flowchartshapes.flowchart-or | Comando .uno:flowchartshapes.flowchart-or (ver código fuente) |
-| `lc_flowchartshapes.flowchart-predefined-process.svg` | `cmd/lc_flowchartshapes.flowchart-predefined-process.svg` | `.uno:flowchartshapes.flowchart-predefined-process` | flowchartshapes.flowchart-predefined-process | Comando .uno:flowchartshapes.flowchart-predefined-process (ver código fuente) |
-| `lc_flowchartshapes.flowchart-preparation.svg` | `cmd/lc_flowchartshapes.flowchart-preparation.svg` | `.uno:flowchartshapes.flowchart-preparation` | flowchartshapes.flowchart-preparation | Comando .uno:flowchartshapes.flowchart-preparation (ver código fuente) |
-| `lc_flowchartshapes.flowchart-punched-tape.svg` | `cmd/lc_flowchartshapes.flowchart-punched-tape.svg` | `.uno:flowchartshapes.flowchart-punched-tape` | flowchartshapes.flowchart-punched-tape | Comando .uno:flowchartshapes.flowchart-punched-tape (ver código fuente) |
-| `lc_flowchartshapes.flowchart-sequential-access.svg` | `cmd/lc_flowchartshapes.flowchart-sequential-access.svg` | `.uno:flowchartshapes.flowchart-sequential-access` | flowchartshapes.flowchart-sequential-access | Comando .uno:flowchartshapes.flowchart-sequential-access (ver código fuente) |
-| `lc_flowchartshapes.flowchart-sort.svg` | `cmd/lc_flowchartshapes.flowchart-sort.svg` | `.uno:flowchartshapes.flowchart-sort` | flowchartshapes.flowchart-sort | Comando .uno:flowchartshapes.flowchart-sort (ver código fuente) |
-| `lc_flowchartshapes.flowchart-stored-data.svg` | `cmd/lc_flowchartshapes.flowchart-stored-data.svg` | `.uno:flowchartshapes.flowchart-stored-data` | flowchartshapes.flowchart-stored-data | Comando .uno:flowchartshapes.flowchart-stored-data (ver código fuente) |
-| `lc_flowchartshapes.flowchart-summing-junction.svg` | `cmd/lc_flowchartshapes.flowchart-summing-junction.svg` | `.uno:flowchartshapes.flowchart-summing-junction` | flowchartshapes.flowchart-summing-junction | Comando .uno:flowchartshapes.flowchart-summing-junction (ver código fuente) |
-| `lc_flowchartshapes.flowchart-terminator.svg` | `cmd/lc_flowchartshapes.flowchart-terminator.svg` | `.uno:flowchartshapes.flowchart-terminator` | flowchartshapes.flowchart-terminator | Comando .uno:flowchartshapes.flowchart-terminator (ver código fuente) |
-| `lc_flowchartshapes.svg` | `cmd/lc_flowchartshapes.svg` | `.uno:flowchartshapes` | flowchartshapes | Comando .uno:flowchartshapes (ver código fuente) |
-| `lc_fontdialog.svg` | `cmd/ko/lc_fontdialog.svg` | `.uno:fontdialog` | fontdialog | Comando .uno:fontdialog (ver código fuente) |
-| `lc_fontdialog.svg` | `cmd/lc_fontdialog.svg` | `.uno:fontdialog` | fontdialog | Comando .uno:fontdialog (ver código fuente) |
-| `lc_fontwork.svg` | `cmd/lc_fontwork.svg` | `.uno:fontwork` | fontwork | Comando .uno:fontwork (ver código fuente) |
-| `lc_fontworkgalleryfloater.svg` | `cmd/lc_fontworkgalleryfloater.svg` | `.uno:fontworkgalleryfloater` | fontworkgalleryfloater | Comando .uno:fontworkgalleryfloater (ver código fuente) |
-| `lc_fontworksameletterheights.svg` | `cmd/lc_fontworksameletterheights.svg` | `.uno:fontworksameletterheights` | fontworksameletterheights | Comando .uno:fontworksameletterheights (ver código fuente) |
-| `lc_fontworkshapetype.fontwork-arch-down-curve.svg` | `cmd/lc_fontworkshapetype.fontwork-arch-down-curve.svg` | `.uno:fontworkshapetype.fontwork-arch-down-curve` | fontworkshapetype.fontwork-arch-down-curve | Comando .uno:fontworkshapetype.fontwork-arch-down-curve (ver código fuente) |
-| `lc_fontworkshapetype.fontwork-arch-down-pour.svg` | `cmd/lc_fontworkshapetype.fontwork-arch-down-pour.svg` | `.uno:fontworkshapetype.fontwork-arch-down-pour` | fontworkshapetype.fontwork-arch-down-pour | Comando .uno:fontworkshapetype.fontwork-arch-down-pour (ver código fuente) |
-| `lc_fontworkshapetype.fontwork-arch-left-curve.svg` | `cmd/lc_fontworkshapetype.fontwork-arch-left-curve.svg` | `.uno:fontworkshapetype.fontwork-arch-left-curve` | fontworkshapetype.fontwork-arch-left-curve | Comando .uno:fontworkshapetype.fontwork-arch-left-curve (ver código fuente) |
-| `lc_fontworkshapetype.fontwork-arch-left-pour.svg` | `cmd/lc_fontworkshapetype.fontwork-arch-left-pour.svg` | `.uno:fontworkshapetype.fontwork-arch-left-pour` | fontworkshapetype.fontwork-arch-left-pour | Comando .uno:fontworkshapetype.fontwork-arch-left-pour (ver código fuente) |
-| `lc_fontworkshapetype.fontwork-arch-right-curve.svg` | `cmd/lc_fontworkshapetype.fontwork-arch-right-curve.svg` | `.uno:fontworkshapetype.fontwork-arch-right-curve` | fontworkshapetype.fontwork-arch-right-curve | Comando .uno:fontworkshapetype.fontwork-arch-right-curve (ver código fuente) |
-| `lc_fontworkshapetype.fontwork-arch-right-pour.svg` | `cmd/lc_fontworkshapetype.fontwork-arch-right-pour.svg` | `.uno:fontworkshapetype.fontwork-arch-right-pour` | fontworkshapetype.fontwork-arch-right-pour | Comando .uno:fontworkshapetype.fontwork-arch-right-pour (ver código fuente) |
-| `lc_fontworkshapetype.fontwork-arch-up-curve.svg` | `cmd/lc_fontworkshapetype.fontwork-arch-up-curve.svg` | `.uno:fontworkshapetype.fontwork-arch-up-curve` | fontworkshapetype.fontwork-arch-up-curve | Comando .uno:fontworkshapetype.fontwork-arch-up-curve (ver código fuente) |
-| `lc_fontworkshapetype.fontwork-arch-up-pour.svg` | `cmd/lc_fontworkshapetype.fontwork-arch-up-pour.svg` | `.uno:fontworkshapetype.fontwork-arch-up-pour` | fontworkshapetype.fontwork-arch-up-pour | Comando .uno:fontworkshapetype.fontwork-arch-up-pour (ver código fuente) |
-| `lc_fontworkshapetype.fontwork-chevron-down.svg` | `cmd/lc_fontworkshapetype.fontwork-chevron-down.svg` | `.uno:fontworkshapetype.fontwork-chevron-down` | fontworkshapetype.fontwork-chevron-down | Comando .uno:fontworkshapetype.fontwork-chevron-down (ver código fuente) |
-| `lc_fontworkshapetype.fontwork-chevron-up.svg` | `cmd/lc_fontworkshapetype.fontwork-chevron-up.svg` | `.uno:fontworkshapetype.fontwork-chevron-up` | fontworkshapetype.fontwork-chevron-up | Comando .uno:fontworkshapetype.fontwork-chevron-up (ver código fuente) |
-| `lc_fontworkshapetype.fontwork-circle-curve.svg` | `cmd/lc_fontworkshapetype.fontwork-circle-curve.svg` | `.uno:fontworkshapetype.fontwork-circle-curve` | fontworkshapetype.fontwork-circle-curve | Comando .uno:fontworkshapetype.fontwork-circle-curve (ver código fuente) |
-| `lc_fontworkshapetype.fontwork-curve-down.svg` | `cmd/lc_fontworkshapetype.fontwork-curve-down.svg` | `.uno:fontworkshapetype.fontwork-curve-down` | fontworkshapetype.fontwork-curve-down | Comando .uno:fontworkshapetype.fontwork-curve-down (ver código fuente) |
-| `lc_fontworkshapetype.fontwork-curve-up.svg` | `cmd/lc_fontworkshapetype.fontwork-curve-up.svg` | `.uno:fontworkshapetype.fontwork-curve-up` | fontworkshapetype.fontwork-curve-up | Comando .uno:fontworkshapetype.fontwork-curve-up (ver código fuente) |
-| `lc_fontworkshapetype.fontwork-fade-left.svg` | `cmd/lc_fontworkshapetype.fontwork-fade-left.svg` | `.uno:fontworkshapetype.fontwork-fade-left` | fontworkshapetype.fontwork-fade-left | Comando .uno:fontworkshapetype.fontwork-fade-left (ver código fuente) |
-| `lc_fontworkshapetype.fontwork-fade-right.svg` | `cmd/lc_fontworkshapetype.fontwork-fade-right.svg` | `.uno:fontworkshapetype.fontwork-fade-right` | fontworkshapetype.fontwork-fade-right | Comando .uno:fontworkshapetype.fontwork-fade-right (ver código fuente) |
-| `lc_fontworkshapetype.fontwork-fade-up-and-left.svg` | `cmd/lc_fontworkshapetype.fontwork-fade-up-and-left.svg` | `.uno:fontworkshapetype.fontwork-fade-up-and-left` | fontworkshapetype.fontwork-fade-up-and-left | Comando .uno:fontworkshapetype.fontwork-fade-up-and-left (ver código fuente) |
-| `lc_fontworkshapetype.fontwork-fade-up-and-right.svg` | `cmd/lc_fontworkshapetype.fontwork-fade-up-and-right.svg` | `.uno:fontworkshapetype.fontwork-fade-up-and-right` | fontworkshapetype.fontwork-fade-up-and-right | Comando .uno:fontworkshapetype.fontwork-fade-up-and-right (ver código fuente) |
-| `lc_fontworkshapetype.fontwork-fade-up.svg` | `cmd/lc_fontworkshapetype.fontwork-fade-up.svg` | `.uno:fontworkshapetype.fontwork-fade-up` | fontworkshapetype.fontwork-fade-up | Comando .uno:fontworkshapetype.fontwork-fade-up (ver código fuente) |
-| `lc_fontworkshapetype.fontwork-inflate.svg` | `cmd/lc_fontworkshapetype.fontwork-inflate.svg` | `.uno:fontworkshapetype.fontwork-inflate` | fontworkshapetype.fontwork-inflate | Comando .uno:fontworkshapetype.fontwork-inflate (ver código fuente) |
-| `lc_fontworkshapetype.fontwork-open-circle-curve.svg` | `cmd/lc_fontworkshapetype.fontwork-open-circle-curve.svg` | `.uno:fontworkshapetype.fontwork-open-circle-curve` | fontworkshapetype.fontwork-open-circle-curve | Comando .uno:fontworkshapetype.fontwork-open-circle-curve (ver código fuente) |
-| `lc_fontworkshapetype.fontwork-open-circle-pour.svg` | `cmd/lc_fontworkshapetype.fontwork-open-circle-pour.svg` | `.uno:fontworkshapetype.fontwork-open-circle-pour` | fontworkshapetype.fontwork-open-circle-pour | Comando .uno:fontworkshapetype.fontwork-open-circle-pour (ver código fuente) |
-| `lc_fontworkshapetype.fontwork-plain-text.svg` | `cmd/lc_fontworkshapetype.fontwork-plain-text.svg` | `.uno:fontworkshapetype.fontwork-plain-text` | fontworkshapetype.fontwork-plain-text | Comando .uno:fontworkshapetype.fontwork-plain-text (ver código fuente) |
-| `lc_fontworkshapetype.fontwork-slant-down.svg` | `cmd/lc_fontworkshapetype.fontwork-slant-down.svg` | `.uno:fontworkshapetype.fontwork-slant-down` | fontworkshapetype.fontwork-slant-down | Comando .uno:fontworkshapetype.fontwork-slant-down (ver código fuente) |
-| `lc_fontworkshapetype.fontwork-slant-up.svg` | `cmd/lc_fontworkshapetype.fontwork-slant-up.svg` | `.uno:fontworkshapetype.fontwork-slant-up` | fontworkshapetype.fontwork-slant-up | Comando .uno:fontworkshapetype.fontwork-slant-up (ver código fuente) |
-| `lc_fontworkshapetype.fontwork-stop.svg` | `cmd/lc_fontworkshapetype.fontwork-stop.svg` | `.uno:fontworkshapetype.fontwork-stop` | fontworkshapetype.fontwork-stop | Comando .uno:fontworkshapetype.fontwork-stop (ver código fuente) |
-| `lc_fontworkshapetype.fontwork-triangle-down.svg` | `cmd/lc_fontworkshapetype.fontwork-triangle-down.svg` | `.uno:fontworkshapetype.fontwork-triangle-down` | fontworkshapetype.fontwork-triangle-down | Comando .uno:fontworkshapetype.fontwork-triangle-down (ver código fuente) |
-| `lc_fontworkshapetype.fontwork-wave.svg` | `cmd/lc_fontworkshapetype.fontwork-wave.svg` | `.uno:fontworkshapetype.fontwork-wave` | fontworkshapetype.fontwork-wave | Comando .uno:fontworkshapetype.fontwork-wave (ver código fuente) |
-| `lc_footnotedialog.svg` | `cmd/lc_footnotedialog.svg` | `.uno:footnotedialog` | footnotedialog | Comando .uno:footnotedialog (ver código fuente) |
-| `lc_formatcelldialog.svg` | `cmd/lc_formatcelldialog.svg` | `.uno:formatcelldialog` | formatcelldialog | Comando .uno:formatcelldialog (ver código fuente) |
-| `lc_formatcolumns.svg` | `cmd/lc_formatcolumns.svg` | `.uno:formatcolumns` | formatcolumns | Comando .uno:formatcolumns (ver código fuente) |
-| `lc_formatgroup.svg` | `cmd/lc_formatgroup.svg` | `.uno:formatgroup` | formatgroup | Comando .uno:formatgroup (ver código fuente) |
-| `lc_formatline.svg` | `cmd/lc_formatline.svg` | `.uno:formatline` | formatline | Comando .uno:formatline (ver código fuente) |
-| `lc_formatobjectmenu.svg` | `cmd/lc_formatobjectmenu.svg` | `.uno:formatobjectmenu` | formatobjectmenu | Comando .uno:formatobjectmenu (ver código fuente) |
-| `lc_formatpaintbrush.svg` | `cmd/lc_formatpaintbrush.svg` | `.uno:formatpaintbrush` | formatpaintbrush | Comando .uno:formatpaintbrush (ver código fuente) |
-| `lc_formattedfield.svg` | `cmd/lc_formattedfield.svg` | `.uno:formattedfield` | formattedfield | Comando .uno:formattedfield (ver código fuente) |
-| `lc_formatungroup.svg` | `cmd/lc_formatungroup.svg` | `.uno:formatungroup` | formatungroup | Comando .uno:formatungroup (ver código fuente) |
-| `lc_formdesigntools.svg` | `cmd/lc_formdesigntools.svg` | `.uno:formdesigntools` | formdesigntools | Comando .uno:formdesigntools (ver código fuente) |
-| `lc_formelcursor.svg` | `cmd/lc_formelcursor.svg` | `.uno:formelcursor` | formelcursor | Comando .uno:formelcursor (ver código fuente) |
-| `lc_formfiltered.svg` | `cmd/lc_formfiltered.svg` | `.uno:formfiltered` | formfiltered | Comando .uno:formfiltered (ver código fuente) |
-| `lc_formfilternavigator.svg` | `cmd/lc_formfilternavigator.svg` | `.uno:formfilternavigator` | formfilternavigator | Comando .uno:formfilternavigator (ver código fuente) |
-| `lc_formproperties.svg` | `cmd/lc_formproperties.svg` | `.uno:formproperties` | formproperties | Comando .uno:formproperties (ver código fuente) |
-| `lc_forward.svg` | `cmd/lc_forward.svg` | `.uno:forward` | forward | Comando .uno:forward (ver código fuente) |
-| `lc_framedialog.svg` | `cmd/lc_framedialog.svg` | `.uno:framedialog` | framedialog | Comando .uno:framedialog (ver código fuente) |
-| `lc_framelinecolor.svg` | `cmd/lc_framelinecolor.svg` | `.uno:framelinecolor` | framelinecolor | Comando .uno:framelinecolor (ver código fuente) |
-| `lc_freeline.svg` | `cmd/lc_freeline.svg` | `.uno:freeline` | freeline | Comando .uno:freeline (ver código fuente) |
-| `lc_freeline_unfilled.svg` | `cmd/lc_freeline_unfilled.svg` | `.uno:freeline_unfilled` | freeline_unfilled | Comando .uno:freeline_unfilled (ver código fuente) |
-| `lc_freezepanes.svg` | `cmd/lc_freezepanes.svg` | `.uno:freezepanes` | freezepanes | Comando .uno:freezepanes (ver código fuente) |
-| `lc_freezepanesfirstcolumn.svg` | `cmd/lc_freezepanesfirstcolumn.svg` | `.uno:freezepanesfirstcolumn` | freezepanesfirstcolumn | Comando .uno:freezepanesfirstcolumn (ver código fuente) |
-| `lc_freezepanesfirstrow.svg` | `cmd/lc_freezepanesfirstrow.svg` | `.uno:freezepanesfirstrow` | freezepanesfirstrow | Comando .uno:freezepanesfirstrow (ver código fuente) |
-| `lc_fullscreen.svg` | `cmd/lc_fullscreen.svg` | `.uno:fullscreen` | fullscreen | Comando .uno:fullscreen (ver código fuente) |
-| `lc_gallery.svg` | `cmd/lc_gallery.svg` | `.uno:gallery` | gallery | Comando .uno:gallery (ver código fuente) |
-| `lc_glueeditmode.svg` | `cmd/lc_glueeditmode.svg` | `.uno:glueeditmode` | glueeditmode | Comando .uno:glueeditmode (ver código fuente) |
-| `lc_glueescapedirectionbottom.svg` | `cmd/lc_glueescapedirectionbottom.svg` | `.uno:glueescapedirectionbottom` | glueescapedirectionbottom | Comando .uno:glueescapedirectionbottom (ver código fuente) |
-| `lc_glueescapedirectionleft.svg` | `cmd/lc_glueescapedirectionleft.svg` | `.uno:glueescapedirectionleft` | glueescapedirectionleft | Comando .uno:glueescapedirectionleft (ver código fuente) |
-| `lc_glueescapedirectionright.svg` | `cmd/lc_glueescapedirectionright.svg` | `.uno:glueescapedirectionright` | glueescapedirectionright | Comando .uno:glueescapedirectionright (ver código fuente) |
-| `lc_glueescapedirectiontop.svg` | `cmd/lc_glueescapedirectiontop.svg` | `.uno:glueescapedirectiontop` | glueescapedirectiontop | Comando .uno:glueescapedirectiontop (ver código fuente) |
-| `lc_gluehorzaligncenter.svg` | `cmd/lc_gluehorzaligncenter.svg` | `.uno:gluehorzaligncenter` | gluehorzaligncenter | Comando .uno:gluehorzaligncenter (ver código fuente) |
-| `lc_gluehorzalignleft.svg` | `cmd/lc_gluehorzalignleft.svg` | `.uno:gluehorzalignleft` | gluehorzalignleft | Comando .uno:gluehorzalignleft (ver código fuente) |
-| `lc_gluehorzalignright.svg` | `cmd/lc_gluehorzalignright.svg` | `.uno:gluehorzalignright` | gluehorzalignright | Comando .uno:gluehorzalignright (ver código fuente) |
-| `lc_glueinsertpoint.svg` | `cmd/lc_glueinsertpoint.svg` | `.uno:glueinsertpoint` | glueinsertpoint | Comando .uno:glueinsertpoint (ver código fuente) |
-| `lc_gluepercent.svg` | `cmd/lc_gluepercent.svg` | `.uno:gluepercent` | gluepercent | Comando .uno:gluepercent (ver código fuente) |
-| `lc_gluevertalignbottom.svg` | `cmd/lc_gluevertalignbottom.svg` | `.uno:gluevertalignbottom` | gluevertalignbottom | Comando .uno:gluevertalignbottom (ver código fuente) |
-| `lc_gluevertaligncenter.svg` | `cmd/lc_gluevertaligncenter.svg` | `.uno:gluevertaligncenter` | gluevertaligncenter | Comando .uno:gluevertaligncenter (ver código fuente) |
-| `lc_gluevertaligntop.svg` | `cmd/lc_gluevertaligntop.svg` | `.uno:gluevertaligntop` | gluevertaligntop | Comando .uno:gluevertaligntop (ver código fuente) |
-| `lc_goalseekdialog.svg` | `cmd/lc_goalseekdialog.svg` | `.uno:goalseekdialog` | goalseekdialog | Comando .uno:goalseekdialog (ver código fuente) |
-| `lc_goodcellstyles.svg` | `cmd/lc_goodcellstyles.svg` | `.uno:goodcellstyles` | goodcellstyles | Comando .uno:goodcellstyles (ver código fuente) |
-| `lc_gotoend.svg` | `cmd/lc_gotoend.svg` | `.uno:gotoend` | gotoend | Comando .uno:gotoend (ver código fuente) |
-| `lc_gotopage.svg` | `cmd/lc_gotopage.svg` | `.uno:gotopage` | gotopage | Comando .uno:gotopage (ver código fuente) |
-| `lc_gotostartoftable.svg` | `cmd/lc_gotostartoftable.svg` | `.uno:gotostartoftable` | gotostartoftable | Comando .uno:gotostartoftable (ver código fuente) |
-| `lc_grafblue.svg` | `cmd/lc_grafblue.svg` | `.uno:grafblue` | grafblue | Comando .uno:grafblue (ver código fuente) |
-| `lc_grafcontrast.svg` | `cmd/lc_grafcontrast.svg` | `.uno:grafcontrast` | grafcontrast | Comando .uno:grafcontrast (ver código fuente) |
-| `lc_grafgamma.svg` | `cmd/lc_grafgamma.svg` | `.uno:grafgamma` | grafgamma | Comando .uno:grafgamma (ver código fuente) |
-| `lc_grafgreen.svg` | `cmd/lc_grafgreen.svg` | `.uno:grafgreen` | grafgreen | Comando .uno:grafgreen (ver código fuente) |
-| `lc_grafluminance.svg` | `cmd/lc_grafluminance.svg` | `.uno:grafluminance` | grafluminance | Comando .uno:grafluminance (ver código fuente) |
-| `lc_grafred.svg` | `cmd/lc_grafred.svg` | `.uno:grafred` | grafred | Comando .uno:grafred (ver código fuente) |
-| `lc_graftransparence.svg` | `cmd/lc_graftransparence.svg` | `.uno:graftransparence` | graftransparence | Comando .uno:graftransparence (ver código fuente) |
-| `lc_graphic.svg` | `cmd/lc_graphic.svg` | `.uno:graphic` | graphic | Comando .uno:graphic (ver código fuente) |
-| `lc_graphicdialog.svg` | `cmd/lc_graphicdialog.svg` | `.uno:graphicdialog` | graphicdialog | Comando .uno:graphicdialog (ver código fuente) |
-| `lc_graphicfilterinvert.svg` | `cmd/lc_graphicfilterinvert.svg` | `.uno:graphicfilterinvert` | graphicfilterinvert | Comando .uno:graphicfilterinvert (ver código fuente) |
-| `lc_graphicfiltermosaic.svg` | `cmd/lc_graphicfiltermosaic.svg` | `.uno:graphicfiltermosaic` | graphicfiltermosaic | Comando .uno:graphicfiltermosaic (ver código fuente) |
-| `lc_graphicfilterpopart.svg` | `cmd/lc_graphicfilterpopart.svg` | `.uno:graphicfilterpopart` | graphicfilterpopart | Comando .uno:graphicfilterpopart (ver código fuente) |
-| `lc_graphicfilterrelief.svg` | `cmd/lc_graphicfilterrelief.svg` | `.uno:graphicfilterrelief` | graphicfilterrelief | Comando .uno:graphicfilterrelief (ver código fuente) |
-| `lc_graphicfilterremovenoise.svg` | `cmd/lc_graphicfilterremovenoise.svg` | `.uno:graphicfilterremovenoise` | graphicfilterremovenoise | Comando .uno:graphicfilterremovenoise (ver código fuente) |
-| `lc_graphicfiltersepia.svg` | `cmd/lc_graphicfiltersepia.svg` | `.uno:graphicfiltersepia` | graphicfiltersepia | Comando .uno:graphicfiltersepia (ver código fuente) |
-| `lc_graphicfiltersharpen.svg` | `cmd/lc_graphicfiltersharpen.svg` | `.uno:graphicfiltersharpen` | graphicfiltersharpen | Comando .uno:graphicfiltersharpen (ver código fuente) |
-| `lc_graphicfiltersmooth.svg` | `cmd/lc_graphicfiltersmooth.svg` | `.uno:graphicfiltersmooth` | graphicfiltersmooth | Comando .uno:graphicfiltersmooth (ver código fuente) |
-| `lc_graphicfiltersobel.svg` | `cmd/lc_graphicfiltersobel.svg` | `.uno:graphicfiltersobel` | graphicfiltersobel | Comando .uno:graphicfiltersobel (ver código fuente) |
-| `lc_graphicfiltersolarize.svg` | `cmd/lc_graphicfiltersolarize.svg` | `.uno:graphicfiltersolarize` | graphicfiltersolarize | Comando .uno:graphicfiltersolarize (ver código fuente) |
-| `lc_greatestheight.svg` | `cmd/lc_greatestheight.svg` | `.uno:greatestheight` | greatestheight | Comando .uno:greatestheight (ver código fuente) |
-| `lc_greatestwidth.svg` | `cmd/lc_greatestwidth.svg` | `.uno:greatestwidth` | greatestwidth | Comando .uno:greatestwidth (ver código fuente) |
-| `lc_griduse.svg` | `cmd/lc_griduse.svg` | `.uno:griduse` | griduse | Comando .uno:griduse (ver código fuente) |
-| `lc_gridvisible.svg` | `cmd/lc_gridvisible.svg` | `.uno:gridvisible` | gridvisible | Comando .uno:gridvisible (ver código fuente) |
-| `lc_group.svg` | `cmd/lc_group.svg` | `.uno:group` | group | Comando .uno:group (ver código fuente) |
-| `lc_groupbox.svg` | `cmd/lc_groupbox.svg` | `.uno:groupbox` | groupbox | Comando .uno:groupbox (ver código fuente) |
-| `lc_grow.svg` | `cmd/ko/lc_grow.svg` | `.uno:grow` | grow | Comando .uno:grow (ver código fuente) |
-| `lc_grow.svg` | `cmd/lc_grow.svg` | `.uno:grow` | grow | Comando .uno:grow (ver código fuente) |
-| `lc_halfsphere.svg` | `cmd/lc_halfsphere.svg` | `.uno:halfsphere` | halfsphere | Comando .uno:halfsphere (ver código fuente) |
-| `lc_handoutmode.svg` | `cmd/lc_handoutmode.svg` | `.uno:handoutmode` | handoutmode | Comando .uno:handoutmode (ver código fuente) |
-| `lc_hangingindent.svg` | `cmd/lc_hangingindent.svg` | `.uno:hangingindent` | hangingindent | Comando .uno:hangingindent (ver código fuente) |
-| `lc_heading1parastyle.svg` | `cmd/lc_heading1parastyle.svg` | `.uno:heading1parastyle` | heading1parastyle | Comando .uno:heading1parastyle (ver código fuente) |
-| `lc_heading2parastyle.svg` | `cmd/lc_heading2parastyle.svg` | `.uno:heading2parastyle` | heading2parastyle | Comando .uno:heading2parastyle (ver código fuente) |
-| `lc_heading3parastyle.svg` | `cmd/lc_heading3parastyle.svg` | `.uno:heading3parastyle` | heading3parastyle | Comando .uno:heading3parastyle (ver código fuente) |
-| `lc_heading4parastyle.svg` | `cmd/lc_heading4parastyle.svg` | `.uno:heading4parastyle` | heading4parastyle | Comando .uno:heading4parastyle (ver código fuente) |
-| `lc_heading5parastyle.svg` | `cmd/lc_heading5parastyle.svg` | `.uno:heading5parastyle` | heading5parastyle | Comando .uno:heading5parastyle (ver código fuente) |
-| `lc_heading6parastyle.svg` | `cmd/lc_heading6parastyle.svg` | `.uno:heading6parastyle` | heading6parastyle | Comando .uno:heading6parastyle (ver código fuente) |
-| `lc_helpindex.svg` | `cmd/lc_helpindex.svg` | `.uno:helpindex` | helpindex | Comando .uno:helpindex (ver código fuente) |
-| `lc_helplinesmove.svg` | `cmd/lc_helplinesmove.svg` | `.uno:helplinesmove` | helplinesmove | Comando .uno:helplinesmove (ver código fuente) |
-| `lc_helplinesuse.svg` | `cmd/lc_helplinesuse.svg` | `.uno:helplinesuse` | helplinesuse | Comando .uno:helplinesuse (ver código fuente) |
-| `lc_helplinesvisible.svg` | `cmd/lc_helplinesvisible.svg` | `.uno:helplinesvisible` | helplinesvisible | Comando .uno:helplinesvisible (ver código fuente) |
-| `lc_hfixedline.svg` | `cmd/lc_hfixedline.svg` | `.uno:hfixedline` | hfixedline | Comando .uno:hfixedline (ver código fuente) |
-| `lc_hide.svg` | `cmd/lc_hide.svg` | `.uno:hide` | hide | Comando .uno:hide (ver código fuente) |
-| `lc_hideallnotes.svg` | `cmd/lc_hideallnotes.svg` | `.uno:hideallnotes` | hideallnotes | Comando .uno:hideallnotes (ver código fuente) |
-| `lc_hidecolumn.svg` | `cmd/lc_hidecolumn.svg` | `.uno:hidecolumn` | hidecolumn | Comando .uno:hidecolumn (ver código fuente) |
-| `lc_hidedetail.svg` | `cmd/lc_hidedetail.svg` | `.uno:hidedetail` | hidedetail | Comando .uno:hidedetail (ver código fuente) |
-| `lc_hidenote.svg` | `cmd/lc_hidenote.svg` | `.uno:hidenote` | hidenote | Comando .uno:hidenote (ver código fuente) |
-| `lc_hiderow.svg` | `cmd/lc_hiderow.svg` | `.uno:hiderow` | hiderow | Comando .uno:hiderow (ver código fuente) |
-| `lc_hideslide.svg` | `cmd/lc_hideslide.svg` | `.uno:hideslide` | hideslide | Comando .uno:hideslide (ver código fuente) |
-| `lc_hidewhitespace.svg` | `cmd/lc_hidewhitespace.svg` | `.uno:hidewhitespace` | hidewhitespace | Comando .uno:hidewhitespace (ver código fuente) |
-| `lc_hscrollbar.svg` | `cmd/lc_hscrollbar.svg` | `.uno:hscrollbar` | hscrollbar | Comando .uno:hscrollbar (ver código fuente) |
-| `lc_hyphenate.svg` | `cmd/lc_hyphenate.svg` | `.uno:hyphenate` | hyphenate | Comando .uno:hyphenate (ver código fuente) |
-| `lc_iconsetformatdialog.svg` | `cmd/lc_iconsetformatdialog.svg` | `.uno:iconsetformatdialog` | iconsetformatdialog | Comando .uno:iconsetformatdialog (ver código fuente) |
-| `lc_imagebutton.svg` | `cmd/lc_imagebutton.svg` | `.uno:imagebutton` | imagebutton | Comando .uno:imagebutton (ver código fuente) |
-| `lc_imagecontrol.svg` | `cmd/lc_imagecontrol.svg` | `.uno:imagecontrol` | imagecontrol | Comando .uno:imagecontrol (ver código fuente) |
-| `lc_imagemapdialog.svg` | `cmd/lc_imagemapdialog.svg` | `.uno:imagemapdialog` | imagemapdialog | Comando .uno:imagemapdialog (ver código fuente) |
-| `lc_importdialog.svg` | `cmd/lc_importdialog.svg` | `.uno:importdialog` | importdialog | Comando .uno:importdialog (ver código fuente) |
-| `lc_importfromfile.svg` | `cmd/lc_importfromfile.svg` | `.uno:importfromfile` | importfromfile | Comando .uno:importfromfile (ver código fuente) |
-| `lc_incrementindent.svg` | `cmd/lc_incrementindent.svg` | `.uno:incrementindent` | incrementindent | Comando .uno:incrementindent (ver código fuente) |
-| `lc_incrementlevel.svg` | `cmd/lc_incrementlevel.svg` | `.uno:incrementlevel` | incrementlevel | Comando .uno:incrementlevel (ver código fuente) |
-| `lc_incrementsublevels.svg` | `cmd/lc_incrementsublevels.svg` | `.uno:incrementsublevels` | incrementsublevels | Comando .uno:incrementsublevels (ver código fuente) |
-| `lc_inscellsctrl.svg` | `cmd/lc_inscellsctrl.svg` | `.uno:inscellsctrl` | inscellsctrl | Comando .uno:inscellsctrl (ver código fuente) |
-| `lc_insert.svg` | `cmd/lc_insert.svg` | `.uno:insert` | insert | Comando .uno:insert (ver código fuente) |
-| `lc_insertauthoritiesentry.svg` | `cmd/lc_insertauthoritiesentry.svg` | `.uno:insertauthoritiesentry` | insertauthoritiesentry | Comando .uno:insertauthoritiesentry (ver código fuente) |
-| `lc_insertbookmark.svg` | `cmd/lc_insertbookmark.svg` | `.uno:insertbookmark` | insertbookmark | Comando .uno:insertbookmark (ver código fuente) |
-| `lc_insertbreak.svg` | `cmd/lc_insertbreak.svg` | `.uno:insertbreak` | insertbreak | Comando .uno:insertbreak (ver código fuente) |
-| `lc_insertcaptiondialog.svg` | `cmd/lc_insertcaptiondialog.svg` | `.uno:insertcaptiondialog` | insertcaptiondialog | Comando .uno:insertcaptiondialog (ver código fuente) |
-| `lc_insertcellsdown.svg` | `cmd/lc_insertcellsdown.svg` | `.uno:insertcellsdown` | insertcellsdown | Comando .uno:insertcellsdown (ver código fuente) |
-| `lc_insertcellsright.svg` | `cmd/lc_insertcellsright.svg` | `.uno:insertcellsright` | insertcellsright | Comando .uno:insertcellsright (ver código fuente) |
-| `lc_insertcolumnbreak.svg` | `cmd/lc_insertcolumnbreak.svg` | `.uno:insertcolumnbreak` | insertcolumnbreak | Comando .uno:insertcolumnbreak (ver código fuente) |
-| `lc_insertcolumnsafter.svg` | `cmd/lc_insertcolumnsafter.svg` | `.uno:insertcolumnsafter` | insertcolumnsafter | Comando .uno:insertcolumnsafter (ver código fuente) |
-| `lc_insertcolumnsbefore.svg` | `cmd/lc_insertcolumnsbefore.svg` | `.uno:insertcolumnsbefore` | insertcolumnsbefore | Comando .uno:insertcolumnsbefore (ver código fuente) |
-| `lc_insertdoc.svg` | `cmd/lc_insertdoc.svg` | `.uno:insertdoc` | insertdoc | Comando .uno:insertdoc (ver código fuente) |
-| `lc_insertdraw.svg` | `cmd/lc_insertdraw.svg` | `.uno:insertdraw` | insertdraw | Comando .uno:insertdraw (ver código fuente) |
-| `lc_insertendnote.svg` | `cmd/lc_insertendnote.svg` | `.uno:insertendnote` | insertendnote | Comando .uno:insertendnote (ver código fuente) |
-| `lc_insertenvelope.svg` | `cmd/lc_insertenvelope.svg` | `.uno:insertenvelope` | insertenvelope | Comando .uno:insertenvelope (ver código fuente) |
-| `lc_insertexternaldatasource.svg` | `cmd/lc_insertexternaldatasource.svg` | `.uno:insertexternaldatasource` | insertexternaldatasource | Comando .uno:insertexternaldatasource (ver código fuente) |
-| `lc_insertfieldctrl.svg` | `cmd/lc_insertfieldctrl.svg` | `.uno:insertfieldctrl` | insertfieldctrl | Comando .uno:insertfieldctrl (ver código fuente) |
-| `lc_insertfixedtext.svg` | `cmd/lc_insertfixedtext.svg` | `.uno:insertfixedtext` | insertfixedtext | Comando .uno:insertfixedtext (ver código fuente) |
-| `lc_insertfooter.svg` | `cmd/lc_insertfooter.svg` | `.uno:insertfooter` | insertfooter | Comando .uno:insertfooter (ver código fuente) |
-| `lc_insertfootnote.svg` | `cmd/lc_insertfootnote.svg` | `.uno:insertfootnote` | insertfootnote | Comando .uno:insertfootnote (ver código fuente) |
-| `lc_insertframe.svg` | `cmd/lc_insertframe.svg` | `.uno:insertframe` | insertframe | Comando .uno:insertframe (ver código fuente) |
-| `lc_insertgraphic.svg` | `cmd/lc_insertgraphic.svg` | `.uno:insertgraphic` | insertgraphic | Comando .uno:insertgraphic (ver código fuente) |
-| `lc_insertheader.svg` | `cmd/lc_insertheader.svg` | `.uno:insertheader` | insertheader | Comando .uno:insertheader (ver código fuente) |
-| `lc_inserthyperlink.svg` | `cmd/lc_inserthyperlink.svg` | `.uno:inserthyperlink` | inserthyperlink | Comando .uno:inserthyperlink (ver código fuente) |
-| `lc_inserthyperlinkcontrol.svg` | `cmd/lc_inserthyperlinkcontrol.svg` | `.uno:inserthyperlinkcontrol` | inserthyperlinkcontrol | Comando .uno:inserthyperlinkcontrol (ver código fuente) |
-| `lc_insertindexesentry.svg` | `cmd/lc_insertindexesentry.svg` | `.uno:insertindexesentry` | insertindexesentry | Comando .uno:insertindexesentry (ver código fuente) |
-| `lc_insertlinebreak.svg` | `cmd/lc_insertlinebreak.svg` | `.uno:insertlinebreak` | insertlinebreak | Comando .uno:insertlinebreak (ver código fuente) |
-| `lc_insertmasterpage.svg` | `cmd/lc_insertmasterpage.svg` | `.uno:insertmasterpage` | insertmasterpage | Comando .uno:insertmasterpage (ver código fuente) |
-| `lc_insertmath.svg` | `cmd/lc_insertmath.svg` | `.uno:insertmath` | insertmath | Comando .uno:insertmath (ver código fuente) |
-| `lc_insertmenutitles.svg` | `cmd/lc_insertmenutitles.svg` | `.uno:insertmenutitles` | insertmenutitles | Comando .uno:insertmenutitles (ver código fuente) |
-| `lc_insertmultiindex.svg` | `cmd/lc_insertmultiindex.svg` | `.uno:insertmultiindex` | insertmultiindex | Comando .uno:insertmultiindex (ver código fuente) |
-| `lc_insertneutralparagraph.svg` | `cmd/lc_insertneutralparagraph.svg` | `.uno:insertneutralparagraph` | insertneutralparagraph | Comando .uno:insertneutralparagraph (ver código fuente) |
-| `lc_insertneutralparagraph.svg` | `cmd/rltb/lc_insertneutralparagraph.svg` | `.uno:insertneutralparagraph` | insertneutralparagraph | Comando .uno:insertneutralparagraph (ver código fuente) |
-| `lc_insertobject.svg` | `cmd/lc_insertobject.svg` | `.uno:insertobject` | insertobject | Comando .uno:insertobject (ver código fuente) |
-| `lc_insertobjectfloatingframe.svg` | `cmd/lc_insertobjectfloatingframe.svg` | `.uno:insertobjectfloatingframe` | insertobjectfloatingframe | Comando .uno:insertobjectfloatingframe (ver código fuente) |
-| `lc_insertpage.svg` | `cmd/lc_insertpage.svg` | `.uno:insertpage` | insertpage | Comando .uno:insertpage (ver código fuente) |
-| `lc_insertpagebreak.svg` | `cmd/lc_insertpagebreak.svg` | `.uno:insertpagebreak` | insertpagebreak | Comando .uno:insertpagebreak (ver código fuente) |
-| `lc_insertpagecountfield.svg` | `cmd/lc_insertpagecountfield.svg` | `.uno:insertpagecountfield` | insertpagecountfield | Comando .uno:insertpagecountfield (ver código fuente) |
-| `lc_insertpagenumberfield.svg` | `cmd/lc_insertpagenumberfield.svg` | `.uno:insertpagenumberfield` | insertpagenumberfield | Comando .uno:insertpagenumberfield (ver código fuente) |
-| `lc_insertplugin.svg` | `cmd/lc_insertplugin.svg` | `.uno:insertplugin` | insertplugin | Comando .uno:insertplugin (ver código fuente) |
-| `lc_insertreferencefield.svg` | `cmd/lc_insertreferencefield.svg` | `.uno:insertreferencefield` | insertreferencefield | Comando .uno:insertreferencefield (ver código fuente) |
-| `lc_insertrowbreak.svg` | `cmd/lc_insertrowbreak.svg` | `.uno:insertrowbreak` | insertrowbreak | Comando .uno:insertrowbreak (ver código fuente) |
-| `lc_insertrowsafter.svg` | `cmd/lc_insertrowsafter.svg` | `.uno:insertrowsafter` | insertrowsafter | Comando .uno:insertrowsafter (ver código fuente) |
-| `lc_insertrowsbefore.svg` | `cmd/lc_insertrowsbefore.svg` | `.uno:insertrowsbefore` | insertrowsbefore | Comando .uno:insertrowsbefore (ver código fuente) |
-| `lc_insertsection.svg` | `cmd/lc_insertsection.svg` | `.uno:insertsection` | insertsection | Comando .uno:insertsection (ver código fuente) |
-| `lc_insertslide.svg` | `cmd/lc_insertslide.svg` | `.uno:insertslide` | insertslide | Comando .uno:insertslide (ver código fuente) |
-| `lc_insertslidecountfield.svg` | `cmd/lc_insertslidecountfield.svg` | `.uno:insertslidecountfield` | insertslidecountfield | Comando .uno:insertslidecountfield (ver código fuente) |
-| `lc_insertslidenumberfield.svg` | `cmd/lc_insertslidenumberfield.svg` | `.uno:insertslidenumberfield` | insertslidenumberfield | Comando .uno:insertslidenumberfield (ver código fuente) |
-| `lc_insertslidetitlefield.svg` | `cmd/lc_insertslidetitlefield.svg` | `.uno:insertslidetitlefield` | insertslidetitlefield | Comando .uno:insertslidetitlefield (ver código fuente) |
-| `lc_insertsound.svg` | `cmd/lc_insertsound.svg` | `.uno:insertsound` | insertsound | Comando .uno:insertsound (ver código fuente) |
-| `lc_insertspreadsheet.svg` | `cmd/lc_insertspreadsheet.svg` | `.uno:insertspreadsheet` | insertspreadsheet | Comando .uno:insertspreadsheet (ver código fuente) |
-| `lc_insertsymbol.svg` | `cmd/lc_insertsymbol.svg` | `.uno:insertsymbol` | insertsymbol | Comando .uno:insertsymbol (ver código fuente) |
-| `lc_inserttable.svg` | `cmd/lc_inserttable.svg` | `.uno:inserttable` | inserttable | Comando .uno:inserttable (ver código fuente) |
-| `lc_inserttitlefield.svg` | `cmd/lc_inserttitlefield.svg` | `.uno:inserttitlefield` | inserttitlefield | Comando .uno:inserttitlefield (ver código fuente) |
-| `lc_inserttopicfield.svg` | `cmd/lc_inserttopicfield.svg` | `.uno:inserttopicfield` | inserttopicfield | Comando .uno:inserttopicfield (ver código fuente) |
-| `lc_inserttreecontrol.svg` | `cmd/lc_inserttreecontrol.svg` | `.uno:inserttreecontrol` | inserttreecontrol | Comando .uno:inserttreecontrol (ver código fuente) |
-| `lc_insertvideo.svg` | `cmd/lc_insertvideo.svg` | `.uno:insertvideo` | insertvideo | Comando .uno:insertvideo (ver código fuente) |
-| `lc_inspectordeck.svg` | `cmd/lc_inspectordeck.svg` | `.uno:inspectordeck` | inspectordeck | Comando .uno:inspectordeck (ver código fuente) |
-| `lc_interactivegradient.svg` | `cmd/lc_interactivegradient.svg` | `.uno:interactivegradient` | interactivegradient | Comando .uno:interactivegradient (ver código fuente) |
-| `lc_interactivetransparence.svg` | `cmd/lc_interactivetransparence.svg` | `.uno:interactivetransparence` | interactivetransparence | Comando .uno:interactivetransparence (ver código fuente) |
-| `lc_intersect.svg` | `cmd/lc_intersect.svg` | `.uno:intersect` | intersect | Comando .uno:intersect (ver código fuente) |
-| `lc_italic.svg` | `cmd/de/lc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (ver código fuente) |
-| `lc_italic.svg` | `cmd/hu/lc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (ver código fuente) |
-| `lc_italic.svg` | `cmd/it/lc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (ver código fuente) |
-| `lc_italic.svg` | `cmd/km/lc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (ver código fuente) |
-| `lc_italic.svg` | `cmd/ko/lc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (ver código fuente) |
-| `lc_italic.svg` | `cmd/lc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (ver código fuente) |
-| `lc_italic.svg` | `cmd/sl/lc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (ver código fuente) |
-| `lc_italic.svg` | `cmd/tr/lc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (ver código fuente) |
-| `lc_jumpdownthislevel.svg` | `cmd/lc_jumpdownthislevel.svg` | `.uno:jumpdownthislevel` | jumpdownthislevel | Comando .uno:jumpdownthislevel (ver código fuente) |
-| `lc_jumpdownthislevel.svg` | `cmd/rltb/lc_jumpdownthislevel.svg` | `.uno:jumpdownthislevel` | jumpdownthislevel | Comando .uno:jumpdownthislevel (ver código fuente) |
-| `lc_jumpupthislevel.svg` | `cmd/lc_jumpupthislevel.svg` | `.uno:jumpupthislevel` | jumpupthislevel | Comando .uno:jumpupthislevel (ver código fuente) |
-| `lc_jumpupthislevel.svg` | `cmd/rltb/lc_jumpupthislevel.svg` | `.uno:jumpupthislevel` | jumpupthislevel | Comando .uno:jumpupthislevel (ver código fuente) |
-| `lc_label.svg` | `cmd/lc_label.svg` | `.uno:label` | label | Comando .uno:label (ver código fuente) |
-| `lc_lastrecord.svg` | `cmd/lc_lastrecord.svg` | `.uno:lastrecord` | lastrecord | Comando .uno:lastrecord (ver código fuente) |
-| `lc_leaveallgroups.svg` | `cmd/lc_leaveallgroups.svg` | `.uno:leaveallgroups` | leaveallgroups | Comando .uno:leaveallgroups (ver código fuente) |
-| `lc_leavegroup.svg` | `cmd/lc_leavegroup.svg` | `.uno:leavegroup` | leavegroup | Comando .uno:leavegroup (ver código fuente) |
-| `lc_legend.svg` | `cmd/lc_legend.svg` | `.uno:legend` | legend | Comando .uno:legend (ver código fuente) |
-| `lc_librelogo-clearscreen.svg` | `cmd/lc_librelogo-clearscreen.svg` | `.uno:librelogo-clearscreen` | librelogo-clearscreen | Comando .uno:librelogo-clearscreen (ver código fuente) |
-| `lc_librelogo-home.svg` | `cmd/lc_librelogo-home.svg` | `.uno:librelogo-home` | librelogo-home | Comando .uno:librelogo-home (ver código fuente) |
-| `lc_librelogo-left.svg` | `cmd/lc_librelogo-left.svg` | `.uno:librelogo-left` | librelogo-left | Comando .uno:librelogo-left (ver código fuente) |
-| `lc_librelogo-right.svg` | `cmd/lc_librelogo-right.svg` | `.uno:librelogo-right` | librelogo-right | Comando .uno:librelogo-right (ver código fuente) |
-| `lc_line.svg` | `cmd/lc_line.svg` | `.uno:line` | line | Comando .uno:line (ver código fuente) |
-| `lc_line_diagonal.svg` | `cmd/lc_line_diagonal.svg` | `.uno:line_diagonal` | line_diagonal | Comando .uno:line_diagonal (ver código fuente) |
-| `lc_linearrowcircle.svg` | `cmd/lc_linearrowcircle.svg` | `.uno:linearrowcircle` | linearrowcircle | Comando .uno:linearrowcircle (ver código fuente) |
-| `lc_linearrowend.svg` | `cmd/lc_linearrowend.svg` | `.uno:linearrowend` | linearrowend | Comando .uno:linearrowend (ver código fuente) |
-| `lc_linearrows.svg` | `cmd/lc_linearrows.svg` | `.uno:linearrows` | linearrows | Comando .uno:linearrows (ver código fuente) |
-| `lc_linearrowsquare.svg` | `cmd/lc_linearrowsquare.svg` | `.uno:linearrowsquare` | linearrowsquare | Comando .uno:linearrowsquare (ver código fuente) |
-| `lc_linearrowstart.svg` | `cmd/lc_linearrowstart.svg` | `.uno:linearrowstart` | linearrowstart | Comando .uno:linearrowstart (ver código fuente) |
-| `lc_linecirclearrow.svg` | `cmd/lc_linecirclearrow.svg` | `.uno:linecirclearrow` | linecirclearrow | Comando .uno:linecirclearrow (ver código fuente) |
-| `lc_lineendstyle.svg` | `cmd/lc_lineendstyle.svg` | `.uno:lineendstyle` | lineendstyle | Comando .uno:lineendstyle (ver código fuente) |
-| `lc_linenumberingdialog.svg` | `cmd/ar/lc_linenumberingdialog.svg` | `.uno:linenumberingdialog` | linenumberingdialog | Comando .uno:linenumberingdialog (ver código fuente) |
-| `lc_linenumberingdialog.svg` | `cmd/lc_linenumberingdialog.svg` | `.uno:linenumberingdialog` | linenumberingdialog | Comando .uno:linenumberingdialog (ver código fuente) |
-| `lc_linesquarearrow.svg` | `cmd/lc_linesquarearrow.svg` | `.uno:linesquarearrow` | linesquarearrow | Comando .uno:linesquarearrow (ver código fuente) |
-| `lc_linestyle.svg` | `cmd/lc_linestyle.svg` | `.uno:linestyle` | linestyle | Comando .uno:linestyle (ver código fuente) |
-| `lc_linewidth.svg` | `cmd/lc_linewidth.svg` | `.uno:linewidth` | linewidth | Comando .uno:linewidth (ver código fuente) |
-| `lc_listbox.svg` | `cmd/lc_listbox.svg` | `.uno:listbox` | listbox | Comando .uno:listbox (ver código fuente) |
-| `lc_loadbasic.svg` | `cmd/lc_loadbasic.svg` | `.uno:loadbasic` | loadbasic | Comando .uno:loadbasic (ver código fuente) |
-| `lc_macrorecorder.svg` | `cmd/lc_macrorecorder.svg` | `.uno:macrorecorder` | macrorecorder | Comando .uno:macrorecorder (ver código fuente) |
-| `lc_mailmergecreatedocuments.svg` | `cmd/lc_mailmergecreatedocuments.svg` | `.uno:mailmergecreatedocuments` | mailmergecreatedocuments | Comando .uno:mailmergecreatedocuments (ver código fuente) |
-| `lc_mailmergeemaildocuments.svg` | `cmd/lc_mailmergeemaildocuments.svg` | `.uno:mailmergeemaildocuments` | mailmergeemaildocuments | Comando .uno:mailmergeemaildocuments (ver código fuente) |
-| `lc_mailmergeexcludeentry.svg` | `cmd/lc_mailmergeexcludeentry.svg` | `.uno:mailmergeexcludeentry` | mailmergeexcludeentry | Comando .uno:mailmergeexcludeentry (ver código fuente) |
-| `lc_mailmergeprintdocuments.svg` | `cmd/lc_mailmergeprintdocuments.svg` | `.uno:mailmergeprintdocuments` | mailmergeprintdocuments | Comando .uno:mailmergeprintdocuments (ver código fuente) |
-| `lc_mailmergesavedocuments.svg` | `cmd/lc_mailmergesavedocuments.svg` | `.uno:mailmergesavedocuments` | mailmergesavedocuments | Comando .uno:mailmergesavedocuments (ver código fuente) |
-| `lc_mailmergewizard.svg` | `cmd/lc_mailmergewizard.svg` | `.uno:mailmergewizard` | mailmergewizard | Comando .uno:mailmergewizard (ver código fuente) |
-| `lc_managebreakpoints.svg` | `cmd/lc_managebreakpoints.svg` | `.uno:managebreakpoints` | managebreakpoints | Comando .uno:managebreakpoints (ver código fuente) |
-| `lc_managelanguage.svg` | `cmd/lc_managelanguage.svg` | `.uno:managelanguage` | managelanguage | Comando .uno:managelanguage (ver código fuente) |
-| `lc_managexmlsource.svg` | `cmd/lc_managexmlsource.svg` | `.uno:managexmlsource` | managexmlsource | Comando .uno:managexmlsource (ver código fuente) |
-| `lc_marks.svg` | `cmd/lc_marks.svg` | `.uno:marks` | marks | Comando .uno:marks (ver código fuente) |
-| `lc_masterlayouts.svg` | `cmd/lc_masterlayouts.svg` | `.uno:masterlayouts` | masterlayouts | Comando .uno:masterlayouts (ver código fuente) |
-| `lc_masterpage.svg` | `cmd/lc_masterpage.svg` | `.uno:masterpage` | masterpage | Comando .uno:masterpage (ver código fuente) |
-| `lc_matchgroup.svg` | `cmd/lc_matchgroup.svg` | `.uno:matchgroup` | matchgroup | Comando .uno:matchgroup (ver código fuente) |
-| `lc_measureline.svg` | `cmd/lc_measureline.svg` | `.uno:measureline` | measureline | Comando .uno:measureline (ver código fuente) |
-| `lc_mediamute.svg` | `cmd/lc_mediamute.svg` | `.uno:mediamute` | mediamute | Comando .uno:mediamute (ver código fuente) |
-| `lc_mediapause.svg` | `cmd/lc_mediapause.svg` | `.uno:mediapause` | mediapause | Comando .uno:mediapause (ver código fuente) |
-| `lc_mediarepeat.svg` | `cmd/lc_mediarepeat.svg` | `.uno:mediarepeat` | mediarepeat | Comando .uno:mediarepeat (ver código fuente) |
-| `lc_menubar.svg` | `cmd/lc_menubar.svg` | `.uno:menubar` | menubar | Comando .uno:menubar (ver código fuente) |
-| `lc_merge.svg` | `cmd/lc_merge.svg` | `.uno:merge` | merge | Comando .uno:merge (ver código fuente) |
-| `lc_mergecells.svg` | `cmd/lc_mergecells.svg` | `.uno:mergecells` | mergecells | Comando .uno:mergecells (ver código fuente) |
-| `lc_mergedialog.svg` | `cmd/lc_mergedialog.svg` | `.uno:mergedialog` | mergedialog | Comando .uno:mergedialog (ver código fuente) |
-| `lc_mergedocuments.svg` | `cmd/lc_mergedocuments.svg` | `.uno:mergedocuments` | mergedocuments | Comando .uno:mergedocuments (ver código fuente) |
-| `lc_mergetable.svg` | `cmd/lc_mergetable.svg` | `.uno:mergetable` | mergetable | Comando .uno:mergetable (ver código fuente) |
-| `lc_mirror.svg` | `cmd/lc_mirror.svg` | `.uno:mirror` | mirror | Comando .uno:mirror (ver código fuente) |
-| `lc_mirrorvert.svg` | `cmd/lc_mirrorvert.svg` | `.uno:mirrorvert` | mirrorvert | Comando .uno:mirrorvert (ver código fuente) |
-| `lc_modifyframe.svg` | `cmd/lc_modifyframe.svg` | `.uno:modifyframe` | modifyframe | Comando .uno:modifyframe (ver código fuente) |
-| `lc_moduledialog.svg` | `cmd/lc_moduledialog.svg` | `.uno:moduledialog` | moduledialog | Comando .uno:moduledialog (ver código fuente) |
-| `lc_morecontrols.svg` | `cmd/lc_morecontrols.svg` | `.uno:morecontrols` | morecontrols | Comando .uno:morecontrols (ver código fuente) |
-| `lc_morphing.svg` | `cmd/lc_morphing.svg` | `.uno:morphing` | morphing | Comando .uno:morphing (ver código fuente) |
-| `lc_move.svg` | `cmd/lc_move.svg` | `.uno:move` | move | Comando .uno:move (ver código fuente) |
-| `lc_movedown.svg` | `cmd/lc_movedown.svg` | `.uno:movedown` | movedown | Comando .uno:movedown (ver código fuente) |
-| `lc_movedownsubitems.svg` | `cmd/lc_movedownsubitems.svg` | `.uno:movedownsubitems` | movedownsubitems | Comando .uno:movedownsubitems (ver código fuente) |
-| `lc_movepagefirst.svg` | `cmd/lc_movepagefirst.svg` | `.uno:movepagefirst` | movepagefirst | Comando .uno:movepagefirst (ver código fuente) |
-| `lc_movepagelast.svg` | `cmd/lc_movepagelast.svg` | `.uno:movepagelast` | movepagelast | Comando .uno:movepagelast (ver código fuente) |
-| `lc_moveup.svg` | `cmd/lc_moveup.svg` | `.uno:moveup` | moveup | Comando .uno:moveup (ver código fuente) |
-| `lc_moveupsubitems.svg` | `cmd/lc_moveupsubitems.svg` | `.uno:moveupsubitems` | moveupsubitems | Comando .uno:moveupsubitems (ver código fuente) |
-| `lc_name.svg` | `cmd/lc_name.svg` | `.uno:name` | name | Comando .uno:name (ver código fuente) |
-| `lc_navigationbar.svg` | `cmd/lc_navigationbar.svg` | `.uno:navigationbar` | navigationbar | Comando .uno:navigationbar (ver código fuente) |
-| `lc_navigator.svg` | `cmd/lc_navigator.svg` | `.uno:navigator` | navigator | Comando .uno:navigator (ver código fuente) |
-| `lc_neutralcellstyles.svg` | `cmd/lc_neutralcellstyles.svg` | `.uno:neutralcellstyles` | neutralcellstyles | Comando .uno:neutralcellstyles (ver código fuente) |
-| `lc_newarrangement.svg` | `cmd/lc_newarrangement.svg` | `.uno:newarrangement` | newarrangement | Comando .uno:newarrangement (ver código fuente) |
-| `lc_newdoc.svg` | `cmd/lc_newdoc.svg` | `.uno:newdoc` | newdoc | Comando .uno:newdoc (ver código fuente) |
-| `lc_newhtmldoc.svg` | `cmd/lc_newhtmldoc.svg` | `.uno:newhtmldoc` | newhtmldoc | Comando .uno:newhtmldoc (ver código fuente) |
-| `lc_newrecord.svg` | `cmd/ar/lc_newrecord.svg` | `.uno:newrecord` | newrecord | Comando .uno:newrecord (ver código fuente) |
-| `lc_newrecord.svg` | `cmd/lc_newrecord.svg` | `.uno:newrecord` | newrecord | Comando .uno:newrecord (ver código fuente) |
-| `lc_newwindow.svg` | `cmd/lc_newwindow.svg` | `.uno:newwindow` | newwindow | Comando .uno:newwindow (ver código fuente) |
-| `lc_nextannotation.svg` | `cmd/lc_nextannotation.svg` | `.uno:nextannotation` | nextannotation | Comando .uno:nextannotation (ver código fuente) |
-| `lc_nextrecord.svg` | `cmd/lc_nextrecord.svg` | `.uno:nextrecord` | nextrecord | Comando .uno:nextrecord (ver código fuente) |
-| `lc_nexttrackedchange.svg` | `cmd/lc_nexttrackedchange.svg` | `.uno:nexttrackedchange` | nexttrackedchange | Comando .uno:nexttrackedchange (ver código fuente) |
-| `lc_normalmultipanegui.svg` | `cmd/lc_normalmultipanegui.svg` | `.uno:normalmultipanegui` | normalmultipanegui | Comando .uno:normalmultipanegui (ver código fuente) |
-| `lc_normalviewmode.svg` | `cmd/lc_normalviewmode.svg` | `.uno:normalviewmode` | normalviewmode | Comando .uno:normalviewmode (ver código fuente) |
-| `lc_notesmasterpage.svg` | `cmd/lc_notesmasterpage.svg` | `.uno:notesmasterpage` | notesmasterpage | Comando .uno:notesmasterpage (ver código fuente) |
-| `lc_notesmode.svg` | `cmd/lc_notesmode.svg` | `.uno:notesmode` | notesmode | Comando .uno:notesmode (ver código fuente) |
-| `lc_numberformatcurrency.svg` | `cmd/lc_numberformatcurrency.svg` | `.uno:numberformatcurrency` | numberformatcurrency | Comando .uno:numberformatcurrency (ver código fuente) |
-| `lc_numberformatdate.svg` | `cmd/lc_numberformatdate.svg` | `.uno:numberformatdate` | numberformatdate | Comando .uno:numberformatdate (ver código fuente) |
-| `lc_numberformatdecdecimals.svg` | `cmd/de/lc_numberformatdecdecimals.svg` | `.uno:numberformatdecdecimals` | numberformatdecdecimals | Comando .uno:numberformatdecdecimals (ver código fuente) |
-| `lc_numberformatdecdecimals.svg` | `cmd/lc_numberformatdecdecimals.svg` | `.uno:numberformatdecdecimals` | numberformatdecdecimals | Comando .uno:numberformatdecdecimals (ver código fuente) |
-| `lc_numberformatdecimal.svg` | `cmd/de/lc_numberformatdecimal.svg` | `.uno:numberformatdecimal` | numberformatdecimal | Comando .uno:numberformatdecimal (ver código fuente) |
-| `lc_numberformatdecimal.svg` | `cmd/lc_numberformatdecimal.svg` | `.uno:numberformatdecimal` | numberformatdecimal | Comando .uno:numberformatdecimal (ver código fuente) |
-| `lc_numberformatincdecimals.svg` | `cmd/de/lc_numberformatincdecimals.svg` | `.uno:numberformatincdecimals` | numberformatincdecimals | Comando .uno:numberformatincdecimals (ver código fuente) |
-| `lc_numberformatincdecimals.svg` | `cmd/lc_numberformatincdecimals.svg` | `.uno:numberformatincdecimals` | numberformatincdecimals | Comando .uno:numberformatincdecimals (ver código fuente) |
-| `lc_numberformatpercent.svg` | `cmd/lc_numberformatpercent.svg` | `.uno:numberformatpercent` | numberformatpercent | Comando .uno:numberformatpercent (ver código fuente) |
-| `lc_numberformatscientific.svg` | `cmd/lc_numberformatscientific.svg` | `.uno:numberformatscientific` | numberformatscientific | Comando .uno:numberformatscientific (ver código fuente) |
-| `lc_numberformatstandard.svg` | `cmd/lc_numberformatstandard.svg` | `.uno:numberformatstandard` | numberformatstandard | Comando .uno:numberformatstandard (ver código fuente) |
-| `lc_numberformatthousands.svg` | `cmd/de/lc_numberformatthousands.svg` | `.uno:numberformatthousands` | numberformatthousands | Comando .uno:numberformatthousands (ver código fuente) |
-| `lc_numberformatthousands.svg` | `cmd/lc_numberformatthousands.svg` | `.uno:numberformatthousands` | numberformatthousands | Comando .uno:numberformatthousands (ver código fuente) |
-| `lc_numberformattime.svg` | `cmd/lc_numberformattime.svg` | `.uno:numberformattime` | numberformattime | Comando .uno:numberformattime (ver código fuente) |
-| `lc_numberingstart.svg` | `cmd/lc_numberingstart.svg` | `.uno:numberingstart` | numberingstart | Comando .uno:numberingstart (ver código fuente) |
-| `lc_numberingstart.svg` | `cmd/rltb/lc_numberingstart.svg` | `.uno:numberingstart` | numberingstart | Comando .uno:numberingstart (ver código fuente) |
-| `lc_objectalignleft.svg` | `cmd/lc_objectalignleft.svg` | `.uno:objectalignleft` | objectalignleft | Comando .uno:objectalignleft (ver código fuente) |
-| `lc_objectalignright.svg` | `cmd/lc_objectalignright.svg` | `.uno:objectalignright` | objectalignright | Comando .uno:objectalignright (ver código fuente) |
-| `lc_objectbackone.svg` | `cmd/lc_objectbackone.svg` | `.uno:objectbackone` | objectbackone | Comando .uno:objectbackone (ver código fuente) |
-| `lc_objectcatalog.svg` | `cmd/lc_objectcatalog.svg` | `.uno:objectcatalog` | objectcatalog | Comando .uno:objectcatalog (ver código fuente) |
-| `lc_objectforwardone.svg` | `cmd/lc_objectforwardone.svg` | `.uno:objectforwardone` | objectforwardone | Comando .uno:objectforwardone (ver código fuente) |
-| `lc_objectposition.svg` | `cmd/lc_objectposition.svg` | `.uno:objectposition` | objectposition | Comando .uno:objectposition (ver código fuente) |
-| `lc_objecttitledescription.svg` | `cmd/lc_objecttitledescription.svg` | `.uno:objecttitledescription` | objecttitledescription | Comando .uno:objecttitledescription (ver código fuente) |
-| `lc_ok.svg` | `cmd/lc_ok.svg` | `.uno:ok` | ok | Comando .uno:ok (ver código fuente) |
-| `lc_open.svg` | `cmd/lc_open.svg` | `.uno:open` | open | Comando .uno:open (ver código fuente) |
-| `lc_openreadonly.svg` | `cmd/lc_openreadonly.svg` | `.uno:openreadonly` | openreadonly | Comando .uno:openreadonly (ver código fuente) |
-| `lc_openremote.svg` | `cmd/lc_openremote.svg` | `.uno:openremote` | openremote | Comando .uno:openremote (ver código fuente) |
-| `lc_opentemplate.svg` | `cmd/lc_opentemplate.svg` | `.uno:opentemplate` | opentemplate | Comando .uno:opentemplate (ver código fuente) |
-| `lc_optimizetable.svg` | `cmd/lc_optimizetable.svg` | `.uno:optimizetable` | optimizetable | Comando .uno:optimizetable (ver código fuente) |
-| `lc_optionstreedialog.svg` | `cmd/lc_optionstreedialog.svg` | `.uno:optionstreedialog` | optionstreedialog | Comando .uno:optionstreedialog (ver código fuente) |
-| `lc_orientation.svg` | `cmd/lc_orientation.svg` | `.uno:orientation` | orientation | Comando .uno:orientation (ver código fuente) |
-| `lc_outlinebullet.svg` | `cmd/lc_outlinebullet.svg` | `.uno:outlinebullet` | outlinebullet | Comando .uno:outlinebullet (ver código fuente) |
-| `lc_outlinebullet.svg` | `cmd/rltb/lc_outlinebullet.svg` | `.uno:outlinebullet` | outlinebullet | Comando .uno:outlinebullet (ver código fuente) |
-| `lc_outlinecollapse.svg` | `cmd/lc_outlinecollapse.svg` | `.uno:outlinecollapse` | outlinecollapse | Comando .uno:outlinecollapse (ver código fuente) |
-| `lc_outlinecollapseall.svg` | `cmd/lc_outlinecollapseall.svg` | `.uno:outlinecollapseall` | outlinecollapseall | Comando .uno:outlinecollapseall (ver código fuente) |
-| `lc_outlineexpand.svg` | `cmd/lc_outlineexpand.svg` | `.uno:outlineexpand` | outlineexpand | Comando .uno:outlineexpand (ver código fuente) |
-| `lc_outlineexpandall.svg` | `cmd/lc_outlineexpandall.svg` | `.uno:outlineexpandall` | outlineexpandall | Comando .uno:outlineexpandall (ver código fuente) |
-| `lc_outlinefont.svg` | `cmd/ko/lc_outlinefont.svg` | `.uno:outlinefont` | outlinefont | Comando .uno:outlinefont (ver código fuente) |
-| `lc_outlinefont.svg` | `cmd/lc_outlinefont.svg` | `.uno:outlinefont` | outlinefont | Comando .uno:outlinefont (ver código fuente) |
-| `lc_outlineformat.svg` | `cmd/lc_outlineformat.svg` | `.uno:outlineformat` | outlineformat | Comando .uno:outlineformat (ver código fuente) |
-| `lc_outlinemode.svg` | `cmd/lc_outlinemode.svg` | `.uno:outlinemode` | outlinemode | Comando .uno:outlinemode (ver código fuente) |
-| `lc_outputqualityblackwhite.svg` | `cmd/lc_outputqualityblackwhite.svg` | `.uno:outputqualityblackwhite` | outputqualityblackwhite | Comando .uno:outputqualityblackwhite (ver código fuente) |
-| `lc_outputqualitygrayscale.svg` | `cmd/lc_outputqualitygrayscale.svg` | `.uno:outputqualitygrayscale` | outputqualitygrayscale | Comando .uno:outputqualitygrayscale (ver código fuente) |
-| `lc_overline.svg` | `cmd/ko/lc_overline.svg` | `.uno:overline` | overline | Comando .uno:overline (ver código fuente) |
-| `lc_overline.svg` | `cmd/lc_overline.svg` | `.uno:overline` | overline | Comando .uno:overline (ver código fuente) |
-| `lc_pagebreakmode.svg` | `cmd/lc_pagebreakmode.svg` | `.uno:pagebreakmode` | pagebreakmode | Comando .uno:pagebreakmode (ver código fuente) |
-| `lc_pagecolumntype.svg` | `cmd/lc_pagecolumntype.svg` | `.uno:pagecolumntype` | pagecolumntype | Comando .uno:pagecolumntype (ver código fuente) |
-| `lc_pagedialog.svg` | `cmd/lc_pagedialog.svg` | `.uno:pagedialog` | pagedialog | Comando .uno:pagedialog (ver código fuente) |
-| `lc_pagemargin.svg` | `cmd/lc_pagemargin.svg` | `.uno:pagemargin` | pagemargin | Comando .uno:pagemargin (ver código fuente) |
-| `lc_pagemode.svg` | `cmd/lc_pagemode.svg` | `.uno:pagemode` | pagemode | Comando .uno:pagemode (ver código fuente) |
-| `lc_pagesetup.svg` | `cmd/lc_pagesetup.svg` | `.uno:pagesetup` | pagesetup | Comando .uno:pagesetup (ver código fuente) |
-| `lc_paragraphdialog.svg` | `cmd/lc_paragraphdialog.svg` | `.uno:paragraphdialog` | paragraphdialog | Comando .uno:paragraphdialog (ver código fuente) |
-| `lc_paralefttoright.svg` | `cmd/lc_paralefttoright.svg` | `.uno:paralefttoright` | paralefttoright | Comando .uno:paralefttoright (ver código fuente) |
-| `lc_pararighttoleft.svg` | `cmd/lc_pararighttoleft.svg` | `.uno:pararighttoleft` | pararighttoleft | Comando .uno:pararighttoleft (ver código fuente) |
-| `lc_paraspacedecrease.svg` | `cmd/lc_paraspacedecrease.svg` | `.uno:paraspacedecrease` | paraspacedecrease | Comando .uno:paraspacedecrease (ver código fuente) |
-| `lc_paraspaceincrease.svg` | `cmd/lc_paraspaceincrease.svg` | `.uno:paraspaceincrease` | paraspaceincrease | Comando .uno:paraspaceincrease (ver código fuente) |
-| `lc_paste.svg` | `cmd/lc_paste.svg` | `.uno:paste` | paste | Comando .uno:paste (ver código fuente) |
-| `lc_pasteaslink.svg` | `cmd/lc_pasteaslink.svg` | `.uno:pasteaslink` | pasteaslink | Comando .uno:pasteaslink (ver código fuente) |
-| `lc_pasteonlyformula.svg` | `cmd/lc_pasteonlyformula.svg` | `.uno:pasteonlyformula` | pasteonlyformula | Comando .uno:pasteonlyformula (ver código fuente) |
-| `lc_pasteonlytext.svg` | `cmd/lc_pasteonlytext.svg` | `.uno:pasteonlytext` | pasteonlytext | Comando .uno:pasteonlytext (ver código fuente) |
-| `lc_pasteonlyvalue.svg` | `cmd/lc_pasteonlyvalue.svg` | `.uno:pasteonlyvalue` | pasteonlyvalue | Comando .uno:pasteonlyvalue (ver código fuente) |
-| `lc_pastespecial.svg` | `cmd/lc_pastespecial.svg` | `.uno:pastespecial` | pastespecial | Comando .uno:pastespecial (ver código fuente) |
-| `lc_pastetransposed.svg` | `cmd/lc_pastetransposed.svg` | `.uno:pastetransposed` | pastetransposed | Comando .uno:pastetransposed (ver código fuente) |
-| `lc_pasteunformatted.svg` | `cmd/lc_pasteunformatted.svg` | `.uno:pasteunformatted` | pasteunformatted | Comando .uno:pasteunformatted (ver código fuente) |
-| `lc_patternfield.svg` | `cmd/lc_patternfield.svg` | `.uno:patternfield` | patternfield | Comando .uno:patternfield (ver código fuente) |
-| `lc_photoalbumdialog.svg` | `cmd/lc_photoalbumdialog.svg` | `.uno:photoalbumdialog` | photoalbumdialog | Comando .uno:photoalbumdialog (ver código fuente) |
-| `lc_pickthrough.svg` | `cmd/lc_pickthrough.svg` | `.uno:pickthrough` | pickthrough | Comando .uno:pickthrough (ver código fuente) |
-| `lc_pie.svg` | `cmd/lc_pie.svg` | `.uno:pie` | pie | Comando .uno:pie (ver código fuente) |
-| `lc_pie_unfilled.svg` | `cmd/lc_pie_unfilled.svg` | `.uno:pie_unfilled` | pie_unfilled | Comando .uno:pie_unfilled (ver código fuente) |
-| `lc_polygon.svg` | `cmd/lc_polygon.svg` | `.uno:polygon` | polygon | Comando .uno:polygon (ver código fuente) |
-| `lc_polygon_diagonal.svg` | `cmd/lc_polygon_diagonal.svg` | `.uno:polygon_diagonal` | polygon_diagonal | Comando .uno:polygon_diagonal (ver código fuente) |
-| `lc_polygon_diagonal_unfilled.svg` | `cmd/lc_polygon_diagonal_unfilled.svg` | `.uno:polygon_diagonal_unfilled` | polygon_diagonal_unfilled | Comando .uno:polygon_diagonal_unfilled (ver código fuente) |
-| `lc_polygon_unfilled.svg` | `cmd/lc_polygon_unfilled.svg` | `.uno:polygon_unfilled` | polygon_unfilled | Comando .uno:polygon_unfilled (ver código fuente) |
-| `lc_preformattedparastyle.svg` | `cmd/lc_preformattedparastyle.svg` | `.uno:preformattedparastyle` | preformattedparastyle | Comando .uno:preformattedparastyle (ver código fuente) |
-| `lc_presentation.svg` | `cmd/lc_presentation.svg` | `.uno:presentation` | presentation | Comando .uno:presentation (ver código fuente) |
-| `lc_presentationcurrentslide.svg` | `cmd/lc_presentationcurrentslide.svg` | `.uno:presentationcurrentslide` | presentationcurrentslide | Comando .uno:presentationcurrentslide (ver código fuente) |
-| `lc_presentationdialog.svg` | `cmd/lc_presentationdialog.svg` | `.uno:presentationdialog` | presentationdialog | Comando .uno:presentationdialog (ver código fuente) |
-| `lc_presentationlayout.svg` | `cmd/lc_presentationlayout.svg` | `.uno:presentationlayout` | presentationlayout | Comando .uno:presentationlayout (ver código fuente) |
-| `lc_presentationminimizer.svg` | `cmd/lc_presentationminimizer.svg` | `.uno:presentationminimizer` | presentationminimizer | Comando .uno:presentationminimizer (ver código fuente) |
-| `lc_previousannotation.svg` | `cmd/lc_previousannotation.svg` | `.uno:previousannotation` | previousannotation | Comando .uno:previousannotation (ver código fuente) |
-| `lc_previoustrackedchange.svg` | `cmd/lc_previoustrackedchange.svg` | `.uno:previoustrackedchange` | previoustrackedchange | Comando .uno:previoustrackedchange (ver código fuente) |
-| `lc_prevrecord.svg` | `cmd/lc_prevrecord.svg` | `.uno:prevrecord` | prevrecord | Comando .uno:prevrecord (ver código fuente) |
-| `lc_print.svg` | `cmd/lc_print.svg` | `.uno:print` | print | Comando .uno:print (ver código fuente) |
-| `lc_printdefault.svg` | `cmd/lc_printdefault.svg` | `.uno:printdefault` | printdefault | Comando .uno:printdefault (ver código fuente) |
-| `lc_printersetup.svg` | `cmd/lc_printersetup.svg` | `.uno:printersetup` | printersetup | Comando .uno:printersetup (ver código fuente) |
-| `lc_printlayout.svg` | `cmd/lc_printlayout.svg` | `.uno:printlayout` | printlayout | Comando .uno:printlayout (ver código fuente) |
-| `lc_printpreview.svg` | `cmd/lc_printpreview.svg` | `.uno:printpreview` | printpreview | Comando .uno:printpreview (ver código fuente) |
-| `lc_progressbar.svg` | `cmd/lc_progressbar.svg` | `.uno:progressbar` | progressbar | Comando .uno:progressbar (ver código fuente) |
-| `lc_protect.svg` | `cmd/lc_protect.svg` | `.uno:protect` | protect | Comando .uno:protect (ver código fuente) |
-| `lc_protectbookmarks.svg` | `cmd/lc_protectbookmarks.svg` | `.uno:protectbookmarks` | protectbookmarks | Comando .uno:protectbookmarks (ver código fuente) |
-| `lc_protectfields.svg` | `cmd/lc_protectfields.svg` | `.uno:protectfields` | protectfields | Comando .uno:protectfields (ver código fuente) |
-| `lc_protecttracechangemode.svg` | `cmd/lc_protecttracechangemode.svg` | `.uno:protecttracechangemode` | protecttracechangemode | Comando .uno:protecttracechangemode (ver código fuente) |
-| `lc_pushbutton.svg` | `cmd/lc_pushbutton.svg` | `.uno:pushbutton` | pushbutton | Comando .uno:pushbutton (ver código fuente) |
-| `lc_quit.svg` | `cmd/lc_quit.svg` | `.uno:quit` | quit | Comando .uno:quit (ver código fuente) |
-| `lc_quotecharstyle.svg` | `cmd/lc_quotecharstyle.svg` | `.uno:quotecharstyle` | quotecharstyle | Comando .uno:quotecharstyle (ver código fuente) |
-| `lc_quoteparastyle.svg` | `cmd/lc_quoteparastyle.svg` | `.uno:quoteparastyle` | quoteparastyle | Comando .uno:quoteparastyle (ver código fuente) |
-| `lc_radiobutton.svg` | `cmd/lc_radiobutton.svg` | `.uno:radiobutton` | radiobutton | Comando .uno:radiobutton (ver código fuente) |
-| `lc_recalcpivottable.svg` | `cmd/lc_recalcpivottable.svg` | `.uno:recalcpivottable` | recalcpivottable | Comando .uno:recalcpivottable (ver código fuente) |
-| `lc_recentfilelist.svg` | `cmd/lc_recentfilelist.svg` | `.uno:recentfilelist` | recentfilelist | Comando .uno:recentfilelist (ver código fuente) |
-| `lc_recsave.svg` | `cmd/ar/lc_recsave.svg` | `.uno:recsave` | recsave | Comando .uno:recsave (ver código fuente) |
-| `lc_recsave.svg` | `cmd/lc_recsave.svg` | `.uno:recsave` | recsave | Comando .uno:recsave (ver código fuente) |
-| `lc_recsearch.svg` | `cmd/lc_recsearch.svg` | `.uno:recsearch` | recsearch | Comando .uno:recsearch (ver código fuente) |
-| `lc_rect.svg` | `cmd/lc_rect.svg` | `.uno:rect` | rect | Comando .uno:rect (ver código fuente) |
-| `lc_rect_rounded.svg` | `cmd/lc_rect_rounded.svg` | `.uno:rect_rounded` | rect_rounded | Comando .uno:rect_rounded (ver código fuente) |
-| `lc_rect_rounded_unfilled.svg` | `cmd/lc_rect_rounded_unfilled.svg` | `.uno:rect_rounded_unfilled` | rect_rounded_unfilled | Comando .uno:rect_rounded_unfilled (ver código fuente) |
-| `lc_rect_unfilled.svg` | `cmd/lc_rect_unfilled.svg` | `.uno:rect_unfilled` | rect_unfilled | Comando .uno:rect_unfilled (ver código fuente) |
-| `lc_redactdoc.svg` | `cmd/lc_redactdoc.svg` | `.uno:redactdoc` | redactdoc | Comando .uno:redactdoc (ver código fuente) |
-| `lc_redactedexportblack.svg` | `cmd/lc_redactedexportblack.svg` | `.uno:redactedexportblack` | redactedexportblack | Comando .uno:redactedexportblack (ver código fuente) |
-| `lc_redactedexportwhite.svg` | `cmd/lc_redactedexportwhite.svg` | `.uno:redactedexportwhite` | redactedexportwhite | Comando .uno:redactedexportwhite (ver código fuente) |
-| `lc_redo.svg` | `cmd/lc_redo.svg` | `.uno:redo` | redo | Comando .uno:redo (ver código fuente) |
-| `lc_refreshformcontrol.svg` | `cmd/lc_refreshformcontrol.svg` | `.uno:refreshformcontrol` | refreshformcontrol | Comando .uno:refreshformcontrol (ver código fuente) |
-| `lc_rehearsetimings.svg` | `cmd/lc_rehearsetimings.svg` | `.uno:rehearsetimings` | rehearsetimings | Comando .uno:rehearsetimings (ver código fuente) |
-| `lc_rejectalltrackedchanges.svg` | `cmd/lc_rejectalltrackedchanges.svg` | `.uno:rejectalltrackedchanges` | rejectalltrackedchanges | Comando .uno:rejectalltrackedchanges (ver código fuente) |
-| `lc_rejecttrackedchange.svg` | `cmd/lc_rejecttrackedchange.svg` | `.uno:rejecttrackedchange` | rejecttrackedchange | Comando .uno:rejecttrackedchange (ver código fuente) |
-| `lc_rejecttrackedchangetonext.svg` | `cmd/lc_rejecttrackedchangetonext.svg` | `.uno:rejecttrackedchangetonext` | rejecttrackedchangetonext | Comando .uno:rejecttrackedchangetonext (ver código fuente) |
-| `lc_reload.svg` | `cmd/lc_reload.svg` | `.uno:reload` | reload | Comando .uno:reload (ver código fuente) |
-| `lc_remove.svg` | `cmd/lc_remove.svg` | `.uno:remove` | remove | Comando .uno:remove (ver código fuente) |
-| `lc_removebullets.svg` | `cmd/lc_removebullets.svg` | `.uno:removebullets` | removebullets | Comando .uno:removebullets (ver código fuente) |
-| `lc_removebullets.svg` | `cmd/rltb/lc_removebullets.svg` | `.uno:removebullets` | removebullets | Comando .uno:removebullets (ver código fuente) |
-| `lc_removefiltersort.svg` | `cmd/lc_removefiltersort.svg` | `.uno:removefiltersort` | removefiltersort | Comando .uno:removefiltersort (ver código fuente) |
-| `lc_removehyperlink.svg` | `cmd/lc_removehyperlink.svg` | `.uno:removehyperlink` | removehyperlink | Comando .uno:removehyperlink (ver código fuente) |
-| `lc_removetableof.svg` | `cmd/lc_removetableof.svg` | `.uno:removetableof` | removetableof | Comando .uno:removetableof (ver código fuente) |
-| `lc_renamemasterpage.svg` | `cmd/lc_renamemasterpage.svg` | `.uno:renamemasterpage` | renamemasterpage | Comando .uno:renamemasterpage (ver código fuente) |
-| `lc_renameobject.svg` | `cmd/lc_renameobject.svg` | `.uno:renameobject` | renameobject | Comando .uno:renameobject (ver código fuente) |
-| `lc_renamepage.svg` | `cmd/lc_renamepage.svg` | `.uno:renamepage` | renamepage | Comando .uno:renamepage (ver código fuente) |
-| `lc_renameslide.svg` | `cmd/lc_renameslide.svg` | `.uno:renameslide` | renameslide | Comando .uno:renameslide (ver código fuente) |
-| `lc_repeat.svg` | `cmd/lc_repeat.svg` | `.uno:repeat` | repeat | Comando .uno:repeat (ver código fuente) |
-| `lc_replycomment.svg` | `cmd/lc_replycomment.svg` | `.uno:replycomment` | replycomment | Comando .uno:replycomment (ver código fuente) |
-| `lc_reportnavigator.svg` | `cmd/lc_reportnavigator.svg` | `.uno:reportnavigator` | reportnavigator | Comando .uno:reportnavigator (ver código fuente) |
-| `lc_resetattributes.svg` | `cmd/ko/lc_resetattributes.svg` | `.uno:resetattributes` | resetattributes | Comando .uno:resetattributes (ver código fuente) |
-| `lc_resetattributes.svg` | `cmd/lc_resetattributes.svg` | `.uno:resetattributes` | resetattributes | Comando .uno:resetattributes (ver código fuente) |
-| `lc_reverseorder.svg` | `cmd/lc_reverseorder.svg` | `.uno:reverseorder` | reverseorder | Comando .uno:reverseorder (ver código fuente) |
-| `lc_romanliststyle.svg` | `cmd/ar/lc_romanliststyle.svg` | `.uno:romanliststyle` | romanliststyle | Comando .uno:romanliststyle (ver código fuente) |
-| `lc_romanliststyle.svg` | `cmd/lc_romanliststyle.svg` | `.uno:romanliststyle` | romanliststyle | Comando .uno:romanliststyle (ver código fuente) |
-| `lc_romanlowliststyle.svg` | `cmd/ar/lc_romanlowliststyle.svg` | `.uno:romanlowliststyle` | romanlowliststyle | Comando .uno:romanlowliststyle (ver código fuente) |
-| `lc_romanlowliststyle.svg` | `cmd/lc_romanlowliststyle.svg` | `.uno:romanlowliststyle` | romanlowliststyle | Comando .uno:romanlowliststyle (ver código fuente) |
-| `lc_rotateleft.svg` | `cmd/lc_rotateleft.svg` | `.uno:rotateleft` | rotateleft | Comando .uno:rotateleft (ver código fuente) |
-| `lc_rotateright.svg` | `cmd/lc_rotateright.svg` | `.uno:rotateright` | rotateright | Comando .uno:rotateright (ver código fuente) |
-| `lc_ruler.svg` | `cmd/lc_ruler.svg` | `.uno:ruler` | ruler | Comando .uno:ruler (ver código fuente) |
-| `lc_runbasic.svg` | `cmd/lc_runbasic.svg` | `.uno:runbasic` | runbasic | Comando .uno:runbasic (ver código fuente) |
-| `lc_runmacro.svg` | `cmd/lc_runmacro.svg` | `.uno:runmacro` | runmacro | Comando .uno:runmacro (ver código fuente) |
-| `lc_save.svg` | `cmd/lc_save.svg` | `.uno:save` | save | Comando .uno:save (ver código fuente) |
-| `lc_saveacopy.svg` | `cmd/lc_saveacopy.svg` | `.uno:saveacopy` | saveacopy | Comando .uno:saveacopy (ver código fuente) |
-| `lc_saveall.svg` | `cmd/lc_saveall.svg` | `.uno:saveall` | saveall | Comando .uno:saveall (ver código fuente) |
-| `lc_saveas.svg` | `cmd/lc_saveas.svg` | `.uno:saveas` | saveas | Comando .uno:saveas (ver código fuente) |
-| `lc_saveasremote.svg` | `cmd/lc_saveasremote.svg` | `.uno:saveasremote` | saveasremote | Comando .uno:saveasremote (ver código fuente) |
-| `lc_saveastemplate.svg` | `cmd/lc_saveastemplate.svg` | `.uno:saveastemplate` | saveastemplate | Comando .uno:saveastemplate (ver código fuente) |
-| `lc_savebackground.svg` | `cmd/lc_savebackground.svg` | `.uno:savebackground` | savebackground | Comando .uno:savebackground (ver código fuente) |
-| `lc_savebasicas.svg` | `cmd/lc_savebasicas.svg` | `.uno:savebasicas` | savebasicas | Comando .uno:savebasicas (ver código fuente) |
-| `lc_sbaexecutesql.svg` | `cmd/lc_sbaexecutesql.svg` | `.uno:sbaexecutesql` | sbaexecutesql | Comando .uno:sbaexecutesql (ver código fuente) |
-| `lc_sbanativesql.svg` | `cmd/lc_sbanativesql.svg` | `.uno:sbanativesql` | sbanativesql | Comando .uno:sbanativesql (ver código fuente) |
-| `lc_scaletext.svg` | `cmd/ko/lc_scaletext.svg` | `.uno:scaletext` | scaletext | Comando .uno:scaletext (ver código fuente) |
-| `lc_scaletext.svg` | `cmd/lc_scaletext.svg` | `.uno:scaletext` | scaletext | Comando .uno:scaletext (ver código fuente) |
-| `lc_scan.svg` | `cmd/lc_scan.svg` | `.uno:scan` | scan | Comando .uno:scan (ver código fuente) |
-| `lc_scriptorganizer.svg` | `cmd/lc_scriptorganizer.svg` | `.uno:scriptorganizer` | scriptorganizer | Comando .uno:scriptorganizer (ver código fuente) |
-| `lc_scrollbar.svg` | `cmd/lc_scrollbar.svg` | `.uno:scrollbar` | scrollbar | Comando .uno:scrollbar (ver código fuente) |
-| `lc_searchdialog.svg` | `cmd/lc_searchdialog.svg` | `.uno:searchdialog` | searchdialog | Comando .uno:searchdialog (ver código fuente) |
-| `lc_sectionshrink.svg` | `cmd/lc_sectionshrink.svg` | `.uno:sectionshrink` | sectionshrink | Comando .uno:sectionshrink (ver código fuente) |
-| `lc_sectionshrinkbottom.svg` | `cmd/lc_sectionshrinkbottom.svg` | `.uno:sectionshrinkbottom` | sectionshrinkbottom | Comando .uno:sectionshrinkbottom (ver código fuente) |
-| `lc_sectionshrinktop.svg` | `cmd/lc_sectionshrinktop.svg` | `.uno:sectionshrinktop` | sectionshrinktop | Comando .uno:sectionshrinktop (ver código fuente) |
-| `lc_selectall.svg` | `cmd/lc_selectall.svg` | `.uno:selectall` | selectall | Comando .uno:selectall (ver código fuente) |
-| `lc_selectbackground.svg` | `cmd/lc_selectbackground.svg` | `.uno:selectbackground` | selectbackground | Comando .uno:selectbackground (ver código fuente) |
-| `lc_selectdb.svg` | `cmd/lc_selectdb.svg` | `.uno:selectdb` | selectdb | Comando .uno:selectdb (ver código fuente) |
-| `lc_selectobject.svg` | `cmd/lc_selectobject.svg` | `.uno:selectobject` | selectobject | Comando .uno:selectobject (ver código fuente) |
-| `lc_selecttable.svg` | `cmd/lc_selecttable.svg` | `.uno:selecttable` | selecttable | Comando .uno:selecttable (ver código fuente) |
-| `lc_selecttables.svg` | `cmd/lc_selecttables.svg` | `.uno:selecttables` | selecttables | Comando .uno:selecttables (ver código fuente) |
-| `lc_sendfax.svg` | `cmd/lc_sendfax.svg` | `.uno:sendfax` | sendfax | Comando .uno:sendfax (ver código fuente) |
-| `lc_sendmail.svg` | `cmd/lc_sendmail.svg` | `.uno:sendmail` | sendmail | Comando .uno:sendmail (ver código fuente) |
-| `lc_sendtoback.svg` | `cmd/lc_sendtoback.svg` | `.uno:sendtoback` | sendtoback | Comando .uno:sendtoback (ver código fuente) |
-| `lc_setborderstyle.svg` | `cmd/lc_setborderstyle.svg` | `.uno:setborderstyle` | setborderstyle | Comando .uno:setborderstyle (ver código fuente) |
-| `lc_setdocumentproperties.svg` | `cmd/lc_setdocumentproperties.svg` | `.uno:setdocumentproperties` | setdocumentproperties | Comando .uno:setdocumentproperties (ver código fuente) |
-| `lc_setminimalcolumnwidth.svg` | `cmd/lc_setminimalcolumnwidth.svg` | `.uno:setminimalcolumnwidth` | setminimalcolumnwidth | Comando .uno:setminimalcolumnwidth (ver código fuente) |
-| `lc_setminimalrowheight.svg` | `cmd/lc_setminimalrowheight.svg` | `.uno:setminimalrowheight` | setminimalrowheight | Comando .uno:setminimalrowheight (ver código fuente) |
-| `lc_setobjecttobackground.svg` | `cmd/lc_setobjecttobackground.svg` | `.uno:setobjecttobackground` | setobjecttobackground | Comando .uno:setobjecttobackground (ver código fuente) |
-| `lc_setobjecttoforeground.svg` | `cmd/lc_setobjecttoforeground.svg` | `.uno:setobjecttoforeground` | setobjecttoforeground | Comando .uno:setobjecttoforeground (ver código fuente) |
-| `lc_setoptimalcolumnwidth.svg` | `cmd/lc_setoptimalcolumnwidth.svg` | `.uno:setoptimalcolumnwidth` | setoptimalcolumnwidth | Comando .uno:setoptimalcolumnwidth (ver código fuente) |
-| `lc_setoptimalrowheight.svg` | `cmd/lc_setoptimalrowheight.svg` | `.uno:setoptimalrowheight` | setoptimalrowheight | Comando .uno:setoptimalrowheight (ver código fuente) |
-| `lc_setoutline.svg` | `cmd/lc_setoutline.svg` | `.uno:setoutline` | setoutline | Comando .uno:setoutline (ver código fuente) |
-| `lc_setoutline.svg` | `cmd/rltb/lc_setoutline.svg` | `.uno:setoutline` | setoutline | Comando .uno:setoutline (ver código fuente) |
-| `lc_setreminder.svg` | `cmd/lc_setreminder.svg` | `.uno:setreminder` | setreminder | Comando .uno:setreminder (ver código fuente) |
-| `lc_shadowcursor.svg` | `cmd/lc_shadowcursor.svg` | `.uno:shadowcursor` | shadowcursor | Comando .uno:shadowcursor (ver código fuente) |
-| `lc_shadowed.svg` | `cmd/ko/lc_shadowed.svg` | `.uno:shadowed` | shadowed | Comando .uno:shadowed (ver código fuente) |
-| `lc_shadowed.svg` | `cmd/lc_shadowed.svg` | `.uno:shadowed` | shadowed | Comando .uno:shadowed (ver código fuente) |
-| `lc_sharedocument.svg` | `cmd/lc_sharedocument.svg` | `.uno:sharedocument` | sharedocument | Comando .uno:sharedocument (ver código fuente) |
-| `lc_shear.svg` | `cmd/lc_shear.svg` | `.uno:shear` | shear | Comando .uno:shear (ver código fuente) |
-| `lc_shell3d.svg` | `cmd/lc_shell3d.svg` | `.uno:shell3d` | shell3d | Comando .uno:shell3d (ver código fuente) |
-| `lc_shortcutkeysdialog.svg` | `cmd/lc_shortcutkeysdialog.svg` | `.uno:shortcutkeysdialog` | shortcutkeysdialog | Comando .uno:shortcutkeysdialog (ver código fuente) |
-| `lc_show.svg` | `cmd/lc_show.svg` | `.uno:show` | show | Comando .uno:show (ver código fuente) |
-| `lc_showannotations.svg` | `cmd/lc_showannotations.svg` | `.uno:showannotations` | showannotations | Comando .uno:showannotations (ver código fuente) |
-| `lc_showbookview.svg` | `cmd/lc_showbookview.svg` | `.uno:showbookview` | showbookview | Comando .uno:showbookview (ver código fuente) |
-| `lc_showcolumn.svg` | `cmd/lc_showcolumn.svg` | `.uno:showcolumn` | showcolumn | Comando .uno:showcolumn (ver código fuente) |
-| `lc_showdatanavigator.svg` | `cmd/lc_showdatanavigator.svg` | `.uno:showdatanavigator` | showdatanavigator | Comando .uno:showdatanavigator (ver código fuente) |
-| `lc_showdependents.svg` | `cmd/lc_showdependents.svg` | `.uno:showdependents` | showdependents | Comando .uno:showdependents (ver código fuente) |
-| `lc_showdetail.svg` | `cmd/lc_showdetail.svg` | `.uno:showdetail` | showdetail | Comando .uno:showdetail (ver código fuente) |
-| `lc_showerrors.svg` | `cmd/lc_showerrors.svg` | `.uno:showerrors` | showerrors | Comando .uno:showerrors (ver código fuente) |
-| `lc_showfmexplorer.svg` | `cmd/lc_showfmexplorer.svg` | `.uno:showfmexplorer` | showfmexplorer | Comando .uno:showfmexplorer (ver código fuente) |
-| `lc_showinvalid.svg` | `cmd/lc_showinvalid.svg` | `.uno:showinvalid` | showinvalid | Comando .uno:showinvalid (ver código fuente) |
-| `lc_showmultiplepages.svg` | `cmd/lc_showmultiplepages.svg` | `.uno:showmultiplepages` | showmultiplepages | Comando .uno:showmultiplepages (ver código fuente) |
-| `lc_shownote.svg` | `cmd/lc_shownote.svg` | `.uno:shownote` | shownote | Comando .uno:shownote (ver código fuente) |
-| `lc_showprecedents.svg` | `cmd/lc_showprecedents.svg` | `.uno:showprecedents` | showprecedents | Comando .uno:showprecedents (ver código fuente) |
-| `lc_showrow.svg` | `cmd/lc_showrow.svg` | `.uno:showrow` | showrow | Comando .uno:showrow (ver código fuente) |
-| `lc_showsinglepage.svg` | `cmd/lc_showsinglepage.svg` | `.uno:showsinglepage` | showsinglepage | Comando .uno:showsinglepage (ver código fuente) |
-| `lc_showslide.svg` | `cmd/lc_showslide.svg` | `.uno:showslide` | showslide | Comando .uno:showslide (ver código fuente) |
-| `lc_showtoolbar.svg` | `cmd/lc_showtoolbar.svg` | `.uno:showtoolbar` | showtoolbar | Comando .uno:showtoolbar (ver código fuente) |
-| `lc_showtrackedchanges.svg` | `cmd/lc_showtrackedchanges.svg` | `.uno:showtrackedchanges` | showtrackedchanges | Comando .uno:showtrackedchanges (ver código fuente) |
-| `lc_showtwopages.svg` | `cmd/lc_showtwopages.svg` | `.uno:showtwopages` | showtwopages | Comando .uno:showtwopages (ver código fuente) |
-| `lc_showwhitespace.svg` | `cmd/lc_showwhitespace.svg` | `.uno:showwhitespace` | showwhitespace | Comando .uno:showwhitespace (ver código fuente) |
-| `lc_shrink.svg` | `cmd/ko/lc_shrink.svg` | `.uno:shrink` | shrink | Comando .uno:shrink (ver código fuente) |
-| `lc_shrink.svg` | `cmd/lc_shrink.svg` | `.uno:shrink` | shrink | Comando .uno:shrink (ver código fuente) |
-| `lc_sidebar.svg` | `cmd/lc_sidebar.svg` | `.uno:sidebar` | sidebar | Comando .uno:sidebar (ver código fuente) |
-| `lc_signature.svg` | `cmd/lc_signature.svg` | `.uno:signature` | signature | Comando .uno:signature (ver código fuente) |
-| `lc_signaturelinedialog.svg` | `cmd/lc_signaturelinedialog.svg` | `.uno:signaturelinedialog` | signaturelinedialog | Comando .uno:signaturelinedialog (ver código fuente) |
-| `lc_signpdf.svg` | `cmd/lc_signpdf.svg` | `.uno:signpdf` | signpdf | Comando .uno:signpdf (ver código fuente) |
-| `lc_slidechangewindow.svg` | `cmd/lc_slidechangewindow.svg` | `.uno:slidechangewindow` | slidechangewindow | Comando .uno:slidechangewindow (ver código fuente) |
-| `lc_slidemasterpage.svg` | `cmd/lc_slidemasterpage.svg` | `.uno:slidemasterpage` | slidemasterpage | Comando .uno:slidemasterpage (ver código fuente) |
-| `lc_slidesetup.svg` | `cmd/lc_slidesetup.svg` | `.uno:slidesetup` | slidesetup | Comando .uno:slidesetup (ver código fuente) |
-| `lc_smallcaps.svg` | `cmd/lc_smallcaps.svg` | `.uno:smallcaps` | smallcaps | Comando .uno:smallcaps (ver código fuente) |
-| `lc_smallestheight.svg` | `cmd/lc_smallestheight.svg` | `.uno:smallestheight` | smallestheight | Comando .uno:smallestheight (ver código fuente) |
-| `lc_smallestwidth.svg` | `cmd/lc_smallestwidth.svg` | `.uno:smallestwidth` | smallestwidth | Comando .uno:smallestwidth (ver código fuente) |
-| `lc_snapborder.svg` | `cmd/lc_snapborder.svg` | `.uno:snapborder` | snapborder | Comando .uno:snapborder (ver código fuente) |
-| `lc_snapframe.svg` | `cmd/lc_snapframe.svg` | `.uno:snapframe` | snapframe | Comando .uno:snapframe (ver código fuente) |
-| `lc_snappoints.svg` | `cmd/lc_snappoints.svg` | `.uno:snappoints` | snappoints | Comando .uno:snappoints (ver código fuente) |
-| `lc_solidcreate.svg` | `cmd/lc_solidcreate.svg` | `.uno:solidcreate` | solidcreate | Comando .uno:solidcreate (ver código fuente) |
-| `lc_solverdialog.svg` | `cmd/lc_solverdialog.svg` | `.uno:solverdialog` | solverdialog | Comando .uno:solverdialog (ver código fuente) |
-| `lc_sortascending.svg` | `cmd/ko/lc_sortascending.svg` | `.uno:sortascending` | sortascending | Comando .uno:sortascending (ver código fuente) |
-| `lc_sortascending.svg` | `cmd/lc_sortascending.svg` | `.uno:sortascending` | sortascending | Comando .uno:sortascending (ver código fuente) |
-| `lc_sortdescending.svg` | `cmd/ko/lc_sortdescending.svg` | `.uno:sortdescending` | sortdescending | Comando .uno:sortdescending (ver código fuente) |
-| `lc_sortdescending.svg` | `cmd/lc_sortdescending.svg` | `.uno:sortdescending` | sortdescending | Comando .uno:sortdescending (ver código fuente) |
-| `lc_sourcecharstyle.svg` | `cmd/lc_sourcecharstyle.svg` | `.uno:sourcecharstyle` | sourcecharstyle | Comando .uno:sourcecharstyle (ver código fuente) |
-| `lc_spacepara1.svg` | `cmd/lc_spacepara1.svg` | `.uno:spacepara1` | spacepara1 | Comando .uno:spacepara1 (ver código fuente) |
-| `lc_spacepara15.svg` | `cmd/lc_spacepara15.svg` | `.uno:spacepara15` | spacepara15 | Comando .uno:spacepara15 (ver código fuente) |
-| `lc_spacepara2.svg` | `cmd/lc_spacepara2.svg` | `.uno:spacepara2` | spacepara2 | Comando .uno:spacepara2 (ver código fuente) |
-| `lc_spacing.svg` | `cmd/lc_spacing.svg` | `.uno:spacing` | spacing | Comando .uno:spacing (ver código fuente) |
-| `lc_spelling.svg` | `cmd/lc_spelling.svg` | `.uno:spelling` | spelling | Comando .uno:spelling (ver código fuente) |
-| `lc_spellonline.svg` | `cmd/lc_spellonline.svg` | `.uno:spellonline` | spellonline | Comando .uno:spellonline (ver código fuente) |
-| `lc_sphere.svg` | `cmd/lc_sphere.svg` | `.uno:sphere` | sphere | Comando .uno:sphere (ver código fuente) |
-| `lc_spinbutton.svg` | `cmd/lc_spinbutton.svg` | `.uno:spinbutton` | spinbutton | Comando .uno:spinbutton (ver código fuente) |
-| `lc_splitcell.svg` | `cmd/lc_splitcell.svg` | `.uno:splitcell` | splitcell | Comando .uno:splitcell (ver código fuente) |
-| `lc_splittable.svg` | `cmd/lc_splittable.svg` | `.uno:splittable` | splittable | Comando .uno:splittable (ver código fuente) |
-| `lc_splitwindow.svg` | `cmd/lc_splitwindow.svg` | `.uno:splitwindow` | splitwindow | Comando .uno:splitwindow (ver código fuente) |
-| `lc_square.svg` | `cmd/lc_square.svg` | `.uno:square` | square | Comando .uno:square (ver código fuente) |
-| `lc_square_rounded.svg` | `cmd/lc_square_rounded.svg` | `.uno:square_rounded` | square_rounded | Comando .uno:square_rounded (ver código fuente) |
-| `lc_square_rounded_unfilled.svg` | `cmd/lc_square_rounded_unfilled.svg` | `.uno:square_rounded_unfilled` | square_rounded_unfilled | Comando .uno:square_rounded_unfilled (ver código fuente) |
-| `lc_square_unfilled.svg` | `cmd/lc_square_unfilled.svg` | `.uno:square_unfilled` | square_unfilled | Comando .uno:square_unfilled (ver código fuente) |
-| `lc_stackwindow.svg` | `cmd/lc_stackwindow.svg` | `.uno:stackwindow` | stackwindow | Comando .uno:stackwindow (ver código fuente) |
-| `lc_starshapes.bang.svg` | `cmd/lc_starshapes.bang.svg` | `.uno:starshapes.bang` | starshapes.bang | Comando .uno:starshapes.bang (ver código fuente) |
-| `lc_starshapes.concave-star6.svg` | `cmd/lc_starshapes.concave-star6.svg` | `.uno:starshapes.concave-star6` | starshapes.concave-star6 | Comando .uno:starshapes.concave-star6 (ver código fuente) |
-| `lc_starshapes.doorplate.svg` | `cmd/lc_starshapes.doorplate.svg` | `.uno:starshapes.doorplate` | starshapes.doorplate | Comando .uno:starshapes.doorplate (ver código fuente) |
-| `lc_starshapes.horizontal-scroll.svg` | `cmd/lc_starshapes.horizontal-scroll.svg` | `.uno:starshapes.horizontal-scroll` | starshapes.horizontal-scroll | Comando .uno:starshapes.horizontal-scroll (ver código fuente) |
-| `lc_starshapes.signet.svg` | `cmd/lc_starshapes.signet.svg` | `.uno:starshapes.signet` | starshapes.signet | Comando .uno:starshapes.signet (ver código fuente) |
-| `lc_starshapes.star12.svg` | `cmd/lc_starshapes.star12.svg` | `.uno:starshapes.star12` | starshapes.star12 | Comando .uno:starshapes.star12 (ver código fuente) |
-| `lc_starshapes.star24.svg` | `cmd/lc_starshapes.star24.svg` | `.uno:starshapes.star24` | starshapes.star24 | Comando .uno:starshapes.star24 (ver código fuente) |
-| `lc_starshapes.star4.svg` | `cmd/lc_starshapes.star4.svg` | `.uno:starshapes.star4` | starshapes.star4 | Comando .uno:starshapes.star4 (ver código fuente) |
-| `lc_starshapes.star5.svg` | `cmd/lc_starshapes.star5.svg` | `.uno:starshapes.star5` | starshapes.star5 | Comando .uno:starshapes.star5 (ver código fuente) |
-| `lc_starshapes.star6.svg` | `cmd/lc_starshapes.star6.svg` | `.uno:starshapes.star6` | starshapes.star6 | Comando .uno:starshapes.star6 (ver código fuente) |
-| `lc_starshapes.star8.svg` | `cmd/lc_starshapes.star8.svg` | `.uno:starshapes.star8` | starshapes.star8 | Comando .uno:starshapes.star8 (ver código fuente) |
-| `lc_starshapes.svg` | `cmd/lc_starshapes.svg` | `.uno:starshapes` | starshapes | Comando .uno:starshapes (ver código fuente) |
-| `lc_starshapes.vertical-scroll.svg` | `cmd/lc_starshapes.vertical-scroll.svg` | `.uno:starshapes.vertical-scroll` | starshapes.vertical-scroll | Comando .uno:starshapes.vertical-scroll (ver código fuente) |
-| `lc_statisticsmenu.svg` | `cmd/lc_statisticsmenu.svg` | `.uno:statisticsmenu` | statisticsmenu | Comando .uno:statisticsmenu (ver código fuente) |
-| `lc_strikeout.svg` | `cmd/ko/lc_strikeout.svg` | `.uno:strikeout` | strikeout | Comando .uno:strikeout (ver código fuente) |
-| `lc_strikeout.svg` | `cmd/lc_strikeout.svg` | `.uno:strikeout` | strikeout | Comando .uno:strikeout (ver código fuente) |
-| `lc_strongemphasischarstyle.svg` | `cmd/lc_strongemphasischarstyle.svg` | `.uno:strongemphasischarstyle` | strongemphasischarstyle | Comando .uno:strongemphasischarstyle (ver código fuente) |
-| `lc_styleapply.svg` | `cmd/lc_styleapply.svg` | `.uno:styleapply` | styleapply | Comando .uno:styleapply (ver código fuente) |
-| `lc_stylenewbyexample.svg` | `cmd/ko/lc_stylenewbyexample.svg` | `.uno:stylenewbyexample` | stylenewbyexample | Comando .uno:stylenewbyexample (ver código fuente) |
-| `lc_stylenewbyexample.svg` | `cmd/lc_stylenewbyexample.svg` | `.uno:stylenewbyexample` | stylenewbyexample | Comando .uno:stylenewbyexample (ver código fuente) |
-| `lc_styleupdatebyexample.svg` | `cmd/ko/lc_styleupdatebyexample.svg` | `.uno:styleupdatebyexample` | styleupdatebyexample | Comando .uno:styleupdatebyexample (ver código fuente) |
-| `lc_styleupdatebyexample.svg` | `cmd/lc_styleupdatebyexample.svg` | `.uno:styleupdatebyexample` | styleupdatebyexample | Comando .uno:styleupdatebyexample (ver código fuente) |
-| `lc_subscript.svg` | `cmd/lc_subscript.svg` | `.uno:subscript` | subscript | Comando .uno:subscript (ver código fuente) |
-| `lc_substract.svg` | `cmd/lc_substract.svg` | `.uno:substract` | substract | Comando .uno:substract (ver código fuente) |
-| `lc_subtitleparastyle.svg` | `cmd/lc_subtitleparastyle.svg` | `.uno:subtitleparastyle` | subtitleparastyle | Comando .uno:subtitleparastyle (ver código fuente) |
-| `lc_superscript.svg` | `cmd/lc_superscript.svg` | `.uno:superscript` | superscript | Comando .uno:superscript (ver código fuente) |
-| `lc_switchcontroldesignmode.svg` | `cmd/lc_switchcontroldesignmode.svg` | `.uno:switchcontroldesignmode` | switchcontroldesignmode | Comando .uno:switchcontroldesignmode (ver código fuente) |
-| `lc_switchxformsdesignmode.svg` | `cmd/lc_switchxformsdesignmode.svg` | `.uno:switchxformsdesignmode` | switchxformsdesignmode | Comando .uno:switchxformsdesignmode (ver código fuente) |
-| `lc_symbolshapes.brace-pair.svg` | `cmd/lc_symbolshapes.brace-pair.svg` | `.uno:symbolshapes.brace-pair` | symbolshapes.brace-pair | Comando .uno:symbolshapes.brace-pair (ver código fuente) |
-| `lc_symbolshapes.bracket-pair.svg` | `cmd/lc_symbolshapes.bracket-pair.svg` | `.uno:symbolshapes.bracket-pair` | symbolshapes.bracket-pair | Comando .uno:symbolshapes.bracket-pair (ver código fuente) |
-| `lc_symbolshapes.cloud.svg` | `cmd/lc_symbolshapes.cloud.svg` | `.uno:symbolshapes.cloud` | symbolshapes.cloud | Comando .uno:symbolshapes.cloud (ver código fuente) |
-| `lc_symbolshapes.diamond-bevel.svg` | `cmd/lc_symbolshapes.diamond-bevel.svg` | `.uno:symbolshapes.diamond-bevel` | symbolshapes.diamond-bevel | Comando .uno:symbolshapes.diamond-bevel (ver código fuente) |
-| `lc_symbolshapes.flower.svg` | `cmd/lc_symbolshapes.flower.svg` | `.uno:symbolshapes.flower` | symbolshapes.flower | Comando .uno:symbolshapes.flower (ver código fuente) |
-| `lc_symbolshapes.forbidden.svg` | `cmd/lc_symbolshapes.forbidden.svg` | `.uno:symbolshapes.forbidden` | symbolshapes.forbidden | Comando .uno:symbolshapes.forbidden (ver código fuente) |
-| `lc_symbolshapes.heart.svg` | `cmd/lc_symbolshapes.heart.svg` | `.uno:symbolshapes.heart` | symbolshapes.heart | Comando .uno:symbolshapes.heart (ver código fuente) |
-| `lc_symbolshapes.left-brace.svg` | `cmd/lc_symbolshapes.left-brace.svg` | `.uno:symbolshapes.left-brace` | symbolshapes.left-brace | Comando .uno:symbolshapes.left-brace (ver código fuente) |
-| `lc_symbolshapes.left-bracket.svg` | `cmd/lc_symbolshapes.left-bracket.svg` | `.uno:symbolshapes.left-bracket` | symbolshapes.left-bracket | Comando .uno:symbolshapes.left-bracket (ver código fuente) |
-| `lc_symbolshapes.lightning.svg` | `cmd/lc_symbolshapes.lightning.svg` | `.uno:symbolshapes.lightning` | symbolshapes.lightning | Comando .uno:symbolshapes.lightning (ver código fuente) |
-| `lc_symbolshapes.moon.svg` | `cmd/lc_symbolshapes.moon.svg` | `.uno:symbolshapes.moon` | symbolshapes.moon | Comando .uno:symbolshapes.moon (ver código fuente) |
-| `lc_symbolshapes.octagon-bevel.svg` | `cmd/lc_symbolshapes.octagon-bevel.svg` | `.uno:symbolshapes.octagon-bevel` | symbolshapes.octagon-bevel | Comando .uno:symbolshapes.octagon-bevel (ver código fuente) |
-| `lc_symbolshapes.puzzle.svg` | `cmd/lc_symbolshapes.puzzle.svg` | `.uno:symbolshapes.puzzle` | symbolshapes.puzzle | Comando .uno:symbolshapes.puzzle (ver código fuente) |
-| `lc_symbolshapes.quad-bevel.svg` | `cmd/lc_symbolshapes.quad-bevel.svg` | `.uno:symbolshapes.quad-bevel` | symbolshapes.quad-bevel | Comando .uno:symbolshapes.quad-bevel (ver código fuente) |
-| `lc_symbolshapes.right-brace.svg` | `cmd/lc_symbolshapes.right-brace.svg` | `.uno:symbolshapes.right-brace` | symbolshapes.right-brace | Comando .uno:symbolshapes.right-brace (ver código fuente) |
-| `lc_symbolshapes.right-bracket.svg` | `cmd/lc_symbolshapes.right-bracket.svg` | `.uno:symbolshapes.right-bracket` | symbolshapes.right-bracket | Comando .uno:symbolshapes.right-bracket (ver código fuente) |
-| `lc_symbolshapes.sun.svg` | `cmd/lc_symbolshapes.sun.svg` | `.uno:symbolshapes.sun` | symbolshapes.sun | Comando .uno:symbolshapes.sun (ver código fuente) |
-| `lc_symbolshapes.svg` | `cmd/lc_symbolshapes.svg` | `.uno:symbolshapes` | symbolshapes | Comando .uno:symbolshapes (ver código fuente) |
-| `lc_tabdialog.svg` | `cmd/lc_tabdialog.svg` | `.uno:tabdialog` | tabdialog | Comando .uno:tabdialog (ver código fuente) |
-| `lc_tabledeselectall.svg` | `cmd/lc_tabledeselectall.svg` | `.uno:tabledeselectall` | tabledeselectall | Comando .uno:tabledeselectall (ver código fuente) |
-| `lc_tabledesign.svg` | `cmd/lc_tabledesign.svg` | `.uno:tabledesign` | tabledesign | Comando .uno:tabledesign (ver código fuente) |
-| `lc_tabledialog.svg` | `cmd/lc_tabledialog.svg` | `.uno:tabledialog` | tabledialog | Comando .uno:tabledialog (ver código fuente) |
-| `lc_tablemodefix.svg` | `cmd/lc_tablemodefix.svg` | `.uno:tablemodefix` | tablemodefix | Comando .uno:tablemodefix (ver código fuente) |
-| `lc_tablemodefixprop.svg` | `cmd/lc_tablemodefixprop.svg` | `.uno:tablemodefixprop` | tablemodefixprop | Comando .uno:tablemodefixprop (ver código fuente) |
-| `lc_tablemodevariable.svg` | `cmd/lc_tablemodevariable.svg` | `.uno:tablemodevariable` | tablemodevariable | Comando .uno:tablemodevariable (ver código fuente) |
-| `lc_tablenumberformatdialog.svg` | `cmd/lc_tablenumberformatdialog.svg` | `.uno:tablenumberformatdialog` | tablenumberformatdialog | Comando .uno:tablenumberformatdialog (ver código fuente) |
-| `lc_tableselectall.svg` | `cmd/lc_tableselectall.svg` | `.uno:tableselectall` | tableselectall | Comando .uno:tableselectall (ver código fuente) |
-| `lc_templatemanager.svg` | `cmd/lc_templatemanager.svg` | `.uno:templatemanager` | templatemanager | Comando .uno:templatemanager (ver código fuente) |
-| `lc_testmode.svg` | `cmd/lc_testmode.svg` | `.uno:testmode` | testmode | Comando .uno:testmode (ver código fuente) |
-| `lc_text.svg` | `cmd/ko/lc_text.svg` | `.uno:text` | text | Comando .uno:text (ver código fuente) |
-| `lc_text.svg` | `cmd/lc_text.svg` | `.uno:text` | text | Comando .uno:text (ver código fuente) |
-| `lc_text_marquee.svg` | `cmd/ko/lc_text_marquee.svg` | `.uno:text_marquee` | text_marquee | Comando .uno:text_marquee (ver código fuente) |
-| `lc_text_marquee.svg` | `cmd/lc_text_marquee.svg` | `.uno:text_marquee` | text_marquee | Comando .uno:text_marquee (ver código fuente) |
-| `lc_textbodyparastyle.svg` | `cmd/lc_textbodyparastyle.svg` | `.uno:textbodyparastyle` | textbodyparastyle | Comando .uno:textbodyparastyle (ver código fuente) |
-| `lc_textdirectionlefttoright.svg` | `cmd/ko/lc_textdirectionlefttoright.svg` | `.uno:textdirectionlefttoright` | textdirectionlefttoright | Comando .uno:textdirectionlefttoright (ver código fuente) |
-| `lc_textdirectionlefttoright.svg` | `cmd/lc_textdirectionlefttoright.svg` | `.uno:textdirectionlefttoright` | textdirectionlefttoright | Comando .uno:textdirectionlefttoright (ver código fuente) |
-| `lc_textdirectiontoptobottom.svg` | `cmd/ko/lc_textdirectiontoptobottom.svg` | `.uno:textdirectiontoptobottom` | textdirectiontoptobottom | Comando .uno:textdirectiontoptobottom (ver código fuente) |
-| `lc_textdirectiontoptobottom.svg` | `cmd/lc_textdirectiontoptobottom.svg` | `.uno:textdirectiontoptobottom` | textdirectiontoptobottom | Comando .uno:textdirectiontoptobottom (ver código fuente) |
-| `lc_texttocolumns.svg` | `cmd/lc_texttocolumns.svg` | `.uno:texttocolumns` | texttocolumns | Comando .uno:texttocolumns (ver código fuente) |
-| `lc_thesaurus.svg` | `cmd/lc_thesaurus.svg` | `.uno:thesaurus` | thesaurus | Comando .uno:thesaurus (ver código fuente) |
-| `lc_timefield.svg` | `cmd/lc_timefield.svg` | `.uno:timefield` | timefield | Comando .uno:timefield (ver código fuente) |
-| `lc_titlepagedialog.svg` | `cmd/lc_titlepagedialog.svg` | `.uno:titlepagedialog` | titlepagedialog | Comando .uno:titlepagedialog (ver código fuente) |
-| `lc_titleparastyle.svg` | `cmd/lc_titleparastyle.svg` | `.uno:titleparastyle` | titleparastyle | Comando .uno:titleparastyle (ver código fuente) |
-| `lc_toggleanchortype.svg` | `cmd/lc_toggleanchortype.svg` | `.uno:toggleanchortype` | toggleanchortype | Comando .uno:toggleanchortype (ver código fuente) |
-| `lc_toggleaxistitle.svg` | `cmd/lc_toggleaxistitle.svg` | `.uno:toggleaxistitle` | toggleaxistitle | Comando .uno:toggleaxistitle (ver código fuente) |
-| `lc_togglebreakpoint.svg` | `cmd/lc_togglebreakpoint.svg` | `.uno:togglebreakpoint` | togglebreakpoint | Comando .uno:togglebreakpoint (ver código fuente) |
-| `lc_toggleformula.svg` | `cmd/lc_toggleformula.svg` | `.uno:toggleformula` | toggleformula | Comando .uno:toggleformula (ver código fuente) |
-| `lc_togglegridhorizontal.svg` | `cmd/lc_togglegridhorizontal.svg` | `.uno:togglegridhorizontal` | togglegridhorizontal | Comando .uno:togglegridhorizontal (ver código fuente) |
-| `lc_togglegridvertical.svg` | `cmd/lc_togglegridvertical.svg` | `.uno:togglegridvertical` | togglegridvertical | Comando .uno:togglegridvertical (ver código fuente) |
-| `lc_togglelegend.svg` | `cmd/lc_togglelegend.svg` | `.uno:togglelegend` | togglelegend | Comando .uno:togglelegend (ver código fuente) |
-| `lc_togglemergecells.svg` | `cmd/lc_togglemergecells.svg` | `.uno:togglemergecells` | togglemergecells | Comando .uno:togglemergecells (ver código fuente) |
-| `lc_toggleobjectbeziermode.svg` | `cmd/lc_toggleobjectbeziermode.svg` | `.uno:toggleobjectbeziermode` | toggleobjectbeziermode | Comando .uno:toggleobjectbeziermode (ver código fuente) |
-| `lc_toggleobjectrotatemode.svg` | `cmd/lc_toggleobjectrotatemode.svg` | `.uno:toggleobjectrotatemode` | toggleobjectrotatemode | Comando .uno:toggleobjectrotatemode (ver código fuente) |
-| `lc_togglesheetgrid.svg` | `cmd/lc_togglesheetgrid.svg` | `.uno:togglesheetgrid` | togglesheetgrid | Comando .uno:togglesheetgrid (ver código fuente) |
-| `lc_toggletabbarvisibility.svg` | `cmd/lc_toggletabbarvisibility.svg` | `.uno:toggletabbarvisibility` | toggletabbarvisibility | Comando .uno:toggletabbarvisibility (ver código fuente) |
-| `lc_toggletitle.svg` | `cmd/lc_toggletitle.svg` | `.uno:toggletitle` | toggletitle | Comando .uno:toggletitle (ver código fuente) |
-| `lc_toolbarmode.svg` | `cmd/lc_toolbarmode.svg` | `.uno:toolbarmode` | toolbarmode | Comando .uno:toolbarmode (ver código fuente) |
-| `lc_toolprotectiondocument.svg` | `cmd/lc_toolprotectiondocument.svg` | `.uno:toolprotectiondocument` | toolprotectiondocument | Comando .uno:toolprotectiondocument (ver código fuente) |
-| `lc_torus.svg` | `cmd/lc_torus.svg` | `.uno:torus` | torus | Comando .uno:torus (ver código fuente) |
-| `lc_trackchanges.svg` | `cmd/lc_trackchanges.svg` | `.uno:trackchanges` | trackchanges | Comando .uno:trackchanges (ver código fuente) |
-| `lc_trackchangesbar.svg` | `cmd/lc_trackchangesbar.svg` | `.uno:trackchangesbar` | trackchangesbar | Comando .uno:trackchangesbar (ver código fuente) |
-| `lc_transformdialog.svg` | `cmd/lc_transformdialog.svg` | `.uno:transformdialog` | transformdialog | Comando .uno:transformdialog (ver código fuente) |
-| `lc_underline.svg` | `cmd/es/lc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (ver código fuente) |
-| `lc_underline.svg` | `cmd/hu/lc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (ver código fuente) |
-| `lc_underline.svg` | `cmd/km/lc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (ver código fuente) |
-| `lc_underline.svg` | `cmd/ko/lc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (ver código fuente) |
-| `lc_underline.svg` | `cmd/lc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (ver código fuente) |
-| `lc_underline.svg` | `cmd/nl/lc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (ver código fuente) |
-| `lc_underline.svg` | `cmd/pl/lc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (ver código fuente) |
-| `lc_underline.svg` | `cmd/ru/lc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (ver código fuente) |
-| `lc_underlinedouble.svg` | `cmd/es/lc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (ver código fuente) |
-| `lc_underlinedouble.svg` | `cmd/hu/lc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (ver código fuente) |
-| `lc_underlinedouble.svg` | `cmd/km/lc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (ver código fuente) |
-| `lc_underlinedouble.svg` | `cmd/ko/lc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (ver código fuente) |
-| `lc_underlinedouble.svg` | `cmd/lc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (ver código fuente) |
-| `lc_underlinedouble.svg` | `cmd/nl/lc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (ver código fuente) |
-| `lc_underlinedouble.svg` | `cmd/pl/lc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (ver código fuente) |
-| `lc_underlinedouble.svg` | `cmd/ru/lc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (ver código fuente) |
-| `lc_undo.svg` | `cmd/lc_undo.svg` | `.uno:undo` | undo | Comando .uno:undo (ver código fuente) |
-| `lc_ungroup.svg` | `cmd/lc_ungroup.svg` | `.uno:ungroup` | ungroup | Comando .uno:ungroup (ver código fuente) |
-| `lc_unhainframes.svg` | `cmd/lc_unhainframes.svg` | `.uno:unhainframes` | unhainframes | Comando .uno:unhainframes (ver código fuente) |
-| `lc_unsetcellsreadonly.svg` | `cmd/lc_unsetcellsreadonly.svg` | `.uno:unsetcellsreadonly` | unsetcellsreadonly | Comando .uno:unsetcellsreadonly (ver código fuente) |
-| `lc_updatecurindex.svg` | `cmd/lc_updatecurindex.svg` | `.uno:updatecurindex` | updatecurindex | Comando .uno:updatecurindex (ver código fuente) |
-| `lc_upsearch.svg` | `cmd/lc_upsearch.svg` | `.uno:upsearch` | upsearch | Comando .uno:upsearch (ver código fuente) |
-| `lc_urlbutton.svg` | `cmd/lc_urlbutton.svg` | `.uno:urlbutton` | urlbutton | Comando .uno:urlbutton (ver código fuente) |
-| `lc_validation.svg` | `cmd/lc_validation.svg` | `.uno:validation` | validation | Comando .uno:validation (ver código fuente) |
-| `lc_versiondialog.svg` | `cmd/lc_versiondialog.svg` | `.uno:versiondialog` | versiondialog | Comando .uno:versiondialog (ver código fuente) |
-| `lc_verticalcaption.svg` | `cmd/lc_verticalcaption.svg` | `.uno:verticalcaption` | verticalcaption | Comando .uno:verticalcaption (ver código fuente) |
-| `lc_verticaltext.svg` | `cmd/ko/lc_verticaltext.svg` | `.uno:verticaltext` | verticaltext | Comando .uno:verticaltext (ver código fuente) |
-| `lc_verticaltext.svg` | `cmd/lc_verticaltext.svg` | `.uno:verticaltext` | verticaltext | Comando .uno:verticaltext (ver código fuente) |
-| `lc_verticaltextfittosizetool.svg` | `cmd/lc_verticaltextfittosizetool.svg` | `.uno:verticaltextfittosizetool` | verticaltextfittosizetool | Comando .uno:verticaltextfittosizetool (ver código fuente) |
-| `lc_vfixedline.svg` | `cmd/lc_vfixedline.svg` | `.uno:vfixedline` | vfixedline | Comando .uno:vfixedline (ver código fuente) |
-| `lc_viewdatasourcebrowser.svg` | `cmd/lc_viewdatasourcebrowser.svg` | `.uno:viewdatasourcebrowser` | viewdatasourcebrowser | Comando .uno:viewdatasourcebrowser (ver código fuente) |
-| `lc_viewformasgrid.svg` | `cmd/lc_viewformasgrid.svg` | `.uno:viewformasgrid` | viewformasgrid | Comando .uno:viewformasgrid (ver código fuente) |
-| `lc_viewrowcolumnheaders.svg` | `cmd/lc_viewrowcolumnheaders.svg` | `.uno:viewrowcolumnheaders` | viewrowcolumnheaders | Comando .uno:viewrowcolumnheaders (ver código fuente) |
-| `lc_viewvaluehighlighting.svg` | `cmd/lc_viewvaluehighlighting.svg` | `.uno:viewvaluehighlighting` | viewvaluehighlighting | Comando .uno:viewvaluehighlighting (ver código fuente) |
-| `lc_vruler.svg` | `cmd/lc_vruler.svg` | `.uno:vruler` | vruler | Comando .uno:vruler (ver código fuente) |
-| `lc_watchwindow.svg` | `cmd/lc_watchwindow.svg` | `.uno:watchwindow` | watchwindow | Comando .uno:watchwindow (ver código fuente) |
-| `lc_watermark.svg` | `cmd/lc_watermark.svg` | `.uno:watermark` | watermark | Comando .uno:watermark (ver código fuente) |
-| `lc_window3d.svg` | `cmd/lc_window3d.svg` | `.uno:window3d` | window3d | Comando .uno:window3d (ver código fuente) |
-| `lc_wordcountdialog.svg` | `cmd/lc_wordcountdialog.svg` | `.uno:wordcountdialog` | wordcountdialog | Comando .uno:wordcountdialog (ver código fuente) |
-| `lc_wrapcontour.svg` | `cmd/lc_wrapcontour.svg` | `.uno:wrapcontour` | wrapcontour | Comando .uno:wrapcontour (ver código fuente) |
-| `lc_wrapideal.svg` | `cmd/lc_wrapideal.svg` | `.uno:wrapideal` | wrapideal | Comando .uno:wrapideal (ver código fuente) |
-| `lc_wrapleft.svg` | `cmd/lc_wrapleft.svg` | `.uno:wrapleft` | wrapleft | Comando .uno:wrapleft (ver código fuente) |
-| `lc_wrapoff.svg` | `cmd/lc_wrapoff.svg` | `.uno:wrapoff` | wrapoff | Comando .uno:wrapoff (ver código fuente) |
-| `lc_wrapon.svg` | `cmd/lc_wrapon.svg` | `.uno:wrapon` | wrapon | Comando .uno:wrapon (ver código fuente) |
-| `lc_wrapright.svg` | `cmd/lc_wrapright.svg` | `.uno:wrapright` | wrapright | Comando .uno:wrapright (ver código fuente) |
-| `lc_wraptext.svg` | `cmd/lc_wraptext.svg` | `.uno:wraptext` | wraptext | Comando .uno:wraptext (ver código fuente) |
-| `lc_wrapthrough.svg` | `cmd/lc_wrapthrough.svg` | `.uno:wrapthrough` | wrapthrough | Comando .uno:wrapthrough (ver código fuente) |
-| `lc_xlinecolor.svg` | `cmd/lc_xlinecolor.svg` | `.uno:xlinecolor` | xlinecolor | Comando .uno:xlinecolor (ver código fuente) |
-| `lc_zoom.svg` | `cmd/lc_zoom.svg` | `.uno:zoom` | zoom | Comando .uno:zoom (ver código fuente) |
-| `lc_zoom100percent.svg` | `cmd/lc_zoom100percent.svg` | `.uno:zoom100percent` | zoom100percent | Comando .uno:zoom100percent (ver código fuente) |
-| `lc_zoomin.svg` | `cmd/lc_zoomin.svg` | `.uno:zoomin` | zoomin | Comando .uno:zoomin (ver código fuente) |
-| `lc_zoommode.svg` | `cmd/lc_zoommode.svg` | `.uno:zoommode` | zoommode | Comando .uno:zoommode (ver código fuente) |
-| `lc_zoomnext.svg` | `cmd/lc_zoomnext.svg` | `.uno:zoomnext` | zoomnext | Comando .uno:zoomnext (ver código fuente) |
-| `lc_zoomobjects.svg` | `cmd/lc_zoomobjects.svg` | `.uno:zoomobjects` | zoomobjects | Comando .uno:zoomobjects (ver código fuente) |
-| `lc_zoomoptimal.svg` | `cmd/lc_zoomoptimal.svg` | `.uno:zoomoptimal` | zoomoptimal | Comando .uno:zoomoptimal (ver código fuente) |
-| `lc_zoomout.svg` | `cmd/lc_zoomout.svg` | `.uno:zoomout` | zoomout | Comando .uno:zoomout (ver código fuente) |
-| `lc_zoompage.svg` | `cmd/lc_zoompage.svg` | `.uno:zoompage` | zoompage | Comando .uno:zoompage (ver código fuente) |
-| `lc_zoompagewidth.svg` | `cmd/lc_zoompagewidth.svg` | `.uno:zoompagewidth` | zoompagewidth | Comando .uno:zoompagewidth (ver código fuente) |
-| `lc_zoompanning.svg` | `cmd/lc_zoompanning.svg` | `.uno:zoompanning` | zoompanning | Comando .uno:zoompanning (ver código fuente) |
-| `lc_zoomprevious.svg` | `cmd/lc_zoomprevious.svg` | `.uno:zoomprevious` | zoomprevious | Comando .uno:zoomprevious (ver código fuente) |
+| `lc_absoluterecord.svg` | `cmd/ar/lc_absoluterecord.svg` | `.uno:absoluterecord` | absoluterecord | Comando .uno:absoluterecord (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_absoluterecord.svg` | `cmd/lc_absoluterecord.svg` | `.uno:absoluterecord` | absoluterecord | Comando .uno:absoluterecord (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_acceptalltrackedchanges.svg` | `cmd/lc_acceptalltrackedchanges.svg` | `.uno:acceptalltrackedchanges` | acceptalltrackedchanges | Comando .uno:acceptalltrackedchanges (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_accepttrackedchange.svg` | `cmd/lc_accepttrackedchange.svg` | `.uno:accepttrackedchange` | accepttrackedchange | Comando .uno:accepttrackedchange (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_accepttrackedchanges.svg` | `cmd/lc_accepttrackedchanges.svg` | `.uno:accepttrackedchanges` | accepttrackedchanges | Comando .uno:accepttrackedchanges (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_accepttrackedchangetonext.svg` | `cmd/lc_accepttrackedchangetonext.svg` | `.uno:accepttrackedchangetonext` | accepttrackedchangetonext | Comando .uno:accepttrackedchangetonext (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_actionmode.svg` | `cmd/lc_actionmode.svg` | `.uno:actionmode` | actionmode | Comando .uno:actionmode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_adddirect.svg` | `cmd/lc_adddirect.svg` | `.uno:adddirect` | adddirect | Comando .uno:adddirect (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_addfield.svg` | `cmd/lc_addfield.svg` | `.uno:addfield` | addfield | Comando .uno:addfield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_additionsdialog.svg` | `cmd/lc_additionsdialog.svg` | `.uno:additionsdialog` | additionsdialog | Comando .uno:additionsdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_addprintarea.svg` | `cmd/lc_addprintarea.svg` | `.uno:addprintarea` | addprintarea | Comando .uno:addprintarea (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_addressbooksource.svg` | `cmd/lc_addressbooksource.svg` | `.uno:addressbooksource` | addressbooksource | Comando .uno:addressbooksource (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_addwatch.svg` | `cmd/lc_addwatch.svg` | `.uno:addwatch` | addwatch | Comando .uno:addwatch (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_advancedmode.svg` | `cmd/lc_advancedmode.svg` | `.uno:advancedmode` | advancedmode | Comando .uno:advancedmode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_alignblock.svg` | `cmd/lc_alignblock.svg` | `.uno:alignblock` | alignblock | Comando .uno:alignblock (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_alignbottom.svg` | `cmd/lc_alignbottom.svg` | `.uno:alignbottom` | alignbottom | Comando .uno:alignbottom (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_aligncenter.svg` | `cmd/lc_aligncenter.svg` | `.uno:aligncenter` | aligncenter | Comando .uno:aligncenter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_aligndown.svg` | `cmd/lc_aligndown.svg` | `.uno:aligndown` | aligndown | Comando .uno:aligndown (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_alignhorizontalcenter.svg` | `cmd/lc_alignhorizontalcenter.svg` | `.uno:alignhorizontalcenter` | alignhorizontalcenter | Comando .uno:alignhorizontalcenter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_alignleft.svg` | `cmd/lc_alignleft.svg` | `.uno:alignleft` | alignleft | Comando .uno:alignleft (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_alignmiddle.svg` | `cmd/lc_alignmiddle.svg` | `.uno:alignmiddle` | alignmiddle | Comando .uno:alignmiddle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_alignright.svg` | `cmd/lc_alignright.svg` | `.uno:alignright` | alignright | Comando .uno:alignright (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_aligntop.svg` | `cmd/lc_aligntop.svg` | `.uno:aligntop` | aligntop | Comando .uno:aligntop (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_alignup.svg` | `cmd/lc_alignup.svg` | `.uno:alignup` | alignup | Comando .uno:alignup (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_alignverticalcenter.svg` | `cmd/lc_alignverticalcenter.svg` | `.uno:alignverticalcenter` | alignverticalcenter | Comando .uno:alignverticalcenter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_alphaliststyle.svg` | `cmd/ar/lc_alphaliststyle.svg` | `.uno:alphaliststyle` | alphaliststyle | Comando .uno:alphaliststyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_alphaliststyle.svg` | `cmd/lc_alphaliststyle.svg` | `.uno:alphaliststyle` | alphaliststyle | Comando .uno:alphaliststyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_alphalowliststyle.svg` | `cmd/ar/lc_alphalowliststyle.svg` | `.uno:alphalowliststyle` | alphalowliststyle | Comando .uno:alphalowliststyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_alphalowliststyle.svg` | `cmd/lc_alphalowliststyle.svg` | `.uno:alphalowliststyle` | alphalowliststyle | Comando .uno:alphalowliststyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_animationeffects.svg` | `cmd/lc_animationeffects.svg` | `.uno:animationeffects` | animationeffects | Comando .uno:animationeffects (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_animationmode.svg` | `cmd/lc_animationmode.svg` | `.uno:animationmode` | animationmode | Comando .uno:animationmode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_animationobjects.svg` | `cmd/lc_animationobjects.svg` | `.uno:animationobjects` | animationobjects | Comando .uno:animationobjects (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_arc.svg` | `cmd/lc_arc.svg` | `.uno:arc` | arc | Comando .uno:arc (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_arrowshapes.chevron.svg` | `cmd/lc_arrowshapes.chevron.svg` | `.uno:arrowshapes.chevron` | arrowshapes.chevron | Comando .uno:arrowshapes.chevron (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_arrowshapes.circular-arrow.svg` | `cmd/lc_arrowshapes.circular-arrow.svg` | `.uno:arrowshapes.circular-arrow` | arrowshapes.circular-arrow | Comando .uno:arrowshapes.circular-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_arrowshapes.corner-right-arrow.svg` | `cmd/lc_arrowshapes.corner-right-arrow.svg` | `.uno:arrowshapes.corner-right-arrow` | arrowshapes.corner-right-arrow | Comando .uno:arrowshapes.corner-right-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_arrowshapes.down-arrow-callout.svg` | `cmd/lc_arrowshapes.down-arrow-callout.svg` | `.uno:arrowshapes.down-arrow-callout` | arrowshapes.down-arrow-callout | Comando .uno:arrowshapes.down-arrow-callout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_arrowshapes.down-arrow.svg` | `cmd/lc_arrowshapes.down-arrow.svg` | `.uno:arrowshapes.down-arrow` | arrowshapes.down-arrow | Comando .uno:arrowshapes.down-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_arrowshapes.left-arrow-callout.svg` | `cmd/lc_arrowshapes.left-arrow-callout.svg` | `.uno:arrowshapes.left-arrow-callout` | arrowshapes.left-arrow-callout | Comando .uno:arrowshapes.left-arrow-callout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_arrowshapes.left-arrow.svg` | `cmd/lc_arrowshapes.left-arrow.svg` | `.uno:arrowshapes.left-arrow` | arrowshapes.left-arrow | Comando .uno:arrowshapes.left-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_arrowshapes.left-right-arrow-callout.svg` | `cmd/lc_arrowshapes.left-right-arrow-callout.svg` | `.uno:arrowshapes.left-right-arrow-callout` | arrowshapes.left-right-arrow-callout | Comando .uno:arrowshapes.left-right-arrow-callout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_arrowshapes.notched-right-arrow.svg` | `cmd/lc_arrowshapes.notched-right-arrow.svg` | `.uno:arrowshapes.notched-right-arrow` | arrowshapes.notched-right-arrow | Comando .uno:arrowshapes.notched-right-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_arrowshapes.pentagon-right.svg` | `cmd/lc_arrowshapes.pentagon-right.svg` | `.uno:arrowshapes.pentagon-right` | arrowshapes.pentagon-right | Comando .uno:arrowshapes.pentagon-right (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_arrowshapes.quad-arrow-callout.svg` | `cmd/lc_arrowshapes.quad-arrow-callout.svg` | `.uno:arrowshapes.quad-arrow-callout` | arrowshapes.quad-arrow-callout | Comando .uno:arrowshapes.quad-arrow-callout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_arrowshapes.quad-arrow.svg` | `cmd/lc_arrowshapes.quad-arrow.svg` | `.uno:arrowshapes.quad-arrow` | arrowshapes.quad-arrow | Comando .uno:arrowshapes.quad-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_arrowshapes.right-arrow-callout.svg` | `cmd/lc_arrowshapes.right-arrow-callout.svg` | `.uno:arrowshapes.right-arrow-callout` | arrowshapes.right-arrow-callout | Comando .uno:arrowshapes.right-arrow-callout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_arrowshapes.right-arrow.svg` | `cmd/lc_arrowshapes.right-arrow.svg` | `.uno:arrowshapes.right-arrow` | arrowshapes.right-arrow | Comando .uno:arrowshapes.right-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_arrowshapes.s-sharped-arrow.svg` | `cmd/lc_arrowshapes.s-sharped-arrow.svg` | `.uno:arrowshapes.s-sharped-arrow` | arrowshapes.s-sharped-arrow | Comando .uno:arrowshapes.s-sharped-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_arrowshapes.split-arrow.svg` | `cmd/lc_arrowshapes.split-arrow.svg` | `.uno:arrowshapes.split-arrow` | arrowshapes.split-arrow | Comando .uno:arrowshapes.split-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_arrowshapes.split-round-arrow.svg` | `cmd/lc_arrowshapes.split-round-arrow.svg` | `.uno:arrowshapes.split-round-arrow` | arrowshapes.split-round-arrow | Comando .uno:arrowshapes.split-round-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_arrowshapes.striped-right-arrow.svg` | `cmd/lc_arrowshapes.striped-right-arrow.svg` | `.uno:arrowshapes.striped-right-arrow` | arrowshapes.striped-right-arrow | Comando .uno:arrowshapes.striped-right-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_arrowshapes.svg` | `cmd/lc_arrowshapes.svg` | `.uno:arrowshapes` | arrowshapes | Comando .uno:arrowshapes (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_arrowshapes.up-arrow-callout.svg` | `cmd/lc_arrowshapes.up-arrow-callout.svg` | `.uno:arrowshapes.up-arrow-callout` | arrowshapes.up-arrow-callout | Comando .uno:arrowshapes.up-arrow-callout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_arrowshapes.up-arrow.svg` | `cmd/lc_arrowshapes.up-arrow.svg` | `.uno:arrowshapes.up-arrow` | arrowshapes.up-arrow | Comando .uno:arrowshapes.up-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_arrowshapes.up-down-arrow-callout.svg` | `cmd/lc_arrowshapes.up-down-arrow-callout.svg` | `.uno:arrowshapes.up-down-arrow-callout` | arrowshapes.up-down-arrow-callout | Comando .uno:arrowshapes.up-down-arrow-callout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_arrowshapes.up-down-arrow.svg` | `cmd/lc_arrowshapes.up-down-arrow.svg` | `.uno:arrowshapes.up-down-arrow` | arrowshapes.up-down-arrow | Comando .uno:arrowshapes.up-down-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_arrowshapes.up-right-arrow-callout.svg` | `cmd/lc_arrowshapes.up-right-arrow-callout.svg` | `.uno:arrowshapes.up-right-arrow-callout` | arrowshapes.up-right-arrow-callout | Comando .uno:arrowshapes.up-right-arrow-callout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_arrowshapes.up-right-arrow.svg` | `cmd/lc_arrowshapes.up-right-arrow.svg` | `.uno:arrowshapes.up-right-arrow` | arrowshapes.up-right-arrow | Comando .uno:arrowshapes.up-right-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_arrowshapes.up-right-down-arrow.svg` | `cmd/lc_arrowshapes.up-right-down-arrow.svg` | `.uno:arrowshapes.up-right-down-arrow` | arrowshapes.up-right-down-arrow | Comando .uno:arrowshapes.up-right-down-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_assignlayout.svg` | `cmd/lc_assignlayout.svg` | `.uno:assignlayout` | assignlayout | Comando .uno:assignlayout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_assignmacro.svg` | `cmd/lc_assignmacro.svg` | `.uno:assignmacro` | assignmacro | Comando .uno:assignmacro (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_attributepagesize.svg` | `cmd/lc_attributepagesize.svg` | `.uno:attributepagesize` | attributepagesize | Comando .uno:attributepagesize (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_auditingfillmode.svg` | `cmd/lc_auditingfillmode.svg` | `.uno:auditingfillmode` | auditingfillmode | Comando .uno:auditingfillmode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_auditmenu.svg` | `cmd/lc_auditmenu.svg` | `.uno:auditmenu` | auditmenu | Comando .uno:auditmenu (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_autocontrolfocus.svg` | `cmd/lc_autocontrolfocus.svg` | `.uno:autocontrolfocus` | autocontrolfocus | Comando .uno:autocontrolfocus (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_autocorrectdlg.svg` | `cmd/lc_autocorrectdlg.svg` | `.uno:autocorrectdlg` | autocorrectdlg | Comando .uno:autocorrectdlg (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_autoformat.svg` | `cmd/lc_autoformat.svg` | `.uno:autoformat` | autoformat | Comando .uno:autoformat (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_autooutline.svg` | `cmd/lc_autooutline.svg` | `.uno:autooutline` | autooutline | Comando .uno:autooutline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_autopilotmenu.svg` | `cmd/lc_autopilotmenu.svg` | `.uno:autopilotmenu` | autopilotmenu | Comando .uno:autopilotmenu (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_autoredactdoc.svg` | `cmd/lc_autoredactdoc.svg` | `.uno:autoredactdoc` | autoredactdoc | Comando .uno:autoredactdoc (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_autosum.svg` | `cmd/lc_autosum.svg` | `.uno:autosum` | autosum | Comando .uno:autosum (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_avmediaplayer.svg` | `cmd/lc_avmediaplayer.svg` | `.uno:avmediaplayer` | avmediaplayer | Comando .uno:avmediaplayer (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_backcolor.svg` | `cmd/lc_backcolor.svg` | `.uno:backcolor` | backcolor | Comando .uno:backcolor (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_backgroundcolor.svg` | `cmd/lc_backgroundcolor.svg` | `.uno:backgroundcolor` | backgroundcolor | Comando .uno:backgroundcolor (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_backward.svg` | `cmd/lc_backward.svg` | `.uno:backward` | backward | Comando .uno:backward (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_badcellstyles.svg` | `cmd/lc_badcellstyles.svg` | `.uno:badcellstyles` | badcellstyles | Comando .uno:badcellstyles (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_basicideappear.svg` | `cmd/lc_basicideappear.svg` | `.uno:basicideappear` | basicideappear | Comando .uno:basicideappear (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_basicshapes.block-arc.svg` | `cmd/lc_basicshapes.block-arc.svg` | `.uno:basicshapes.block-arc` | basicshapes.block-arc | Comando .uno:basicshapes.block-arc (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_basicshapes.can.svg` | `cmd/lc_basicshapes.can.svg` | `.uno:basicshapes.can` | basicshapes.can | Comando .uno:basicshapes.can (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_basicshapes.cross.svg` | `cmd/lc_basicshapes.cross.svg` | `.uno:basicshapes.cross` | basicshapes.cross | Comando .uno:basicshapes.cross (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_basicshapes.cube.svg` | `cmd/lc_basicshapes.cube.svg` | `.uno:basicshapes.cube` | basicshapes.cube | Comando .uno:basicshapes.cube (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_basicshapes.diamond.svg` | `cmd/lc_basicshapes.diamond.svg` | `.uno:basicshapes.diamond` | basicshapes.diamond | Comando .uno:basicshapes.diamond (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_basicshapes.frame.svg` | `cmd/lc_basicshapes.frame.svg` | `.uno:basicshapes.frame` | basicshapes.frame | Comando .uno:basicshapes.frame (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_basicshapes.hexagon.svg` | `cmd/lc_basicshapes.hexagon.svg` | `.uno:basicshapes.hexagon` | basicshapes.hexagon | Comando .uno:basicshapes.hexagon (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_basicshapes.isosceles-triangle.svg` | `cmd/lc_basicshapes.isosceles-triangle.svg` | `.uno:basicshapes.isosceles-triangle` | basicshapes.isosceles-triangle | Comando .uno:basicshapes.isosceles-triangle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_basicshapes.octagon.svg` | `cmd/lc_basicshapes.octagon.svg` | `.uno:basicshapes.octagon` | basicshapes.octagon | Comando .uno:basicshapes.octagon (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_basicshapes.paper.svg` | `cmd/lc_basicshapes.paper.svg` | `.uno:basicshapes.paper` | basicshapes.paper | Comando .uno:basicshapes.paper (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_basicshapes.pentagon.svg` | `cmd/lc_basicshapes.pentagon.svg` | `.uno:basicshapes.pentagon` | basicshapes.pentagon | Comando .uno:basicshapes.pentagon (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_basicshapes.right-triangle.svg` | `cmd/lc_basicshapes.right-triangle.svg` | `.uno:basicshapes.right-triangle` | basicshapes.right-triangle | Comando .uno:basicshapes.right-triangle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_basicshapes.ring.svg` | `cmd/lc_basicshapes.ring.svg` | `.uno:basicshapes.ring` | basicshapes.ring | Comando .uno:basicshapes.ring (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_basicshapes.round-quadrat.svg` | `cmd/lc_basicshapes.round-quadrat.svg` | `.uno:basicshapes.round-quadrat` | basicshapes.round-quadrat | Comando .uno:basicshapes.round-quadrat (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_basicshapes.trapezoid.svg` | `cmd/lc_basicshapes.trapezoid.svg` | `.uno:basicshapes.trapezoid` | basicshapes.trapezoid | Comando .uno:basicshapes.trapezoid (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_basicstepinto.svg` | `cmd/lc_basicstepinto.svg` | `.uno:basicstepinto` | basicstepinto | Comando .uno:basicstepinto (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_basicstepout.svg` | `cmd/lc_basicstepout.svg` | `.uno:basicstepout` | basicstepout | Comando .uno:basicstepout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_basicstepover.svg` | `cmd/lc_basicstepover.svg` | `.uno:basicstepover` | basicstepover | Comando .uno:basicstepover (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_basicstop.svg` | `cmd/lc_basicstop.svg` | `.uno:basicstop` | basicstop | Comando .uno:basicstop (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_beforeobject.svg` | `cmd/lc_beforeobject.svg` | `.uno:beforeobject` | beforeobject | Comando .uno:beforeobject (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_behindobject.svg` | `cmd/lc_behindobject.svg` | `.uno:behindobject` | behindobject | Comando .uno:behindobject (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_bezier_unfilled.svg` | `cmd/lc_bezier_unfilled.svg` | `.uno:bezier_unfilled` | bezier_unfilled | Comando .uno:bezier_unfilled (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_bezierappend.svg` | `cmd/lc_bezierappend.svg` | `.uno:bezierappend` | bezierappend | Comando .uno:bezierappend (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_bezierclose.svg` | `cmd/lc_bezierclose.svg` | `.uno:bezierclose` | bezierclose | Comando .uno:bezierclose (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_bezierconvert.svg` | `cmd/lc_bezierconvert.svg` | `.uno:bezierconvert` | bezierconvert | Comando .uno:bezierconvert (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_beziercutline.svg` | `cmd/lc_beziercutline.svg` | `.uno:beziercutline` | beziercutline | Comando .uno:beziercutline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_bezierdelete.svg` | `cmd/lc_bezierdelete.svg` | `.uno:bezierdelete` | bezierdelete | Comando .uno:bezierdelete (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_bezieredge.svg` | `cmd/lc_bezieredge.svg` | `.uno:bezieredge` | bezieredge | Comando .uno:bezieredge (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_beziereliminatepoints.svg` | `cmd/lc_beziereliminatepoints.svg` | `.uno:beziereliminatepoints` | beziereliminatepoints | Comando .uno:beziereliminatepoints (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_bezierfill.svg` | `cmd/lc_bezierfill.svg` | `.uno:bezierfill` | bezierfill | Comando .uno:bezierfill (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_bezierinsert.svg` | `cmd/lc_bezierinsert.svg` | `.uno:bezierinsert` | bezierinsert | Comando .uno:bezierinsert (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_beziermove.svg` | `cmd/lc_beziermove.svg` | `.uno:beziermove` | beziermove | Comando .uno:beziermove (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_beziersmooth.svg` | `cmd/lc_beziersmooth.svg` | `.uno:beziersmooth` | beziersmooth | Comando .uno:beziersmooth (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_beziersymmetric.svg` | `cmd/lc_beziersymmetric.svg` | `.uno:beziersymmetric` | beziersymmetric | Comando .uno:beziersymmetric (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_bibliographycomponent.svg` | `cmd/lc_bibliographycomponent.svg` | `.uno:bibliographycomponent` | bibliographycomponent | Comando .uno:bibliographycomponent (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_bmpmask.svg` | `cmd/lc_bmpmask.svg` | `.uno:bmpmask` | bmpmask | Comando .uno:bmpmask (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_bold.svg` | `cmd/de/lc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_bold.svg` | `cmd/es/lc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_bold.svg` | `cmd/fr/lc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_bold.svg` | `cmd/km/lc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_bold.svg` | `cmd/ko/lc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_bold.svg` | `cmd/lc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_bold.svg` | `cmd/nl/lc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_bold.svg` | `cmd/ru/lc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_bold.svg` | `cmd/sl/lc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_borderdialog.svg` | `cmd/lc_borderdialog.svg` | `.uno:borderdialog` | borderdialog | Comando .uno:borderdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_break.svg` | `cmd/lc_break.svg` | `.uno:break` | break | Comando .uno:break (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_bringtofront.svg` | `cmd/lc_bringtofront.svg` | `.uno:bringtofront` | bringtofront | Comando .uno:bringtofront (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_browseview.svg` | `cmd/lc_browseview.svg` | `.uno:browseview` | browseview | Comando .uno:browseview (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_bullet.svg` | `cmd/lc_bullet.svg` | `.uno:bullet` | bullet | Comando .uno:bullet (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_bulletsandnumberingdialog.svg` | `cmd/lc_bulletsandnumberingdialog.svg` | `.uno:bulletsandnumberingdialog` | bulletsandnumberingdialog | Comando .uno:bulletsandnumberingdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_bulletsandnumberingdialog.svg` | `cmd/rltb/lc_bulletsandnumberingdialog.svg` | `.uno:bulletsandnumberingdialog` | bulletsandnumberingdialog | Comando .uno:bulletsandnumberingdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_calculate.svg` | `cmd/lc_calculate.svg` | `.uno:calculate` | calculate | Comando .uno:calculate (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_calloutshapes.cloud-callout.svg` | `cmd/lc_calloutshapes.cloud-callout.svg` | `.uno:calloutshapes.cloud-callout` | calloutshapes.cloud-callout | Comando .uno:calloutshapes.cloud-callout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_calloutshapes.line-callout-1.svg` | `cmd/lc_calloutshapes.line-callout-1.svg` | `.uno:calloutshapes.line-callout-1` | calloutshapes.line-callout-1 | Comando .uno:calloutshapes.line-callout-1 (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_calloutshapes.line-callout-2.svg` | `cmd/lc_calloutshapes.line-callout-2.svg` | `.uno:calloutshapes.line-callout-2` | calloutshapes.line-callout-2 | Comando .uno:calloutshapes.line-callout-2 (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_calloutshapes.line-callout-3.svg` | `cmd/lc_calloutshapes.line-callout-3.svg` | `.uno:calloutshapes.line-callout-3` | calloutshapes.line-callout-3 | Comando .uno:calloutshapes.line-callout-3 (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_calloutshapes.rectangular-callout.svg` | `cmd/lc_calloutshapes.rectangular-callout.svg` | `.uno:calloutshapes.rectangular-callout` | calloutshapes.rectangular-callout | Comando .uno:calloutshapes.rectangular-callout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_calloutshapes.round-callout.svg` | `cmd/lc_calloutshapes.round-callout.svg` | `.uno:calloutshapes.round-callout` | calloutshapes.round-callout | Comando .uno:calloutshapes.round-callout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_calloutshapes.svg` | `cmd/lc_calloutshapes.svg` | `.uno:calloutshapes` | calloutshapes | Comando .uno:calloutshapes (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_cancel.svg` | `cmd/lc_cancel.svg` | `.uno:cancel` | cancel | Comando .uno:cancel (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_capturepoint.svg` | `cmd/lc_capturepoint.svg` | `.uno:capturepoint` | capturepoint | Comando .uno:capturepoint (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_chainframes.svg` | `cmd/lc_chainframes.svg` | `.uno:chainframes` | chainframes | Comando .uno:chainframes (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_changebezier.svg` | `cmd/lc_changebezier.svg` | `.uno:changebezier` | changebezier | Comando .uno:changebezier (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_changecasetolower.svg` | `cmd/lc_changecasetolower.svg` | `.uno:changecasetolower` | changecasetolower | Comando .uno:changecasetolower (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_changecasetoupper.svg` | `cmd/lc_changecasetoupper.svg` | `.uno:changecasetoupper` | changecasetoupper | Comando .uno:changecasetoupper (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_changedatabasefield.svg` | `cmd/lc_changedatabasefield.svg` | `.uno:changedatabasefield` | changedatabasefield | Comando .uno:changedatabasefield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_changepicture.svg` | `cmd/lc_changepicture.svg` | `.uno:changepicture` | changepicture | Comando .uno:changepicture (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_changepolygon.svg` | `cmd/lc_changepolygon.svg` | `.uno:changepolygon` | changepolygon | Comando .uno:changepolygon (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_chapternumberingdialog.svg` | `cmd/ar/lc_chapternumberingdialog.svg` | `.uno:chapternumberingdialog` | chapternumberingdialog | Comando .uno:chapternumberingdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_chapternumberingdialog.svg` | `cmd/lc_chapternumberingdialog.svg` | `.uno:chapternumberingdialog` | chapternumberingdialog | Comando .uno:chapternumberingdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_charfontname.svg` | `cmd/ko/lc_charfontname.svg` | `.uno:charfontname` | charfontname | Comando .uno:charfontname (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_charfontname.svg` | `cmd/lc_charfontname.svg` | `.uno:charfontname` | charfontname | Comando .uno:charfontname (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_charmapcontrol.svg` | `cmd/lc_charmapcontrol.svg` | `.uno:charmapcontrol` | charmapcontrol | Comando .uno:charmapcontrol (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_chart2restypefunnel_16.svg` | `cmd/lc_chart2restypefunnel_16.svg` | `.uno:chart2restypefunnel_16` | chart2restypefunnel_16 | Comando .uno:chart2restypefunnel_16 (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_checkbox.svg` | `cmd/lc_checkbox.svg` | `.uno:checkbox` | checkbox | Comando .uno:checkbox (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_choosecontrols.svg` | `cmd/lc_choosecontrols.svg` | `.uno:choosecontrols` | choosecontrols | Comando .uno:choosecontrols (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_choosedesign.svg` | `cmd/lc_choosedesign.svg` | `.uno:choosedesign` | choosedesign | Comando .uno:choosedesign (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_choosemacro.svg` | `cmd/lc_choosemacro.svg` | `.uno:choosemacro` | choosemacro | Comando .uno:choosemacro (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_choosepolygon.svg` | `cmd/lc_choosepolygon.svg` | `.uno:choosepolygon` | choosepolygon | Comando .uno:choosepolygon (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_circle.svg` | `cmd/lc_circle.svg` | `.uno:circle` | circle | Comando .uno:circle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_circle_unfilled.svg` | `cmd/lc_circle_unfilled.svg` | `.uno:circle_unfilled` | circle_unfilled | Comando .uno:circle_unfilled (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_circlearc.svg` | `cmd/lc_circlearc.svg` | `.uno:circlearc` | circlearc | Comando .uno:circlearc (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_circlecut.svg` | `cmd/lc_circlecut.svg` | `.uno:circlecut` | circlecut | Comando .uno:circlecut (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_circlecut_unfilled.svg` | `cmd/lc_circlecut_unfilled.svg` | `.uno:circlecut_unfilled` | circlecut_unfilled | Comando .uno:circlecut_unfilled (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_circlepie.svg` | `cmd/lc_circlepie.svg` | `.uno:circlepie` | circlepie | Comando .uno:circlepie (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_circlepie_unfilled.svg` | `cmd/lc_circlepie_unfilled.svg` | `.uno:circlepie_unfilled` | circlepie_unfilled | Comando .uno:circlepie_unfilled (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_cleararrowdependents.svg` | `cmd/lc_cleararrowdependents.svg` | `.uno:cleararrowdependents` | cleararrowdependents | Comando .uno:cleararrowdependents (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_cleararrowprecedents.svg` | `cmd/lc_cleararrowprecedents.svg` | `.uno:cleararrowprecedents` | cleararrowprecedents | Comando .uno:cleararrowprecedents (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_cleararrows.svg` | `cmd/lc_cleararrows.svg` | `.uno:cleararrows` | cleararrows | Comando .uno:cleararrows (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_closedoc.svg` | `cmd/lc_closedoc.svg` | `.uno:closedoc` | closedoc | Comando .uno:closedoc (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_closemasterview.svg` | `cmd/lc_closemasterview.svg` | `.uno:closemasterview` | closemasterview | Comando .uno:closemasterview (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_closepreview.svg` | `cmd/lc_closepreview.svg` | `.uno:closepreview` | closepreview | Comando .uno:closepreview (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_color.svg` | `cmd/ko/lc_color.svg` | `.uno:color` | color | Comando .uno:color (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_color.svg` | `cmd/lc_color.svg` | `.uno:color` | color | Comando .uno:color (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_colorscaleformatdialog.svg` | `cmd/lc_colorscaleformatdialog.svg` | `.uno:colorscaleformatdialog` | colorscaleformatdialog | Comando .uno:colorscaleformatdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_colorsettings.svg` | `cmd/lc_colorsettings.svg` | `.uno:colorsettings` | colorsettings | Comando .uno:colorsettings (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_combine.svg` | `cmd/lc_combine.svg` | `.uno:combine` | combine | Comando .uno:combine (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_combobox.svg` | `cmd/lc_combobox.svg` | `.uno:combobox` | combobox | Comando .uno:combobox (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_commentchangetracking.svg` | `cmd/lc_commentchangetracking.svg` | `.uno:commentchangetracking` | commentchangetracking | Comando .uno:commentchangetracking (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_comparedocuments.svg` | `cmd/lc_comparedocuments.svg` | `.uno:comparedocuments` | comparedocuments | Comando .uno:comparedocuments (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_compilebasic.svg` | `cmd/lc_compilebasic.svg` | `.uno:compilebasic` | compilebasic | Comando .uno:compilebasic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_compressgraphic.svg` | `cmd/lc_compressgraphic.svg` | `.uno:compressgraphic` | compressgraphic | Comando .uno:compressgraphic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_conddateformatdialog.svg` | `cmd/lc_conddateformatdialog.svg` | `.uno:conddateformatdialog` | conddateformatdialog | Comando .uno:conddateformatdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_conditionalformatdialog.svg` | `cmd/lc_conditionalformatdialog.svg` | `.uno:conditionalformatdialog` | conditionalformatdialog | Comando .uno:conditionalformatdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_cone.svg` | `cmd/lc_cone.svg` | `.uno:cone` | cone | Comando .uno:cone (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_configuredialog.svg` | `cmd/lc_configuredialog.svg` | `.uno:configuredialog` | configuredialog | Comando .uno:configuredialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_connect.svg` | `cmd/lc_connect.svg` | `.uno:connect` | connect | Comando .uno:connect (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_connector.svg` | `cmd/lc_connector.svg` | `.uno:connector` | connector | Comando .uno:connector (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_connectorarrowend.svg` | `cmd/lc_connectorarrowend.svg` | `.uno:connectorarrowend` | connectorarrowend | Comando .uno:connectorarrowend (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_connectorarrows.svg` | `cmd/lc_connectorarrows.svg` | `.uno:connectorarrows` | connectorarrows | Comando .uno:connectorarrows (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_connectorarrowstart.svg` | `cmd/lc_connectorarrowstart.svg` | `.uno:connectorarrowstart` | connectorarrowstart | Comando .uno:connectorarrowstart (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_connectorcircleend.svg` | `cmd/lc_connectorcircleend.svg` | `.uno:connectorcircleend` | connectorcircleend | Comando .uno:connectorcircleend (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_connectorcircles.svg` | `cmd/lc_connectorcircles.svg` | `.uno:connectorcircles` | connectorcircles | Comando .uno:connectorcircles (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_connectorcirclestart.svg` | `cmd/lc_connectorcirclestart.svg` | `.uno:connectorcirclestart` | connectorcirclestart | Comando .uno:connectorcirclestart (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_connectorcurve.svg` | `cmd/lc_connectorcurve.svg` | `.uno:connectorcurve` | connectorcurve | Comando .uno:connectorcurve (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_connectorcurvearrowend.svg` | `cmd/lc_connectorcurvearrowend.svg` | `.uno:connectorcurvearrowend` | connectorcurvearrowend | Comando .uno:connectorcurvearrowend (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_connectorcurvearrows.svg` | `cmd/lc_connectorcurvearrows.svg` | `.uno:connectorcurvearrows` | connectorcurvearrows | Comando .uno:connectorcurvearrows (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_connectorcurvearrowstart.svg` | `cmd/lc_connectorcurvearrowstart.svg` | `.uno:connectorcurvearrowstart` | connectorcurvearrowstart | Comando .uno:connectorcurvearrowstart (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_connectorcurvecircleend.svg` | `cmd/lc_connectorcurvecircleend.svg` | `.uno:connectorcurvecircleend` | connectorcurvecircleend | Comando .uno:connectorcurvecircleend (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_connectorcurvecircles.svg` | `cmd/lc_connectorcurvecircles.svg` | `.uno:connectorcurvecircles` | connectorcurvecircles | Comando .uno:connectorcurvecircles (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_connectorcurvecirclestart.svg` | `cmd/lc_connectorcurvecirclestart.svg` | `.uno:connectorcurvecirclestart` | connectorcurvecirclestart | Comando .uno:connectorcurvecirclestart (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_connectorline.svg` | `cmd/lc_connectorline.svg` | `.uno:connectorline` | connectorline | Comando .uno:connectorline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_connectorlinearrowend.svg` | `cmd/lc_connectorlinearrowend.svg` | `.uno:connectorlinearrowend` | connectorlinearrowend | Comando .uno:connectorlinearrowend (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_connectorlinearrows.svg` | `cmd/lc_connectorlinearrows.svg` | `.uno:connectorlinearrows` | connectorlinearrows | Comando .uno:connectorlinearrows (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_connectorlinearrowstart.svg` | `cmd/lc_connectorlinearrowstart.svg` | `.uno:connectorlinearrowstart` | connectorlinearrowstart | Comando .uno:connectorlinearrowstart (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_connectorlinecircleend.svg` | `cmd/lc_connectorlinecircleend.svg` | `.uno:connectorlinecircleend` | connectorlinecircleend | Comando .uno:connectorlinecircleend (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_connectorlinecirclestart.svg` | `cmd/lc_connectorlinecirclestart.svg` | `.uno:connectorlinecirclestart` | connectorlinecirclestart | Comando .uno:connectorlinecirclestart (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_connectorlines.svg` | `cmd/lc_connectorlines.svg` | `.uno:connectorlines` | connectorlines | Comando .uno:connectorlines (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_connectorlinesarrowend.svg` | `cmd/lc_connectorlinesarrowend.svg` | `.uno:connectorlinesarrowend` | connectorlinesarrowend | Comando .uno:connectorlinesarrowend (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_connectorlinesarrows.svg` | `cmd/lc_connectorlinesarrows.svg` | `.uno:connectorlinesarrows` | connectorlinesarrows | Comando .uno:connectorlinesarrows (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_connectorlinesarrowstart.svg` | `cmd/lc_connectorlinesarrowstart.svg` | `.uno:connectorlinesarrowstart` | connectorlinesarrowstart | Comando .uno:connectorlinesarrowstart (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_connectorlinescircleend.svg` | `cmd/lc_connectorlinescircleend.svg` | `.uno:connectorlinescircleend` | connectorlinescircleend | Comando .uno:connectorlinescircleend (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_connectorlinescirclestart.svg` | `cmd/lc_connectorlinescirclestart.svg` | `.uno:connectorlinescirclestart` | connectorlinescirclestart | Comando .uno:connectorlinescirclestart (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_continuenumbering.svg` | `cmd/ar/lc_continuenumbering.svg` | `.uno:continuenumbering` | continuenumbering | Comando .uno:continuenumbering (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_continuenumbering.svg` | `cmd/lc_continuenumbering.svg` | `.uno:continuenumbering` | continuenumbering | Comando .uno:continuenumbering (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_contourdialog.svg` | `cmd/lc_contourdialog.svg` | `.uno:contourdialog` | contourdialog | Comando .uno:contourdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_controlcodes.svg` | `cmd/lc_controlcodes.svg` | `.uno:controlcodes` | controlcodes | Comando .uno:controlcodes (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_controlproperties.svg` | `cmd/lc_controlproperties.svg` | `.uno:controlproperties` | controlproperties | Comando .uno:controlproperties (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_convertinto3d.svg` | `cmd/lc_convertinto3d.svg` | `.uno:convertinto3d` | convertinto3d | Comando .uno:convertinto3d (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_convertinto3dlathe.svg` | `cmd/lc_convertinto3dlathe.svg` | `.uno:convertinto3dlathe` | convertinto3dlathe | Comando .uno:convertinto3dlathe (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_copy.svg` | `cmd/lc_copy.svg` | `.uno:copy` | copy | Comando .uno:copy (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_copyobjects.svg` | `cmd/lc_copyobjects.svg` | `.uno:copyobjects` | copyobjects | Comando .uno:copyobjects (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_crookrotate.svg` | `cmd/lc_crookrotate.svg` | `.uno:crookrotate` | crookrotate | Comando .uno:crookrotate (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_crookslant.svg` | `cmd/lc_crookslant.svg` | `.uno:crookslant` | crookslant | Comando .uno:crookslant (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_crop.svg` | `cmd/lc_crop.svg` | `.uno:crop` | crop | Comando .uno:crop (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_cube.svg` | `cmd/lc_cube.svg` | `.uno:cube` | cube | Comando .uno:cube (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_currencyfield.svg` | `cmd/lc_currencyfield.svg` | `.uno:currencyfield` | currencyfield | Comando .uno:currencyfield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_customshowdialog.svg` | `cmd/lc_customshowdialog.svg` | `.uno:customshowdialog` | customshowdialog | Comando .uno:customshowdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_cut.svg` | `cmd/lc_cut.svg` | `.uno:cut` | cut | Comando .uno:cut (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_cylinder.svg` | `cmd/lc_cylinder.svg` | `.uno:cylinder` | cylinder | Comando .uno:cylinder (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_cyramid.svg` | `cmd/lc_cyramid.svg` | `.uno:cyramid` | cyramid | Comando .uno:cyramid (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dataarearefresh.svg` | `cmd/lc_dataarearefresh.svg` | `.uno:dataarearefresh` | dataarearefresh | Comando .uno:dataarearefresh (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_databarformatdialog.svg` | `cmd/lc_databarformatdialog.svg` | `.uno:databarformatdialog` | databarformatdialog | Comando .uno:databarformatdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dataconsolidate.svg` | `cmd/lc_dataconsolidate.svg` | `.uno:dataconsolidate` | dataconsolidate | Comando .uno:dataconsolidate (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_datadatapilotrun.svg` | `cmd/lc_datadatapilotrun.svg` | `.uno:datadatapilotrun` | datadatapilotrun | Comando .uno:datadatapilotrun (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_datafilterautofilter.svg` | `cmd/lc_datafilterautofilter.svg` | `.uno:datafilterautofilter` | datafilterautofilter | Comando .uno:datafilterautofilter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_datafilterspecialfilter.svg` | `cmd/lc_datafilterspecialfilter.svg` | `.uno:datafilterspecialfilter` | datafilterspecialfilter | Comando .uno:datafilterspecialfilter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_datafilterstandardfilter.svg` | `cmd/lc_datafilterstandardfilter.svg` | `.uno:datafilterstandardfilter` | datafilterstandardfilter | Comando .uno:datafilterstandardfilter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dataimport.svg` | `cmd/lc_dataimport.svg` | `.uno:dataimport` | dataimport | Comando .uno:dataimport (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dataincolumns.svg` | `cmd/lc_dataincolumns.svg` | `.uno:dataincolumns` | dataincolumns | Comando .uno:dataincolumns (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_datainrows.svg` | `cmd/lc_datainrows.svg` | `.uno:datainrows` | datainrows | Comando .uno:datainrows (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dataprovider.svg` | `cmd/lc_dataprovider.svg` | `.uno:dataprovider` | dataprovider | Comando .uno:dataprovider (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dataproviderrefresh.svg` | `cmd/lc_dataproviderrefresh.svg` | `.uno:dataproviderrefresh` | dataproviderrefresh | Comando .uno:dataproviderrefresh (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dataranges.svg` | `cmd/lc_dataranges.svg` | `.uno:dataranges` | dataranges | Comando .uno:dataranges (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_datasort.svg` | `cmd/ko/lc_datasort.svg` | `.uno:datasort` | datasort | Comando .uno:datasort (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_datasort.svg` | `cmd/lc_datasort.svg` | `.uno:datasort` | datasort | Comando .uno:datasort (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_datastreams.svg` | `cmd/lc_datastreams.svg` | `.uno:datastreams` | datastreams | Comando .uno:datastreams (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_datasubtotals.svg` | `cmd/lc_datasubtotals.svg` | `.uno:datasubtotals` | datasubtotals | Comando .uno:datasubtotals (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_datefield.svg` | `cmd/lc_datefield.svg` | `.uno:datefield` | datefield | Comando .uno:datefield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbaddrelation.svg` | `cmd/lc_dbaddrelation.svg` | `.uno:dbaddrelation` | dbaddrelation | Comando .uno:dbaddrelation (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbchangedesignmode.svg` | `cmd/lc_dbchangedesignmode.svg` | `.uno:dbchangedesignmode` | dbchangedesignmode | Comando .uno:dbchangedesignmode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbclearquery.svg` | `cmd/lc_dbclearquery.svg` | `.uno:dbclearquery` | dbclearquery | Comando .uno:dbclearquery (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbdistinctvalues.svg` | `cmd/lc_dbdistinctvalues.svg` | `.uno:dbdistinctvalues` | dbdistinctvalues | Comando .uno:dbdistinctvalues (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbformdelete.svg` | `cmd/lc_dbformdelete.svg` | `.uno:dbformdelete` | dbformdelete | Comando .uno:dbformdelete (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbformedit.svg` | `cmd/lc_dbformedit.svg` | `.uno:dbformedit` | dbformedit | Comando .uno:dbformedit (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbformopen.svg` | `cmd/lc_dbformopen.svg` | `.uno:dbformopen` | dbformopen | Comando .uno:dbformopen (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbformrename.svg` | `cmd/lc_dbformrename.svg` | `.uno:dbformrename` | dbformrename | Comando .uno:dbformrename (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbindexdesign.svg` | `cmd/lc_dbindexdesign.svg` | `.uno:dbindexdesign` | dbindexdesign | Comando .uno:dbindexdesign (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbnewform.svg` | `cmd/lc_dbnewform.svg` | `.uno:dbnewform` | dbnewform | Comando .uno:dbnewform (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbnewformautopilot.svg` | `cmd/lc_dbnewformautopilot.svg` | `.uno:dbnewformautopilot` | dbnewformautopilot | Comando .uno:dbnewformautopilot (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbnewquery.svg` | `cmd/lc_dbnewquery.svg` | `.uno:dbnewquery` | dbnewquery | Comando .uno:dbnewquery (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbnewqueryautopilot.svg` | `cmd/lc_dbnewqueryautopilot.svg` | `.uno:dbnewqueryautopilot` | dbnewqueryautopilot | Comando .uno:dbnewqueryautopilot (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbnewquerysql.svg` | `cmd/lc_dbnewquerysql.svg` | `.uno:dbnewquerysql` | dbnewquerysql | Comando .uno:dbnewquerysql (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbnewreport.svg` | `cmd/lc_dbnewreport.svg` | `.uno:dbnewreport` | dbnewreport | Comando .uno:dbnewreport (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbnewreportautopilot.svg` | `cmd/lc_dbnewreportautopilot.svg` | `.uno:dbnewreportautopilot` | dbnewreportautopilot | Comando .uno:dbnewreportautopilot (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbnewtable.svg` | `cmd/lc_dbnewtable.svg` | `.uno:dbnewtable` | dbnewtable | Comando .uno:dbnewtable (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbnewtableautopilot.svg` | `cmd/lc_dbnewtableautopilot.svg` | `.uno:dbnewtableautopilot` | dbnewtableautopilot | Comando .uno:dbnewtableautopilot (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbnewview.svg` | `cmd/lc_dbnewview.svg` | `.uno:dbnewview` | dbnewview | Comando .uno:dbnewview (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbnewviewsql.svg` | `cmd/lc_dbnewviewsql.svg` | `.uno:dbnewviewsql` | dbnewviewsql | Comando .uno:dbnewviewsql (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbquerydelete.svg` | `cmd/lc_dbquerydelete.svg` | `.uno:dbquerydelete` | dbquerydelete | Comando .uno:dbquerydelete (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbqueryedit.svg` | `cmd/lc_dbqueryedit.svg` | `.uno:dbqueryedit` | dbqueryedit | Comando .uno:dbqueryedit (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbqueryopen.svg` | `cmd/lc_dbqueryopen.svg` | `.uno:dbqueryopen` | dbqueryopen | Comando .uno:dbqueryopen (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbquerypropertiesdialog.svg` | `cmd/lc_dbquerypropertiesdialog.svg` | `.uno:dbquerypropertiesdialog` | dbquerypropertiesdialog | Comando .uno:dbquerypropertiesdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbqueryrename.svg` | `cmd/lc_dbqueryrename.svg` | `.uno:dbqueryrename` | dbqueryrename | Comando .uno:dbqueryrename (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbrelationdesign.svg` | `cmd/lc_dbrelationdesign.svg` | `.uno:dbrelationdesign` | dbrelationdesign | Comando .uno:dbrelationdesign (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbreportdelete.svg` | `cmd/lc_dbreportdelete.svg` | `.uno:dbreportdelete` | dbreportdelete | Comando .uno:dbreportdelete (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbreportedit.svg` | `cmd/lc_dbreportedit.svg` | `.uno:dbreportedit` | dbreportedit | Comando .uno:dbreportedit (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbreportopen.svg` | `cmd/lc_dbreportopen.svg` | `.uno:dbreportopen` | dbreportopen | Comando .uno:dbreportopen (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbreportrename.svg` | `cmd/lc_dbreportrename.svg` | `.uno:dbreportrename` | dbreportrename | Comando .uno:dbreportrename (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbsortingandgrouping.svg` | `cmd/lc_dbsortingandgrouping.svg` | `.uno:dbsortingandgrouping` | dbsortingandgrouping | Comando .uno:dbsortingandgrouping (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbtabledelete.svg` | `cmd/lc_dbtabledelete.svg` | `.uno:dbtabledelete` | dbtabledelete | Comando .uno:dbtabledelete (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbtableedit.svg` | `cmd/lc_dbtableedit.svg` | `.uno:dbtableedit` | dbtableedit | Comando .uno:dbtableedit (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbtableopen.svg` | `cmd/lc_dbtableopen.svg` | `.uno:dbtableopen` | dbtableopen | Comando .uno:dbtableopen (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbtablerename.svg` | `cmd/lc_dbtablerename.svg` | `.uno:dbtablerename` | dbtablerename | Comando .uno:dbtablerename (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbviewaliases.svg` | `cmd/lc_dbviewaliases.svg` | `.uno:dbviewaliases` | dbviewaliases | Comando .uno:dbviewaliases (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbviewforms.svg` | `cmd/lc_dbviewforms.svg` | `.uno:dbviewforms` | dbviewforms | Comando .uno:dbviewforms (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbviewfunctions.svg` | `cmd/lc_dbviewfunctions.svg` | `.uno:dbviewfunctions` | dbviewfunctions | Comando .uno:dbviewfunctions (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbviewqueries.svg` | `cmd/lc_dbviewqueries.svg` | `.uno:dbviewqueries` | dbviewqueries | Comando .uno:dbviewqueries (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbviewreports.svg` | `cmd/lc_dbviewreports.svg` | `.uno:dbviewreports` | dbviewreports | Comando .uno:dbviewreports (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbviewtablenames.svg` | `cmd/lc_dbviewtablenames.svg` | `.uno:dbviewtablenames` | dbviewtablenames | Comando .uno:dbviewtablenames (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dbviewtables.svg` | `cmd/lc_dbviewtables.svg` | `.uno:dbviewtables` | dbviewtables | Comando .uno:dbviewtables (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_decrementindent.svg` | `cmd/lc_decrementindent.svg` | `.uno:decrementindent` | decrementindent | Comando .uno:decrementindent (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_decrementlevel.svg` | `cmd/lc_decrementlevel.svg` | `.uno:decrementlevel` | decrementlevel | Comando .uno:decrementlevel (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_decrementsublevels.svg` | `cmd/lc_decrementsublevels.svg` | `.uno:decrementsublevels` | decrementsublevels | Comando .uno:decrementsublevels (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_defaultbullet.svg` | `cmd/lc_defaultbullet.svg` | `.uno:defaultbullet` | defaultbullet | Comando .uno:defaultbullet (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_defaultbullet.svg` | `cmd/rltb/lc_defaultbullet.svg` | `.uno:defaultbullet` | defaultbullet | Comando .uno:defaultbullet (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_defaultcharstyle.svg` | `cmd/lc_defaultcharstyle.svg` | `.uno:defaultcharstyle` | defaultcharstyle | Comando .uno:defaultcharstyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_defaultnumbering.svg` | `cmd/lc_defaultnumbering.svg` | `.uno:defaultnumbering` | defaultnumbering | Comando .uno:defaultnumbering (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_defaultnumbering.svg` | `cmd/rltb/lc_defaultnumbering.svg` | `.uno:defaultnumbering` | defaultnumbering | Comando .uno:defaultnumbering (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_definedbname.svg` | `cmd/lc_definedbname.svg` | `.uno:definedbname` | definedbname | Comando .uno:definedbname (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_definename.svg` | `cmd/lc_definename.svg` | `.uno:definename` | definename | Comando .uno:definename (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_defineprintarea.svg` | `cmd/lc_defineprintarea.svg` | `.uno:defineprintarea` | defineprintarea | Comando .uno:defineprintarea (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_delete.svg` | `cmd/lc_delete.svg` | `.uno:delete` | delete | Comando .uno:delete (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_deleteallannotation.svg` | `cmd/lc_deleteallannotation.svg` | `.uno:deleteallannotation` | deleteallannotation | Comando .uno:deleteallannotation (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_deleteallbreaks.svg` | `cmd/lc_deleteallbreaks.svg` | `.uno:deleteallbreaks` | deleteallbreaks | Comando .uno:deleteallbreaks (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_deleteannotation.svg` | `cmd/lc_deleteannotation.svg` | `.uno:deleteannotation` | deleteannotation | Comando .uno:deleteannotation (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_deletecell.svg` | `cmd/lc_deletecell.svg` | `.uno:deletecell` | deletecell | Comando .uno:deletecell (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_deletecolumns.svg` | `cmd/lc_deletecolumns.svg` | `.uno:deletecolumns` | deletecolumns | Comando .uno:deletecolumns (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_deletemasterpage.svg` | `cmd/lc_deletemasterpage.svg` | `.uno:deletemasterpage` | deletemasterpage | Comando .uno:deletemasterpage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_deletepage.svg` | `cmd/lc_deletepage.svg` | `.uno:deletepage` | deletepage | Comando .uno:deletepage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_deletepivottable.svg` | `cmd/lc_deletepivottable.svg` | `.uno:deletepivottable` | deletepivottable | Comando .uno:deletepivottable (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_deleteprintarea.svg` | `cmd/lc_deleteprintarea.svg` | `.uno:deleteprintarea` | deleteprintarea | Comando .uno:deleteprintarea (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_deleterecord.svg` | `cmd/ar/lc_deleterecord.svg` | `.uno:deleterecord` | deleterecord | Comando .uno:deleterecord (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_deleterecord.svg` | `cmd/lc_deleterecord.svg` | `.uno:deleterecord` | deleterecord | Comando .uno:deleterecord (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_deleterows.svg` | `cmd/lc_deleterows.svg` | `.uno:deleterows` | deleterows | Comando .uno:deleterows (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_deleteslide.svg` | `cmd/lc_deleteslide.svg` | `.uno:deleteslide` | deleteslide | Comando .uno:deleteslide (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_deletetable.svg` | `cmd/lc_deletetable.svg` | `.uno:deletetable` | deletetable | Comando .uno:deletetable (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_designerdialog.svg` | `cmd/ko/lc_designerdialog.svg` | `.uno:designerdialog` | designerdialog | Comando .uno:designerdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_designerdialog.svg` | `cmd/lc_designerdialog.svg` | `.uno:designerdialog` | designerdialog | Comando .uno:designerdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_developmenttoolsdockingwindow.svg` | `cmd/lc_developmenttoolsdockingwindow.svg` | `.uno:developmenttoolsdockingwindow` | developmenttoolsdockingwindow | Comando .uno:developmenttoolsdockingwindow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dia.svg` | `cmd/lc_dia.svg` | `.uno:dia` | dia | Comando .uno:dia (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_diaeffect.svg` | `cmd/lc_diaeffect.svg` | `.uno:diaeffect` | diaeffect | Comando .uno:diaeffect (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_diagramarea.svg` | `cmd/lc_diagramarea.svg` | `.uno:diagramarea` | diagramarea | Comando .uno:diagramarea (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_diagramaxis.svg` | `cmd/lc_diagramaxis.svg` | `.uno:diagramaxis` | diagramaxis | Comando .uno:diagramaxis (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_diagramaxisx.svg` | `cmd/lc_diagramaxisx.svg` | `.uno:diagramaxisx` | diagramaxisx | Comando .uno:diagramaxisx (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_diagramaxisxyz.svg` | `cmd/lc_diagramaxisxyz.svg` | `.uno:diagramaxisxyz` | diagramaxisxyz | Comando .uno:diagramaxisxyz (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_diagramaxisy.svg` | `cmd/lc_diagramaxisy.svg` | `.uno:diagramaxisy` | diagramaxisy | Comando .uno:diagramaxisy (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_diagramaxisz.svg` | `cmd/lc_diagramaxisz.svg` | `.uno:diagramaxisz` | diagramaxisz | Comando .uno:diagramaxisz (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_diagramdata.svg` | `cmd/lc_diagramdata.svg` | `.uno:diagramdata` | diagramdata | Comando .uno:diagramdata (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_diagramtype.svg` | `cmd/lc_diagramtype.svg` | `.uno:diagramtype` | diagramtype | Comando .uno:diagramtype (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_diagramwall.svg` | `cmd/lc_diagramwall.svg` | `.uno:diagramwall` | diagramwall | Comando .uno:diagramwall (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_diamode.svg` | `cmd/lc_diamode.svg` | `.uno:diamode` | diamode | Comando .uno:diamode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_diaspeed.svg` | `cmd/lc_diaspeed.svg` | `.uno:diaspeed` | diaspeed | Comando .uno:diaspeed (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_diatime.svg` | `cmd/lc_diatime.svg` | `.uno:diatime` | diatime | Comando .uno:diatime (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dismantle.svg` | `cmd/lc_dismantle.svg` | `.uno:dismantle` | dismantle | Comando .uno:dismantle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_displaymasterbackground.svg` | `cmd/lc_displaymasterbackground.svg` | `.uno:displaymasterbackground` | displaymasterbackground | Comando .uno:displaymasterbackground (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_displaymasterobjects.svg` | `cmd/lc_displaymasterobjects.svg` | `.uno:displaymasterobjects` | displaymasterobjects | Comando .uno:displaymasterobjects (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_displaymode.svg` | `cmd/lc_displaymode.svg` | `.uno:displaymode` | displaymode | Comando .uno:displaymode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_distributecolumns.svg` | `cmd/lc_distributecolumns.svg` | `.uno:distributecolumns` | distributecolumns | Comando .uno:distributecolumns (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_distributehorzcenter.svg` | `cmd/lc_distributehorzcenter.svg` | `.uno:distributehorzcenter` | distributehorzcenter | Comando .uno:distributehorzcenter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_distributehorzdistance.svg` | `cmd/lc_distributehorzdistance.svg` | `.uno:distributehorzdistance` | distributehorzdistance | Comando .uno:distributehorzdistance (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_distributehorzleft.svg` | `cmd/lc_distributehorzleft.svg` | `.uno:distributehorzleft` | distributehorzleft | Comando .uno:distributehorzleft (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_distributehorzright.svg` | `cmd/lc_distributehorzright.svg` | `.uno:distributehorzright` | distributehorzright | Comando .uno:distributehorzright (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_distributerows.svg` | `cmd/lc_distributerows.svg` | `.uno:distributerows` | distributerows | Comando .uno:distributerows (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_distributeselection.svg` | `cmd/lc_distributeselection.svg` | `.uno:distributeselection` | distributeselection | Comando .uno:distributeselection (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_distributevertbottom.svg` | `cmd/lc_distributevertbottom.svg` | `.uno:distributevertbottom` | distributevertbottom | Comando .uno:distributevertbottom (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_distributevertcenter.svg` | `cmd/lc_distributevertcenter.svg` | `.uno:distributevertcenter` | distributevertcenter | Comando .uno:distributevertcenter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_distributevertdistance.svg` | `cmd/lc_distributevertdistance.svg` | `.uno:distributevertdistance` | distributevertdistance | Comando .uno:distributevertdistance (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_distributeverttop.svg` | `cmd/lc_distributeverttop.svg` | `.uno:distributeverttop` | distributeverttop | Comando .uno:distributeverttop (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_doubleclicktextedit.svg` | `cmd/lc_doubleclicktextedit.svg` | `.uno:doubleclicktextedit` | doubleclicktextedit | Comando .uno:doubleclicktextedit (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_downsearch.svg` | `cmd/lc_downsearch.svg` | `.uno:downsearch` | downsearch | Comando .uno:downsearch (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_drawcaption.svg` | `cmd/lc_drawcaption.svg` | `.uno:drawcaption` | drawcaption | Comando .uno:drawcaption (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_drawchart.svg` | `cmd/lc_drawchart.svg` | `.uno:drawchart` | drawchart | Comando .uno:drawchart (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dsbformletter.svg` | `cmd/lc_dsbformletter.svg` | `.uno:dsbformletter` | dsbformletter | Comando .uno:dsbformletter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dsbinsertcontent.svg` | `cmd/lc_dsbinsertcontent.svg` | `.uno:dsbinsertcontent` | dsbinsertcontent | Comando .uno:dsbinsertcontent (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_dsbrowserexplorer.svg` | `cmd/lc_dsbrowserexplorer.svg` | `.uno:dsbrowserexplorer` | dsbrowserexplorer | Comando .uno:dsbrowserexplorer (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_duplicatepage.svg` | `cmd/lc_duplicatepage.svg` | `.uno:duplicatepage` | duplicatepage | Comando .uno:duplicatepage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_duplicatesheet.svg` | `cmd/lc_duplicatesheet.svg` | `.uno:duplicatesheet` | duplicatesheet | Comando .uno:duplicatesheet (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_duplicateslide.svg` | `cmd/lc_duplicateslide.svg` | `.uno:duplicateslide` | duplicateslide | Comando .uno:duplicateslide (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_edit.svg` | `cmd/lc_edit.svg` | `.uno:edit` | edit | Comando .uno:edit (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_editannotation.svg` | `cmd/lc_editannotation.svg` | `.uno:editannotation` | editannotation | Comando .uno:editannotation (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_editcurindex.svg` | `cmd/lc_editcurindex.svg` | `.uno:editcurindex` | editcurindex | Comando .uno:editcurindex (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_editdoc.svg` | `cmd/lc_editdoc.svg` | `.uno:editdoc` | editdoc | Comando .uno:editdoc (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_editframeset.svg` | `cmd/lc_editframeset.svg` | `.uno:editframeset` | editframeset | Comando .uno:editframeset (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_editglossary.svg` | `cmd/lc_editglossary.svg` | `.uno:editglossary` | editglossary | Comando .uno:editglossary (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_editheaderandfooter.svg` | `cmd/lc_editheaderandfooter.svg` | `.uno:editheaderandfooter` | editheaderandfooter | Comando .uno:editheaderandfooter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_editprintarea.svg` | `cmd/lc_editprintarea.svg` | `.uno:editprintarea` | editprintarea | Comando .uno:editprintarea (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_editstyle.svg` | `cmd/ko/lc_editstyle.svg` | `.uno:editstyle` | editstyle | Comando .uno:editstyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_editstyle.svg` | `cmd/lc_editstyle.svg` | `.uno:editstyle` | editstyle | Comando .uno:editstyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_ellipse.svg` | `cmd/lc_ellipse.svg` | `.uno:ellipse` | ellipse | Comando .uno:ellipse (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_ellipse_unfilled.svg` | `cmd/lc_ellipse_unfilled.svg` | `.uno:ellipse_unfilled` | ellipse_unfilled | Comando .uno:ellipse_unfilled (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_ellipsecut.svg` | `cmd/lc_ellipsecut.svg` | `.uno:ellipsecut` | ellipsecut | Comando .uno:ellipsecut (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_ellipsecut_unfilled.svg` | `cmd/lc_ellipsecut_unfilled.svg` | `.uno:ellipsecut_unfilled` | ellipsecut_unfilled | Comando .uno:ellipsecut_unfilled (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_emphasischarstyle.svg` | `cmd/lc_emphasischarstyle.svg` | `.uno:emphasischarstyle` | emphasischarstyle | Comando .uno:emphasischarstyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_entergroup.svg` | `cmd/lc_entergroup.svg` | `.uno:entergroup` | entergroup | Comando .uno:entergroup (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_entirecell.svg` | `cmd/lc_entirecell.svg` | `.uno:entirecell` | entirecell | Comando .uno:entirecell (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_entirecolumn.svg` | `cmd/lc_entirecolumn.svg` | `.uno:entirecolumn` | entirecolumn | Comando .uno:entirecolumn (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_entirerow.svg` | `cmd/lc_entirerow.svg` | `.uno:entirerow` | entirerow | Comando .uno:entirerow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_equalizeheight.svg` | `cmd/lc_equalizeheight.svg` | `.uno:equalizeheight` | equalizeheight | Comando .uno:equalizeheight (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_equalizewidth.svg` | `cmd/lc_equalizewidth.svg` | `.uno:equalizewidth` | equalizewidth | Comando .uno:equalizewidth (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_euroconverter.svg` | `cmd/lc_euroconverter.svg` | `.uno:euroconverter` | euroconverter | Comando .uno:euroconverter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_executereport.svg` | `cmd/lc_executereport.svg` | `.uno:executereport` | executereport | Comando .uno:executereport (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_expandpage.svg` | `cmd/lc_expandpage.svg` | `.uno:expandpage` | expandpage | Comando .uno:expandpage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_exportdialog.svg` | `cmd/lc_exportdialog.svg` | `.uno:exportdialog` | exportdialog | Comando .uno:exportdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_exportdirecttoepub.svg` | `cmd/lc_exportdirecttoepub.svg` | `.uno:exportdirecttoepub` | exportdirecttoepub | Comando .uno:exportdirecttoepub (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_exportdirecttopdf.svg` | `cmd/lc_exportdirecttopdf.svg` | `.uno:exportdirecttopdf` | exportdirecttopdf | Comando .uno:exportdirecttopdf (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_exportto.svg` | `cmd/lc_exportto.svg` | `.uno:exportto` | exportto | Comando .uno:exportto (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_extendedhelp.svg` | `cmd/lc_extendedhelp.svg` | `.uno:extendedhelp` | extendedhelp | Comando .uno:extendedhelp (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_extrusion3dcolor.svg` | `cmd/lc_extrusion3dcolor.svg` | `.uno:extrusion3dcolor` | extrusion3dcolor | Comando .uno:extrusion3dcolor (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_extrusiondepthfloater.svg` | `cmd/lc_extrusiondepthfloater.svg` | `.uno:extrusiondepthfloater` | extrusiondepthfloater | Comando .uno:extrusiondepthfloater (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_extrusiondirectionfloater.svg` | `cmd/lc_extrusiondirectionfloater.svg` | `.uno:extrusiondirectionfloater` | extrusiondirectionfloater | Comando .uno:extrusiondirectionfloater (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_extrusionlightingfloater.svg` | `cmd/lc_extrusionlightingfloater.svg` | `.uno:extrusionlightingfloater` | extrusionlightingfloater | Comando .uno:extrusionlightingfloater (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_extrusionsurfacefloater.svg` | `cmd/lc_extrusionsurfacefloater.svg` | `.uno:extrusionsurfacefloater` | extrusionsurfacefloater | Comando .uno:extrusionsurfacefloater (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_extrusiontiltdown.svg` | `cmd/lc_extrusiontiltdown.svg` | `.uno:extrusiontiltdown` | extrusiontiltdown | Comando .uno:extrusiontiltdown (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_extrusiontiltleft.svg` | `cmd/lc_extrusiontiltleft.svg` | `.uno:extrusiontiltleft` | extrusiontiltleft | Comando .uno:extrusiontiltleft (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_extrusiontiltright.svg` | `cmd/lc_extrusiontiltright.svg` | `.uno:extrusiontiltright` | extrusiontiltright | Comando .uno:extrusiontiltright (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_extrusiontiltup.svg` | `cmd/lc_extrusiontiltup.svg` | `.uno:extrusiontiltup` | extrusiontiltup | Comando .uno:extrusiontiltup (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fields.svg` | `cmd/lc_fields.svg` | `.uno:fields` | fields | Comando .uno:fields (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_filecontrol.svg` | `cmd/lc_filecontrol.svg` | `.uno:filecontrol` | filecontrol | Comando .uno:filecontrol (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_filefield.svg` | `cmd/lc_filefield.svg` | `.uno:filefield` | filefield | Comando .uno:filefield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_filldown.svg` | `cmd/lc_filldown.svg` | `.uno:filldown` | filldown | Comando .uno:filldown (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fillleft.svg` | `cmd/lc_fillleft.svg` | `.uno:fillleft` | fillleft | Comando .uno:fillleft (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fillright.svg` | `cmd/lc_fillright.svg` | `.uno:fillright` | fillright | Comando .uno:fillright (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fillshadow.svg` | `cmd/lc_fillshadow.svg` | `.uno:fillshadow` | fillshadow | Comando .uno:fillshadow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fillup.svg` | `cmd/lc_fillup.svg` | `.uno:fillup` | fillup | Comando .uno:fillup (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_firstrecord.svg` | `cmd/lc_firstrecord.svg` | `.uno:firstrecord` | firstrecord | Comando .uno:firstrecord (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_flowchartshapes.flowchart-card.svg` | `cmd/lc_flowchartshapes.flowchart-card.svg` | `.uno:flowchartshapes.flowchart-card` | flowchartshapes.flowchart-card | Comando .uno:flowchartshapes.flowchart-card (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_flowchartshapes.flowchart-collate.svg` | `cmd/lc_flowchartshapes.flowchart-collate.svg` | `.uno:flowchartshapes.flowchart-collate` | flowchartshapes.flowchart-collate | Comando .uno:flowchartshapes.flowchart-collate (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_flowchartshapes.flowchart-data.svg` | `cmd/lc_flowchartshapes.flowchart-data.svg` | `.uno:flowchartshapes.flowchart-data` | flowchartshapes.flowchart-data | Comando .uno:flowchartshapes.flowchart-data (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_flowchartshapes.flowchart-decision.svg` | `cmd/lc_flowchartshapes.flowchart-decision.svg` | `.uno:flowchartshapes.flowchart-decision` | flowchartshapes.flowchart-decision | Comando .uno:flowchartshapes.flowchart-decision (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_flowchartshapes.flowchart-delay.svg` | `cmd/lc_flowchartshapes.flowchart-delay.svg` | `.uno:flowchartshapes.flowchart-delay` | flowchartshapes.flowchart-delay | Comando .uno:flowchartshapes.flowchart-delay (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_flowchartshapes.flowchart-direct-access-storage.svg` | `cmd/lc_flowchartshapes.flowchart-direct-access-storage.svg` | `.uno:flowchartshapes.flowchart-direct-access-storage` | flowchartshapes.flowchart-direct-access-storage | Comando .uno:flowchartshapes.flowchart-direct-access-storage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_flowchartshapes.flowchart-display.svg` | `cmd/lc_flowchartshapes.flowchart-display.svg` | `.uno:flowchartshapes.flowchart-display` | flowchartshapes.flowchart-display | Comando .uno:flowchartshapes.flowchart-display (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_flowchartshapes.flowchart-document.svg` | `cmd/lc_flowchartshapes.flowchart-document.svg` | `.uno:flowchartshapes.flowchart-document` | flowchartshapes.flowchart-document | Comando .uno:flowchartshapes.flowchart-document (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_flowchartshapes.flowchart-internal-storage.svg` | `cmd/lc_flowchartshapes.flowchart-internal-storage.svg` | `.uno:flowchartshapes.flowchart-internal-storage` | flowchartshapes.flowchart-internal-storage | Comando .uno:flowchartshapes.flowchart-internal-storage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_flowchartshapes.flowchart-manual-input.svg` | `cmd/lc_flowchartshapes.flowchart-manual-input.svg` | `.uno:flowchartshapes.flowchart-manual-input` | flowchartshapes.flowchart-manual-input | Comando .uno:flowchartshapes.flowchart-manual-input (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_flowchartshapes.flowchart-multidocument.svg` | `cmd/lc_flowchartshapes.flowchart-multidocument.svg` | `.uno:flowchartshapes.flowchart-multidocument` | flowchartshapes.flowchart-multidocument | Comando .uno:flowchartshapes.flowchart-multidocument (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_flowchartshapes.flowchart-off-page-connector.svg` | `cmd/lc_flowchartshapes.flowchart-off-page-connector.svg` | `.uno:flowchartshapes.flowchart-off-page-connector` | flowchartshapes.flowchart-off-page-connector | Comando .uno:flowchartshapes.flowchart-off-page-connector (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_flowchartshapes.flowchart-or.svg` | `cmd/lc_flowchartshapes.flowchart-or.svg` | `.uno:flowchartshapes.flowchart-or` | flowchartshapes.flowchart-or | Comando .uno:flowchartshapes.flowchart-or (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_flowchartshapes.flowchart-predefined-process.svg` | `cmd/lc_flowchartshapes.flowchart-predefined-process.svg` | `.uno:flowchartshapes.flowchart-predefined-process` | flowchartshapes.flowchart-predefined-process | Comando .uno:flowchartshapes.flowchart-predefined-process (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_flowchartshapes.flowchart-preparation.svg` | `cmd/lc_flowchartshapes.flowchart-preparation.svg` | `.uno:flowchartshapes.flowchart-preparation` | flowchartshapes.flowchart-preparation | Comando .uno:flowchartshapes.flowchart-preparation (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_flowchartshapes.flowchart-punched-tape.svg` | `cmd/lc_flowchartshapes.flowchart-punched-tape.svg` | `.uno:flowchartshapes.flowchart-punched-tape` | flowchartshapes.flowchart-punched-tape | Comando .uno:flowchartshapes.flowchart-punched-tape (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_flowchartshapes.flowchart-sequential-access.svg` | `cmd/lc_flowchartshapes.flowchart-sequential-access.svg` | `.uno:flowchartshapes.flowchart-sequential-access` | flowchartshapes.flowchart-sequential-access | Comando .uno:flowchartshapes.flowchart-sequential-access (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_flowchartshapes.flowchart-sort.svg` | `cmd/lc_flowchartshapes.flowchart-sort.svg` | `.uno:flowchartshapes.flowchart-sort` | flowchartshapes.flowchart-sort | Comando .uno:flowchartshapes.flowchart-sort (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_flowchartshapes.flowchart-stored-data.svg` | `cmd/lc_flowchartshapes.flowchart-stored-data.svg` | `.uno:flowchartshapes.flowchart-stored-data` | flowchartshapes.flowchart-stored-data | Comando .uno:flowchartshapes.flowchart-stored-data (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_flowchartshapes.flowchart-summing-junction.svg` | `cmd/lc_flowchartshapes.flowchart-summing-junction.svg` | `.uno:flowchartshapes.flowchart-summing-junction` | flowchartshapes.flowchart-summing-junction | Comando .uno:flowchartshapes.flowchart-summing-junction (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_flowchartshapes.flowchart-terminator.svg` | `cmd/lc_flowchartshapes.flowchart-terminator.svg` | `.uno:flowchartshapes.flowchart-terminator` | flowchartshapes.flowchart-terminator | Comando .uno:flowchartshapes.flowchart-terminator (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_flowchartshapes.svg` | `cmd/lc_flowchartshapes.svg` | `.uno:flowchartshapes` | flowchartshapes | Comando .uno:flowchartshapes (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontdialog.svg` | `cmd/ko/lc_fontdialog.svg` | `.uno:fontdialog` | fontdialog | Comando .uno:fontdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontdialog.svg` | `cmd/lc_fontdialog.svg` | `.uno:fontdialog` | fontdialog | Comando .uno:fontdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontwork.svg` | `cmd/lc_fontwork.svg` | `.uno:fontwork` | fontwork | Comando .uno:fontwork (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontworkgalleryfloater.svg` | `cmd/lc_fontworkgalleryfloater.svg` | `.uno:fontworkgalleryfloater` | fontworkgalleryfloater | Comando .uno:fontworkgalleryfloater (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontworksameletterheights.svg` | `cmd/lc_fontworksameletterheights.svg` | `.uno:fontworksameletterheights` | fontworksameletterheights | Comando .uno:fontworksameletterheights (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontworkshapetype.fontwork-arch-down-curve.svg` | `cmd/lc_fontworkshapetype.fontwork-arch-down-curve.svg` | `.uno:fontworkshapetype.fontwork-arch-down-curve` | fontworkshapetype.fontwork-arch-down-curve | Comando .uno:fontworkshapetype.fontwork-arch-down-curve (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontworkshapetype.fontwork-arch-down-pour.svg` | `cmd/lc_fontworkshapetype.fontwork-arch-down-pour.svg` | `.uno:fontworkshapetype.fontwork-arch-down-pour` | fontworkshapetype.fontwork-arch-down-pour | Comando .uno:fontworkshapetype.fontwork-arch-down-pour (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontworkshapetype.fontwork-arch-left-curve.svg` | `cmd/lc_fontworkshapetype.fontwork-arch-left-curve.svg` | `.uno:fontworkshapetype.fontwork-arch-left-curve` | fontworkshapetype.fontwork-arch-left-curve | Comando .uno:fontworkshapetype.fontwork-arch-left-curve (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontworkshapetype.fontwork-arch-left-pour.svg` | `cmd/lc_fontworkshapetype.fontwork-arch-left-pour.svg` | `.uno:fontworkshapetype.fontwork-arch-left-pour` | fontworkshapetype.fontwork-arch-left-pour | Comando .uno:fontworkshapetype.fontwork-arch-left-pour (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontworkshapetype.fontwork-arch-right-curve.svg` | `cmd/lc_fontworkshapetype.fontwork-arch-right-curve.svg` | `.uno:fontworkshapetype.fontwork-arch-right-curve` | fontworkshapetype.fontwork-arch-right-curve | Comando .uno:fontworkshapetype.fontwork-arch-right-curve (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontworkshapetype.fontwork-arch-right-pour.svg` | `cmd/lc_fontworkshapetype.fontwork-arch-right-pour.svg` | `.uno:fontworkshapetype.fontwork-arch-right-pour` | fontworkshapetype.fontwork-arch-right-pour | Comando .uno:fontworkshapetype.fontwork-arch-right-pour (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontworkshapetype.fontwork-arch-up-curve.svg` | `cmd/lc_fontworkshapetype.fontwork-arch-up-curve.svg` | `.uno:fontworkshapetype.fontwork-arch-up-curve` | fontworkshapetype.fontwork-arch-up-curve | Comando .uno:fontworkshapetype.fontwork-arch-up-curve (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontworkshapetype.fontwork-arch-up-pour.svg` | `cmd/lc_fontworkshapetype.fontwork-arch-up-pour.svg` | `.uno:fontworkshapetype.fontwork-arch-up-pour` | fontworkshapetype.fontwork-arch-up-pour | Comando .uno:fontworkshapetype.fontwork-arch-up-pour (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontworkshapetype.fontwork-chevron-down.svg` | `cmd/lc_fontworkshapetype.fontwork-chevron-down.svg` | `.uno:fontworkshapetype.fontwork-chevron-down` | fontworkshapetype.fontwork-chevron-down | Comando .uno:fontworkshapetype.fontwork-chevron-down (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontworkshapetype.fontwork-chevron-up.svg` | `cmd/lc_fontworkshapetype.fontwork-chevron-up.svg` | `.uno:fontworkshapetype.fontwork-chevron-up` | fontworkshapetype.fontwork-chevron-up | Comando .uno:fontworkshapetype.fontwork-chevron-up (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontworkshapetype.fontwork-circle-curve.svg` | `cmd/lc_fontworkshapetype.fontwork-circle-curve.svg` | `.uno:fontworkshapetype.fontwork-circle-curve` | fontworkshapetype.fontwork-circle-curve | Comando .uno:fontworkshapetype.fontwork-circle-curve (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontworkshapetype.fontwork-curve-down.svg` | `cmd/lc_fontworkshapetype.fontwork-curve-down.svg` | `.uno:fontworkshapetype.fontwork-curve-down` | fontworkshapetype.fontwork-curve-down | Comando .uno:fontworkshapetype.fontwork-curve-down (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontworkshapetype.fontwork-curve-up.svg` | `cmd/lc_fontworkshapetype.fontwork-curve-up.svg` | `.uno:fontworkshapetype.fontwork-curve-up` | fontworkshapetype.fontwork-curve-up | Comando .uno:fontworkshapetype.fontwork-curve-up (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontworkshapetype.fontwork-fade-left.svg` | `cmd/lc_fontworkshapetype.fontwork-fade-left.svg` | `.uno:fontworkshapetype.fontwork-fade-left` | fontworkshapetype.fontwork-fade-left | Comando .uno:fontworkshapetype.fontwork-fade-left (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontworkshapetype.fontwork-fade-right.svg` | `cmd/lc_fontworkshapetype.fontwork-fade-right.svg` | `.uno:fontworkshapetype.fontwork-fade-right` | fontworkshapetype.fontwork-fade-right | Comando .uno:fontworkshapetype.fontwork-fade-right (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontworkshapetype.fontwork-fade-up-and-left.svg` | `cmd/lc_fontworkshapetype.fontwork-fade-up-and-left.svg` | `.uno:fontworkshapetype.fontwork-fade-up-and-left` | fontworkshapetype.fontwork-fade-up-and-left | Comando .uno:fontworkshapetype.fontwork-fade-up-and-left (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontworkshapetype.fontwork-fade-up-and-right.svg` | `cmd/lc_fontworkshapetype.fontwork-fade-up-and-right.svg` | `.uno:fontworkshapetype.fontwork-fade-up-and-right` | fontworkshapetype.fontwork-fade-up-and-right | Comando .uno:fontworkshapetype.fontwork-fade-up-and-right (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontworkshapetype.fontwork-fade-up.svg` | `cmd/lc_fontworkshapetype.fontwork-fade-up.svg` | `.uno:fontworkshapetype.fontwork-fade-up` | fontworkshapetype.fontwork-fade-up | Comando .uno:fontworkshapetype.fontwork-fade-up (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontworkshapetype.fontwork-inflate.svg` | `cmd/lc_fontworkshapetype.fontwork-inflate.svg` | `.uno:fontworkshapetype.fontwork-inflate` | fontworkshapetype.fontwork-inflate | Comando .uno:fontworkshapetype.fontwork-inflate (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontworkshapetype.fontwork-open-circle-curve.svg` | `cmd/lc_fontworkshapetype.fontwork-open-circle-curve.svg` | `.uno:fontworkshapetype.fontwork-open-circle-curve` | fontworkshapetype.fontwork-open-circle-curve | Comando .uno:fontworkshapetype.fontwork-open-circle-curve (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontworkshapetype.fontwork-open-circle-pour.svg` | `cmd/lc_fontworkshapetype.fontwork-open-circle-pour.svg` | `.uno:fontworkshapetype.fontwork-open-circle-pour` | fontworkshapetype.fontwork-open-circle-pour | Comando .uno:fontworkshapetype.fontwork-open-circle-pour (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontworkshapetype.fontwork-plain-text.svg` | `cmd/lc_fontworkshapetype.fontwork-plain-text.svg` | `.uno:fontworkshapetype.fontwork-plain-text` | fontworkshapetype.fontwork-plain-text | Comando .uno:fontworkshapetype.fontwork-plain-text (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontworkshapetype.fontwork-slant-down.svg` | `cmd/lc_fontworkshapetype.fontwork-slant-down.svg` | `.uno:fontworkshapetype.fontwork-slant-down` | fontworkshapetype.fontwork-slant-down | Comando .uno:fontworkshapetype.fontwork-slant-down (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontworkshapetype.fontwork-slant-up.svg` | `cmd/lc_fontworkshapetype.fontwork-slant-up.svg` | `.uno:fontworkshapetype.fontwork-slant-up` | fontworkshapetype.fontwork-slant-up | Comando .uno:fontworkshapetype.fontwork-slant-up (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontworkshapetype.fontwork-stop.svg` | `cmd/lc_fontworkshapetype.fontwork-stop.svg` | `.uno:fontworkshapetype.fontwork-stop` | fontworkshapetype.fontwork-stop | Comando .uno:fontworkshapetype.fontwork-stop (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontworkshapetype.fontwork-triangle-down.svg` | `cmd/lc_fontworkshapetype.fontwork-triangle-down.svg` | `.uno:fontworkshapetype.fontwork-triangle-down` | fontworkshapetype.fontwork-triangle-down | Comando .uno:fontworkshapetype.fontwork-triangle-down (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fontworkshapetype.fontwork-wave.svg` | `cmd/lc_fontworkshapetype.fontwork-wave.svg` | `.uno:fontworkshapetype.fontwork-wave` | fontworkshapetype.fontwork-wave | Comando .uno:fontworkshapetype.fontwork-wave (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_footnotedialog.svg` | `cmd/lc_footnotedialog.svg` | `.uno:footnotedialog` | footnotedialog | Comando .uno:footnotedialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_formatcelldialog.svg` | `cmd/lc_formatcelldialog.svg` | `.uno:formatcelldialog` | formatcelldialog | Comando .uno:formatcelldialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_formatcolumns.svg` | `cmd/lc_formatcolumns.svg` | `.uno:formatcolumns` | formatcolumns | Comando .uno:formatcolumns (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_formatgroup.svg` | `cmd/lc_formatgroup.svg` | `.uno:formatgroup` | formatgroup | Comando .uno:formatgroup (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_formatline.svg` | `cmd/lc_formatline.svg` | `.uno:formatline` | formatline | Comando .uno:formatline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_formatobjectmenu.svg` | `cmd/lc_formatobjectmenu.svg` | `.uno:formatobjectmenu` | formatobjectmenu | Comando .uno:formatobjectmenu (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_formatpaintbrush.svg` | `cmd/lc_formatpaintbrush.svg` | `.uno:formatpaintbrush` | formatpaintbrush | Comando .uno:formatpaintbrush (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_formattedfield.svg` | `cmd/lc_formattedfield.svg` | `.uno:formattedfield` | formattedfield | Comando .uno:formattedfield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_formatungroup.svg` | `cmd/lc_formatungroup.svg` | `.uno:formatungroup` | formatungroup | Comando .uno:formatungroup (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_formdesigntools.svg` | `cmd/lc_formdesigntools.svg` | `.uno:formdesigntools` | formdesigntools | Comando .uno:formdesigntools (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_formelcursor.svg` | `cmd/lc_formelcursor.svg` | `.uno:formelcursor` | formelcursor | Comando .uno:formelcursor (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_formfiltered.svg` | `cmd/lc_formfiltered.svg` | `.uno:formfiltered` | formfiltered | Comando .uno:formfiltered (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_formfilternavigator.svg` | `cmd/lc_formfilternavigator.svg` | `.uno:formfilternavigator` | formfilternavigator | Comando .uno:formfilternavigator (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_formproperties.svg` | `cmd/lc_formproperties.svg` | `.uno:formproperties` | formproperties | Comando .uno:formproperties (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_forward.svg` | `cmd/lc_forward.svg` | `.uno:forward` | forward | Comando .uno:forward (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_framedialog.svg` | `cmd/lc_framedialog.svg` | `.uno:framedialog` | framedialog | Comando .uno:framedialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_framelinecolor.svg` | `cmd/lc_framelinecolor.svg` | `.uno:framelinecolor` | framelinecolor | Comando .uno:framelinecolor (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_freeline.svg` | `cmd/lc_freeline.svg` | `.uno:freeline` | freeline | Comando .uno:freeline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_freeline_unfilled.svg` | `cmd/lc_freeline_unfilled.svg` | `.uno:freeline_unfilled` | freeline_unfilled | Comando .uno:freeline_unfilled (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_freezepanes.svg` | `cmd/lc_freezepanes.svg` | `.uno:freezepanes` | freezepanes | Comando .uno:freezepanes (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_freezepanesfirstcolumn.svg` | `cmd/lc_freezepanesfirstcolumn.svg` | `.uno:freezepanesfirstcolumn` | freezepanesfirstcolumn | Comando .uno:freezepanesfirstcolumn (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_freezepanesfirstrow.svg` | `cmd/lc_freezepanesfirstrow.svg` | `.uno:freezepanesfirstrow` | freezepanesfirstrow | Comando .uno:freezepanesfirstrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_fullscreen.svg` | `cmd/lc_fullscreen.svg` | `.uno:fullscreen` | fullscreen | Comando .uno:fullscreen (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_gallery.svg` | `cmd/lc_gallery.svg` | `.uno:gallery` | gallery | Comando .uno:gallery (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_glueeditmode.svg` | `cmd/lc_glueeditmode.svg` | `.uno:glueeditmode` | glueeditmode | Comando .uno:glueeditmode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_glueescapedirectionbottom.svg` | `cmd/lc_glueescapedirectionbottom.svg` | `.uno:glueescapedirectionbottom` | glueescapedirectionbottom | Comando .uno:glueescapedirectionbottom (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_glueescapedirectionleft.svg` | `cmd/lc_glueescapedirectionleft.svg` | `.uno:glueescapedirectionleft` | glueescapedirectionleft | Comando .uno:glueescapedirectionleft (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_glueescapedirectionright.svg` | `cmd/lc_glueescapedirectionright.svg` | `.uno:glueescapedirectionright` | glueescapedirectionright | Comando .uno:glueescapedirectionright (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_glueescapedirectiontop.svg` | `cmd/lc_glueescapedirectiontop.svg` | `.uno:glueescapedirectiontop` | glueescapedirectiontop | Comando .uno:glueescapedirectiontop (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_gluehorzaligncenter.svg` | `cmd/lc_gluehorzaligncenter.svg` | `.uno:gluehorzaligncenter` | gluehorzaligncenter | Comando .uno:gluehorzaligncenter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_gluehorzalignleft.svg` | `cmd/lc_gluehorzalignleft.svg` | `.uno:gluehorzalignleft` | gluehorzalignleft | Comando .uno:gluehorzalignleft (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_gluehorzalignright.svg` | `cmd/lc_gluehorzalignright.svg` | `.uno:gluehorzalignright` | gluehorzalignright | Comando .uno:gluehorzalignright (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_glueinsertpoint.svg` | `cmd/lc_glueinsertpoint.svg` | `.uno:glueinsertpoint` | glueinsertpoint | Comando .uno:glueinsertpoint (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_gluepercent.svg` | `cmd/lc_gluepercent.svg` | `.uno:gluepercent` | gluepercent | Comando .uno:gluepercent (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_gluevertalignbottom.svg` | `cmd/lc_gluevertalignbottom.svg` | `.uno:gluevertalignbottom` | gluevertalignbottom | Comando .uno:gluevertalignbottom (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_gluevertaligncenter.svg` | `cmd/lc_gluevertaligncenter.svg` | `.uno:gluevertaligncenter` | gluevertaligncenter | Comando .uno:gluevertaligncenter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_gluevertaligntop.svg` | `cmd/lc_gluevertaligntop.svg` | `.uno:gluevertaligntop` | gluevertaligntop | Comando .uno:gluevertaligntop (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_goalseekdialog.svg` | `cmd/lc_goalseekdialog.svg` | `.uno:goalseekdialog` | goalseekdialog | Comando .uno:goalseekdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_goodcellstyles.svg` | `cmd/lc_goodcellstyles.svg` | `.uno:goodcellstyles` | goodcellstyles | Comando .uno:goodcellstyles (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_gotoend.svg` | `cmd/lc_gotoend.svg` | `.uno:gotoend` | gotoend | Comando .uno:gotoend (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_gotopage.svg` | `cmd/lc_gotopage.svg` | `.uno:gotopage` | gotopage | Comando .uno:gotopage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_gotostartoftable.svg` | `cmd/lc_gotostartoftable.svg` | `.uno:gotostartoftable` | gotostartoftable | Comando .uno:gotostartoftable (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_grafblue.svg` | `cmd/lc_grafblue.svg` | `.uno:grafblue` | grafblue | Comando .uno:grafblue (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_grafcontrast.svg` | `cmd/lc_grafcontrast.svg` | `.uno:grafcontrast` | grafcontrast | Comando .uno:grafcontrast (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_grafgamma.svg` | `cmd/lc_grafgamma.svg` | `.uno:grafgamma` | grafgamma | Comando .uno:grafgamma (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_grafgreen.svg` | `cmd/lc_grafgreen.svg` | `.uno:grafgreen` | grafgreen | Comando .uno:grafgreen (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_grafluminance.svg` | `cmd/lc_grafluminance.svg` | `.uno:grafluminance` | grafluminance | Comando .uno:grafluminance (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_grafred.svg` | `cmd/lc_grafred.svg` | `.uno:grafred` | grafred | Comando .uno:grafred (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_graftransparence.svg` | `cmd/lc_graftransparence.svg` | `.uno:graftransparence` | graftransparence | Comando .uno:graftransparence (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_graphic.svg` | `cmd/lc_graphic.svg` | `.uno:graphic` | graphic | Comando .uno:graphic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_graphicdialog.svg` | `cmd/lc_graphicdialog.svg` | `.uno:graphicdialog` | graphicdialog | Comando .uno:graphicdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_graphicfilterinvert.svg` | `cmd/lc_graphicfilterinvert.svg` | `.uno:graphicfilterinvert` | graphicfilterinvert | Comando .uno:graphicfilterinvert (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_graphicfiltermosaic.svg` | `cmd/lc_graphicfiltermosaic.svg` | `.uno:graphicfiltermosaic` | graphicfiltermosaic | Comando .uno:graphicfiltermosaic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_graphicfilterpopart.svg` | `cmd/lc_graphicfilterpopart.svg` | `.uno:graphicfilterpopart` | graphicfilterpopart | Comando .uno:graphicfilterpopart (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_graphicfilterrelief.svg` | `cmd/lc_graphicfilterrelief.svg` | `.uno:graphicfilterrelief` | graphicfilterrelief | Comando .uno:graphicfilterrelief (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_graphicfilterremovenoise.svg` | `cmd/lc_graphicfilterremovenoise.svg` | `.uno:graphicfilterremovenoise` | graphicfilterremovenoise | Comando .uno:graphicfilterremovenoise (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_graphicfiltersepia.svg` | `cmd/lc_graphicfiltersepia.svg` | `.uno:graphicfiltersepia` | graphicfiltersepia | Comando .uno:graphicfiltersepia (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_graphicfiltersharpen.svg` | `cmd/lc_graphicfiltersharpen.svg` | `.uno:graphicfiltersharpen` | graphicfiltersharpen | Comando .uno:graphicfiltersharpen (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_graphicfiltersmooth.svg` | `cmd/lc_graphicfiltersmooth.svg` | `.uno:graphicfiltersmooth` | graphicfiltersmooth | Comando .uno:graphicfiltersmooth (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_graphicfiltersobel.svg` | `cmd/lc_graphicfiltersobel.svg` | `.uno:graphicfiltersobel` | graphicfiltersobel | Comando .uno:graphicfiltersobel (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_graphicfiltersolarize.svg` | `cmd/lc_graphicfiltersolarize.svg` | `.uno:graphicfiltersolarize` | graphicfiltersolarize | Comando .uno:graphicfiltersolarize (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_greatestheight.svg` | `cmd/lc_greatestheight.svg` | `.uno:greatestheight` | greatestheight | Comando .uno:greatestheight (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_greatestwidth.svg` | `cmd/lc_greatestwidth.svg` | `.uno:greatestwidth` | greatestwidth | Comando .uno:greatestwidth (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_griduse.svg` | `cmd/lc_griduse.svg` | `.uno:griduse` | griduse | Comando .uno:griduse (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_gridvisible.svg` | `cmd/lc_gridvisible.svg` | `.uno:gridvisible` | gridvisible | Comando .uno:gridvisible (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_group.svg` | `cmd/lc_group.svg` | `.uno:group` | group | Comando .uno:group (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_groupbox.svg` | `cmd/lc_groupbox.svg` | `.uno:groupbox` | groupbox | Comando .uno:groupbox (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_grow.svg` | `cmd/ko/lc_grow.svg` | `.uno:grow` | grow | Comando .uno:grow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_grow.svg` | `cmd/lc_grow.svg` | `.uno:grow` | grow | Comando .uno:grow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_halfsphere.svg` | `cmd/lc_halfsphere.svg` | `.uno:halfsphere` | halfsphere | Comando .uno:halfsphere (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_handoutmode.svg` | `cmd/lc_handoutmode.svg` | `.uno:handoutmode` | handoutmode | Comando .uno:handoutmode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_hangingindent.svg` | `cmd/lc_hangingindent.svg` | `.uno:hangingindent` | hangingindent | Comando .uno:hangingindent (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_heading1parastyle.svg` | `cmd/lc_heading1parastyle.svg` | `.uno:heading1parastyle` | heading1parastyle | Comando .uno:heading1parastyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_heading2parastyle.svg` | `cmd/lc_heading2parastyle.svg` | `.uno:heading2parastyle` | heading2parastyle | Comando .uno:heading2parastyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_heading3parastyle.svg` | `cmd/lc_heading3parastyle.svg` | `.uno:heading3parastyle` | heading3parastyle | Comando .uno:heading3parastyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_heading4parastyle.svg` | `cmd/lc_heading4parastyle.svg` | `.uno:heading4parastyle` | heading4parastyle | Comando .uno:heading4parastyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_heading5parastyle.svg` | `cmd/lc_heading5parastyle.svg` | `.uno:heading5parastyle` | heading5parastyle | Comando .uno:heading5parastyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_heading6parastyle.svg` | `cmd/lc_heading6parastyle.svg` | `.uno:heading6parastyle` | heading6parastyle | Comando .uno:heading6parastyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_helpindex.svg` | `cmd/lc_helpindex.svg` | `.uno:helpindex` | helpindex | Comando .uno:helpindex (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_helplinesmove.svg` | `cmd/lc_helplinesmove.svg` | `.uno:helplinesmove` | helplinesmove | Comando .uno:helplinesmove (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_helplinesuse.svg` | `cmd/lc_helplinesuse.svg` | `.uno:helplinesuse` | helplinesuse | Comando .uno:helplinesuse (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_helplinesvisible.svg` | `cmd/lc_helplinesvisible.svg` | `.uno:helplinesvisible` | helplinesvisible | Comando .uno:helplinesvisible (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_hfixedline.svg` | `cmd/lc_hfixedline.svg` | `.uno:hfixedline` | hfixedline | Comando .uno:hfixedline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_hide.svg` | `cmd/lc_hide.svg` | `.uno:hide` | hide | Comando .uno:hide (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_hideallnotes.svg` | `cmd/lc_hideallnotes.svg` | `.uno:hideallnotes` | hideallnotes | Comando .uno:hideallnotes (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_hidecolumn.svg` | `cmd/lc_hidecolumn.svg` | `.uno:hidecolumn` | hidecolumn | Comando .uno:hidecolumn (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_hidedetail.svg` | `cmd/lc_hidedetail.svg` | `.uno:hidedetail` | hidedetail | Comando .uno:hidedetail (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_hidenote.svg` | `cmd/lc_hidenote.svg` | `.uno:hidenote` | hidenote | Comando .uno:hidenote (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_hiderow.svg` | `cmd/lc_hiderow.svg` | `.uno:hiderow` | hiderow | Comando .uno:hiderow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_hideslide.svg` | `cmd/lc_hideslide.svg` | `.uno:hideslide` | hideslide | Comando .uno:hideslide (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_hidewhitespace.svg` | `cmd/lc_hidewhitespace.svg` | `.uno:hidewhitespace` | hidewhitespace | Comando .uno:hidewhitespace (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_hscrollbar.svg` | `cmd/lc_hscrollbar.svg` | `.uno:hscrollbar` | hscrollbar | Comando .uno:hscrollbar (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_hyphenate.svg` | `cmd/lc_hyphenate.svg` | `.uno:hyphenate` | hyphenate | Comando .uno:hyphenate (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_iconsetformatdialog.svg` | `cmd/lc_iconsetformatdialog.svg` | `.uno:iconsetformatdialog` | iconsetformatdialog | Comando .uno:iconsetformatdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_imagebutton.svg` | `cmd/lc_imagebutton.svg` | `.uno:imagebutton` | imagebutton | Comando .uno:imagebutton (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_imagecontrol.svg` | `cmd/lc_imagecontrol.svg` | `.uno:imagecontrol` | imagecontrol | Comando .uno:imagecontrol (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_imagemapdialog.svg` | `cmd/lc_imagemapdialog.svg` | `.uno:imagemapdialog` | imagemapdialog | Comando .uno:imagemapdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_importdialog.svg` | `cmd/lc_importdialog.svg` | `.uno:importdialog` | importdialog | Comando .uno:importdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_importfromfile.svg` | `cmd/lc_importfromfile.svg` | `.uno:importfromfile` | importfromfile | Comando .uno:importfromfile (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_incrementindent.svg` | `cmd/lc_incrementindent.svg` | `.uno:incrementindent` | incrementindent | Comando .uno:incrementindent (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_incrementlevel.svg` | `cmd/lc_incrementlevel.svg` | `.uno:incrementlevel` | incrementlevel | Comando .uno:incrementlevel (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_incrementsublevels.svg` | `cmd/lc_incrementsublevels.svg` | `.uno:incrementsublevels` | incrementsublevels | Comando .uno:incrementsublevels (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_inscellsctrl.svg` | `cmd/lc_inscellsctrl.svg` | `.uno:inscellsctrl` | inscellsctrl | Comando .uno:inscellsctrl (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insert.svg` | `cmd/lc_insert.svg` | `.uno:insert` | insert | Comando .uno:insert (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertauthoritiesentry.svg` | `cmd/lc_insertauthoritiesentry.svg` | `.uno:insertauthoritiesentry` | insertauthoritiesentry | Comando .uno:insertauthoritiesentry (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertbookmark.svg` | `cmd/lc_insertbookmark.svg` | `.uno:insertbookmark` | insertbookmark | Comando .uno:insertbookmark (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertbreak.svg` | `cmd/lc_insertbreak.svg` | `.uno:insertbreak` | insertbreak | Comando .uno:insertbreak (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertcaptiondialog.svg` | `cmd/lc_insertcaptiondialog.svg` | `.uno:insertcaptiondialog` | insertcaptiondialog | Comando .uno:insertcaptiondialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertcellsdown.svg` | `cmd/lc_insertcellsdown.svg` | `.uno:insertcellsdown` | insertcellsdown | Comando .uno:insertcellsdown (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertcellsright.svg` | `cmd/lc_insertcellsright.svg` | `.uno:insertcellsright` | insertcellsright | Comando .uno:insertcellsright (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertcolumnbreak.svg` | `cmd/lc_insertcolumnbreak.svg` | `.uno:insertcolumnbreak` | insertcolumnbreak | Comando .uno:insertcolumnbreak (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertcolumnsafter.svg` | `cmd/lc_insertcolumnsafter.svg` | `.uno:insertcolumnsafter` | insertcolumnsafter | Comando .uno:insertcolumnsafter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertcolumnsbefore.svg` | `cmd/lc_insertcolumnsbefore.svg` | `.uno:insertcolumnsbefore` | insertcolumnsbefore | Comando .uno:insertcolumnsbefore (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertdoc.svg` | `cmd/lc_insertdoc.svg` | `.uno:insertdoc` | insertdoc | Comando .uno:insertdoc (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertdraw.svg` | `cmd/lc_insertdraw.svg` | `.uno:insertdraw` | insertdraw | Comando .uno:insertdraw (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertendnote.svg` | `cmd/lc_insertendnote.svg` | `.uno:insertendnote` | insertendnote | Comando .uno:insertendnote (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertenvelope.svg` | `cmd/lc_insertenvelope.svg` | `.uno:insertenvelope` | insertenvelope | Comando .uno:insertenvelope (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertexternaldatasource.svg` | `cmd/lc_insertexternaldatasource.svg` | `.uno:insertexternaldatasource` | insertexternaldatasource | Comando .uno:insertexternaldatasource (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertfieldctrl.svg` | `cmd/lc_insertfieldctrl.svg` | `.uno:insertfieldctrl` | insertfieldctrl | Comando .uno:insertfieldctrl (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertfixedtext.svg` | `cmd/lc_insertfixedtext.svg` | `.uno:insertfixedtext` | insertfixedtext | Comando .uno:insertfixedtext (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertfooter.svg` | `cmd/lc_insertfooter.svg` | `.uno:insertfooter` | insertfooter | Comando .uno:insertfooter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertfootnote.svg` | `cmd/lc_insertfootnote.svg` | `.uno:insertfootnote` | insertfootnote | Comando .uno:insertfootnote (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertframe.svg` | `cmd/lc_insertframe.svg` | `.uno:insertframe` | insertframe | Comando .uno:insertframe (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertgraphic.svg` | `cmd/lc_insertgraphic.svg` | `.uno:insertgraphic` | insertgraphic | Comando .uno:insertgraphic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertheader.svg` | `cmd/lc_insertheader.svg` | `.uno:insertheader` | insertheader | Comando .uno:insertheader (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_inserthyperlink.svg` | `cmd/lc_inserthyperlink.svg` | `.uno:inserthyperlink` | inserthyperlink | Comando .uno:inserthyperlink (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_inserthyperlinkcontrol.svg` | `cmd/lc_inserthyperlinkcontrol.svg` | `.uno:inserthyperlinkcontrol` | inserthyperlinkcontrol | Comando .uno:inserthyperlinkcontrol (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertindexesentry.svg` | `cmd/lc_insertindexesentry.svg` | `.uno:insertindexesentry` | insertindexesentry | Comando .uno:insertindexesentry (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertlinebreak.svg` | `cmd/lc_insertlinebreak.svg` | `.uno:insertlinebreak` | insertlinebreak | Comando .uno:insertlinebreak (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertmasterpage.svg` | `cmd/lc_insertmasterpage.svg` | `.uno:insertmasterpage` | insertmasterpage | Comando .uno:insertmasterpage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertmath.svg` | `cmd/lc_insertmath.svg` | `.uno:insertmath` | insertmath | Comando .uno:insertmath (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertmenutitles.svg` | `cmd/lc_insertmenutitles.svg` | `.uno:insertmenutitles` | insertmenutitles | Comando .uno:insertmenutitles (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertmultiindex.svg` | `cmd/lc_insertmultiindex.svg` | `.uno:insertmultiindex` | insertmultiindex | Comando .uno:insertmultiindex (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertneutralparagraph.svg` | `cmd/lc_insertneutralparagraph.svg` | `.uno:insertneutralparagraph` | insertneutralparagraph | Comando .uno:insertneutralparagraph (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertneutralparagraph.svg` | `cmd/rltb/lc_insertneutralparagraph.svg` | `.uno:insertneutralparagraph` | insertneutralparagraph | Comando .uno:insertneutralparagraph (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertobject.svg` | `cmd/lc_insertobject.svg` | `.uno:insertobject` | insertobject | Comando .uno:insertobject (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertobjectfloatingframe.svg` | `cmd/lc_insertobjectfloatingframe.svg` | `.uno:insertobjectfloatingframe` | insertobjectfloatingframe | Comando .uno:insertobjectfloatingframe (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertpage.svg` | `cmd/lc_insertpage.svg` | `.uno:insertpage` | insertpage | Comando .uno:insertpage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertpagebreak.svg` | `cmd/lc_insertpagebreak.svg` | `.uno:insertpagebreak` | insertpagebreak | Comando .uno:insertpagebreak (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertpagecountfield.svg` | `cmd/lc_insertpagecountfield.svg` | `.uno:insertpagecountfield` | insertpagecountfield | Comando .uno:insertpagecountfield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertpagenumberfield.svg` | `cmd/lc_insertpagenumberfield.svg` | `.uno:insertpagenumberfield` | insertpagenumberfield | Comando .uno:insertpagenumberfield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertplugin.svg` | `cmd/lc_insertplugin.svg` | `.uno:insertplugin` | insertplugin | Comando .uno:insertplugin (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertreferencefield.svg` | `cmd/lc_insertreferencefield.svg` | `.uno:insertreferencefield` | insertreferencefield | Comando .uno:insertreferencefield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertrowbreak.svg` | `cmd/lc_insertrowbreak.svg` | `.uno:insertrowbreak` | insertrowbreak | Comando .uno:insertrowbreak (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertrowsafter.svg` | `cmd/lc_insertrowsafter.svg` | `.uno:insertrowsafter` | insertrowsafter | Comando .uno:insertrowsafter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertrowsbefore.svg` | `cmd/lc_insertrowsbefore.svg` | `.uno:insertrowsbefore` | insertrowsbefore | Comando .uno:insertrowsbefore (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertsection.svg` | `cmd/lc_insertsection.svg` | `.uno:insertsection` | insertsection | Comando .uno:insertsection (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertslide.svg` | `cmd/lc_insertslide.svg` | `.uno:insertslide` | insertslide | Comando .uno:insertslide (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertslidecountfield.svg` | `cmd/lc_insertslidecountfield.svg` | `.uno:insertslidecountfield` | insertslidecountfield | Comando .uno:insertslidecountfield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertslidenumberfield.svg` | `cmd/lc_insertslidenumberfield.svg` | `.uno:insertslidenumberfield` | insertslidenumberfield | Comando .uno:insertslidenumberfield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertslidetitlefield.svg` | `cmd/lc_insertslidetitlefield.svg` | `.uno:insertslidetitlefield` | insertslidetitlefield | Comando .uno:insertslidetitlefield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertsound.svg` | `cmd/lc_insertsound.svg` | `.uno:insertsound` | insertsound | Comando .uno:insertsound (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertspreadsheet.svg` | `cmd/lc_insertspreadsheet.svg` | `.uno:insertspreadsheet` | insertspreadsheet | Comando .uno:insertspreadsheet (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertsymbol.svg` | `cmd/lc_insertsymbol.svg` | `.uno:insertsymbol` | insertsymbol | Comando .uno:insertsymbol (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_inserttable.svg` | `cmd/lc_inserttable.svg` | `.uno:inserttable` | inserttable | Comando .uno:inserttable (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_inserttitlefield.svg` | `cmd/lc_inserttitlefield.svg` | `.uno:inserttitlefield` | inserttitlefield | Comando .uno:inserttitlefield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_inserttopicfield.svg` | `cmd/lc_inserttopicfield.svg` | `.uno:inserttopicfield` | inserttopicfield | Comando .uno:inserttopicfield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_inserttreecontrol.svg` | `cmd/lc_inserttreecontrol.svg` | `.uno:inserttreecontrol` | inserttreecontrol | Comando .uno:inserttreecontrol (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_insertvideo.svg` | `cmd/lc_insertvideo.svg` | `.uno:insertvideo` | insertvideo | Comando .uno:insertvideo (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_inspectordeck.svg` | `cmd/lc_inspectordeck.svg` | `.uno:inspectordeck` | inspectordeck | Comando .uno:inspectordeck (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_interactivegradient.svg` | `cmd/lc_interactivegradient.svg` | `.uno:interactivegradient` | interactivegradient | Comando .uno:interactivegradient (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_interactivetransparence.svg` | `cmd/lc_interactivetransparence.svg` | `.uno:interactivetransparence` | interactivetransparence | Comando .uno:interactivetransparence (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_intersect.svg` | `cmd/lc_intersect.svg` | `.uno:intersect` | intersect | Comando .uno:intersect (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_italic.svg` | `cmd/de/lc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_italic.svg` | `cmd/hu/lc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_italic.svg` | `cmd/it/lc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_italic.svg` | `cmd/km/lc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_italic.svg` | `cmd/ko/lc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_italic.svg` | `cmd/lc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_italic.svg` | `cmd/sl/lc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_italic.svg` | `cmd/tr/lc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_jumpdownthislevel.svg` | `cmd/lc_jumpdownthislevel.svg` | `.uno:jumpdownthislevel` | jumpdownthislevel | Comando .uno:jumpdownthislevel (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_jumpdownthislevel.svg` | `cmd/rltb/lc_jumpdownthislevel.svg` | `.uno:jumpdownthislevel` | jumpdownthislevel | Comando .uno:jumpdownthislevel (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_jumpupthislevel.svg` | `cmd/lc_jumpupthislevel.svg` | `.uno:jumpupthislevel` | jumpupthislevel | Comando .uno:jumpupthislevel (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_jumpupthislevel.svg` | `cmd/rltb/lc_jumpupthislevel.svg` | `.uno:jumpupthislevel` | jumpupthislevel | Comando .uno:jumpupthislevel (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_label.svg` | `cmd/lc_label.svg` | `.uno:label` | label | Comando .uno:label (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_lastrecord.svg` | `cmd/lc_lastrecord.svg` | `.uno:lastrecord` | lastrecord | Comando .uno:lastrecord (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_leaveallgroups.svg` | `cmd/lc_leaveallgroups.svg` | `.uno:leaveallgroups` | leaveallgroups | Comando .uno:leaveallgroups (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_leavegroup.svg` | `cmd/lc_leavegroup.svg` | `.uno:leavegroup` | leavegroup | Comando .uno:leavegroup (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_legend.svg` | `cmd/lc_legend.svg` | `.uno:legend` | legend | Comando .uno:legend (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_librelogo-clearscreen.svg` | `cmd/lc_librelogo-clearscreen.svg` | `.uno:librelogo-clearscreen` | librelogo-clearscreen | Comando .uno:librelogo-clearscreen (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_librelogo-home.svg` | `cmd/lc_librelogo-home.svg` | `.uno:librelogo-home` | librelogo-home | Comando .uno:librelogo-home (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_librelogo-left.svg` | `cmd/lc_librelogo-left.svg` | `.uno:librelogo-left` | librelogo-left | Comando .uno:librelogo-left (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_librelogo-right.svg` | `cmd/lc_librelogo-right.svg` | `.uno:librelogo-right` | librelogo-right | Comando .uno:librelogo-right (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_line.svg` | `cmd/lc_line.svg` | `.uno:line` | line | Comando .uno:line (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_line_diagonal.svg` | `cmd/lc_line_diagonal.svg` | `.uno:line_diagonal` | line_diagonal | Comando .uno:line_diagonal (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_linearrowcircle.svg` | `cmd/lc_linearrowcircle.svg` | `.uno:linearrowcircle` | linearrowcircle | Comando .uno:linearrowcircle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_linearrowend.svg` | `cmd/lc_linearrowend.svg` | `.uno:linearrowend` | linearrowend | Comando .uno:linearrowend (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_linearrows.svg` | `cmd/lc_linearrows.svg` | `.uno:linearrows` | linearrows | Comando .uno:linearrows (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_linearrowsquare.svg` | `cmd/lc_linearrowsquare.svg` | `.uno:linearrowsquare` | linearrowsquare | Comando .uno:linearrowsquare (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_linearrowstart.svg` | `cmd/lc_linearrowstart.svg` | `.uno:linearrowstart` | linearrowstart | Comando .uno:linearrowstart (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_linecirclearrow.svg` | `cmd/lc_linecirclearrow.svg` | `.uno:linecirclearrow` | linecirclearrow | Comando .uno:linecirclearrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_lineendstyle.svg` | `cmd/lc_lineendstyle.svg` | `.uno:lineendstyle` | lineendstyle | Comando .uno:lineendstyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_linenumberingdialog.svg` | `cmd/ar/lc_linenumberingdialog.svg` | `.uno:linenumberingdialog` | linenumberingdialog | Comando .uno:linenumberingdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_linenumberingdialog.svg` | `cmd/lc_linenumberingdialog.svg` | `.uno:linenumberingdialog` | linenumberingdialog | Comando .uno:linenumberingdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_linesquarearrow.svg` | `cmd/lc_linesquarearrow.svg` | `.uno:linesquarearrow` | linesquarearrow | Comando .uno:linesquarearrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_linestyle.svg` | `cmd/lc_linestyle.svg` | `.uno:linestyle` | linestyle | Comando .uno:linestyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_linewidth.svg` | `cmd/lc_linewidth.svg` | `.uno:linewidth` | linewidth | Comando .uno:linewidth (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_listbox.svg` | `cmd/lc_listbox.svg` | `.uno:listbox` | listbox | Comando .uno:listbox (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_loadbasic.svg` | `cmd/lc_loadbasic.svg` | `.uno:loadbasic` | loadbasic | Comando .uno:loadbasic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_macrorecorder.svg` | `cmd/lc_macrorecorder.svg` | `.uno:macrorecorder` | macrorecorder | Comando .uno:macrorecorder (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_mailmergecreatedocuments.svg` | `cmd/lc_mailmergecreatedocuments.svg` | `.uno:mailmergecreatedocuments` | mailmergecreatedocuments | Comando .uno:mailmergecreatedocuments (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_mailmergeemaildocuments.svg` | `cmd/lc_mailmergeemaildocuments.svg` | `.uno:mailmergeemaildocuments` | mailmergeemaildocuments | Comando .uno:mailmergeemaildocuments (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_mailmergeexcludeentry.svg` | `cmd/lc_mailmergeexcludeentry.svg` | `.uno:mailmergeexcludeentry` | mailmergeexcludeentry | Comando .uno:mailmergeexcludeentry (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_mailmergeprintdocuments.svg` | `cmd/lc_mailmergeprintdocuments.svg` | `.uno:mailmergeprintdocuments` | mailmergeprintdocuments | Comando .uno:mailmergeprintdocuments (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_mailmergesavedocuments.svg` | `cmd/lc_mailmergesavedocuments.svg` | `.uno:mailmergesavedocuments` | mailmergesavedocuments | Comando .uno:mailmergesavedocuments (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_mailmergewizard.svg` | `cmd/lc_mailmergewizard.svg` | `.uno:mailmergewizard` | mailmergewizard | Comando .uno:mailmergewizard (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_managebreakpoints.svg` | `cmd/lc_managebreakpoints.svg` | `.uno:managebreakpoints` | managebreakpoints | Comando .uno:managebreakpoints (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_managelanguage.svg` | `cmd/lc_managelanguage.svg` | `.uno:managelanguage` | managelanguage | Comando .uno:managelanguage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_managexmlsource.svg` | `cmd/lc_managexmlsource.svg` | `.uno:managexmlsource` | managexmlsource | Comando .uno:managexmlsource (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_marks.svg` | `cmd/lc_marks.svg` | `.uno:marks` | marks | Comando .uno:marks (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_masterlayouts.svg` | `cmd/lc_masterlayouts.svg` | `.uno:masterlayouts` | masterlayouts | Comando .uno:masterlayouts (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_masterpage.svg` | `cmd/lc_masterpage.svg` | `.uno:masterpage` | masterpage | Comando .uno:masterpage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_matchgroup.svg` | `cmd/lc_matchgroup.svg` | `.uno:matchgroup` | matchgroup | Comando .uno:matchgroup (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_measureline.svg` | `cmd/lc_measureline.svg` | `.uno:measureline` | measureline | Comando .uno:measureline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_mediamute.svg` | `cmd/lc_mediamute.svg` | `.uno:mediamute` | mediamute | Comando .uno:mediamute (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_mediapause.svg` | `cmd/lc_mediapause.svg` | `.uno:mediapause` | mediapause | Comando .uno:mediapause (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_mediarepeat.svg` | `cmd/lc_mediarepeat.svg` | `.uno:mediarepeat` | mediarepeat | Comando .uno:mediarepeat (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_menubar.svg` | `cmd/lc_menubar.svg` | `.uno:menubar` | menubar | Comando .uno:menubar (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_merge.svg` | `cmd/lc_merge.svg` | `.uno:merge` | merge | Comando .uno:merge (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_mergecells.svg` | `cmd/lc_mergecells.svg` | `.uno:mergecells` | mergecells | Comando .uno:mergecells (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_mergedialog.svg` | `cmd/lc_mergedialog.svg` | `.uno:mergedialog` | mergedialog | Comando .uno:mergedialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_mergedocuments.svg` | `cmd/lc_mergedocuments.svg` | `.uno:mergedocuments` | mergedocuments | Comando .uno:mergedocuments (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_mergetable.svg` | `cmd/lc_mergetable.svg` | `.uno:mergetable` | mergetable | Comando .uno:mergetable (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_mirror.svg` | `cmd/lc_mirror.svg` | `.uno:mirror` | mirror | Comando .uno:mirror (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_mirrorvert.svg` | `cmd/lc_mirrorvert.svg` | `.uno:mirrorvert` | mirrorvert | Comando .uno:mirrorvert (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_modifyframe.svg` | `cmd/lc_modifyframe.svg` | `.uno:modifyframe` | modifyframe | Comando .uno:modifyframe (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_moduledialog.svg` | `cmd/lc_moduledialog.svg` | `.uno:moduledialog` | moduledialog | Comando .uno:moduledialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_morecontrols.svg` | `cmd/lc_morecontrols.svg` | `.uno:morecontrols` | morecontrols | Comando .uno:morecontrols (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_morphing.svg` | `cmd/lc_morphing.svg` | `.uno:morphing` | morphing | Comando .uno:morphing (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_move.svg` | `cmd/lc_move.svg` | `.uno:move` | move | Comando .uno:move (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_movedown.svg` | `cmd/lc_movedown.svg` | `.uno:movedown` | movedown | Comando .uno:movedown (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_movedownsubitems.svg` | `cmd/lc_movedownsubitems.svg` | `.uno:movedownsubitems` | movedownsubitems | Comando .uno:movedownsubitems (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_movepagefirst.svg` | `cmd/lc_movepagefirst.svg` | `.uno:movepagefirst` | movepagefirst | Comando .uno:movepagefirst (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_movepagelast.svg` | `cmd/lc_movepagelast.svg` | `.uno:movepagelast` | movepagelast | Comando .uno:movepagelast (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_moveup.svg` | `cmd/lc_moveup.svg` | `.uno:moveup` | moveup | Comando .uno:moveup (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_moveupsubitems.svg` | `cmd/lc_moveupsubitems.svg` | `.uno:moveupsubitems` | moveupsubitems | Comando .uno:moveupsubitems (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_name.svg` | `cmd/lc_name.svg` | `.uno:name` | name | Comando .uno:name (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_navigationbar.svg` | `cmd/lc_navigationbar.svg` | `.uno:navigationbar` | navigationbar | Comando .uno:navigationbar (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_navigator.svg` | `cmd/lc_navigator.svg` | `.uno:navigator` | navigator | Comando .uno:navigator (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_neutralcellstyles.svg` | `cmd/lc_neutralcellstyles.svg` | `.uno:neutralcellstyles` | neutralcellstyles | Comando .uno:neutralcellstyles (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_newarrangement.svg` | `cmd/lc_newarrangement.svg` | `.uno:newarrangement` | newarrangement | Comando .uno:newarrangement (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_newdoc.svg` | `cmd/lc_newdoc.svg` | `.uno:newdoc` | newdoc | Comando .uno:newdoc (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_newhtmldoc.svg` | `cmd/lc_newhtmldoc.svg` | `.uno:newhtmldoc` | newhtmldoc | Comando .uno:newhtmldoc (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_newrecord.svg` | `cmd/ar/lc_newrecord.svg` | `.uno:newrecord` | newrecord | Comando .uno:newrecord (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_newrecord.svg` | `cmd/lc_newrecord.svg` | `.uno:newrecord` | newrecord | Comando .uno:newrecord (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_newwindow.svg` | `cmd/lc_newwindow.svg` | `.uno:newwindow` | newwindow | Comando .uno:newwindow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_nextannotation.svg` | `cmd/lc_nextannotation.svg` | `.uno:nextannotation` | nextannotation | Comando .uno:nextannotation (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_nextrecord.svg` | `cmd/lc_nextrecord.svg` | `.uno:nextrecord` | nextrecord | Comando .uno:nextrecord (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_nexttrackedchange.svg` | `cmd/lc_nexttrackedchange.svg` | `.uno:nexttrackedchange` | nexttrackedchange | Comando .uno:nexttrackedchange (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_normalmultipanegui.svg` | `cmd/lc_normalmultipanegui.svg` | `.uno:normalmultipanegui` | normalmultipanegui | Comando .uno:normalmultipanegui (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_normalviewmode.svg` | `cmd/lc_normalviewmode.svg` | `.uno:normalviewmode` | normalviewmode | Comando .uno:normalviewmode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_notesmasterpage.svg` | `cmd/lc_notesmasterpage.svg` | `.uno:notesmasterpage` | notesmasterpage | Comando .uno:notesmasterpage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_notesmode.svg` | `cmd/lc_notesmode.svg` | `.uno:notesmode` | notesmode | Comando .uno:notesmode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_numberformatcurrency.svg` | `cmd/lc_numberformatcurrency.svg` | `.uno:numberformatcurrency` | numberformatcurrency | Comando .uno:numberformatcurrency (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_numberformatdate.svg` | `cmd/lc_numberformatdate.svg` | `.uno:numberformatdate` | numberformatdate | Comando .uno:numberformatdate (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_numberformatdecdecimals.svg` | `cmd/de/lc_numberformatdecdecimals.svg` | `.uno:numberformatdecdecimals` | numberformatdecdecimals | Comando .uno:numberformatdecdecimals (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_numberformatdecdecimals.svg` | `cmd/lc_numberformatdecdecimals.svg` | `.uno:numberformatdecdecimals` | numberformatdecdecimals | Comando .uno:numberformatdecdecimals (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_numberformatdecimal.svg` | `cmd/de/lc_numberformatdecimal.svg` | `.uno:numberformatdecimal` | numberformatdecimal | Comando .uno:numberformatdecimal (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_numberformatdecimal.svg` | `cmd/lc_numberformatdecimal.svg` | `.uno:numberformatdecimal` | numberformatdecimal | Comando .uno:numberformatdecimal (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_numberformatincdecimals.svg` | `cmd/de/lc_numberformatincdecimals.svg` | `.uno:numberformatincdecimals` | numberformatincdecimals | Comando .uno:numberformatincdecimals (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_numberformatincdecimals.svg` | `cmd/lc_numberformatincdecimals.svg` | `.uno:numberformatincdecimals` | numberformatincdecimals | Comando .uno:numberformatincdecimals (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_numberformatpercent.svg` | `cmd/lc_numberformatpercent.svg` | `.uno:numberformatpercent` | numberformatpercent | Comando .uno:numberformatpercent (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_numberformatscientific.svg` | `cmd/lc_numberformatscientific.svg` | `.uno:numberformatscientific` | numberformatscientific | Comando .uno:numberformatscientific (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_numberformatstandard.svg` | `cmd/lc_numberformatstandard.svg` | `.uno:numberformatstandard` | numberformatstandard | Comando .uno:numberformatstandard (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_numberformatthousands.svg` | `cmd/de/lc_numberformatthousands.svg` | `.uno:numberformatthousands` | numberformatthousands | Comando .uno:numberformatthousands (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_numberformatthousands.svg` | `cmd/lc_numberformatthousands.svg` | `.uno:numberformatthousands` | numberformatthousands | Comando .uno:numberformatthousands (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_numberformattime.svg` | `cmd/lc_numberformattime.svg` | `.uno:numberformattime` | numberformattime | Comando .uno:numberformattime (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_numberingstart.svg` | `cmd/lc_numberingstart.svg` | `.uno:numberingstart` | numberingstart | Comando .uno:numberingstart (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_numberingstart.svg` | `cmd/rltb/lc_numberingstart.svg` | `.uno:numberingstart` | numberingstart | Comando .uno:numberingstart (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_objectalignleft.svg` | `cmd/lc_objectalignleft.svg` | `.uno:objectalignleft` | objectalignleft | Comando .uno:objectalignleft (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_objectalignright.svg` | `cmd/lc_objectalignright.svg` | `.uno:objectalignright` | objectalignright | Comando .uno:objectalignright (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_objectbackone.svg` | `cmd/lc_objectbackone.svg` | `.uno:objectbackone` | objectbackone | Comando .uno:objectbackone (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_objectcatalog.svg` | `cmd/lc_objectcatalog.svg` | `.uno:objectcatalog` | objectcatalog | Comando .uno:objectcatalog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_objectforwardone.svg` | `cmd/lc_objectforwardone.svg` | `.uno:objectforwardone` | objectforwardone | Comando .uno:objectforwardone (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_objectposition.svg` | `cmd/lc_objectposition.svg` | `.uno:objectposition` | objectposition | Comando .uno:objectposition (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_objecttitledescription.svg` | `cmd/lc_objecttitledescription.svg` | `.uno:objecttitledescription` | objecttitledescription | Comando .uno:objecttitledescription (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_ok.svg` | `cmd/lc_ok.svg` | `.uno:ok` | ok | Comando .uno:ok (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_open.svg` | `cmd/lc_open.svg` | `.uno:open` | open | Comando .uno:open (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_openreadonly.svg` | `cmd/lc_openreadonly.svg` | `.uno:openreadonly` | openreadonly | Comando .uno:openreadonly (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_openremote.svg` | `cmd/lc_openremote.svg` | `.uno:openremote` | openremote | Comando .uno:openremote (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_opentemplate.svg` | `cmd/lc_opentemplate.svg` | `.uno:opentemplate` | opentemplate | Comando .uno:opentemplate (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_optimizetable.svg` | `cmd/lc_optimizetable.svg` | `.uno:optimizetable` | optimizetable | Comando .uno:optimizetable (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_optionstreedialog.svg` | `cmd/lc_optionstreedialog.svg` | `.uno:optionstreedialog` | optionstreedialog | Comando .uno:optionstreedialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_orientation.svg` | `cmd/lc_orientation.svg` | `.uno:orientation` | orientation | Comando .uno:orientation (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_outlinebullet.svg` | `cmd/lc_outlinebullet.svg` | `.uno:outlinebullet` | outlinebullet | Comando .uno:outlinebullet (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_outlinebullet.svg` | `cmd/rltb/lc_outlinebullet.svg` | `.uno:outlinebullet` | outlinebullet | Comando .uno:outlinebullet (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_outlinecollapse.svg` | `cmd/lc_outlinecollapse.svg` | `.uno:outlinecollapse` | outlinecollapse | Comando .uno:outlinecollapse (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_outlinecollapseall.svg` | `cmd/lc_outlinecollapseall.svg` | `.uno:outlinecollapseall` | outlinecollapseall | Comando .uno:outlinecollapseall (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_outlineexpand.svg` | `cmd/lc_outlineexpand.svg` | `.uno:outlineexpand` | outlineexpand | Comando .uno:outlineexpand (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_outlineexpandall.svg` | `cmd/lc_outlineexpandall.svg` | `.uno:outlineexpandall` | outlineexpandall | Comando .uno:outlineexpandall (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_outlinefont.svg` | `cmd/ko/lc_outlinefont.svg` | `.uno:outlinefont` | outlinefont | Comando .uno:outlinefont (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_outlinefont.svg` | `cmd/lc_outlinefont.svg` | `.uno:outlinefont` | outlinefont | Comando .uno:outlinefont (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_outlineformat.svg` | `cmd/lc_outlineformat.svg` | `.uno:outlineformat` | outlineformat | Comando .uno:outlineformat (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_outlinemode.svg` | `cmd/lc_outlinemode.svg` | `.uno:outlinemode` | outlinemode | Comando .uno:outlinemode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_outputqualityblackwhite.svg` | `cmd/lc_outputqualityblackwhite.svg` | `.uno:outputqualityblackwhite` | outputqualityblackwhite | Comando .uno:outputqualityblackwhite (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_outputqualitygrayscale.svg` | `cmd/lc_outputqualitygrayscale.svg` | `.uno:outputqualitygrayscale` | outputqualitygrayscale | Comando .uno:outputqualitygrayscale (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_overline.svg` | `cmd/ko/lc_overline.svg` | `.uno:overline` | overline | Comando .uno:overline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_overline.svg` | `cmd/lc_overline.svg` | `.uno:overline` | overline | Comando .uno:overline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_pagebreakmode.svg` | `cmd/lc_pagebreakmode.svg` | `.uno:pagebreakmode` | pagebreakmode | Comando .uno:pagebreakmode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_pagecolumntype.svg` | `cmd/lc_pagecolumntype.svg` | `.uno:pagecolumntype` | pagecolumntype | Comando .uno:pagecolumntype (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_pagedialog.svg` | `cmd/lc_pagedialog.svg` | `.uno:pagedialog` | pagedialog | Comando .uno:pagedialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_pagemargin.svg` | `cmd/lc_pagemargin.svg` | `.uno:pagemargin` | pagemargin | Comando .uno:pagemargin (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_pagemode.svg` | `cmd/lc_pagemode.svg` | `.uno:pagemode` | pagemode | Comando .uno:pagemode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_pagesetup.svg` | `cmd/lc_pagesetup.svg` | `.uno:pagesetup` | pagesetup | Comando .uno:pagesetup (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_paragraphdialog.svg` | `cmd/lc_paragraphdialog.svg` | `.uno:paragraphdialog` | paragraphdialog | Comando .uno:paragraphdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_paralefttoright.svg` | `cmd/lc_paralefttoright.svg` | `.uno:paralefttoright` | paralefttoright | Comando .uno:paralefttoright (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_pararighttoleft.svg` | `cmd/lc_pararighttoleft.svg` | `.uno:pararighttoleft` | pararighttoleft | Comando .uno:pararighttoleft (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_paraspacedecrease.svg` | `cmd/lc_paraspacedecrease.svg` | `.uno:paraspacedecrease` | paraspacedecrease | Comando .uno:paraspacedecrease (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_paraspaceincrease.svg` | `cmd/lc_paraspaceincrease.svg` | `.uno:paraspaceincrease` | paraspaceincrease | Comando .uno:paraspaceincrease (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_paste.svg` | `cmd/lc_paste.svg` | `.uno:paste` | paste | Comando .uno:paste (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_pasteaslink.svg` | `cmd/lc_pasteaslink.svg` | `.uno:pasteaslink` | pasteaslink | Comando .uno:pasteaslink (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_pasteonlyformula.svg` | `cmd/lc_pasteonlyformula.svg` | `.uno:pasteonlyformula` | pasteonlyformula | Comando .uno:pasteonlyformula (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_pasteonlytext.svg` | `cmd/lc_pasteonlytext.svg` | `.uno:pasteonlytext` | pasteonlytext | Comando .uno:pasteonlytext (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_pasteonlyvalue.svg` | `cmd/lc_pasteonlyvalue.svg` | `.uno:pasteonlyvalue` | pasteonlyvalue | Comando .uno:pasteonlyvalue (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_pastespecial.svg` | `cmd/lc_pastespecial.svg` | `.uno:pastespecial` | pastespecial | Comando .uno:pastespecial (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_pastetransposed.svg` | `cmd/lc_pastetransposed.svg` | `.uno:pastetransposed` | pastetransposed | Comando .uno:pastetransposed (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_pasteunformatted.svg` | `cmd/lc_pasteunformatted.svg` | `.uno:pasteunformatted` | pasteunformatted | Comando .uno:pasteunformatted (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_patternfield.svg` | `cmd/lc_patternfield.svg` | `.uno:patternfield` | patternfield | Comando .uno:patternfield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_photoalbumdialog.svg` | `cmd/lc_photoalbumdialog.svg` | `.uno:photoalbumdialog` | photoalbumdialog | Comando .uno:photoalbumdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_pickthrough.svg` | `cmd/lc_pickthrough.svg` | `.uno:pickthrough` | pickthrough | Comando .uno:pickthrough (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_pie.svg` | `cmd/lc_pie.svg` | `.uno:pie` | pie | Comando .uno:pie (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_pie_unfilled.svg` | `cmd/lc_pie_unfilled.svg` | `.uno:pie_unfilled` | pie_unfilled | Comando .uno:pie_unfilled (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_polygon.svg` | `cmd/lc_polygon.svg` | `.uno:polygon` | polygon | Comando .uno:polygon (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_polygon_diagonal.svg` | `cmd/lc_polygon_diagonal.svg` | `.uno:polygon_diagonal` | polygon_diagonal | Comando .uno:polygon_diagonal (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_polygon_diagonal_unfilled.svg` | `cmd/lc_polygon_diagonal_unfilled.svg` | `.uno:polygon_diagonal_unfilled` | polygon_diagonal_unfilled | Comando .uno:polygon_diagonal_unfilled (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_polygon_unfilled.svg` | `cmd/lc_polygon_unfilled.svg` | `.uno:polygon_unfilled` | polygon_unfilled | Comando .uno:polygon_unfilled (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_preformattedparastyle.svg` | `cmd/lc_preformattedparastyle.svg` | `.uno:preformattedparastyle` | preformattedparastyle | Comando .uno:preformattedparastyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_presentation.svg` | `cmd/lc_presentation.svg` | `.uno:presentation` | presentation | Comando .uno:presentation (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_presentationcurrentslide.svg` | `cmd/lc_presentationcurrentslide.svg` | `.uno:presentationcurrentslide` | presentationcurrentslide | Comando .uno:presentationcurrentslide (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_presentationdialog.svg` | `cmd/lc_presentationdialog.svg` | `.uno:presentationdialog` | presentationdialog | Comando .uno:presentationdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_presentationlayout.svg` | `cmd/lc_presentationlayout.svg` | `.uno:presentationlayout` | presentationlayout | Comando .uno:presentationlayout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_presentationminimizer.svg` | `cmd/lc_presentationminimizer.svg` | `.uno:presentationminimizer` | presentationminimizer | Comando .uno:presentationminimizer (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_previousannotation.svg` | `cmd/lc_previousannotation.svg` | `.uno:previousannotation` | previousannotation | Comando .uno:previousannotation (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_previoustrackedchange.svg` | `cmd/lc_previoustrackedchange.svg` | `.uno:previoustrackedchange` | previoustrackedchange | Comando .uno:previoustrackedchange (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_prevrecord.svg` | `cmd/lc_prevrecord.svg` | `.uno:prevrecord` | prevrecord | Comando .uno:prevrecord (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_print.svg` | `cmd/lc_print.svg` | `.uno:print` | print | Comando .uno:print (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_printdefault.svg` | `cmd/lc_printdefault.svg` | `.uno:printdefault` | printdefault | Comando .uno:printdefault (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_printersetup.svg` | `cmd/lc_printersetup.svg` | `.uno:printersetup` | printersetup | Comando .uno:printersetup (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_printlayout.svg` | `cmd/lc_printlayout.svg` | `.uno:printlayout` | printlayout | Comando .uno:printlayout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_printpreview.svg` | `cmd/lc_printpreview.svg` | `.uno:printpreview` | printpreview | Comando .uno:printpreview (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_progressbar.svg` | `cmd/lc_progressbar.svg` | `.uno:progressbar` | progressbar | Comando .uno:progressbar (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_protect.svg` | `cmd/lc_protect.svg` | `.uno:protect` | protect | Comando .uno:protect (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_protectbookmarks.svg` | `cmd/lc_protectbookmarks.svg` | `.uno:protectbookmarks` | protectbookmarks | Comando .uno:protectbookmarks (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_protectfields.svg` | `cmd/lc_protectfields.svg` | `.uno:protectfields` | protectfields | Comando .uno:protectfields (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_protecttracechangemode.svg` | `cmd/lc_protecttracechangemode.svg` | `.uno:protecttracechangemode` | protecttracechangemode | Comando .uno:protecttracechangemode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_pushbutton.svg` | `cmd/lc_pushbutton.svg` | `.uno:pushbutton` | pushbutton | Comando .uno:pushbutton (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_quit.svg` | `cmd/lc_quit.svg` | `.uno:quit` | quit | Comando .uno:quit (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_quotecharstyle.svg` | `cmd/lc_quotecharstyle.svg` | `.uno:quotecharstyle` | quotecharstyle | Comando .uno:quotecharstyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_quoteparastyle.svg` | `cmd/lc_quoteparastyle.svg` | `.uno:quoteparastyle` | quoteparastyle | Comando .uno:quoteparastyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_radiobutton.svg` | `cmd/lc_radiobutton.svg` | `.uno:radiobutton` | radiobutton | Comando .uno:radiobutton (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_recalcpivottable.svg` | `cmd/lc_recalcpivottable.svg` | `.uno:recalcpivottable` | recalcpivottable | Comando .uno:recalcpivottable (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_recentfilelist.svg` | `cmd/lc_recentfilelist.svg` | `.uno:recentfilelist` | recentfilelist | Comando .uno:recentfilelist (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_recsave.svg` | `cmd/ar/lc_recsave.svg` | `.uno:recsave` | recsave | Comando .uno:recsave (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_recsave.svg` | `cmd/lc_recsave.svg` | `.uno:recsave` | recsave | Comando .uno:recsave (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_recsearch.svg` | `cmd/lc_recsearch.svg` | `.uno:recsearch` | recsearch | Comando .uno:recsearch (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_rect.svg` | `cmd/lc_rect.svg` | `.uno:rect` | rect | Comando .uno:rect (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_rect_rounded.svg` | `cmd/lc_rect_rounded.svg` | `.uno:rect_rounded` | rect_rounded | Comando .uno:rect_rounded (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_rect_rounded_unfilled.svg` | `cmd/lc_rect_rounded_unfilled.svg` | `.uno:rect_rounded_unfilled` | rect_rounded_unfilled | Comando .uno:rect_rounded_unfilled (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_rect_unfilled.svg` | `cmd/lc_rect_unfilled.svg` | `.uno:rect_unfilled` | rect_unfilled | Comando .uno:rect_unfilled (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_redactdoc.svg` | `cmd/lc_redactdoc.svg` | `.uno:redactdoc` | redactdoc | Comando .uno:redactdoc (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_redactedexportblack.svg` | `cmd/lc_redactedexportblack.svg` | `.uno:redactedexportblack` | redactedexportblack | Comando .uno:redactedexportblack (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_redactedexportwhite.svg` | `cmd/lc_redactedexportwhite.svg` | `.uno:redactedexportwhite` | redactedexportwhite | Comando .uno:redactedexportwhite (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_redo.svg` | `cmd/lc_redo.svg` | `.uno:redo` | redo | Comando .uno:redo (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_refreshformcontrol.svg` | `cmd/lc_refreshformcontrol.svg` | `.uno:refreshformcontrol` | refreshformcontrol | Comando .uno:refreshformcontrol (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_rehearsetimings.svg` | `cmd/lc_rehearsetimings.svg` | `.uno:rehearsetimings` | rehearsetimings | Comando .uno:rehearsetimings (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_rejectalltrackedchanges.svg` | `cmd/lc_rejectalltrackedchanges.svg` | `.uno:rejectalltrackedchanges` | rejectalltrackedchanges | Comando .uno:rejectalltrackedchanges (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_rejecttrackedchange.svg` | `cmd/lc_rejecttrackedchange.svg` | `.uno:rejecttrackedchange` | rejecttrackedchange | Comando .uno:rejecttrackedchange (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_rejecttrackedchangetonext.svg` | `cmd/lc_rejecttrackedchangetonext.svg` | `.uno:rejecttrackedchangetonext` | rejecttrackedchangetonext | Comando .uno:rejecttrackedchangetonext (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_reload.svg` | `cmd/lc_reload.svg` | `.uno:reload` | reload | Comando .uno:reload (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_remove.svg` | `cmd/lc_remove.svg` | `.uno:remove` | remove | Comando .uno:remove (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_removebullets.svg` | `cmd/lc_removebullets.svg` | `.uno:removebullets` | removebullets | Comando .uno:removebullets (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_removebullets.svg` | `cmd/rltb/lc_removebullets.svg` | `.uno:removebullets` | removebullets | Comando .uno:removebullets (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_removefiltersort.svg` | `cmd/lc_removefiltersort.svg` | `.uno:removefiltersort` | removefiltersort | Comando .uno:removefiltersort (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_removehyperlink.svg` | `cmd/lc_removehyperlink.svg` | `.uno:removehyperlink` | removehyperlink | Comando .uno:removehyperlink (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_removetableof.svg` | `cmd/lc_removetableof.svg` | `.uno:removetableof` | removetableof | Comando .uno:removetableof (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_renamemasterpage.svg` | `cmd/lc_renamemasterpage.svg` | `.uno:renamemasterpage` | renamemasterpage | Comando .uno:renamemasterpage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_renameobject.svg` | `cmd/lc_renameobject.svg` | `.uno:renameobject` | renameobject | Comando .uno:renameobject (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_renamepage.svg` | `cmd/lc_renamepage.svg` | `.uno:renamepage` | renamepage | Comando .uno:renamepage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_renameslide.svg` | `cmd/lc_renameslide.svg` | `.uno:renameslide` | renameslide | Comando .uno:renameslide (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_repeat.svg` | `cmd/lc_repeat.svg` | `.uno:repeat` | repeat | Comando .uno:repeat (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_replycomment.svg` | `cmd/lc_replycomment.svg` | `.uno:replycomment` | replycomment | Comando .uno:replycomment (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_reportnavigator.svg` | `cmd/lc_reportnavigator.svg` | `.uno:reportnavigator` | reportnavigator | Comando .uno:reportnavigator (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_resetattributes.svg` | `cmd/ko/lc_resetattributes.svg` | `.uno:resetattributes` | resetattributes | Comando .uno:resetattributes (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_resetattributes.svg` | `cmd/lc_resetattributes.svg` | `.uno:resetattributes` | resetattributes | Comando .uno:resetattributes (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_reverseorder.svg` | `cmd/lc_reverseorder.svg` | `.uno:reverseorder` | reverseorder | Comando .uno:reverseorder (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_romanliststyle.svg` | `cmd/ar/lc_romanliststyle.svg` | `.uno:romanliststyle` | romanliststyle | Comando .uno:romanliststyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_romanliststyle.svg` | `cmd/lc_romanliststyle.svg` | `.uno:romanliststyle` | romanliststyle | Comando .uno:romanliststyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_romanlowliststyle.svg` | `cmd/ar/lc_romanlowliststyle.svg` | `.uno:romanlowliststyle` | romanlowliststyle | Comando .uno:romanlowliststyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_romanlowliststyle.svg` | `cmd/lc_romanlowliststyle.svg` | `.uno:romanlowliststyle` | romanlowliststyle | Comando .uno:romanlowliststyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_rotateleft.svg` | `cmd/lc_rotateleft.svg` | `.uno:rotateleft` | rotateleft | Comando .uno:rotateleft (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_rotateright.svg` | `cmd/lc_rotateright.svg` | `.uno:rotateright` | rotateright | Comando .uno:rotateright (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_ruler.svg` | `cmd/lc_ruler.svg` | `.uno:ruler` | ruler | Comando .uno:ruler (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_runbasic.svg` | `cmd/lc_runbasic.svg` | `.uno:runbasic` | runbasic | Comando .uno:runbasic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_runmacro.svg` | `cmd/lc_runmacro.svg` | `.uno:runmacro` | runmacro | Comando .uno:runmacro (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_save.svg` | `cmd/lc_save.svg` | `.uno:save` | save | Comando .uno:save (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_saveacopy.svg` | `cmd/lc_saveacopy.svg` | `.uno:saveacopy` | saveacopy | Comando .uno:saveacopy (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_saveall.svg` | `cmd/lc_saveall.svg` | `.uno:saveall` | saveall | Comando .uno:saveall (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_saveas.svg` | `cmd/lc_saveas.svg` | `.uno:saveas` | saveas | Comando .uno:saveas (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_saveasremote.svg` | `cmd/lc_saveasremote.svg` | `.uno:saveasremote` | saveasremote | Comando .uno:saveasremote (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_saveastemplate.svg` | `cmd/lc_saveastemplate.svg` | `.uno:saveastemplate` | saveastemplate | Comando .uno:saveastemplate (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_savebackground.svg` | `cmd/lc_savebackground.svg` | `.uno:savebackground` | savebackground | Comando .uno:savebackground (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_savebasicas.svg` | `cmd/lc_savebasicas.svg` | `.uno:savebasicas` | savebasicas | Comando .uno:savebasicas (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_sbaexecutesql.svg` | `cmd/lc_sbaexecutesql.svg` | `.uno:sbaexecutesql` | sbaexecutesql | Comando .uno:sbaexecutesql (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_sbanativesql.svg` | `cmd/lc_sbanativesql.svg` | `.uno:sbanativesql` | sbanativesql | Comando .uno:sbanativesql (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_scaletext.svg` | `cmd/ko/lc_scaletext.svg` | `.uno:scaletext` | scaletext | Comando .uno:scaletext (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_scaletext.svg` | `cmd/lc_scaletext.svg` | `.uno:scaletext` | scaletext | Comando .uno:scaletext (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_scan.svg` | `cmd/lc_scan.svg` | `.uno:scan` | scan | Comando .uno:scan (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_scriptorganizer.svg` | `cmd/lc_scriptorganizer.svg` | `.uno:scriptorganizer` | scriptorganizer | Comando .uno:scriptorganizer (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_scrollbar.svg` | `cmd/lc_scrollbar.svg` | `.uno:scrollbar` | scrollbar | Comando .uno:scrollbar (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_searchdialog.svg` | `cmd/lc_searchdialog.svg` | `.uno:searchdialog` | searchdialog | Comando .uno:searchdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_sectionshrink.svg` | `cmd/lc_sectionshrink.svg` | `.uno:sectionshrink` | sectionshrink | Comando .uno:sectionshrink (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_sectionshrinkbottom.svg` | `cmd/lc_sectionshrinkbottom.svg` | `.uno:sectionshrinkbottom` | sectionshrinkbottom | Comando .uno:sectionshrinkbottom (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_sectionshrinktop.svg` | `cmd/lc_sectionshrinktop.svg` | `.uno:sectionshrinktop` | sectionshrinktop | Comando .uno:sectionshrinktop (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_selectall.svg` | `cmd/lc_selectall.svg` | `.uno:selectall` | selectall | Comando .uno:selectall (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_selectbackground.svg` | `cmd/lc_selectbackground.svg` | `.uno:selectbackground` | selectbackground | Comando .uno:selectbackground (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_selectdb.svg` | `cmd/lc_selectdb.svg` | `.uno:selectdb` | selectdb | Comando .uno:selectdb (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_selectobject.svg` | `cmd/lc_selectobject.svg` | `.uno:selectobject` | selectobject | Comando .uno:selectobject (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_selecttable.svg` | `cmd/lc_selecttable.svg` | `.uno:selecttable` | selecttable | Comando .uno:selecttable (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_selecttables.svg` | `cmd/lc_selecttables.svg` | `.uno:selecttables` | selecttables | Comando .uno:selecttables (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_sendfax.svg` | `cmd/lc_sendfax.svg` | `.uno:sendfax` | sendfax | Comando .uno:sendfax (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_sendmail.svg` | `cmd/lc_sendmail.svg` | `.uno:sendmail` | sendmail | Comando .uno:sendmail (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_sendtoback.svg` | `cmd/lc_sendtoback.svg` | `.uno:sendtoback` | sendtoback | Comando .uno:sendtoback (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_setborderstyle.svg` | `cmd/lc_setborderstyle.svg` | `.uno:setborderstyle` | setborderstyle | Comando .uno:setborderstyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_setdocumentproperties.svg` | `cmd/lc_setdocumentproperties.svg` | `.uno:setdocumentproperties` | setdocumentproperties | Comando .uno:setdocumentproperties (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_setminimalcolumnwidth.svg` | `cmd/lc_setminimalcolumnwidth.svg` | `.uno:setminimalcolumnwidth` | setminimalcolumnwidth | Comando .uno:setminimalcolumnwidth (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_setminimalrowheight.svg` | `cmd/lc_setminimalrowheight.svg` | `.uno:setminimalrowheight` | setminimalrowheight | Comando .uno:setminimalrowheight (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_setobjecttobackground.svg` | `cmd/lc_setobjecttobackground.svg` | `.uno:setobjecttobackground` | setobjecttobackground | Comando .uno:setobjecttobackground (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_setobjecttoforeground.svg` | `cmd/lc_setobjecttoforeground.svg` | `.uno:setobjecttoforeground` | setobjecttoforeground | Comando .uno:setobjecttoforeground (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_setoptimalcolumnwidth.svg` | `cmd/lc_setoptimalcolumnwidth.svg` | `.uno:setoptimalcolumnwidth` | setoptimalcolumnwidth | Comando .uno:setoptimalcolumnwidth (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_setoptimalrowheight.svg` | `cmd/lc_setoptimalrowheight.svg` | `.uno:setoptimalrowheight` | setoptimalrowheight | Comando .uno:setoptimalrowheight (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_setoutline.svg` | `cmd/lc_setoutline.svg` | `.uno:setoutline` | setoutline | Comando .uno:setoutline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_setoutline.svg` | `cmd/rltb/lc_setoutline.svg` | `.uno:setoutline` | setoutline | Comando .uno:setoutline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_setreminder.svg` | `cmd/lc_setreminder.svg` | `.uno:setreminder` | setreminder | Comando .uno:setreminder (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_shadowcursor.svg` | `cmd/lc_shadowcursor.svg` | `.uno:shadowcursor` | shadowcursor | Comando .uno:shadowcursor (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_shadowed.svg` | `cmd/ko/lc_shadowed.svg` | `.uno:shadowed` | shadowed | Comando .uno:shadowed (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_shadowed.svg` | `cmd/lc_shadowed.svg` | `.uno:shadowed` | shadowed | Comando .uno:shadowed (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_sharedocument.svg` | `cmd/lc_sharedocument.svg` | `.uno:sharedocument` | sharedocument | Comando .uno:sharedocument (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_shear.svg` | `cmd/lc_shear.svg` | `.uno:shear` | shear | Comando .uno:shear (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_shell3d.svg` | `cmd/lc_shell3d.svg` | `.uno:shell3d` | shell3d | Comando .uno:shell3d (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_shortcutkeysdialog.svg` | `cmd/lc_shortcutkeysdialog.svg` | `.uno:shortcutkeysdialog` | shortcutkeysdialog | Comando .uno:shortcutkeysdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_show.svg` | `cmd/lc_show.svg` | `.uno:show` | show | Comando .uno:show (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_showannotations.svg` | `cmd/lc_showannotations.svg` | `.uno:showannotations` | showannotations | Comando .uno:showannotations (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_showbookview.svg` | `cmd/lc_showbookview.svg` | `.uno:showbookview` | showbookview | Comando .uno:showbookview (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_showcolumn.svg` | `cmd/lc_showcolumn.svg` | `.uno:showcolumn` | showcolumn | Comando .uno:showcolumn (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_showdatanavigator.svg` | `cmd/lc_showdatanavigator.svg` | `.uno:showdatanavigator` | showdatanavigator | Comando .uno:showdatanavigator (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_showdependents.svg` | `cmd/lc_showdependents.svg` | `.uno:showdependents` | showdependents | Comando .uno:showdependents (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_showdetail.svg` | `cmd/lc_showdetail.svg` | `.uno:showdetail` | showdetail | Comando .uno:showdetail (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_showerrors.svg` | `cmd/lc_showerrors.svg` | `.uno:showerrors` | showerrors | Comando .uno:showerrors (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_showfmexplorer.svg` | `cmd/lc_showfmexplorer.svg` | `.uno:showfmexplorer` | showfmexplorer | Comando .uno:showfmexplorer (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_showinvalid.svg` | `cmd/lc_showinvalid.svg` | `.uno:showinvalid` | showinvalid | Comando .uno:showinvalid (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_showmultiplepages.svg` | `cmd/lc_showmultiplepages.svg` | `.uno:showmultiplepages` | showmultiplepages | Comando .uno:showmultiplepages (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_shownote.svg` | `cmd/lc_shownote.svg` | `.uno:shownote` | shownote | Comando .uno:shownote (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_showprecedents.svg` | `cmd/lc_showprecedents.svg` | `.uno:showprecedents` | showprecedents | Comando .uno:showprecedents (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_showrow.svg` | `cmd/lc_showrow.svg` | `.uno:showrow` | showrow | Comando .uno:showrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_showsinglepage.svg` | `cmd/lc_showsinglepage.svg` | `.uno:showsinglepage` | showsinglepage | Comando .uno:showsinglepage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_showslide.svg` | `cmd/lc_showslide.svg` | `.uno:showslide` | showslide | Comando .uno:showslide (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_showtoolbar.svg` | `cmd/lc_showtoolbar.svg` | `.uno:showtoolbar` | showtoolbar | Comando .uno:showtoolbar (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_showtrackedchanges.svg` | `cmd/lc_showtrackedchanges.svg` | `.uno:showtrackedchanges` | showtrackedchanges | Comando .uno:showtrackedchanges (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_showtwopages.svg` | `cmd/lc_showtwopages.svg` | `.uno:showtwopages` | showtwopages | Comando .uno:showtwopages (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_showwhitespace.svg` | `cmd/lc_showwhitespace.svg` | `.uno:showwhitespace` | showwhitespace | Comando .uno:showwhitespace (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_shrink.svg` | `cmd/ko/lc_shrink.svg` | `.uno:shrink` | shrink | Comando .uno:shrink (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_shrink.svg` | `cmd/lc_shrink.svg` | `.uno:shrink` | shrink | Comando .uno:shrink (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_sidebar.svg` | `cmd/lc_sidebar.svg` | `.uno:sidebar` | sidebar | Comando .uno:sidebar (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_signature.svg` | `cmd/lc_signature.svg` | `.uno:signature` | signature | Comando .uno:signature (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_signaturelinedialog.svg` | `cmd/lc_signaturelinedialog.svg` | `.uno:signaturelinedialog` | signaturelinedialog | Comando .uno:signaturelinedialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_signpdf.svg` | `cmd/lc_signpdf.svg` | `.uno:signpdf` | signpdf | Comando .uno:signpdf (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_slidechangewindow.svg` | `cmd/lc_slidechangewindow.svg` | `.uno:slidechangewindow` | slidechangewindow | Comando .uno:slidechangewindow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_slidemasterpage.svg` | `cmd/lc_slidemasterpage.svg` | `.uno:slidemasterpage` | slidemasterpage | Comando .uno:slidemasterpage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_slidesetup.svg` | `cmd/lc_slidesetup.svg` | `.uno:slidesetup` | slidesetup | Comando .uno:slidesetup (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_smallcaps.svg` | `cmd/lc_smallcaps.svg` | `.uno:smallcaps` | smallcaps | Comando .uno:smallcaps (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_smallestheight.svg` | `cmd/lc_smallestheight.svg` | `.uno:smallestheight` | smallestheight | Comando .uno:smallestheight (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_smallestwidth.svg` | `cmd/lc_smallestwidth.svg` | `.uno:smallestwidth` | smallestwidth | Comando .uno:smallestwidth (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_snapborder.svg` | `cmd/lc_snapborder.svg` | `.uno:snapborder` | snapborder | Comando .uno:snapborder (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_snapframe.svg` | `cmd/lc_snapframe.svg` | `.uno:snapframe` | snapframe | Comando .uno:snapframe (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_snappoints.svg` | `cmd/lc_snappoints.svg` | `.uno:snappoints` | snappoints | Comando .uno:snappoints (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_solidcreate.svg` | `cmd/lc_solidcreate.svg` | `.uno:solidcreate` | solidcreate | Comando .uno:solidcreate (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_solverdialog.svg` | `cmd/lc_solverdialog.svg` | `.uno:solverdialog` | solverdialog | Comando .uno:solverdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_sortascending.svg` | `cmd/ko/lc_sortascending.svg` | `.uno:sortascending` | sortascending | Comando .uno:sortascending (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_sortascending.svg` | `cmd/lc_sortascending.svg` | `.uno:sortascending` | sortascending | Comando .uno:sortascending (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_sortdescending.svg` | `cmd/ko/lc_sortdescending.svg` | `.uno:sortdescending` | sortdescending | Comando .uno:sortdescending (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_sortdescending.svg` | `cmd/lc_sortdescending.svg` | `.uno:sortdescending` | sortdescending | Comando .uno:sortdescending (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_sourcecharstyle.svg` | `cmd/lc_sourcecharstyle.svg` | `.uno:sourcecharstyle` | sourcecharstyle | Comando .uno:sourcecharstyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_spacepara1.svg` | `cmd/lc_spacepara1.svg` | `.uno:spacepara1` | spacepara1 | Comando .uno:spacepara1 (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_spacepara15.svg` | `cmd/lc_spacepara15.svg` | `.uno:spacepara15` | spacepara15 | Comando .uno:spacepara15 (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_spacepara2.svg` | `cmd/lc_spacepara2.svg` | `.uno:spacepara2` | spacepara2 | Comando .uno:spacepara2 (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_spacing.svg` | `cmd/lc_spacing.svg` | `.uno:spacing` | spacing | Comando .uno:spacing (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_spelling.svg` | `cmd/lc_spelling.svg` | `.uno:spelling` | spelling | Comando .uno:spelling (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_spellonline.svg` | `cmd/lc_spellonline.svg` | `.uno:spellonline` | spellonline | Comando .uno:spellonline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_sphere.svg` | `cmd/lc_sphere.svg` | `.uno:sphere` | sphere | Comando .uno:sphere (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_spinbutton.svg` | `cmd/lc_spinbutton.svg` | `.uno:spinbutton` | spinbutton | Comando .uno:spinbutton (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_splitcell.svg` | `cmd/lc_splitcell.svg` | `.uno:splitcell` | splitcell | Comando .uno:splitcell (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_splittable.svg` | `cmd/lc_splittable.svg` | `.uno:splittable` | splittable | Comando .uno:splittable (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_splitwindow.svg` | `cmd/lc_splitwindow.svg` | `.uno:splitwindow` | splitwindow | Comando .uno:splitwindow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_square.svg` | `cmd/lc_square.svg` | `.uno:square` | square | Comando .uno:square (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_square_rounded.svg` | `cmd/lc_square_rounded.svg` | `.uno:square_rounded` | square_rounded | Comando .uno:square_rounded (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_square_rounded_unfilled.svg` | `cmd/lc_square_rounded_unfilled.svg` | `.uno:square_rounded_unfilled` | square_rounded_unfilled | Comando .uno:square_rounded_unfilled (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_square_unfilled.svg` | `cmd/lc_square_unfilled.svg` | `.uno:square_unfilled` | square_unfilled | Comando .uno:square_unfilled (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_stackwindow.svg` | `cmd/lc_stackwindow.svg` | `.uno:stackwindow` | stackwindow | Comando .uno:stackwindow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_starshapes.bang.svg` | `cmd/lc_starshapes.bang.svg` | `.uno:starshapes.bang` | starshapes.bang | Comando .uno:starshapes.bang (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_starshapes.concave-star6.svg` | `cmd/lc_starshapes.concave-star6.svg` | `.uno:starshapes.concave-star6` | starshapes.concave-star6 | Comando .uno:starshapes.concave-star6 (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_starshapes.doorplate.svg` | `cmd/lc_starshapes.doorplate.svg` | `.uno:starshapes.doorplate` | starshapes.doorplate | Comando .uno:starshapes.doorplate (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_starshapes.horizontal-scroll.svg` | `cmd/lc_starshapes.horizontal-scroll.svg` | `.uno:starshapes.horizontal-scroll` | starshapes.horizontal-scroll | Comando .uno:starshapes.horizontal-scroll (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_starshapes.signet.svg` | `cmd/lc_starshapes.signet.svg` | `.uno:starshapes.signet` | starshapes.signet | Comando .uno:starshapes.signet (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_starshapes.star12.svg` | `cmd/lc_starshapes.star12.svg` | `.uno:starshapes.star12` | starshapes.star12 | Comando .uno:starshapes.star12 (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_starshapes.star24.svg` | `cmd/lc_starshapes.star24.svg` | `.uno:starshapes.star24` | starshapes.star24 | Comando .uno:starshapes.star24 (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_starshapes.star4.svg` | `cmd/lc_starshapes.star4.svg` | `.uno:starshapes.star4` | starshapes.star4 | Comando .uno:starshapes.star4 (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_starshapes.star5.svg` | `cmd/lc_starshapes.star5.svg` | `.uno:starshapes.star5` | starshapes.star5 | Comando .uno:starshapes.star5 (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_starshapes.star6.svg` | `cmd/lc_starshapes.star6.svg` | `.uno:starshapes.star6` | starshapes.star6 | Comando .uno:starshapes.star6 (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_starshapes.star8.svg` | `cmd/lc_starshapes.star8.svg` | `.uno:starshapes.star8` | starshapes.star8 | Comando .uno:starshapes.star8 (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_starshapes.svg` | `cmd/lc_starshapes.svg` | `.uno:starshapes` | starshapes | Comando .uno:starshapes (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_starshapes.vertical-scroll.svg` | `cmd/lc_starshapes.vertical-scroll.svg` | `.uno:starshapes.vertical-scroll` | starshapes.vertical-scroll | Comando .uno:starshapes.vertical-scroll (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_statisticsmenu.svg` | `cmd/lc_statisticsmenu.svg` | `.uno:statisticsmenu` | statisticsmenu | Comando .uno:statisticsmenu (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_strikeout.svg` | `cmd/ko/lc_strikeout.svg` | `.uno:strikeout` | strikeout | Comando .uno:strikeout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_strikeout.svg` | `cmd/lc_strikeout.svg` | `.uno:strikeout` | strikeout | Comando .uno:strikeout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_strongemphasischarstyle.svg` | `cmd/lc_strongemphasischarstyle.svg` | `.uno:strongemphasischarstyle` | strongemphasischarstyle | Comando .uno:strongemphasischarstyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_styleapply.svg` | `cmd/lc_styleapply.svg` | `.uno:styleapply` | styleapply | Comando .uno:styleapply (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_stylenewbyexample.svg` | `cmd/ko/lc_stylenewbyexample.svg` | `.uno:stylenewbyexample` | stylenewbyexample | Comando .uno:stylenewbyexample (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_stylenewbyexample.svg` | `cmd/lc_stylenewbyexample.svg` | `.uno:stylenewbyexample` | stylenewbyexample | Comando .uno:stylenewbyexample (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_styleupdatebyexample.svg` | `cmd/ko/lc_styleupdatebyexample.svg` | `.uno:styleupdatebyexample` | styleupdatebyexample | Comando .uno:styleupdatebyexample (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_styleupdatebyexample.svg` | `cmd/lc_styleupdatebyexample.svg` | `.uno:styleupdatebyexample` | styleupdatebyexample | Comando .uno:styleupdatebyexample (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_subscript.svg` | `cmd/lc_subscript.svg` | `.uno:subscript` | subscript | Comando .uno:subscript (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_substract.svg` | `cmd/lc_substract.svg` | `.uno:substract` | substract | Comando .uno:substract (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_subtitleparastyle.svg` | `cmd/lc_subtitleparastyle.svg` | `.uno:subtitleparastyle` | subtitleparastyle | Comando .uno:subtitleparastyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_superscript.svg` | `cmd/lc_superscript.svg` | `.uno:superscript` | superscript | Comando .uno:superscript (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_switchcontroldesignmode.svg` | `cmd/lc_switchcontroldesignmode.svg` | `.uno:switchcontroldesignmode` | switchcontroldesignmode | Comando .uno:switchcontroldesignmode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_switchxformsdesignmode.svg` | `cmd/lc_switchxformsdesignmode.svg` | `.uno:switchxformsdesignmode` | switchxformsdesignmode | Comando .uno:switchxformsdesignmode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_symbolshapes.brace-pair.svg` | `cmd/lc_symbolshapes.brace-pair.svg` | `.uno:symbolshapes.brace-pair` | symbolshapes.brace-pair | Comando .uno:symbolshapes.brace-pair (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_symbolshapes.bracket-pair.svg` | `cmd/lc_symbolshapes.bracket-pair.svg` | `.uno:symbolshapes.bracket-pair` | symbolshapes.bracket-pair | Comando .uno:symbolshapes.bracket-pair (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_symbolshapes.cloud.svg` | `cmd/lc_symbolshapes.cloud.svg` | `.uno:symbolshapes.cloud` | symbolshapes.cloud | Comando .uno:symbolshapes.cloud (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_symbolshapes.diamond-bevel.svg` | `cmd/lc_symbolshapes.diamond-bevel.svg` | `.uno:symbolshapes.diamond-bevel` | symbolshapes.diamond-bevel | Comando .uno:symbolshapes.diamond-bevel (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_symbolshapes.flower.svg` | `cmd/lc_symbolshapes.flower.svg` | `.uno:symbolshapes.flower` | symbolshapes.flower | Comando .uno:symbolshapes.flower (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_symbolshapes.forbidden.svg` | `cmd/lc_symbolshapes.forbidden.svg` | `.uno:symbolshapes.forbidden` | symbolshapes.forbidden | Comando .uno:symbolshapes.forbidden (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_symbolshapes.heart.svg` | `cmd/lc_symbolshapes.heart.svg` | `.uno:symbolshapes.heart` | symbolshapes.heart | Comando .uno:symbolshapes.heart (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_symbolshapes.left-brace.svg` | `cmd/lc_symbolshapes.left-brace.svg` | `.uno:symbolshapes.left-brace` | symbolshapes.left-brace | Comando .uno:symbolshapes.left-brace (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_symbolshapes.left-bracket.svg` | `cmd/lc_symbolshapes.left-bracket.svg` | `.uno:symbolshapes.left-bracket` | symbolshapes.left-bracket | Comando .uno:symbolshapes.left-bracket (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_symbolshapes.lightning.svg` | `cmd/lc_symbolshapes.lightning.svg` | `.uno:symbolshapes.lightning` | symbolshapes.lightning | Comando .uno:symbolshapes.lightning (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_symbolshapes.moon.svg` | `cmd/lc_symbolshapes.moon.svg` | `.uno:symbolshapes.moon` | symbolshapes.moon | Comando .uno:symbolshapes.moon (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_symbolshapes.octagon-bevel.svg` | `cmd/lc_symbolshapes.octagon-bevel.svg` | `.uno:symbolshapes.octagon-bevel` | symbolshapes.octagon-bevel | Comando .uno:symbolshapes.octagon-bevel (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_symbolshapes.puzzle.svg` | `cmd/lc_symbolshapes.puzzle.svg` | `.uno:symbolshapes.puzzle` | symbolshapes.puzzle | Comando .uno:symbolshapes.puzzle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_symbolshapes.quad-bevel.svg` | `cmd/lc_symbolshapes.quad-bevel.svg` | `.uno:symbolshapes.quad-bevel` | symbolshapes.quad-bevel | Comando .uno:symbolshapes.quad-bevel (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_symbolshapes.right-brace.svg` | `cmd/lc_symbolshapes.right-brace.svg` | `.uno:symbolshapes.right-brace` | symbolshapes.right-brace | Comando .uno:symbolshapes.right-brace (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_symbolshapes.right-bracket.svg` | `cmd/lc_symbolshapes.right-bracket.svg` | `.uno:symbolshapes.right-bracket` | symbolshapes.right-bracket | Comando .uno:symbolshapes.right-bracket (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_symbolshapes.sun.svg` | `cmd/lc_symbolshapes.sun.svg` | `.uno:symbolshapes.sun` | symbolshapes.sun | Comando .uno:symbolshapes.sun (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_symbolshapes.svg` | `cmd/lc_symbolshapes.svg` | `.uno:symbolshapes` | symbolshapes | Comando .uno:symbolshapes (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_tabdialog.svg` | `cmd/lc_tabdialog.svg` | `.uno:tabdialog` | tabdialog | Comando .uno:tabdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_tabledeselectall.svg` | `cmd/lc_tabledeselectall.svg` | `.uno:tabledeselectall` | tabledeselectall | Comando .uno:tabledeselectall (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_tabledesign.svg` | `cmd/lc_tabledesign.svg` | `.uno:tabledesign` | tabledesign | Comando .uno:tabledesign (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_tabledialog.svg` | `cmd/lc_tabledialog.svg` | `.uno:tabledialog` | tabledialog | Comando .uno:tabledialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_tablemodefix.svg` | `cmd/lc_tablemodefix.svg` | `.uno:tablemodefix` | tablemodefix | Comando .uno:tablemodefix (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_tablemodefixprop.svg` | `cmd/lc_tablemodefixprop.svg` | `.uno:tablemodefixprop` | tablemodefixprop | Comando .uno:tablemodefixprop (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_tablemodevariable.svg` | `cmd/lc_tablemodevariable.svg` | `.uno:tablemodevariable` | tablemodevariable | Comando .uno:tablemodevariable (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_tablenumberformatdialog.svg` | `cmd/lc_tablenumberformatdialog.svg` | `.uno:tablenumberformatdialog` | tablenumberformatdialog | Comando .uno:tablenumberformatdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_tableselectall.svg` | `cmd/lc_tableselectall.svg` | `.uno:tableselectall` | tableselectall | Comando .uno:tableselectall (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_templatemanager.svg` | `cmd/lc_templatemanager.svg` | `.uno:templatemanager` | templatemanager | Comando .uno:templatemanager (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_testmode.svg` | `cmd/lc_testmode.svg` | `.uno:testmode` | testmode | Comando .uno:testmode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_text.svg` | `cmd/ko/lc_text.svg` | `.uno:text` | text | Comando .uno:text (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_text.svg` | `cmd/lc_text.svg` | `.uno:text` | text | Comando .uno:text (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_text_marquee.svg` | `cmd/ko/lc_text_marquee.svg` | `.uno:text_marquee` | text_marquee | Comando .uno:text_marquee (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_text_marquee.svg` | `cmd/lc_text_marquee.svg` | `.uno:text_marquee` | text_marquee | Comando .uno:text_marquee (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_textbodyparastyle.svg` | `cmd/lc_textbodyparastyle.svg` | `.uno:textbodyparastyle` | textbodyparastyle | Comando .uno:textbodyparastyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_textdirectionlefttoright.svg` | `cmd/ko/lc_textdirectionlefttoright.svg` | `.uno:textdirectionlefttoright` | textdirectionlefttoright | Comando .uno:textdirectionlefttoright (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_textdirectionlefttoright.svg` | `cmd/lc_textdirectionlefttoright.svg` | `.uno:textdirectionlefttoright` | textdirectionlefttoright | Comando .uno:textdirectionlefttoright (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_textdirectiontoptobottom.svg` | `cmd/ko/lc_textdirectiontoptobottom.svg` | `.uno:textdirectiontoptobottom` | textdirectiontoptobottom | Comando .uno:textdirectiontoptobottom (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_textdirectiontoptobottom.svg` | `cmd/lc_textdirectiontoptobottom.svg` | `.uno:textdirectiontoptobottom` | textdirectiontoptobottom | Comando .uno:textdirectiontoptobottom (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_texttocolumns.svg` | `cmd/lc_texttocolumns.svg` | `.uno:texttocolumns` | texttocolumns | Comando .uno:texttocolumns (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_thesaurus.svg` | `cmd/lc_thesaurus.svg` | `.uno:thesaurus` | thesaurus | Comando .uno:thesaurus (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_timefield.svg` | `cmd/lc_timefield.svg` | `.uno:timefield` | timefield | Comando .uno:timefield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_titlepagedialog.svg` | `cmd/lc_titlepagedialog.svg` | `.uno:titlepagedialog` | titlepagedialog | Comando .uno:titlepagedialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_titleparastyle.svg` | `cmd/lc_titleparastyle.svg` | `.uno:titleparastyle` | titleparastyle | Comando .uno:titleparastyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_toggleanchortype.svg` | `cmd/lc_toggleanchortype.svg` | `.uno:toggleanchortype` | toggleanchortype | Comando .uno:toggleanchortype (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_toggleaxistitle.svg` | `cmd/lc_toggleaxistitle.svg` | `.uno:toggleaxistitle` | toggleaxistitle | Comando .uno:toggleaxistitle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_togglebreakpoint.svg` | `cmd/lc_togglebreakpoint.svg` | `.uno:togglebreakpoint` | togglebreakpoint | Comando .uno:togglebreakpoint (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_toggleformula.svg` | `cmd/lc_toggleformula.svg` | `.uno:toggleformula` | toggleformula | Comando .uno:toggleformula (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_togglegridhorizontal.svg` | `cmd/lc_togglegridhorizontal.svg` | `.uno:togglegridhorizontal` | togglegridhorizontal | Comando .uno:togglegridhorizontal (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_togglegridvertical.svg` | `cmd/lc_togglegridvertical.svg` | `.uno:togglegridvertical` | togglegridvertical | Comando .uno:togglegridvertical (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_togglelegend.svg` | `cmd/lc_togglelegend.svg` | `.uno:togglelegend` | togglelegend | Comando .uno:togglelegend (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_togglemergecells.svg` | `cmd/lc_togglemergecells.svg` | `.uno:togglemergecells` | togglemergecells | Comando .uno:togglemergecells (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_toggleobjectbeziermode.svg` | `cmd/lc_toggleobjectbeziermode.svg` | `.uno:toggleobjectbeziermode` | toggleobjectbeziermode | Comando .uno:toggleobjectbeziermode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_toggleobjectrotatemode.svg` | `cmd/lc_toggleobjectrotatemode.svg` | `.uno:toggleobjectrotatemode` | toggleobjectrotatemode | Comando .uno:toggleobjectrotatemode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_togglesheetgrid.svg` | `cmd/lc_togglesheetgrid.svg` | `.uno:togglesheetgrid` | togglesheetgrid | Comando .uno:togglesheetgrid (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_toggletabbarvisibility.svg` | `cmd/lc_toggletabbarvisibility.svg` | `.uno:toggletabbarvisibility` | toggletabbarvisibility | Comando .uno:toggletabbarvisibility (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_toggletitle.svg` | `cmd/lc_toggletitle.svg` | `.uno:toggletitle` | toggletitle | Comando .uno:toggletitle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_toolbarmode.svg` | `cmd/lc_toolbarmode.svg` | `.uno:toolbarmode` | toolbarmode | Comando .uno:toolbarmode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_toolprotectiondocument.svg` | `cmd/lc_toolprotectiondocument.svg` | `.uno:toolprotectiondocument` | toolprotectiondocument | Comando .uno:toolprotectiondocument (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_torus.svg` | `cmd/lc_torus.svg` | `.uno:torus` | torus | Comando .uno:torus (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_trackchanges.svg` | `cmd/lc_trackchanges.svg` | `.uno:trackchanges` | trackchanges | Comando .uno:trackchanges (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_trackchangesbar.svg` | `cmd/lc_trackchangesbar.svg` | `.uno:trackchangesbar` | trackchangesbar | Comando .uno:trackchangesbar (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_transformdialog.svg` | `cmd/lc_transformdialog.svg` | `.uno:transformdialog` | transformdialog | Comando .uno:transformdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_underline.svg` | `cmd/es/lc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_underline.svg` | `cmd/hu/lc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_underline.svg` | `cmd/km/lc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_underline.svg` | `cmd/ko/lc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_underline.svg` | `cmd/lc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_underline.svg` | `cmd/nl/lc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_underline.svg` | `cmd/pl/lc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_underline.svg` | `cmd/ru/lc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_underlinedouble.svg` | `cmd/es/lc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_underlinedouble.svg` | `cmd/hu/lc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_underlinedouble.svg` | `cmd/km/lc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_underlinedouble.svg` | `cmd/ko/lc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_underlinedouble.svg` | `cmd/lc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_underlinedouble.svg` | `cmd/nl/lc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_underlinedouble.svg` | `cmd/pl/lc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_underlinedouble.svg` | `cmd/ru/lc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_undo.svg` | `cmd/lc_undo.svg` | `.uno:undo` | undo | Comando .uno:undo (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_ungroup.svg` | `cmd/lc_ungroup.svg` | `.uno:ungroup` | ungroup | Comando .uno:ungroup (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_unhainframes.svg` | `cmd/lc_unhainframes.svg` | `.uno:unhainframes` | unhainframes | Comando .uno:unhainframes (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_unsetcellsreadonly.svg` | `cmd/lc_unsetcellsreadonly.svg` | `.uno:unsetcellsreadonly` | unsetcellsreadonly | Comando .uno:unsetcellsreadonly (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_updatecurindex.svg` | `cmd/lc_updatecurindex.svg` | `.uno:updatecurindex` | updatecurindex | Comando .uno:updatecurindex (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_upsearch.svg` | `cmd/lc_upsearch.svg` | `.uno:upsearch` | upsearch | Comando .uno:upsearch (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_urlbutton.svg` | `cmd/lc_urlbutton.svg` | `.uno:urlbutton` | urlbutton | Comando .uno:urlbutton (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_validation.svg` | `cmd/lc_validation.svg` | `.uno:validation` | validation | Comando .uno:validation (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_versiondialog.svg` | `cmd/lc_versiondialog.svg` | `.uno:versiondialog` | versiondialog | Comando .uno:versiondialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_verticalcaption.svg` | `cmd/lc_verticalcaption.svg` | `.uno:verticalcaption` | verticalcaption | Comando .uno:verticalcaption (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_verticaltext.svg` | `cmd/ko/lc_verticaltext.svg` | `.uno:verticaltext` | verticaltext | Comando .uno:verticaltext (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_verticaltext.svg` | `cmd/lc_verticaltext.svg` | `.uno:verticaltext` | verticaltext | Comando .uno:verticaltext (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_verticaltextfittosizetool.svg` | `cmd/lc_verticaltextfittosizetool.svg` | `.uno:verticaltextfittosizetool` | verticaltextfittosizetool | Comando .uno:verticaltextfittosizetool (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_vfixedline.svg` | `cmd/lc_vfixedline.svg` | `.uno:vfixedline` | vfixedline | Comando .uno:vfixedline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_viewdatasourcebrowser.svg` | `cmd/lc_viewdatasourcebrowser.svg` | `.uno:viewdatasourcebrowser` | viewdatasourcebrowser | Comando .uno:viewdatasourcebrowser (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_viewformasgrid.svg` | `cmd/lc_viewformasgrid.svg` | `.uno:viewformasgrid` | viewformasgrid | Comando .uno:viewformasgrid (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_viewrowcolumnheaders.svg` | `cmd/lc_viewrowcolumnheaders.svg` | `.uno:viewrowcolumnheaders` | viewrowcolumnheaders | Comando .uno:viewrowcolumnheaders (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_viewvaluehighlighting.svg` | `cmd/lc_viewvaluehighlighting.svg` | `.uno:viewvaluehighlighting` | viewvaluehighlighting | Comando .uno:viewvaluehighlighting (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_vruler.svg` | `cmd/lc_vruler.svg` | `.uno:vruler` | vruler | Comando .uno:vruler (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_watchwindow.svg` | `cmd/lc_watchwindow.svg` | `.uno:watchwindow` | watchwindow | Comando .uno:watchwindow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_watermark.svg` | `cmd/lc_watermark.svg` | `.uno:watermark` | watermark | Comando .uno:watermark (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_window3d.svg` | `cmd/lc_window3d.svg` | `.uno:window3d` | window3d | Comando .uno:window3d (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_wordcountdialog.svg` | `cmd/lc_wordcountdialog.svg` | `.uno:wordcountdialog` | wordcountdialog | Comando .uno:wordcountdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_wrapcontour.svg` | `cmd/lc_wrapcontour.svg` | `.uno:wrapcontour` | wrapcontour | Comando .uno:wrapcontour (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_wrapideal.svg` | `cmd/lc_wrapideal.svg` | `.uno:wrapideal` | wrapideal | Comando .uno:wrapideal (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_wrapleft.svg` | `cmd/lc_wrapleft.svg` | `.uno:wrapleft` | wrapleft | Comando .uno:wrapleft (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_wrapoff.svg` | `cmd/lc_wrapoff.svg` | `.uno:wrapoff` | wrapoff | Comando .uno:wrapoff (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_wrapon.svg` | `cmd/lc_wrapon.svg` | `.uno:wrapon` | wrapon | Comando .uno:wrapon (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_wrapright.svg` | `cmd/lc_wrapright.svg` | `.uno:wrapright` | wrapright | Comando .uno:wrapright (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_wraptext.svg` | `cmd/lc_wraptext.svg` | `.uno:wraptext` | wraptext | Comando .uno:wraptext (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_wrapthrough.svg` | `cmd/lc_wrapthrough.svg` | `.uno:wrapthrough` | wrapthrough | Comando .uno:wrapthrough (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_xlinecolor.svg` | `cmd/lc_xlinecolor.svg` | `.uno:xlinecolor` | xlinecolor | Comando .uno:xlinecolor (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_zoom.svg` | `cmd/lc_zoom.svg` | `.uno:zoom` | zoom | Comando .uno:zoom (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_zoom100percent.svg` | `cmd/lc_zoom100percent.svg` | `.uno:zoom100percent` | zoom100percent | Comando .uno:zoom100percent (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_zoomin.svg` | `cmd/lc_zoomin.svg` | `.uno:zoomin` | zoomin | Comando .uno:zoomin (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_zoommode.svg` | `cmd/lc_zoommode.svg` | `.uno:zoommode` | zoommode | Comando .uno:zoommode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_zoomnext.svg` | `cmd/lc_zoomnext.svg` | `.uno:zoomnext` | zoomnext | Comando .uno:zoomnext (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_zoomobjects.svg` | `cmd/lc_zoomobjects.svg` | `.uno:zoomobjects` | zoomobjects | Comando .uno:zoomobjects (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_zoomoptimal.svg` | `cmd/lc_zoomoptimal.svg` | `.uno:zoomoptimal` | zoomoptimal | Comando .uno:zoomoptimal (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_zoomout.svg` | `cmd/lc_zoomout.svg` | `.uno:zoomout` | zoomout | Comando .uno:zoomout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_zoompage.svg` | `cmd/lc_zoompage.svg` | `.uno:zoompage` | zoompage | Comando .uno:zoompage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_zoompagewidth.svg` | `cmd/lc_zoompagewidth.svg` | `.uno:zoompagewidth` | zoompagewidth | Comando .uno:zoompagewidth (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_zoompanning.svg` | `cmd/lc_zoompanning.svg` | `.uno:zoompanning` | zoompanning | Comando .uno:zoompanning (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `lc_zoomprevious.svg` | `cmd/lc_zoomprevious.svg` | `.uno:zoomprevious` | zoomprevious | Comando .uno:zoomprevious (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
 | `leaveallgroups.svg` | `cmd/32/leaveallgroups.svg` | `N/A` | Recurso interno - leaveallgroups | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
 | `leavegroup.svg` | `cmd/32/leavegroup.svg` | `N/A` | Recurso interno - leavegroup | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
 | `legend.svg` | `cmd/32/legend.svg` | `N/A` | Recurso interno - legend | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
@@ -3248,1126 +3248,1126 @@ These icons are distributed under the Mozilla Public License 2.0 (MPL-2.0), the 
 | `sc20246.svg` | `sw/res/sc20246.svg` | `N/A` | Recurso interno - sc20246 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
 | `sc20248.svg` | `sw/res/sc20248.svg` | `N/A` | Recurso interno - sc20248 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
 | `sc26049.svg` | `sc/res/sc26049.svg` | `N/A` | Recurso interno - sc26049 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
-| `sc_about.svg` | `cmd/sc_about.svg` | `.uno:about` | about | Comando .uno:about (ver código fuente) |
-| `sc_absoluterecord.svg` | `cmd/ar/sc_absoluterecord.svg` | `.uno:absoluterecord` | absoluterecord | Comando .uno:absoluterecord (ver código fuente) |
-| `sc_absoluterecord.svg` | `cmd/sc_absoluterecord.svg` | `.uno:absoluterecord` | absoluterecord | Comando .uno:absoluterecord (ver código fuente) |
-| `sc_accent1cellstyles.svg` | `cmd/sc_accent1cellstyles.svg` | `.uno:accent1cellstyles` | accent1cellstyles | Comando .uno:accent1cellstyles (ver código fuente) |
-| `sc_accent2cellstyles.svg` | `cmd/sc_accent2cellstyles.svg` | `.uno:accent2cellstyles` | accent2cellstyles | Comando .uno:accent2cellstyles (ver código fuente) |
-| `sc_accent3cellstyles.svg` | `cmd/sc_accent3cellstyles.svg` | `.uno:accent3cellstyles` | accent3cellstyles | Comando .uno:accent3cellstyles (ver código fuente) |
-| `sc_acceptalltrackedchanges.svg` | `cmd/sc_acceptalltrackedchanges.svg` | `.uno:acceptalltrackedchanges` | acceptalltrackedchanges | Comando .uno:acceptalltrackedchanges (ver código fuente) |
-| `sc_accepttrackedchange.svg` | `cmd/sc_accepttrackedchange.svg` | `.uno:accepttrackedchange` | accepttrackedchange | Comando .uno:accepttrackedchange (ver código fuente) |
-| `sc_accepttrackedchanges.svg` | `cmd/sc_accepttrackedchanges.svg` | `.uno:accepttrackedchanges` | accepttrackedchanges | Comando .uno:accepttrackedchanges (ver código fuente) |
-| `sc_accepttrackedchangetonext.svg` | `cmd/sc_accepttrackedchangetonext.svg` | `.uno:accepttrackedchangetonext` | accepttrackedchangetonext | Comando .uno:accepttrackedchangetonext (ver código fuente) |
-| `sc_actionmode.svg` | `cmd/sc_actionmode.svg` | `.uno:actionmode` | actionmode | Comando .uno:actionmode (ver código fuente) |
-| `sc_add.svg` | `cmd/sc_add.svg` | `.uno:add` | add | Comando .uno:add (ver código fuente) |
-| `sc_adddirect.svg` | `cmd/sc_adddirect.svg` | `.uno:adddirect` | adddirect | Comando .uno:adddirect (ver código fuente) |
-| `sc_addfield.svg` | `cmd/sc_addfield.svg` | `.uno:addfield` | addfield | Comando .uno:addfield (ver código fuente) |
-| `sc_additionsdialog.svg` | `cmd/sc_additionsdialog.svg` | `.uno:additionsdialog` | additionsdialog | Comando .uno:additionsdialog (ver código fuente) |
-| `sc_addprintarea.svg` | `cmd/sc_addprintarea.svg` | `.uno:addprintarea` | addprintarea | Comando .uno:addprintarea (ver código fuente) |
-| `sc_addressbooksource.svg` | `cmd/sc_addressbooksource.svg` | `.uno:addressbooksource` | addressbooksource | Comando .uno:addressbooksource (ver código fuente) |
-| `sc_addwatch.svg` | `cmd/sc_addwatch.svg` | `.uno:addwatch` | addwatch | Comando .uno:addwatch (ver código fuente) |
-| `sc_advancedmode.svg` | `cmd/sc_advancedmode.svg` | `.uno:advancedmode` | advancedmode | Comando .uno:advancedmode (ver código fuente) |
-| `sc_alignblock.svg` | `cmd/sc_alignblock.svg` | `.uno:alignblock` | alignblock | Comando .uno:alignblock (ver código fuente) |
-| `sc_alignbottom.svg` | `cmd/sc_alignbottom.svg` | `.uno:alignbottom` | alignbottom | Comando .uno:alignbottom (ver código fuente) |
-| `sc_aligncenter.svg` | `cmd/sc_aligncenter.svg` | `.uno:aligncenter` | aligncenter | Comando .uno:aligncenter (ver código fuente) |
-| `sc_aligndown.svg` | `cmd/sc_aligndown.svg` | `.uno:aligndown` | aligndown | Comando .uno:aligndown (ver código fuente) |
-| `sc_alignhorizontalcenter.svg` | `cmd/sc_alignhorizontalcenter.svg` | `.uno:alignhorizontalcenter` | alignhorizontalcenter | Comando .uno:alignhorizontalcenter (ver código fuente) |
-| `sc_alignleft.svg` | `cmd/sc_alignleft.svg` | `.uno:alignleft` | alignleft | Comando .uno:alignleft (ver código fuente) |
-| `sc_alignmiddle.svg` | `cmd/sc_alignmiddle.svg` | `.uno:alignmiddle` | alignmiddle | Comando .uno:alignmiddle (ver código fuente) |
-| `sc_alignright.svg` | `cmd/sc_alignright.svg` | `.uno:alignright` | alignright | Comando .uno:alignright (ver código fuente) |
-| `sc_aligntop.svg` | `cmd/sc_aligntop.svg` | `.uno:aligntop` | aligntop | Comando .uno:aligntop (ver código fuente) |
-| `sc_alignup.svg` | `cmd/sc_alignup.svg` | `.uno:alignup` | alignup | Comando .uno:alignup (ver código fuente) |
-| `sc_alignverticalcenter.svg` | `cmd/sc_alignverticalcenter.svg` | `.uno:alignverticalcenter` | alignverticalcenter | Comando .uno:alignverticalcenter (ver código fuente) |
-| `sc_alphaliststyle.svg` | `cmd/ar/sc_alphaliststyle.svg` | `.uno:alphaliststyle` | alphaliststyle | Comando .uno:alphaliststyle (ver código fuente) |
-| `sc_alphaliststyle.svg` | `cmd/sc_alphaliststyle.svg` | `.uno:alphaliststyle` | alphaliststyle | Comando .uno:alphaliststyle (ver código fuente) |
-| `sc_alphalowliststyle.svg` | `cmd/ar/sc_alphalowliststyle.svg` | `.uno:alphalowliststyle` | alphalowliststyle | Comando .uno:alphalowliststyle (ver código fuente) |
-| `sc_alphalowliststyle.svg` | `cmd/sc_alphalowliststyle.svg` | `.uno:alphalowliststyle` | alphalowliststyle | Comando .uno:alphalowliststyle (ver código fuente) |
-| `sc_animationeffects.svg` | `cmd/sc_animationeffects.svg` | `.uno:animationeffects` | animationeffects | Comando .uno:animationeffects (ver código fuente) |
-| `sc_animationmode.svg` | `cmd/sc_animationmode.svg` | `.uno:animationmode` | animationmode | Comando .uno:animationmode (ver código fuente) |
-| `sc_animationobjects.svg` | `cmd/sc_animationobjects.svg` | `.uno:animationobjects` | animationobjects | Comando .uno:animationobjects (ver código fuente) |
-| `sc_arc.svg` | `cmd/sc_arc.svg` | `.uno:arc` | arc | Comando .uno:arc (ver código fuente) |
-| `sc_arrowshapes.chevron.svg` | `cmd/sc_arrowshapes.chevron.svg` | `.uno:arrowshapes.chevron` | arrowshapes.chevron | Comando .uno:arrowshapes.chevron (ver código fuente) |
-| `sc_arrowshapes.circular-arrow.svg` | `cmd/sc_arrowshapes.circular-arrow.svg` | `.uno:arrowshapes.circular-arrow` | arrowshapes.circular-arrow | Comando .uno:arrowshapes.circular-arrow (ver código fuente) |
-| `sc_arrowshapes.corner-right-arrow.svg` | `cmd/sc_arrowshapes.corner-right-arrow.svg` | `.uno:arrowshapes.corner-right-arrow` | arrowshapes.corner-right-arrow | Comando .uno:arrowshapes.corner-right-arrow (ver código fuente) |
-| `sc_arrowshapes.down-arrow-callout.svg` | `cmd/sc_arrowshapes.down-arrow-callout.svg` | `.uno:arrowshapes.down-arrow-callout` | arrowshapes.down-arrow-callout | Comando .uno:arrowshapes.down-arrow-callout (ver código fuente) |
-| `sc_arrowshapes.down-arrow.svg` | `cmd/sc_arrowshapes.down-arrow.svg` | `.uno:arrowshapes.down-arrow` | arrowshapes.down-arrow | Comando .uno:arrowshapes.down-arrow (ver código fuente) |
-| `sc_arrowshapes.left-arrow-callout.svg` | `cmd/sc_arrowshapes.left-arrow-callout.svg` | `.uno:arrowshapes.left-arrow-callout` | arrowshapes.left-arrow-callout | Comando .uno:arrowshapes.left-arrow-callout (ver código fuente) |
-| `sc_arrowshapes.left-arrow.svg` | `cmd/sc_arrowshapes.left-arrow.svg` | `.uno:arrowshapes.left-arrow` | arrowshapes.left-arrow | Comando .uno:arrowshapes.left-arrow (ver código fuente) |
-| `sc_arrowshapes.left-right-arrow-callout.svg` | `cmd/sc_arrowshapes.left-right-arrow-callout.svg` | `.uno:arrowshapes.left-right-arrow-callout` | arrowshapes.left-right-arrow-callout | Comando .uno:arrowshapes.left-right-arrow-callout (ver código fuente) |
-| `sc_arrowshapes.notched-right-arrow.svg` | `cmd/sc_arrowshapes.notched-right-arrow.svg` | `.uno:arrowshapes.notched-right-arrow` | arrowshapes.notched-right-arrow | Comando .uno:arrowshapes.notched-right-arrow (ver código fuente) |
-| `sc_arrowshapes.pentagon-right.svg` | `cmd/sc_arrowshapes.pentagon-right.svg` | `.uno:arrowshapes.pentagon-right` | arrowshapes.pentagon-right | Comando .uno:arrowshapes.pentagon-right (ver código fuente) |
-| `sc_arrowshapes.quad-arrow-callout.svg` | `cmd/sc_arrowshapes.quad-arrow-callout.svg` | `.uno:arrowshapes.quad-arrow-callout` | arrowshapes.quad-arrow-callout | Comando .uno:arrowshapes.quad-arrow-callout (ver código fuente) |
-| `sc_arrowshapes.quad-arrow.svg` | `cmd/sc_arrowshapes.quad-arrow.svg` | `.uno:arrowshapes.quad-arrow` | arrowshapes.quad-arrow | Comando .uno:arrowshapes.quad-arrow (ver código fuente) |
-| `sc_arrowshapes.right-arrow-callout.svg` | `cmd/sc_arrowshapes.right-arrow-callout.svg` | `.uno:arrowshapes.right-arrow-callout` | arrowshapes.right-arrow-callout | Comando .uno:arrowshapes.right-arrow-callout (ver código fuente) |
-| `sc_arrowshapes.right-arrow.svg` | `cmd/sc_arrowshapes.right-arrow.svg` | `.uno:arrowshapes.right-arrow` | arrowshapes.right-arrow | Comando .uno:arrowshapes.right-arrow (ver código fuente) |
-| `sc_arrowshapes.s-sharped-arrow.svg` | `cmd/sc_arrowshapes.s-sharped-arrow.svg` | `.uno:arrowshapes.s-sharped-arrow` | arrowshapes.s-sharped-arrow | Comando .uno:arrowshapes.s-sharped-arrow (ver código fuente) |
-| `sc_arrowshapes.split-arrow.svg` | `cmd/sc_arrowshapes.split-arrow.svg` | `.uno:arrowshapes.split-arrow` | arrowshapes.split-arrow | Comando .uno:arrowshapes.split-arrow (ver código fuente) |
-| `sc_arrowshapes.split-round-arrow.svg` | `cmd/sc_arrowshapes.split-round-arrow.svg` | `.uno:arrowshapes.split-round-arrow` | arrowshapes.split-round-arrow | Comando .uno:arrowshapes.split-round-arrow (ver código fuente) |
-| `sc_arrowshapes.striped-right-arrow.svg` | `cmd/sc_arrowshapes.striped-right-arrow.svg` | `.uno:arrowshapes.striped-right-arrow` | arrowshapes.striped-right-arrow | Comando .uno:arrowshapes.striped-right-arrow (ver código fuente) |
-| `sc_arrowshapes.svg` | `cmd/sc_arrowshapes.svg` | `.uno:arrowshapes` | arrowshapes | Comando .uno:arrowshapes (ver código fuente) |
-| `sc_arrowshapes.up-arrow-callout.svg` | `cmd/sc_arrowshapes.up-arrow-callout.svg` | `.uno:arrowshapes.up-arrow-callout` | arrowshapes.up-arrow-callout | Comando .uno:arrowshapes.up-arrow-callout (ver código fuente) |
-| `sc_arrowshapes.up-arrow.svg` | `cmd/sc_arrowshapes.up-arrow.svg` | `.uno:arrowshapes.up-arrow` | arrowshapes.up-arrow | Comando .uno:arrowshapes.up-arrow (ver código fuente) |
-| `sc_arrowshapes.up-down-arrow-callout.svg` | `cmd/sc_arrowshapes.up-down-arrow-callout.svg` | `.uno:arrowshapes.up-down-arrow-callout` | arrowshapes.up-down-arrow-callout | Comando .uno:arrowshapes.up-down-arrow-callout (ver código fuente) |
-| `sc_arrowshapes.up-down-arrow.svg` | `cmd/sc_arrowshapes.up-down-arrow.svg` | `.uno:arrowshapes.up-down-arrow` | arrowshapes.up-down-arrow | Comando .uno:arrowshapes.up-down-arrow (ver código fuente) |
-| `sc_arrowshapes.up-right-arrow-callout.svg` | `cmd/sc_arrowshapes.up-right-arrow-callout.svg` | `.uno:arrowshapes.up-right-arrow-callout` | arrowshapes.up-right-arrow-callout | Comando .uno:arrowshapes.up-right-arrow-callout (ver código fuente) |
-| `sc_arrowshapes.up-right-arrow.svg` | `cmd/sc_arrowshapes.up-right-arrow.svg` | `.uno:arrowshapes.up-right-arrow` | arrowshapes.up-right-arrow | Comando .uno:arrowshapes.up-right-arrow (ver código fuente) |
-| `sc_arrowshapes.up-right-down-arrow.svg` | `cmd/sc_arrowshapes.up-right-down-arrow.svg` | `.uno:arrowshapes.up-right-down-arrow` | arrowshapes.up-right-down-arrow | Comando .uno:arrowshapes.up-right-down-arrow (ver código fuente) |
-| `sc_assignlayout.svg` | `cmd/sc_assignlayout.svg` | `.uno:assignlayout` | assignlayout | Comando .uno:assignlayout (ver código fuente) |
-| `sc_assignmacro.svg` | `cmd/sc_assignmacro.svg` | `.uno:assignmacro` | assignmacro | Comando .uno:assignmacro (ver código fuente) |
-| `sc_attributepagesize.svg` | `cmd/sc_attributepagesize.svg` | `.uno:attributepagesize` | attributepagesize | Comando .uno:attributepagesize (ver código fuente) |
-| `sc_auditingfillmode.svg` | `cmd/sc_auditingfillmode.svg` | `.uno:auditingfillmode` | auditingfillmode | Comando .uno:auditingfillmode (ver código fuente) |
-| `sc_auditmenu.svg` | `cmd/sc_auditmenu.svg` | `.uno:auditmenu` | auditmenu | Comando .uno:auditmenu (ver código fuente) |
-| `sc_autocontrolfocus.svg` | `cmd/sc_autocontrolfocus.svg` | `.uno:autocontrolfocus` | autocontrolfocus | Comando .uno:autocontrolfocus (ver código fuente) |
-| `sc_autocorrectdlg.svg` | `cmd/sc_autocorrectdlg.svg` | `.uno:autocorrectdlg` | autocorrectdlg | Comando .uno:autocorrectdlg (ver código fuente) |
-| `sc_autoformat.svg` | `cmd/sc_autoformat.svg` | `.uno:autoformat` | autoformat | Comando .uno:autoformat (ver código fuente) |
-| `sc_autooutline.svg` | `cmd/sc_autooutline.svg` | `.uno:autooutline` | autooutline | Comando .uno:autooutline (ver código fuente) |
-| `sc_autopilotmenu.svg` | `cmd/sc_autopilotmenu.svg` | `.uno:autopilotmenu` | autopilotmenu | Comando .uno:autopilotmenu (ver código fuente) |
-| `sc_autoredactdoc.svg` | `cmd/sc_autoredactdoc.svg` | `.uno:autoredactdoc` | autoredactdoc | Comando .uno:autoredactdoc (ver código fuente) |
-| `sc_autosum.svg` | `cmd/sc_autosum.svg` | `.uno:autosum` | autosum | Comando .uno:autosum (ver código fuente) |
-| `sc_avmediaplayer.svg` | `cmd/sc_avmediaplayer.svg` | `.uno:avmediaplayer` | avmediaplayer | Comando .uno:avmediaplayer (ver código fuente) |
-| `sc_backcolor.svg` | `cmd/sc_backcolor.svg` | `.uno:backcolor` | backcolor | Comando .uno:backcolor (ver código fuente) |
-| `sc_backgroundcolor.svg` | `cmd/sc_backgroundcolor.svg` | `.uno:backgroundcolor` | backgroundcolor | Comando .uno:backgroundcolor (ver código fuente) |
-| `sc_backward.svg` | `cmd/sc_backward.svg` | `.uno:backward` | backward | Comando .uno:backward (ver código fuente) |
-| `sc_badcellstyles.svg` | `cmd/sc_badcellstyles.svg` | `.uno:badcellstyles` | badcellstyles | Comando .uno:badcellstyles (ver código fuente) |
-| `sc_basicideappear.svg` | `cmd/sc_basicideappear.svg` | `.uno:basicideappear` | basicideappear | Comando .uno:basicideappear (ver código fuente) |
-| `sc_basicshapes.block-arc.svg` | `cmd/sc_basicshapes.block-arc.svg` | `.uno:basicshapes.block-arc` | basicshapes.block-arc | Comando .uno:basicshapes.block-arc (ver código fuente) |
-| `sc_basicshapes.can.svg` | `cmd/sc_basicshapes.can.svg` | `.uno:basicshapes.can` | basicshapes.can | Comando .uno:basicshapes.can (ver código fuente) |
-| `sc_basicshapes.cross.svg` | `cmd/sc_basicshapes.cross.svg` | `.uno:basicshapes.cross` | basicshapes.cross | Comando .uno:basicshapes.cross (ver código fuente) |
-| `sc_basicshapes.cube.svg` | `cmd/sc_basicshapes.cube.svg` | `.uno:basicshapes.cube` | basicshapes.cube | Comando .uno:basicshapes.cube (ver código fuente) |
-| `sc_basicshapes.diamond.svg` | `cmd/sc_basicshapes.diamond.svg` | `.uno:basicshapes.diamond` | basicshapes.diamond | Comando .uno:basicshapes.diamond (ver código fuente) |
-| `sc_basicshapes.frame.svg` | `cmd/sc_basicshapes.frame.svg` | `.uno:basicshapes.frame` | basicshapes.frame | Comando .uno:basicshapes.frame (ver código fuente) |
-| `sc_basicshapes.hexagon.svg` | `cmd/sc_basicshapes.hexagon.svg` | `.uno:basicshapes.hexagon` | basicshapes.hexagon | Comando .uno:basicshapes.hexagon (ver código fuente) |
-| `sc_basicshapes.isosceles-triangle.svg` | `cmd/sc_basicshapes.isosceles-triangle.svg` | `.uno:basicshapes.isosceles-triangle` | basicshapes.isosceles-triangle | Comando .uno:basicshapes.isosceles-triangle (ver código fuente) |
-| `sc_basicshapes.octagon.svg` | `cmd/sc_basicshapes.octagon.svg` | `.uno:basicshapes.octagon` | basicshapes.octagon | Comando .uno:basicshapes.octagon (ver código fuente) |
-| `sc_basicshapes.paper.svg` | `cmd/sc_basicshapes.paper.svg` | `.uno:basicshapes.paper` | basicshapes.paper | Comando .uno:basicshapes.paper (ver código fuente) |
-| `sc_basicshapes.pentagon.svg` | `cmd/sc_basicshapes.pentagon.svg` | `.uno:basicshapes.pentagon` | basicshapes.pentagon | Comando .uno:basicshapes.pentagon (ver código fuente) |
-| `sc_basicshapes.right-triangle.svg` | `cmd/sc_basicshapes.right-triangle.svg` | `.uno:basicshapes.right-triangle` | basicshapes.right-triangle | Comando .uno:basicshapes.right-triangle (ver código fuente) |
-| `sc_basicshapes.ring.svg` | `cmd/sc_basicshapes.ring.svg` | `.uno:basicshapes.ring` | basicshapes.ring | Comando .uno:basicshapes.ring (ver código fuente) |
-| `sc_basicshapes.round-quadrat.svg` | `cmd/sc_basicshapes.round-quadrat.svg` | `.uno:basicshapes.round-quadrat` | basicshapes.round-quadrat | Comando .uno:basicshapes.round-quadrat (ver código fuente) |
-| `sc_basicshapes.trapezoid.svg` | `cmd/sc_basicshapes.trapezoid.svg` | `.uno:basicshapes.trapezoid` | basicshapes.trapezoid | Comando .uno:basicshapes.trapezoid (ver código fuente) |
-| `sc_basicstepinto.svg` | `cmd/sc_basicstepinto.svg` | `.uno:basicstepinto` | basicstepinto | Comando .uno:basicstepinto (ver código fuente) |
-| `sc_basicstepout.svg` | `cmd/sc_basicstepout.svg` | `.uno:basicstepout` | basicstepout | Comando .uno:basicstepout (ver código fuente) |
-| `sc_basicstepover.svg` | `cmd/sc_basicstepover.svg` | `.uno:basicstepover` | basicstepover | Comando .uno:basicstepover (ver código fuente) |
-| `sc_basicstop.svg` | `cmd/sc_basicstop.svg` | `.uno:basicstop` | basicstop | Comando .uno:basicstop (ver código fuente) |
-| `sc_beforeobject.svg` | `cmd/sc_beforeobject.svg` | `.uno:beforeobject` | beforeobject | Comando .uno:beforeobject (ver código fuente) |
-| `sc_behindobject.svg` | `cmd/sc_behindobject.svg` | `.uno:behindobject` | behindobject | Comando .uno:behindobject (ver código fuente) |
-| `sc_bezier_unfilled.svg` | `cmd/sc_bezier_unfilled.svg` | `.uno:bezier_unfilled` | bezier_unfilled | Comando .uno:bezier_unfilled (ver código fuente) |
-| `sc_bezierappend.svg` | `cmd/sc_bezierappend.svg` | `.uno:bezierappend` | bezierappend | Comando .uno:bezierappend (ver código fuente) |
-| `sc_bezierclose.svg` | `cmd/sc_bezierclose.svg` | `.uno:bezierclose` | bezierclose | Comando .uno:bezierclose (ver código fuente) |
-| `sc_bezierconvert.svg` | `cmd/sc_bezierconvert.svg` | `.uno:bezierconvert` | bezierconvert | Comando .uno:bezierconvert (ver código fuente) |
-| `sc_beziercutline.svg` | `cmd/sc_beziercutline.svg` | `.uno:beziercutline` | beziercutline | Comando .uno:beziercutline (ver código fuente) |
-| `sc_bezierdelete.svg` | `cmd/sc_bezierdelete.svg` | `.uno:bezierdelete` | bezierdelete | Comando .uno:bezierdelete (ver código fuente) |
-| `sc_bezieredge.svg` | `cmd/sc_bezieredge.svg` | `.uno:bezieredge` | bezieredge | Comando .uno:bezieredge (ver código fuente) |
-| `sc_beziereliminatepoints.svg` | `cmd/sc_beziereliminatepoints.svg` | `.uno:beziereliminatepoints` | beziereliminatepoints | Comando .uno:beziereliminatepoints (ver código fuente) |
-| `sc_bezierfill.svg` | `cmd/sc_bezierfill.svg` | `.uno:bezierfill` | bezierfill | Comando .uno:bezierfill (ver código fuente) |
-| `sc_bezierinsert.svg` | `cmd/sc_bezierinsert.svg` | `.uno:bezierinsert` | bezierinsert | Comando .uno:bezierinsert (ver código fuente) |
-| `sc_beziermove.svg` | `cmd/sc_beziermove.svg` | `.uno:beziermove` | beziermove | Comando .uno:beziermove (ver código fuente) |
-| `sc_beziersmooth.svg` | `cmd/sc_beziersmooth.svg` | `.uno:beziersmooth` | beziersmooth | Comando .uno:beziersmooth (ver código fuente) |
-| `sc_beziersymmetric.svg` | `cmd/sc_beziersymmetric.svg` | `.uno:beziersymmetric` | beziersymmetric | Comando .uno:beziersymmetric (ver código fuente) |
-| `sc_bibliographycomponent.svg` | `cmd/sc_bibliographycomponent.svg` | `.uno:bibliographycomponent` | bibliographycomponent | Comando .uno:bibliographycomponent (ver código fuente) |
-| `sc_bmpmask.svg` | `cmd/sc_bmpmask.svg` | `.uno:bmpmask` | bmpmask | Comando .uno:bmpmask (ver código fuente) |
-| `sc_bold.svg` | `cmd/de/sc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (ver código fuente) |
-| `sc_bold.svg` | `cmd/es/sc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (ver código fuente) |
-| `sc_bold.svg` | `cmd/fr/sc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (ver código fuente) |
-| `sc_bold.svg` | `cmd/km/sc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (ver código fuente) |
-| `sc_bold.svg` | `cmd/ko/sc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (ver código fuente) |
-| `sc_bold.svg` | `cmd/nl/sc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (ver código fuente) |
-| `sc_bold.svg` | `cmd/ru/sc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (ver código fuente) |
-| `sc_bold.svg` | `cmd/sc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (ver código fuente) |
-| `sc_bold.svg` | `cmd/sl/sc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (ver código fuente) |
-| `sc_bordedialog.svg` | `cmd/sc_bordedialog.svg` | `.uno:bordedialog` | bordedialog | Comando .uno:bordedialog (ver código fuente) |
-| `sc_borderdialog.svg` | `cmd/sc_borderdialog.svg` | `.uno:borderdialog` | borderdialog | Comando .uno:borderdialog (ver código fuente) |
-| `sc_break.svg` | `cmd/sc_break.svg` | `.uno:break` | break | Comando .uno:break (ver código fuente) |
-| `sc_bringtofront.svg` | `cmd/sc_bringtofront.svg` | `.uno:bringtofront` | bringtofront | Comando .uno:bringtofront (ver código fuente) |
-| `sc_browseview.svg` | `cmd/sc_browseview.svg` | `.uno:browseview` | browseview | Comando .uno:browseview (ver código fuente) |
-| `sc_bullet.svg` | `cmd/sc_bullet.svg` | `.uno:bullet` | bullet | Comando .uno:bullet (ver código fuente) |
-| `sc_bulletsandnumberingdialog.svg` | `cmd/rltb/sc_bulletsandnumberingdialog.svg` | `.uno:bulletsandnumberingdialog` | bulletsandnumberingdialog | Comando .uno:bulletsandnumberingdialog (ver código fuente) |
-| `sc_bulletsandnumberingdialog.svg` | `cmd/sc_bulletsandnumberingdialog.svg` | `.uno:bulletsandnumberingdialog` | bulletsandnumberingdialog | Comando .uno:bulletsandnumberingdialog (ver código fuente) |
-| `sc_calculate.svg` | `cmd/sc_calculate.svg` | `.uno:calculate` | calculate | Comando .uno:calculate (ver código fuente) |
-| `sc_calloutshapes.cloud-callout.svg` | `cmd/sc_calloutshapes.cloud-callout.svg` | `.uno:calloutshapes.cloud-callout` | calloutshapes.cloud-callout | Comando .uno:calloutshapes.cloud-callout (ver código fuente) |
-| `sc_calloutshapes.line-callout-1.svg` | `cmd/sc_calloutshapes.line-callout-1.svg` | `.uno:calloutshapes.line-callout-1` | calloutshapes.line-callout-1 | Comando .uno:calloutshapes.line-callout-1 (ver código fuente) |
-| `sc_calloutshapes.line-callout-2.svg` | `cmd/sc_calloutshapes.line-callout-2.svg` | `.uno:calloutshapes.line-callout-2` | calloutshapes.line-callout-2 | Comando .uno:calloutshapes.line-callout-2 (ver código fuente) |
-| `sc_calloutshapes.line-callout-3.svg` | `cmd/sc_calloutshapes.line-callout-3.svg` | `.uno:calloutshapes.line-callout-3` | calloutshapes.line-callout-3 | Comando .uno:calloutshapes.line-callout-3 (ver código fuente) |
-| `sc_calloutshapes.rectangular-callout.svg` | `cmd/sc_calloutshapes.rectangular-callout.svg` | `.uno:calloutshapes.rectangular-callout` | calloutshapes.rectangular-callout | Comando .uno:calloutshapes.rectangular-callout (ver código fuente) |
-| `sc_calloutshapes.round-callout.svg` | `cmd/sc_calloutshapes.round-callout.svg` | `.uno:calloutshapes.round-callout` | calloutshapes.round-callout | Comando .uno:calloutshapes.round-callout (ver código fuente) |
-| `sc_calloutshapes.svg` | `cmd/sc_calloutshapes.svg` | `.uno:calloutshapes` | calloutshapes | Comando .uno:calloutshapes (ver código fuente) |
-| `sc_cancel.svg` | `cmd/sc_cancel.svg` | `.uno:cancel` | cancel | Comando .uno:cancel (ver código fuente) |
-| `sc_capturepoint.svg` | `cmd/sc_capturepoint.svg` | `.uno:capturepoint` | capturepoint | Comando .uno:capturepoint (ver código fuente) |
-| `sc_chainframes.svg` | `cmd/sc_chainframes.svg` | `.uno:chainframes` | chainframes | Comando .uno:chainframes (ver código fuente) |
-| `sc_changebezier.svg` | `cmd/sc_changebezier.svg` | `.uno:changebezier` | changebezier | Comando .uno:changebezier (ver código fuente) |
-| `sc_changecasetolower.svg` | `cmd/sc_changecasetolower.svg` | `.uno:changecasetolower` | changecasetolower | Comando .uno:changecasetolower (ver código fuente) |
-| `sc_changecasetoupper.svg` | `cmd/sc_changecasetoupper.svg` | `.uno:changecasetoupper` | changecasetoupper | Comando .uno:changecasetoupper (ver código fuente) |
-| `sc_changedatabasefield.svg` | `cmd/sc_changedatabasefield.svg` | `.uno:changedatabasefield` | changedatabasefield | Comando .uno:changedatabasefield (ver código fuente) |
-| `sc_changepicture.svg` | `cmd/sc_changepicture.svg` | `.uno:changepicture` | changepicture | Comando .uno:changepicture (ver código fuente) |
-| `sc_changepolygon.svg` | `cmd/sc_changepolygon.svg` | `.uno:changepolygon` | changepolygon | Comando .uno:changepolygon (ver código fuente) |
-| `sc_chapternumberingdialog.svg` | `cmd/ar/sc_chapternumberingdialog.svg` | `.uno:chapternumberingdialog` | chapternumberingdialog | Comando .uno:chapternumberingdialog (ver código fuente) |
-| `sc_chapternumberingdialog.svg` | `cmd/sc_chapternumberingdialog.svg` | `.uno:chapternumberingdialog` | chapternumberingdialog | Comando .uno:chapternumberingdialog (ver código fuente) |
-| `sc_charfontname.svg` | `cmd/ko/sc_charfontname.svg` | `.uno:charfontname` | charfontname | Comando .uno:charfontname (ver código fuente) |
-| `sc_charfontname.svg` | `cmd/sc_charfontname.svg` | `.uno:charfontname` | charfontname | Comando .uno:charfontname (ver código fuente) |
-| `sc_charmapcontrol.svg` | `cmd/sc_charmapcontrol.svg` | `.uno:charmapcontrol` | charmapcontrol | Comando .uno:charmapcontrol (ver código fuente) |
-| `sc_checkbox.svg` | `cmd/sc_checkbox.svg` | `.uno:checkbox` | checkbox | Comando .uno:checkbox (ver código fuente) |
-| `sc_choosecontrols.svg` | `cmd/sc_choosecontrols.svg` | `.uno:choosecontrols` | choosecontrols | Comando .uno:choosecontrols (ver código fuente) |
-| `sc_choosedesign.svg` | `cmd/sc_choosedesign.svg` | `.uno:choosedesign` | choosedesign | Comando .uno:choosedesign (ver código fuente) |
-| `sc_choosemacro.svg` | `cmd/sc_choosemacro.svg` | `.uno:choosemacro` | choosemacro | Comando .uno:choosemacro (ver código fuente) |
-| `sc_choosepolygon.svg` | `cmd/sc_choosepolygon.svg` | `.uno:choosepolygon` | choosepolygon | Comando .uno:choosepolygon (ver código fuente) |
-| `sc_circle.svg` | `cmd/sc_circle.svg` | `.uno:circle` | circle | Comando .uno:circle (ver código fuente) |
-| `sc_circle_unfilled.svg` | `cmd/sc_circle_unfilled.svg` | `.uno:circle_unfilled` | circle_unfilled | Comando .uno:circle_unfilled (ver código fuente) |
-| `sc_circlearc.svg` | `cmd/sc_circlearc.svg` | `.uno:circlearc` | circlearc | Comando .uno:circlearc (ver código fuente) |
-| `sc_circlecut.svg` | `cmd/sc_circlecut.svg` | `.uno:circlecut` | circlecut | Comando .uno:circlecut (ver código fuente) |
-| `sc_circlecut_unfilled.svg` | `cmd/sc_circlecut_unfilled.svg` | `.uno:circlecut_unfilled` | circlecut_unfilled | Comando .uno:circlecut_unfilled (ver código fuente) |
-| `sc_circlepie.svg` | `cmd/sc_circlepie.svg` | `.uno:circlepie` | circlepie | Comando .uno:circlepie (ver código fuente) |
-| `sc_circlepie_unfilled.svg` | `cmd/sc_circlepie_unfilled.svg` | `.uno:circlepie_unfilled` | circlepie_unfilled | Comando .uno:circlepie_unfilled (ver código fuente) |
-| `sc_cleararrowdependents.svg` | `cmd/sc_cleararrowdependents.svg` | `.uno:cleararrowdependents` | cleararrowdependents | Comando .uno:cleararrowdependents (ver código fuente) |
-| `sc_cleararrowprecedents.svg` | `cmd/sc_cleararrowprecedents.svg` | `.uno:cleararrowprecedents` | cleararrowprecedents | Comando .uno:cleararrowprecedents (ver código fuente) |
-| `sc_cleararrows.svg` | `cmd/sc_cleararrows.svg` | `.uno:cleararrows` | cleararrows | Comando .uno:cleararrows (ver código fuente) |
-| `sc_closedoc.svg` | `cmd/sc_closedoc.svg` | `.uno:closedoc` | closedoc | Comando .uno:closedoc (ver código fuente) |
-| `sc_closemasterview.svg` | `cmd/sc_closemasterview.svg` | `.uno:closemasterview` | closemasterview | Comando .uno:closemasterview (ver código fuente) |
-| `sc_closepreview.svg` | `cmd/sc_closepreview.svg` | `.uno:closepreview` | closepreview | Comando .uno:closepreview (ver código fuente) |
-| `sc_color.svg` | `cmd/ko/sc_color.svg` | `.uno:color` | color | Comando .uno:color (ver código fuente) |
-| `sc_color.svg` | `cmd/sc_color.svg` | `.uno:color` | color | Comando .uno:color (ver código fuente) |
+| `sc_about.svg` | `cmd/sc_about.svg` | `.uno:about` | about | Comando .uno:about (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_absoluterecord.svg` | `cmd/ar/sc_absoluterecord.svg` | `.uno:absoluterecord` | absoluterecord | Comando .uno:absoluterecord (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_absoluterecord.svg` | `cmd/sc_absoluterecord.svg` | `.uno:absoluterecord` | absoluterecord | Comando .uno:absoluterecord (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_accent1cellstyles.svg` | `cmd/sc_accent1cellstyles.svg` | `.uno:accent1cellstyles` | accent1cellstyles | Comando .uno:accent1cellstyles (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_accent2cellstyles.svg` | `cmd/sc_accent2cellstyles.svg` | `.uno:accent2cellstyles` | accent2cellstyles | Comando .uno:accent2cellstyles (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_accent3cellstyles.svg` | `cmd/sc_accent3cellstyles.svg` | `.uno:accent3cellstyles` | accent3cellstyles | Comando .uno:accent3cellstyles (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_acceptalltrackedchanges.svg` | `cmd/sc_acceptalltrackedchanges.svg` | `.uno:acceptalltrackedchanges` | acceptalltrackedchanges | Comando .uno:acceptalltrackedchanges (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_accepttrackedchange.svg` | `cmd/sc_accepttrackedchange.svg` | `.uno:accepttrackedchange` | accepttrackedchange | Comando .uno:accepttrackedchange (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_accepttrackedchanges.svg` | `cmd/sc_accepttrackedchanges.svg` | `.uno:accepttrackedchanges` | accepttrackedchanges | Comando .uno:accepttrackedchanges (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_accepttrackedchangetonext.svg` | `cmd/sc_accepttrackedchangetonext.svg` | `.uno:accepttrackedchangetonext` | accepttrackedchangetonext | Comando .uno:accepttrackedchangetonext (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_actionmode.svg` | `cmd/sc_actionmode.svg` | `.uno:actionmode` | actionmode | Comando .uno:actionmode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_add.svg` | `cmd/sc_add.svg` | `.uno:add` | add | Comando .uno:add (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_adddirect.svg` | `cmd/sc_adddirect.svg` | `.uno:adddirect` | adddirect | Comando .uno:adddirect (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_addfield.svg` | `cmd/sc_addfield.svg` | `.uno:addfield` | addfield | Comando .uno:addfield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_additionsdialog.svg` | `cmd/sc_additionsdialog.svg` | `.uno:additionsdialog` | additionsdialog | Comando .uno:additionsdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_addprintarea.svg` | `cmd/sc_addprintarea.svg` | `.uno:addprintarea` | addprintarea | Comando .uno:addprintarea (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_addressbooksource.svg` | `cmd/sc_addressbooksource.svg` | `.uno:addressbooksource` | addressbooksource | Comando .uno:addressbooksource (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_addwatch.svg` | `cmd/sc_addwatch.svg` | `.uno:addwatch` | addwatch | Comando .uno:addwatch (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_advancedmode.svg` | `cmd/sc_advancedmode.svg` | `.uno:advancedmode` | advancedmode | Comando .uno:advancedmode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_alignblock.svg` | `cmd/sc_alignblock.svg` | `.uno:alignblock` | alignblock | Comando .uno:alignblock (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_alignbottom.svg` | `cmd/sc_alignbottom.svg` | `.uno:alignbottom` | alignbottom | Comando .uno:alignbottom (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_aligncenter.svg` | `cmd/sc_aligncenter.svg` | `.uno:aligncenter` | aligncenter | Comando .uno:aligncenter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_aligndown.svg` | `cmd/sc_aligndown.svg` | `.uno:aligndown` | aligndown | Comando .uno:aligndown (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_alignhorizontalcenter.svg` | `cmd/sc_alignhorizontalcenter.svg` | `.uno:alignhorizontalcenter` | alignhorizontalcenter | Comando .uno:alignhorizontalcenter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_alignleft.svg` | `cmd/sc_alignleft.svg` | `.uno:alignleft` | alignleft | Comando .uno:alignleft (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_alignmiddle.svg` | `cmd/sc_alignmiddle.svg` | `.uno:alignmiddle` | alignmiddle | Comando .uno:alignmiddle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_alignright.svg` | `cmd/sc_alignright.svg` | `.uno:alignright` | alignright | Comando .uno:alignright (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_aligntop.svg` | `cmd/sc_aligntop.svg` | `.uno:aligntop` | aligntop | Comando .uno:aligntop (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_alignup.svg` | `cmd/sc_alignup.svg` | `.uno:alignup` | alignup | Comando .uno:alignup (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_alignverticalcenter.svg` | `cmd/sc_alignverticalcenter.svg` | `.uno:alignverticalcenter` | alignverticalcenter | Comando .uno:alignverticalcenter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_alphaliststyle.svg` | `cmd/ar/sc_alphaliststyle.svg` | `.uno:alphaliststyle` | alphaliststyle | Comando .uno:alphaliststyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_alphaliststyle.svg` | `cmd/sc_alphaliststyle.svg` | `.uno:alphaliststyle` | alphaliststyle | Comando .uno:alphaliststyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_alphalowliststyle.svg` | `cmd/ar/sc_alphalowliststyle.svg` | `.uno:alphalowliststyle` | alphalowliststyle | Comando .uno:alphalowliststyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_alphalowliststyle.svg` | `cmd/sc_alphalowliststyle.svg` | `.uno:alphalowliststyle` | alphalowliststyle | Comando .uno:alphalowliststyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_animationeffects.svg` | `cmd/sc_animationeffects.svg` | `.uno:animationeffects` | animationeffects | Comando .uno:animationeffects (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_animationmode.svg` | `cmd/sc_animationmode.svg` | `.uno:animationmode` | animationmode | Comando .uno:animationmode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_animationobjects.svg` | `cmd/sc_animationobjects.svg` | `.uno:animationobjects` | animationobjects | Comando .uno:animationobjects (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_arc.svg` | `cmd/sc_arc.svg` | `.uno:arc` | arc | Comando .uno:arc (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_arrowshapes.chevron.svg` | `cmd/sc_arrowshapes.chevron.svg` | `.uno:arrowshapes.chevron` | arrowshapes.chevron | Comando .uno:arrowshapes.chevron (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_arrowshapes.circular-arrow.svg` | `cmd/sc_arrowshapes.circular-arrow.svg` | `.uno:arrowshapes.circular-arrow` | arrowshapes.circular-arrow | Comando .uno:arrowshapes.circular-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_arrowshapes.corner-right-arrow.svg` | `cmd/sc_arrowshapes.corner-right-arrow.svg` | `.uno:arrowshapes.corner-right-arrow` | arrowshapes.corner-right-arrow | Comando .uno:arrowshapes.corner-right-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_arrowshapes.down-arrow-callout.svg` | `cmd/sc_arrowshapes.down-arrow-callout.svg` | `.uno:arrowshapes.down-arrow-callout` | arrowshapes.down-arrow-callout | Comando .uno:arrowshapes.down-arrow-callout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_arrowshapes.down-arrow.svg` | `cmd/sc_arrowshapes.down-arrow.svg` | `.uno:arrowshapes.down-arrow` | arrowshapes.down-arrow | Comando .uno:arrowshapes.down-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_arrowshapes.left-arrow-callout.svg` | `cmd/sc_arrowshapes.left-arrow-callout.svg` | `.uno:arrowshapes.left-arrow-callout` | arrowshapes.left-arrow-callout | Comando .uno:arrowshapes.left-arrow-callout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_arrowshapes.left-arrow.svg` | `cmd/sc_arrowshapes.left-arrow.svg` | `.uno:arrowshapes.left-arrow` | arrowshapes.left-arrow | Comando .uno:arrowshapes.left-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_arrowshapes.left-right-arrow-callout.svg` | `cmd/sc_arrowshapes.left-right-arrow-callout.svg` | `.uno:arrowshapes.left-right-arrow-callout` | arrowshapes.left-right-arrow-callout | Comando .uno:arrowshapes.left-right-arrow-callout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_arrowshapes.notched-right-arrow.svg` | `cmd/sc_arrowshapes.notched-right-arrow.svg` | `.uno:arrowshapes.notched-right-arrow` | arrowshapes.notched-right-arrow | Comando .uno:arrowshapes.notched-right-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_arrowshapes.pentagon-right.svg` | `cmd/sc_arrowshapes.pentagon-right.svg` | `.uno:arrowshapes.pentagon-right` | arrowshapes.pentagon-right | Comando .uno:arrowshapes.pentagon-right (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_arrowshapes.quad-arrow-callout.svg` | `cmd/sc_arrowshapes.quad-arrow-callout.svg` | `.uno:arrowshapes.quad-arrow-callout` | arrowshapes.quad-arrow-callout | Comando .uno:arrowshapes.quad-arrow-callout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_arrowshapes.quad-arrow.svg` | `cmd/sc_arrowshapes.quad-arrow.svg` | `.uno:arrowshapes.quad-arrow` | arrowshapes.quad-arrow | Comando .uno:arrowshapes.quad-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_arrowshapes.right-arrow-callout.svg` | `cmd/sc_arrowshapes.right-arrow-callout.svg` | `.uno:arrowshapes.right-arrow-callout` | arrowshapes.right-arrow-callout | Comando .uno:arrowshapes.right-arrow-callout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_arrowshapes.right-arrow.svg` | `cmd/sc_arrowshapes.right-arrow.svg` | `.uno:arrowshapes.right-arrow` | arrowshapes.right-arrow | Comando .uno:arrowshapes.right-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_arrowshapes.s-sharped-arrow.svg` | `cmd/sc_arrowshapes.s-sharped-arrow.svg` | `.uno:arrowshapes.s-sharped-arrow` | arrowshapes.s-sharped-arrow | Comando .uno:arrowshapes.s-sharped-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_arrowshapes.split-arrow.svg` | `cmd/sc_arrowshapes.split-arrow.svg` | `.uno:arrowshapes.split-arrow` | arrowshapes.split-arrow | Comando .uno:arrowshapes.split-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_arrowshapes.split-round-arrow.svg` | `cmd/sc_arrowshapes.split-round-arrow.svg` | `.uno:arrowshapes.split-round-arrow` | arrowshapes.split-round-arrow | Comando .uno:arrowshapes.split-round-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_arrowshapes.striped-right-arrow.svg` | `cmd/sc_arrowshapes.striped-right-arrow.svg` | `.uno:arrowshapes.striped-right-arrow` | arrowshapes.striped-right-arrow | Comando .uno:arrowshapes.striped-right-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_arrowshapes.svg` | `cmd/sc_arrowshapes.svg` | `.uno:arrowshapes` | arrowshapes | Comando .uno:arrowshapes (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_arrowshapes.up-arrow-callout.svg` | `cmd/sc_arrowshapes.up-arrow-callout.svg` | `.uno:arrowshapes.up-arrow-callout` | arrowshapes.up-arrow-callout | Comando .uno:arrowshapes.up-arrow-callout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_arrowshapes.up-arrow.svg` | `cmd/sc_arrowshapes.up-arrow.svg` | `.uno:arrowshapes.up-arrow` | arrowshapes.up-arrow | Comando .uno:arrowshapes.up-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_arrowshapes.up-down-arrow-callout.svg` | `cmd/sc_arrowshapes.up-down-arrow-callout.svg` | `.uno:arrowshapes.up-down-arrow-callout` | arrowshapes.up-down-arrow-callout | Comando .uno:arrowshapes.up-down-arrow-callout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_arrowshapes.up-down-arrow.svg` | `cmd/sc_arrowshapes.up-down-arrow.svg` | `.uno:arrowshapes.up-down-arrow` | arrowshapes.up-down-arrow | Comando .uno:arrowshapes.up-down-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_arrowshapes.up-right-arrow-callout.svg` | `cmd/sc_arrowshapes.up-right-arrow-callout.svg` | `.uno:arrowshapes.up-right-arrow-callout` | arrowshapes.up-right-arrow-callout | Comando .uno:arrowshapes.up-right-arrow-callout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_arrowshapes.up-right-arrow.svg` | `cmd/sc_arrowshapes.up-right-arrow.svg` | `.uno:arrowshapes.up-right-arrow` | arrowshapes.up-right-arrow | Comando .uno:arrowshapes.up-right-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_arrowshapes.up-right-down-arrow.svg` | `cmd/sc_arrowshapes.up-right-down-arrow.svg` | `.uno:arrowshapes.up-right-down-arrow` | arrowshapes.up-right-down-arrow | Comando .uno:arrowshapes.up-right-down-arrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_assignlayout.svg` | `cmd/sc_assignlayout.svg` | `.uno:assignlayout` | assignlayout | Comando .uno:assignlayout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_assignmacro.svg` | `cmd/sc_assignmacro.svg` | `.uno:assignmacro` | assignmacro | Comando .uno:assignmacro (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_attributepagesize.svg` | `cmd/sc_attributepagesize.svg` | `.uno:attributepagesize` | attributepagesize | Comando .uno:attributepagesize (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_auditingfillmode.svg` | `cmd/sc_auditingfillmode.svg` | `.uno:auditingfillmode` | auditingfillmode | Comando .uno:auditingfillmode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_auditmenu.svg` | `cmd/sc_auditmenu.svg` | `.uno:auditmenu` | auditmenu | Comando .uno:auditmenu (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_autocontrolfocus.svg` | `cmd/sc_autocontrolfocus.svg` | `.uno:autocontrolfocus` | autocontrolfocus | Comando .uno:autocontrolfocus (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_autocorrectdlg.svg` | `cmd/sc_autocorrectdlg.svg` | `.uno:autocorrectdlg` | autocorrectdlg | Comando .uno:autocorrectdlg (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_autoformat.svg` | `cmd/sc_autoformat.svg` | `.uno:autoformat` | autoformat | Comando .uno:autoformat (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_autooutline.svg` | `cmd/sc_autooutline.svg` | `.uno:autooutline` | autooutline | Comando .uno:autooutline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_autopilotmenu.svg` | `cmd/sc_autopilotmenu.svg` | `.uno:autopilotmenu` | autopilotmenu | Comando .uno:autopilotmenu (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_autoredactdoc.svg` | `cmd/sc_autoredactdoc.svg` | `.uno:autoredactdoc` | autoredactdoc | Comando .uno:autoredactdoc (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_autosum.svg` | `cmd/sc_autosum.svg` | `.uno:autosum` | autosum | Comando .uno:autosum (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_avmediaplayer.svg` | `cmd/sc_avmediaplayer.svg` | `.uno:avmediaplayer` | avmediaplayer | Comando .uno:avmediaplayer (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_backcolor.svg` | `cmd/sc_backcolor.svg` | `.uno:backcolor` | backcolor | Comando .uno:backcolor (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_backgroundcolor.svg` | `cmd/sc_backgroundcolor.svg` | `.uno:backgroundcolor` | backgroundcolor | Comando .uno:backgroundcolor (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_backward.svg` | `cmd/sc_backward.svg` | `.uno:backward` | backward | Comando .uno:backward (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_badcellstyles.svg` | `cmd/sc_badcellstyles.svg` | `.uno:badcellstyles` | badcellstyles | Comando .uno:badcellstyles (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_basicideappear.svg` | `cmd/sc_basicideappear.svg` | `.uno:basicideappear` | basicideappear | Comando .uno:basicideappear (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_basicshapes.block-arc.svg` | `cmd/sc_basicshapes.block-arc.svg` | `.uno:basicshapes.block-arc` | basicshapes.block-arc | Comando .uno:basicshapes.block-arc (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_basicshapes.can.svg` | `cmd/sc_basicshapes.can.svg` | `.uno:basicshapes.can` | basicshapes.can | Comando .uno:basicshapes.can (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_basicshapes.cross.svg` | `cmd/sc_basicshapes.cross.svg` | `.uno:basicshapes.cross` | basicshapes.cross | Comando .uno:basicshapes.cross (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_basicshapes.cube.svg` | `cmd/sc_basicshapes.cube.svg` | `.uno:basicshapes.cube` | basicshapes.cube | Comando .uno:basicshapes.cube (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_basicshapes.diamond.svg` | `cmd/sc_basicshapes.diamond.svg` | `.uno:basicshapes.diamond` | basicshapes.diamond | Comando .uno:basicshapes.diamond (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_basicshapes.frame.svg` | `cmd/sc_basicshapes.frame.svg` | `.uno:basicshapes.frame` | basicshapes.frame | Comando .uno:basicshapes.frame (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_basicshapes.hexagon.svg` | `cmd/sc_basicshapes.hexagon.svg` | `.uno:basicshapes.hexagon` | basicshapes.hexagon | Comando .uno:basicshapes.hexagon (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_basicshapes.isosceles-triangle.svg` | `cmd/sc_basicshapes.isosceles-triangle.svg` | `.uno:basicshapes.isosceles-triangle` | basicshapes.isosceles-triangle | Comando .uno:basicshapes.isosceles-triangle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_basicshapes.octagon.svg` | `cmd/sc_basicshapes.octagon.svg` | `.uno:basicshapes.octagon` | basicshapes.octagon | Comando .uno:basicshapes.octagon (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_basicshapes.paper.svg` | `cmd/sc_basicshapes.paper.svg` | `.uno:basicshapes.paper` | basicshapes.paper | Comando .uno:basicshapes.paper (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_basicshapes.pentagon.svg` | `cmd/sc_basicshapes.pentagon.svg` | `.uno:basicshapes.pentagon` | basicshapes.pentagon | Comando .uno:basicshapes.pentagon (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_basicshapes.right-triangle.svg` | `cmd/sc_basicshapes.right-triangle.svg` | `.uno:basicshapes.right-triangle` | basicshapes.right-triangle | Comando .uno:basicshapes.right-triangle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_basicshapes.ring.svg` | `cmd/sc_basicshapes.ring.svg` | `.uno:basicshapes.ring` | basicshapes.ring | Comando .uno:basicshapes.ring (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_basicshapes.round-quadrat.svg` | `cmd/sc_basicshapes.round-quadrat.svg` | `.uno:basicshapes.round-quadrat` | basicshapes.round-quadrat | Comando .uno:basicshapes.round-quadrat (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_basicshapes.trapezoid.svg` | `cmd/sc_basicshapes.trapezoid.svg` | `.uno:basicshapes.trapezoid` | basicshapes.trapezoid | Comando .uno:basicshapes.trapezoid (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_basicstepinto.svg` | `cmd/sc_basicstepinto.svg` | `.uno:basicstepinto` | basicstepinto | Comando .uno:basicstepinto (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_basicstepout.svg` | `cmd/sc_basicstepout.svg` | `.uno:basicstepout` | basicstepout | Comando .uno:basicstepout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_basicstepover.svg` | `cmd/sc_basicstepover.svg` | `.uno:basicstepover` | basicstepover | Comando .uno:basicstepover (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_basicstop.svg` | `cmd/sc_basicstop.svg` | `.uno:basicstop` | basicstop | Comando .uno:basicstop (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_beforeobject.svg` | `cmd/sc_beforeobject.svg` | `.uno:beforeobject` | beforeobject | Comando .uno:beforeobject (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_behindobject.svg` | `cmd/sc_behindobject.svg` | `.uno:behindobject` | behindobject | Comando .uno:behindobject (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_bezier_unfilled.svg` | `cmd/sc_bezier_unfilled.svg` | `.uno:bezier_unfilled` | bezier_unfilled | Comando .uno:bezier_unfilled (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_bezierappend.svg` | `cmd/sc_bezierappend.svg` | `.uno:bezierappend` | bezierappend | Comando .uno:bezierappend (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_bezierclose.svg` | `cmd/sc_bezierclose.svg` | `.uno:bezierclose` | bezierclose | Comando .uno:bezierclose (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_bezierconvert.svg` | `cmd/sc_bezierconvert.svg` | `.uno:bezierconvert` | bezierconvert | Comando .uno:bezierconvert (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_beziercutline.svg` | `cmd/sc_beziercutline.svg` | `.uno:beziercutline` | beziercutline | Comando .uno:beziercutline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_bezierdelete.svg` | `cmd/sc_bezierdelete.svg` | `.uno:bezierdelete` | bezierdelete | Comando .uno:bezierdelete (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_bezieredge.svg` | `cmd/sc_bezieredge.svg` | `.uno:bezieredge` | bezieredge | Comando .uno:bezieredge (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_beziereliminatepoints.svg` | `cmd/sc_beziereliminatepoints.svg` | `.uno:beziereliminatepoints` | beziereliminatepoints | Comando .uno:beziereliminatepoints (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_bezierfill.svg` | `cmd/sc_bezierfill.svg` | `.uno:bezierfill` | bezierfill | Comando .uno:bezierfill (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_bezierinsert.svg` | `cmd/sc_bezierinsert.svg` | `.uno:bezierinsert` | bezierinsert | Comando .uno:bezierinsert (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_beziermove.svg` | `cmd/sc_beziermove.svg` | `.uno:beziermove` | beziermove | Comando .uno:beziermove (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_beziersmooth.svg` | `cmd/sc_beziersmooth.svg` | `.uno:beziersmooth` | beziersmooth | Comando .uno:beziersmooth (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_beziersymmetric.svg` | `cmd/sc_beziersymmetric.svg` | `.uno:beziersymmetric` | beziersymmetric | Comando .uno:beziersymmetric (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_bibliographycomponent.svg` | `cmd/sc_bibliographycomponent.svg` | `.uno:bibliographycomponent` | bibliographycomponent | Comando .uno:bibliographycomponent (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_bmpmask.svg` | `cmd/sc_bmpmask.svg` | `.uno:bmpmask` | bmpmask | Comando .uno:bmpmask (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_bold.svg` | `cmd/de/sc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_bold.svg` | `cmd/es/sc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_bold.svg` | `cmd/fr/sc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_bold.svg` | `cmd/km/sc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_bold.svg` | `cmd/ko/sc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_bold.svg` | `cmd/nl/sc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_bold.svg` | `cmd/ru/sc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_bold.svg` | `cmd/sc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_bold.svg` | `cmd/sl/sc_bold.svg` | `.uno:bold` | bold | Comando .uno:bold (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_bordedialog.svg` | `cmd/sc_bordedialog.svg` | `.uno:bordedialog` | bordedialog | Comando .uno:bordedialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_borderdialog.svg` | `cmd/sc_borderdialog.svg` | `.uno:borderdialog` | borderdialog | Comando .uno:borderdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_break.svg` | `cmd/sc_break.svg` | `.uno:break` | break | Comando .uno:break (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_bringtofront.svg` | `cmd/sc_bringtofront.svg` | `.uno:bringtofront` | bringtofront | Comando .uno:bringtofront (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_browseview.svg` | `cmd/sc_browseview.svg` | `.uno:browseview` | browseview | Comando .uno:browseview (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_bullet.svg` | `cmd/sc_bullet.svg` | `.uno:bullet` | bullet | Comando .uno:bullet (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_bulletsandnumberingdialog.svg` | `cmd/rltb/sc_bulletsandnumberingdialog.svg` | `.uno:bulletsandnumberingdialog` | bulletsandnumberingdialog | Comando .uno:bulletsandnumberingdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_bulletsandnumberingdialog.svg` | `cmd/sc_bulletsandnumberingdialog.svg` | `.uno:bulletsandnumberingdialog` | bulletsandnumberingdialog | Comando .uno:bulletsandnumberingdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_calculate.svg` | `cmd/sc_calculate.svg` | `.uno:calculate` | calculate | Comando .uno:calculate (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_calloutshapes.cloud-callout.svg` | `cmd/sc_calloutshapes.cloud-callout.svg` | `.uno:calloutshapes.cloud-callout` | calloutshapes.cloud-callout | Comando .uno:calloutshapes.cloud-callout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_calloutshapes.line-callout-1.svg` | `cmd/sc_calloutshapes.line-callout-1.svg` | `.uno:calloutshapes.line-callout-1` | calloutshapes.line-callout-1 | Comando .uno:calloutshapes.line-callout-1 (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_calloutshapes.line-callout-2.svg` | `cmd/sc_calloutshapes.line-callout-2.svg` | `.uno:calloutshapes.line-callout-2` | calloutshapes.line-callout-2 | Comando .uno:calloutshapes.line-callout-2 (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_calloutshapes.line-callout-3.svg` | `cmd/sc_calloutshapes.line-callout-3.svg` | `.uno:calloutshapes.line-callout-3` | calloutshapes.line-callout-3 | Comando .uno:calloutshapes.line-callout-3 (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_calloutshapes.rectangular-callout.svg` | `cmd/sc_calloutshapes.rectangular-callout.svg` | `.uno:calloutshapes.rectangular-callout` | calloutshapes.rectangular-callout | Comando .uno:calloutshapes.rectangular-callout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_calloutshapes.round-callout.svg` | `cmd/sc_calloutshapes.round-callout.svg` | `.uno:calloutshapes.round-callout` | calloutshapes.round-callout | Comando .uno:calloutshapes.round-callout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_calloutshapes.svg` | `cmd/sc_calloutshapes.svg` | `.uno:calloutshapes` | calloutshapes | Comando .uno:calloutshapes (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_cancel.svg` | `cmd/sc_cancel.svg` | `.uno:cancel` | cancel | Comando .uno:cancel (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_capturepoint.svg` | `cmd/sc_capturepoint.svg` | `.uno:capturepoint` | capturepoint | Comando .uno:capturepoint (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_chainframes.svg` | `cmd/sc_chainframes.svg` | `.uno:chainframes` | chainframes | Comando .uno:chainframes (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_changebezier.svg` | `cmd/sc_changebezier.svg` | `.uno:changebezier` | changebezier | Comando .uno:changebezier (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_changecasetolower.svg` | `cmd/sc_changecasetolower.svg` | `.uno:changecasetolower` | changecasetolower | Comando .uno:changecasetolower (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_changecasetoupper.svg` | `cmd/sc_changecasetoupper.svg` | `.uno:changecasetoupper` | changecasetoupper | Comando .uno:changecasetoupper (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_changedatabasefield.svg` | `cmd/sc_changedatabasefield.svg` | `.uno:changedatabasefield` | changedatabasefield | Comando .uno:changedatabasefield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_changepicture.svg` | `cmd/sc_changepicture.svg` | `.uno:changepicture` | changepicture | Comando .uno:changepicture (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_changepolygon.svg` | `cmd/sc_changepolygon.svg` | `.uno:changepolygon` | changepolygon | Comando .uno:changepolygon (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_chapternumberingdialog.svg` | `cmd/ar/sc_chapternumberingdialog.svg` | `.uno:chapternumberingdialog` | chapternumberingdialog | Comando .uno:chapternumberingdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_chapternumberingdialog.svg` | `cmd/sc_chapternumberingdialog.svg` | `.uno:chapternumberingdialog` | chapternumberingdialog | Comando .uno:chapternumberingdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_charfontname.svg` | `cmd/ko/sc_charfontname.svg` | `.uno:charfontname` | charfontname | Comando .uno:charfontname (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_charfontname.svg` | `cmd/sc_charfontname.svg` | `.uno:charfontname` | charfontname | Comando .uno:charfontname (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_charmapcontrol.svg` | `cmd/sc_charmapcontrol.svg` | `.uno:charmapcontrol` | charmapcontrol | Comando .uno:charmapcontrol (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_checkbox.svg` | `cmd/sc_checkbox.svg` | `.uno:checkbox` | checkbox | Comando .uno:checkbox (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_choosecontrols.svg` | `cmd/sc_choosecontrols.svg` | `.uno:choosecontrols` | choosecontrols | Comando .uno:choosecontrols (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_choosedesign.svg` | `cmd/sc_choosedesign.svg` | `.uno:choosedesign` | choosedesign | Comando .uno:choosedesign (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_choosemacro.svg` | `cmd/sc_choosemacro.svg` | `.uno:choosemacro` | choosemacro | Comando .uno:choosemacro (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_choosepolygon.svg` | `cmd/sc_choosepolygon.svg` | `.uno:choosepolygon` | choosepolygon | Comando .uno:choosepolygon (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_circle.svg` | `cmd/sc_circle.svg` | `.uno:circle` | circle | Comando .uno:circle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_circle_unfilled.svg` | `cmd/sc_circle_unfilled.svg` | `.uno:circle_unfilled` | circle_unfilled | Comando .uno:circle_unfilled (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_circlearc.svg` | `cmd/sc_circlearc.svg` | `.uno:circlearc` | circlearc | Comando .uno:circlearc (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_circlecut.svg` | `cmd/sc_circlecut.svg` | `.uno:circlecut` | circlecut | Comando .uno:circlecut (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_circlecut_unfilled.svg` | `cmd/sc_circlecut_unfilled.svg` | `.uno:circlecut_unfilled` | circlecut_unfilled | Comando .uno:circlecut_unfilled (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_circlepie.svg` | `cmd/sc_circlepie.svg` | `.uno:circlepie` | circlepie | Comando .uno:circlepie (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_circlepie_unfilled.svg` | `cmd/sc_circlepie_unfilled.svg` | `.uno:circlepie_unfilled` | circlepie_unfilled | Comando .uno:circlepie_unfilled (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_cleararrowdependents.svg` | `cmd/sc_cleararrowdependents.svg` | `.uno:cleararrowdependents` | cleararrowdependents | Comando .uno:cleararrowdependents (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_cleararrowprecedents.svg` | `cmd/sc_cleararrowprecedents.svg` | `.uno:cleararrowprecedents` | cleararrowprecedents | Comando .uno:cleararrowprecedents (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_cleararrows.svg` | `cmd/sc_cleararrows.svg` | `.uno:cleararrows` | cleararrows | Comando .uno:cleararrows (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_closedoc.svg` | `cmd/sc_closedoc.svg` | `.uno:closedoc` | closedoc | Comando .uno:closedoc (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_closemasterview.svg` | `cmd/sc_closemasterview.svg` | `.uno:closemasterview` | closemasterview | Comando .uno:closemasterview (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_closepreview.svg` | `cmd/sc_closepreview.svg` | `.uno:closepreview` | closepreview | Comando .uno:closepreview (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_color.svg` | `cmd/ko/sc_color.svg` | `.uno:color` | color | Comando .uno:color (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_color.svg` | `cmd/sc_color.svg` | `.uno:color` | color | Comando .uno:color (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
 | `sc_color.svg` | `svx/res/symphony/sc_color.svg` | `N/A` | Recurso interno - sc_color | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
-| `sc_colorscaleformatdialog.svg` | `cmd/sc_colorscaleformatdialog.svg` | `.uno:colorscaleformatdialog` | colorscaleformatdialog | Comando .uno:colorscaleformatdialog (ver código fuente) |
-| `sc_colorsettings.svg` | `cmd/sc_colorsettings.svg` | `.uno:colorsettings` | colorsettings | Comando .uno:colorsettings (ver código fuente) |
-| `sc_combine.svg` | `cmd/sc_combine.svg` | `.uno:combine` | combine | Comando .uno:combine (ver código fuente) |
-| `sc_combobox.svg` | `cmd/sc_combobox.svg` | `.uno:combobox` | combobox | Comando .uno:combobox (ver código fuente) |
-| `sc_commentchangetracking.svg` | `cmd/sc_commentchangetracking.svg` | `.uno:commentchangetracking` | commentchangetracking | Comando .uno:commentchangetracking (ver código fuente) |
-| `sc_comparedocuments.svg` | `cmd/sc_comparedocuments.svg` | `.uno:comparedocuments` | comparedocuments | Comando .uno:comparedocuments (ver código fuente) |
-| `sc_compilebasic.svg` | `cmd/sc_compilebasic.svg` | `.uno:compilebasic` | compilebasic | Comando .uno:compilebasic (ver código fuente) |
-| `sc_compressgraphic.svg` | `cmd/sc_compressgraphic.svg` | `.uno:compressgraphic` | compressgraphic | Comando .uno:compressgraphic (ver código fuente) |
-| `sc_conddateformatdialog.svg` | `cmd/sc_conddateformatdialog.svg` | `.uno:conddateformatdialog` | conddateformatdialog | Comando .uno:conddateformatdialog (ver código fuente) |
-| `sc_conditionalformatdialog.svg` | `cmd/sc_conditionalformatdialog.svg` | `.uno:conditionalformatdialog` | conditionalformatdialog | Comando .uno:conditionalformatdialog (ver código fuente) |
-| `sc_cone.svg` | `cmd/sc_cone.svg` | `.uno:cone` | cone | Comando .uno:cone (ver código fuente) |
-| `sc_configuredialog.svg` | `cmd/sc_configuredialog.svg` | `.uno:configuredialog` | configuredialog | Comando .uno:configuredialog (ver código fuente) |
-| `sc_connect.svg` | `cmd/sc_connect.svg` | `.uno:connect` | connect | Comando .uno:connect (ver código fuente) |
-| `sc_connector.svg` | `cmd/sc_connector.svg` | `.uno:connector` | connector | Comando .uno:connector (ver código fuente) |
-| `sc_connectorarrowend.svg` | `cmd/sc_connectorarrowend.svg` | `.uno:connectorarrowend` | connectorarrowend | Comando .uno:connectorarrowend (ver código fuente) |
-| `sc_connectorarrows.svg` | `cmd/sc_connectorarrows.svg` | `.uno:connectorarrows` | connectorarrows | Comando .uno:connectorarrows (ver código fuente) |
-| `sc_connectorarrowstart.svg` | `cmd/sc_connectorarrowstart.svg` | `.uno:connectorarrowstart` | connectorarrowstart | Comando .uno:connectorarrowstart (ver código fuente) |
-| `sc_connectorcircleend.svg` | `cmd/sc_connectorcircleend.svg` | `.uno:connectorcircleend` | connectorcircleend | Comando .uno:connectorcircleend (ver código fuente) |
-| `sc_connectorcirclestart.svg` | `cmd/sc_connectorcirclestart.svg` | `.uno:connectorcirclestart` | connectorcirclestart | Comando .uno:connectorcirclestart (ver código fuente) |
-| `sc_connectorcurve.svg` | `cmd/sc_connectorcurve.svg` | `.uno:connectorcurve` | connectorcurve | Comando .uno:connectorcurve (ver código fuente) |
-| `sc_connectorcurvearrowend.svg` | `cmd/sc_connectorcurvearrowend.svg` | `.uno:connectorcurvearrowend` | connectorcurvearrowend | Comando .uno:connectorcurvearrowend (ver código fuente) |
-| `sc_connectorcurvearrows.svg` | `cmd/sc_connectorcurvearrows.svg` | `.uno:connectorcurvearrows` | connectorcurvearrows | Comando .uno:connectorcurvearrows (ver código fuente) |
-| `sc_connectorcurvearrowstart.svg` | `cmd/sc_connectorcurvearrowstart.svg` | `.uno:connectorcurvearrowstart` | connectorcurvearrowstart | Comando .uno:connectorcurvearrowstart (ver código fuente) |
-| `sc_connectorcurvecircleend.svg` | `cmd/sc_connectorcurvecircleend.svg` | `.uno:connectorcurvecircleend` | connectorcurvecircleend | Comando .uno:connectorcurvecircleend (ver código fuente) |
-| `sc_connectorcurvecirclestart.svg` | `cmd/sc_connectorcurvecirclestart.svg` | `.uno:connectorcurvecirclestart` | connectorcurvecirclestart | Comando .uno:connectorcurvecirclestart (ver código fuente) |
-| `sc_connectorline.svg` | `cmd/sc_connectorline.svg` | `.uno:connectorline` | connectorline | Comando .uno:connectorline (ver código fuente) |
-| `sc_connectorlinearrowend.svg` | `cmd/sc_connectorlinearrowend.svg` | `.uno:connectorlinearrowend` | connectorlinearrowend | Comando .uno:connectorlinearrowend (ver código fuente) |
-| `sc_connectorlinearrows.svg` | `cmd/sc_connectorlinearrows.svg` | `.uno:connectorlinearrows` | connectorlinearrows | Comando .uno:connectorlinearrows (ver código fuente) |
-| `sc_connectorlinearrowstart.svg` | `cmd/sc_connectorlinearrowstart.svg` | `.uno:connectorlinearrowstart` | connectorlinearrowstart | Comando .uno:connectorlinearrowstart (ver código fuente) |
-| `sc_connectorlinecircleend.svg` | `cmd/sc_connectorlinecircleend.svg` | `.uno:connectorlinecircleend` | connectorlinecircleend | Comando .uno:connectorlinecircleend (ver código fuente) |
-| `sc_connectorlinecirclestart.svg` | `cmd/sc_connectorlinecirclestart.svg` | `.uno:connectorlinecirclestart` | connectorlinecirclestart | Comando .uno:connectorlinecirclestart (ver código fuente) |
-| `sc_connectorlines.svg` | `cmd/sc_connectorlines.svg` | `.uno:connectorlines` | connectorlines | Comando .uno:connectorlines (ver código fuente) |
-| `sc_connectorlinesarrowend.svg` | `cmd/sc_connectorlinesarrowend.svg` | `.uno:connectorlinesarrowend` | connectorlinesarrowend | Comando .uno:connectorlinesarrowend (ver código fuente) |
-| `sc_connectorlinesarrows.svg` | `cmd/sc_connectorlinesarrows.svg` | `.uno:connectorlinesarrows` | connectorlinesarrows | Comando .uno:connectorlinesarrows (ver código fuente) |
-| `sc_connectorlinesarrowstart.svg` | `cmd/sc_connectorlinesarrowstart.svg` | `.uno:connectorlinesarrowstart` | connectorlinesarrowstart | Comando .uno:connectorlinesarrowstart (ver código fuente) |
-| `sc_connectorlinescircleend.svg` | `cmd/sc_connectorlinescircleend.svg` | `.uno:connectorlinescircleend` | connectorlinescircleend | Comando .uno:connectorlinescircleend (ver código fuente) |
-| `sc_connectorlinescirclestart.svg` | `cmd/sc_connectorlinescirclestart.svg` | `.uno:connectorlinescirclestart` | connectorlinescirclestart | Comando .uno:connectorlinescirclestart (ver código fuente) |
-| `sc_continuenumbering.svg` | `cmd/ar/sc_continuenumbering.svg` | `.uno:continuenumbering` | continuenumbering | Comando .uno:continuenumbering (ver código fuente) |
-| `sc_continuenumbering.svg` | `cmd/sc_continuenumbering.svg` | `.uno:continuenumbering` | continuenumbering | Comando .uno:continuenumbering (ver código fuente) |
-| `sc_contourdialog.svg` | `cmd/sc_contourdialog.svg` | `.uno:contourdialog` | contourdialog | Comando .uno:contourdialog (ver código fuente) |
-| `sc_controlcodes.svg` | `cmd/sc_controlcodes.svg` | `.uno:controlcodes` | controlcodes | Comando .uno:controlcodes (ver código fuente) |
-| `sc_controlproperties.svg` | `cmd/sc_controlproperties.svg` | `.uno:controlproperties` | controlproperties | Comando .uno:controlproperties (ver código fuente) |
-| `sc_convertinto3d.svg` | `cmd/sc_convertinto3d.svg` | `.uno:convertinto3d` | convertinto3d | Comando .uno:convertinto3d (ver código fuente) |
-| `sc_convertinto3dlathe.svg` | `cmd/sc_convertinto3dlathe.svg` | `.uno:convertinto3dlathe` | convertinto3dlathe | Comando .uno:convertinto3dlathe (ver código fuente) |
-| `sc_copy.svg` | `cmd/sc_copy.svg` | `.uno:copy` | copy | Comando .uno:copy (ver código fuente) |
-| `sc_copyobjects.svg` | `cmd/sc_copyobjects.svg` | `.uno:copyobjects` | copyobjects | Comando .uno:copyobjects (ver código fuente) |
-| `sc_crookrotate.svg` | `cmd/sc_crookrotate.svg` | `.uno:crookrotate` | crookrotate | Comando .uno:crookrotate (ver código fuente) |
-| `sc_crookslant.svg` | `cmd/sc_crookslant.svg` | `.uno:crookslant` | crookslant | Comando .uno:crookslant (ver código fuente) |
-| `sc_crop.svg` | `cmd/sc_crop.svg` | `.uno:crop` | crop | Comando .uno:crop (ver código fuente) |
-| `sc_cube.svg` | `cmd/sc_cube.svg` | `.uno:cube` | cube | Comando .uno:cube (ver código fuente) |
-| `sc_currencyfield.svg` | `cmd/sc_currencyfield.svg` | `.uno:currencyfield` | currencyfield | Comando .uno:currencyfield (ver código fuente) |
-| `sc_customshowdialog.svg` | `cmd/sc_customshowdialog.svg` | `.uno:customshowdialog` | customshowdialog | Comando .uno:customshowdialog (ver código fuente) |
-| `sc_cut.svg` | `cmd/sc_cut.svg` | `.uno:cut` | cut | Comando .uno:cut (ver código fuente) |
-| `sc_cylinder.svg` | `cmd/sc_cylinder.svg` | `.uno:cylinder` | cylinder | Comando .uno:cylinder (ver código fuente) |
-| `sc_cyramid.svg` | `cmd/sc_cyramid.svg` | `.uno:cyramid` | cyramid | Comando .uno:cyramid (ver código fuente) |
-| `sc_dataarearefresh.svg` | `cmd/sc_dataarearefresh.svg` | `.uno:dataarearefresh` | dataarearefresh | Comando .uno:dataarearefresh (ver código fuente) |
-| `sc_databarformatdialog.svg` | `cmd/sc_databarformatdialog.svg` | `.uno:databarformatdialog` | databarformatdialog | Comando .uno:databarformatdialog (ver código fuente) |
-| `sc_dataconsolidate.svg` | `cmd/sc_dataconsolidate.svg` | `.uno:dataconsolidate` | dataconsolidate | Comando .uno:dataconsolidate (ver código fuente) |
-| `sc_datadatapilotrun.svg` | `cmd/sc_datadatapilotrun.svg` | `.uno:datadatapilotrun` | datadatapilotrun | Comando .uno:datadatapilotrun (ver código fuente) |
-| `sc_datafilterautofilter.svg` | `cmd/sc_datafilterautofilter.svg` | `.uno:datafilterautofilter` | datafilterautofilter | Comando .uno:datafilterautofilter (ver código fuente) |
-| `sc_datafilterspecialfilter.svg` | `cmd/sc_datafilterspecialfilter.svg` | `.uno:datafilterspecialfilter` | datafilterspecialfilter | Comando .uno:datafilterspecialfilter (ver código fuente) |
-| `sc_datafilterstandardfilter.svg` | `cmd/sc_datafilterstandardfilter.svg` | `.uno:datafilterstandardfilter` | datafilterstandardfilter | Comando .uno:datafilterstandardfilter (ver código fuente) |
-| `sc_dataimport.svg` | `cmd/sc_dataimport.svg` | `.uno:dataimport` | dataimport | Comando .uno:dataimport (ver código fuente) |
-| `sc_dataincolumns.svg` | `cmd/sc_dataincolumns.svg` | `.uno:dataincolumns` | dataincolumns | Comando .uno:dataincolumns (ver código fuente) |
-| `sc_datainrows.svg` | `cmd/sc_datainrows.svg` | `.uno:datainrows` | datainrows | Comando .uno:datainrows (ver código fuente) |
-| `sc_dataprovider.svg` | `cmd/sc_dataprovider.svg` | `.uno:dataprovider` | dataprovider | Comando .uno:dataprovider (ver código fuente) |
-| `sc_dataproviderrefresh.svg` | `cmd/sc_dataproviderrefresh.svg` | `.uno:dataproviderrefresh` | dataproviderrefresh | Comando .uno:dataproviderrefresh (ver código fuente) |
-| `sc_dataranges.svg` | `cmd/sc_dataranges.svg` | `.uno:dataranges` | dataranges | Comando .uno:dataranges (ver código fuente) |
-| `sc_datasort.svg` | `cmd/ko/sc_datasort.svg` | `.uno:datasort` | datasort | Comando .uno:datasort (ver código fuente) |
-| `sc_datasort.svg` | `cmd/sc_datasort.svg` | `.uno:datasort` | datasort | Comando .uno:datasort (ver código fuente) |
-| `sc_datastreams.svg` | `cmd/sc_datastreams.svg` | `.uno:datastreams` | datastreams | Comando .uno:datastreams (ver código fuente) |
-| `sc_datasubtotals.svg` | `cmd/sc_datasubtotals.svg` | `.uno:datasubtotals` | datasubtotals | Comando .uno:datasubtotals (ver código fuente) |
-| `sc_datefield.svg` | `cmd/sc_datefield.svg` | `.uno:datefield` | datefield | Comando .uno:datefield (ver código fuente) |
-| `sc_dbaddrelation.svg` | `cmd/sc_dbaddrelation.svg` | `.uno:dbaddrelation` | dbaddrelation | Comando .uno:dbaddrelation (ver código fuente) |
-| `sc_dbchangedesignmode.svg` | `cmd/sc_dbchangedesignmode.svg` | `.uno:dbchangedesignmode` | dbchangedesignmode | Comando .uno:dbchangedesignmode (ver código fuente) |
-| `sc_dbclearquery.svg` | `cmd/sc_dbclearquery.svg` | `.uno:dbclearquery` | dbclearquery | Comando .uno:dbclearquery (ver código fuente) |
-| `sc_dbdistinctvalues.svg` | `cmd/sc_dbdistinctvalues.svg` | `.uno:dbdistinctvalues` | dbdistinctvalues | Comando .uno:dbdistinctvalues (ver código fuente) |
-| `sc_dbformdelete.svg` | `cmd/sc_dbformdelete.svg` | `.uno:dbformdelete` | dbformdelete | Comando .uno:dbformdelete (ver código fuente) |
-| `sc_dbformedit.svg` | `cmd/sc_dbformedit.svg` | `.uno:dbformedit` | dbformedit | Comando .uno:dbformedit (ver código fuente) |
-| `sc_dbformopen.svg` | `cmd/sc_dbformopen.svg` | `.uno:dbformopen` | dbformopen | Comando .uno:dbformopen (ver código fuente) |
-| `sc_dbformrename.svg` | `cmd/sc_dbformrename.svg` | `.uno:dbformrename` | dbformrename | Comando .uno:dbformrename (ver código fuente) |
-| `sc_dbindexdesign.svg` | `cmd/sc_dbindexdesign.svg` | `.uno:dbindexdesign` | dbindexdesign | Comando .uno:dbindexdesign (ver código fuente) |
-| `sc_dbnewform.svg` | `cmd/sc_dbnewform.svg` | `.uno:dbnewform` | dbnewform | Comando .uno:dbnewform (ver código fuente) |
-| `sc_dbnewformautopilot.svg` | `cmd/sc_dbnewformautopilot.svg` | `.uno:dbnewformautopilot` | dbnewformautopilot | Comando .uno:dbnewformautopilot (ver código fuente) |
-| `sc_dbnewquery.svg` | `cmd/sc_dbnewquery.svg` | `.uno:dbnewquery` | dbnewquery | Comando .uno:dbnewquery (ver código fuente) |
-| `sc_dbnewqueryautopilot.svg` | `cmd/sc_dbnewqueryautopilot.svg` | `.uno:dbnewqueryautopilot` | dbnewqueryautopilot | Comando .uno:dbnewqueryautopilot (ver código fuente) |
-| `sc_dbnewquerysql.svg` | `cmd/sc_dbnewquerysql.svg` | `.uno:dbnewquerysql` | dbnewquerysql | Comando .uno:dbnewquerysql (ver código fuente) |
-| `sc_dbnewreport.svg` | `cmd/sc_dbnewreport.svg` | `.uno:dbnewreport` | dbnewreport | Comando .uno:dbnewreport (ver código fuente) |
-| `sc_dbnewreportautopilot.svg` | `cmd/sc_dbnewreportautopilot.svg` | `.uno:dbnewreportautopilot` | dbnewreportautopilot | Comando .uno:dbnewreportautopilot (ver código fuente) |
-| `sc_dbnewtable.svg` | `cmd/sc_dbnewtable.svg` | `.uno:dbnewtable` | dbnewtable | Comando .uno:dbnewtable (ver código fuente) |
-| `sc_dbnewtableautopilot.svg` | `cmd/sc_dbnewtableautopilot.svg` | `.uno:dbnewtableautopilot` | dbnewtableautopilot | Comando .uno:dbnewtableautopilot (ver código fuente) |
-| `sc_dbnewview.svg` | `cmd/sc_dbnewview.svg` | `.uno:dbnewview` | dbnewview | Comando .uno:dbnewview (ver código fuente) |
-| `sc_dbnewviewsql.svg` | `cmd/sc_dbnewviewsql.svg` | `.uno:dbnewviewsql` | dbnewviewsql | Comando .uno:dbnewviewsql (ver código fuente) |
-| `sc_dbquerydelete.svg` | `cmd/sc_dbquerydelete.svg` | `.uno:dbquerydelete` | dbquerydelete | Comando .uno:dbquerydelete (ver código fuente) |
-| `sc_dbqueryedit.svg` | `cmd/sc_dbqueryedit.svg` | `.uno:dbqueryedit` | dbqueryedit | Comando .uno:dbqueryedit (ver código fuente) |
-| `sc_dbqueryopen.svg` | `cmd/sc_dbqueryopen.svg` | `.uno:dbqueryopen` | dbqueryopen | Comando .uno:dbqueryopen (ver código fuente) |
-| `sc_dbquerypropertiesdialog.svg` | `cmd/sc_dbquerypropertiesdialog.svg` | `.uno:dbquerypropertiesdialog` | dbquerypropertiesdialog | Comando .uno:dbquerypropertiesdialog (ver código fuente) |
-| `sc_dbqueryrename.svg` | `cmd/sc_dbqueryrename.svg` | `.uno:dbqueryrename` | dbqueryrename | Comando .uno:dbqueryrename (ver código fuente) |
-| `sc_dbrelationdesign.svg` | `cmd/sc_dbrelationdesign.svg` | `.uno:dbrelationdesign` | dbrelationdesign | Comando .uno:dbrelationdesign (ver código fuente) |
-| `sc_dbreportdelete.svg` | `cmd/sc_dbreportdelete.svg` | `.uno:dbreportdelete` | dbreportdelete | Comando .uno:dbreportdelete (ver código fuente) |
-| `sc_dbreportedit.svg` | `cmd/sc_dbreportedit.svg` | `.uno:dbreportedit` | dbreportedit | Comando .uno:dbreportedit (ver código fuente) |
-| `sc_dbreportopen.svg` | `cmd/sc_dbreportopen.svg` | `.uno:dbreportopen` | dbreportopen | Comando .uno:dbreportopen (ver código fuente) |
-| `sc_dbreportrename.svg` | `cmd/sc_dbreportrename.svg` | `.uno:dbreportrename` | dbreportrename | Comando .uno:dbreportrename (ver código fuente) |
-| `sc_dbsortingandgrouping.svg` | `cmd/sc_dbsortingandgrouping.svg` | `.uno:dbsortingandgrouping` | dbsortingandgrouping | Comando .uno:dbsortingandgrouping (ver código fuente) |
-| `sc_dbtabledelete.svg` | `cmd/sc_dbtabledelete.svg` | `.uno:dbtabledelete` | dbtabledelete | Comando .uno:dbtabledelete (ver código fuente) |
-| `sc_dbtableedit.svg` | `cmd/sc_dbtableedit.svg` | `.uno:dbtableedit` | dbtableedit | Comando .uno:dbtableedit (ver código fuente) |
-| `sc_dbtableopen.svg` | `cmd/sc_dbtableopen.svg` | `.uno:dbtableopen` | dbtableopen | Comando .uno:dbtableopen (ver código fuente) |
-| `sc_dbtablerename.svg` | `cmd/sc_dbtablerename.svg` | `.uno:dbtablerename` | dbtablerename | Comando .uno:dbtablerename (ver código fuente) |
-| `sc_dbviewaliases.svg` | `cmd/sc_dbviewaliases.svg` | `.uno:dbviewaliases` | dbviewaliases | Comando .uno:dbviewaliases (ver código fuente) |
-| `sc_dbviewforms.svg` | `cmd/sc_dbviewforms.svg` | `.uno:dbviewforms` | dbviewforms | Comando .uno:dbviewforms (ver código fuente) |
-| `sc_dbviewfunctions.svg` | `cmd/sc_dbviewfunctions.svg` | `.uno:dbviewfunctions` | dbviewfunctions | Comando .uno:dbviewfunctions (ver código fuente) |
-| `sc_dbviewqueries.svg` | `cmd/sc_dbviewqueries.svg` | `.uno:dbviewqueries` | dbviewqueries | Comando .uno:dbviewqueries (ver código fuente) |
-| `sc_dbviewreports.svg` | `cmd/sc_dbviewreports.svg` | `.uno:dbviewreports` | dbviewreports | Comando .uno:dbviewreports (ver código fuente) |
-| `sc_dbviewtablenames.svg` | `cmd/sc_dbviewtablenames.svg` | `.uno:dbviewtablenames` | dbviewtablenames | Comando .uno:dbviewtablenames (ver código fuente) |
-| `sc_dbviewtables.svg` | `cmd/sc_dbviewtables.svg` | `.uno:dbviewtables` | dbviewtables | Comando .uno:dbviewtables (ver código fuente) |
-| `sc_decrementindent.svg` | `cmd/sc_decrementindent.svg` | `.uno:decrementindent` | decrementindent | Comando .uno:decrementindent (ver código fuente) |
-| `sc_decrementlevel.svg` | `cmd/sc_decrementlevel.svg` | `.uno:decrementlevel` | decrementlevel | Comando .uno:decrementlevel (ver código fuente) |
-| `sc_decrementsublevels.svg` | `cmd/sc_decrementsublevels.svg` | `.uno:decrementsublevels` | decrementsublevels | Comando .uno:decrementsublevels (ver código fuente) |
-| `sc_defaultbullet.svg` | `cmd/rltb/sc_defaultbullet.svg` | `.uno:defaultbullet` | defaultbullet | Comando .uno:defaultbullet (ver código fuente) |
-| `sc_defaultbullet.svg` | `cmd/sc_defaultbullet.svg` | `.uno:defaultbullet` | defaultbullet | Comando .uno:defaultbullet (ver código fuente) |
-| `sc_defaultcharstyle.svg` | `cmd/sc_defaultcharstyle.svg` | `.uno:defaultcharstyle` | defaultcharstyle | Comando .uno:defaultcharstyle (ver código fuente) |
-| `sc_defaultnumbering.svg` | `cmd/rltb/sc_defaultnumbering.svg` | `.uno:defaultnumbering` | defaultnumbering | Comando .uno:defaultnumbering (ver código fuente) |
-| `sc_defaultnumbering.svg` | `cmd/sc_defaultnumbering.svg` | `.uno:defaultnumbering` | defaultnumbering | Comando .uno:defaultnumbering (ver código fuente) |
-| `sc_definedbname.svg` | `cmd/sc_definedbname.svg` | `.uno:definedbname` | definedbname | Comando .uno:definedbname (ver código fuente) |
-| `sc_definename.svg` | `cmd/sc_definename.svg` | `.uno:definename` | definename | Comando .uno:definename (ver código fuente) |
-| `sc_defineprintarea.svg` | `cmd/sc_defineprintarea.svg` | `.uno:defineprintarea` | defineprintarea | Comando .uno:defineprintarea (ver código fuente) |
-| `sc_delete.svg` | `cmd/sc_delete.svg` | `.uno:delete` | delete | Comando .uno:delete (ver código fuente) |
-| `sc_deleteallannotation.svg` | `cmd/sc_deleteallannotation.svg` | `.uno:deleteallannotation` | deleteallannotation | Comando .uno:deleteallannotation (ver código fuente) |
-| `sc_deleteallbreaks.svg` | `cmd/sc_deleteallbreaks.svg` | `.uno:deleteallbreaks` | deleteallbreaks | Comando .uno:deleteallbreaks (ver código fuente) |
-| `sc_deleteannotation.svg` | `cmd/sc_deleteannotation.svg` | `.uno:deleteannotation` | deleteannotation | Comando .uno:deleteannotation (ver código fuente) |
-| `sc_deletecell.svg` | `cmd/sc_deletecell.svg` | `.uno:deletecell` | deletecell | Comando .uno:deletecell (ver código fuente) |
-| `sc_deletecolumns.svg` | `cmd/sc_deletecolumns.svg` | `.uno:deletecolumns` | deletecolumns | Comando .uno:deletecolumns (ver código fuente) |
-| `sc_deletemasterpage.svg` | `cmd/sc_deletemasterpage.svg` | `.uno:deletemasterpage` | deletemasterpage | Comando .uno:deletemasterpage (ver código fuente) |
-| `sc_deletepage.svg` | `cmd/sc_deletepage.svg` | `.uno:deletepage` | deletepage | Comando .uno:deletepage (ver código fuente) |
-| `sc_deletepivottable.svg` | `cmd/sc_deletepivottable.svg` | `.uno:deletepivottable` | deletepivottable | Comando .uno:deletepivottable (ver código fuente) |
-| `sc_deleteprintarea.svg` | `cmd/sc_deleteprintarea.svg` | `.uno:deleteprintarea` | deleteprintarea | Comando .uno:deleteprintarea (ver código fuente) |
-| `sc_deleterecord.svg` | `cmd/ar/sc_deleterecord.svg` | `.uno:deleterecord` | deleterecord | Comando .uno:deleterecord (ver código fuente) |
-| `sc_deleterecord.svg` | `cmd/sc_deleterecord.svg` | `.uno:deleterecord` | deleterecord | Comando .uno:deleterecord (ver código fuente) |
-| `sc_deleterows.svg` | `cmd/sc_deleterows.svg` | `.uno:deleterows` | deleterows | Comando .uno:deleterows (ver código fuente) |
-| `sc_deleteslide.svg` | `cmd/sc_deleteslide.svg` | `.uno:deleteslide` | deleteslide | Comando .uno:deleteslide (ver código fuente) |
-| `sc_deletetable.svg` | `cmd/sc_deletetable.svg` | `.uno:deletetable` | deletetable | Comando .uno:deletetable (ver código fuente) |
-| `sc_designerdialog.svg` | `cmd/ko/sc_designerdialog.svg` | `.uno:designerdialog` | designerdialog | Comando .uno:designerdialog (ver código fuente) |
-| `sc_designerdialog.svg` | `cmd/sc_designerdialog.svg` | `.uno:designerdialog` | designerdialog | Comando .uno:designerdialog (ver código fuente) |
-| `sc_developmenttoolsdockingwindow.svg` | `cmd/sc_developmenttoolsdockingwindow.svg` | `.uno:developmenttoolsdockingwindow` | developmenttoolsdockingwindow | Comando .uno:developmenttoolsdockingwindow (ver código fuente) |
-| `sc_dia.svg` | `cmd/sc_dia.svg` | `.uno:dia` | dia | Comando .uno:dia (ver código fuente) |
-| `sc_diaeffect.svg` | `cmd/sc_diaeffect.svg` | `.uno:diaeffect` | diaeffect | Comando .uno:diaeffect (ver código fuente) |
-| `sc_diagramarea.svg` | `cmd/sc_diagramarea.svg` | `.uno:diagramarea` | diagramarea | Comando .uno:diagramarea (ver código fuente) |
-| `sc_diagramaxis.svg` | `cmd/sc_diagramaxis.svg` | `.uno:diagramaxis` | diagramaxis | Comando .uno:diagramaxis (ver código fuente) |
-| `sc_diagramaxisx.svg` | `cmd/sc_diagramaxisx.svg` | `.uno:diagramaxisx` | diagramaxisx | Comando .uno:diagramaxisx (ver código fuente) |
-| `sc_diagramaxisxyz.svg` | `cmd/sc_diagramaxisxyz.svg` | `.uno:diagramaxisxyz` | diagramaxisxyz | Comando .uno:diagramaxisxyz (ver código fuente) |
-| `sc_diagramaxisy.svg` | `cmd/sc_diagramaxisy.svg` | `.uno:diagramaxisy` | diagramaxisy | Comando .uno:diagramaxisy (ver código fuente) |
-| `sc_diagramaxisz.svg` | `cmd/sc_diagramaxisz.svg` | `.uno:diagramaxisz` | diagramaxisz | Comando .uno:diagramaxisz (ver código fuente) |
-| `sc_diagramdata.svg` | `cmd/sc_diagramdata.svg` | `.uno:diagramdata` | diagramdata | Comando .uno:diagramdata (ver código fuente) |
-| `sc_diagramtype.svg` | `cmd/sc_diagramtype.svg` | `.uno:diagramtype` | diagramtype | Comando .uno:diagramtype (ver código fuente) |
-| `sc_diagramwall.svg` | `cmd/sc_diagramwall.svg` | `.uno:diagramwall` | diagramwall | Comando .uno:diagramwall (ver código fuente) |
-| `sc_diamode.svg` | `cmd/sc_diamode.svg` | `.uno:diamode` | diamode | Comando .uno:diamode (ver código fuente) |
-| `sc_diaspeed.svg` | `cmd/sc_diaspeed.svg` | `.uno:diaspeed` | diaspeed | Comando .uno:diaspeed (ver código fuente) |
-| `sc_diatime.svg` | `cmd/sc_diatime.svg` | `.uno:diatime` | diatime | Comando .uno:diatime (ver código fuente) |
-| `sc_dismantle.svg` | `cmd/sc_dismantle.svg` | `.uno:dismantle` | dismantle | Comando .uno:dismantle (ver código fuente) |
-| `sc_displaymasterbackground.svg` | `cmd/sc_displaymasterbackground.svg` | `.uno:displaymasterbackground` | displaymasterbackground | Comando .uno:displaymasterbackground (ver código fuente) |
-| `sc_displaymasterobjects.svg` | `cmd/sc_displaymasterobjects.svg` | `.uno:displaymasterobjects` | displaymasterobjects | Comando .uno:displaymasterobjects (ver código fuente) |
-| `sc_displaymode.svg` | `cmd/sc_displaymode.svg` | `.uno:displaymode` | displaymode | Comando .uno:displaymode (ver código fuente) |
-| `sc_distributecolumns.svg` | `cmd/sc_distributecolumns.svg` | `.uno:distributecolumns` | distributecolumns | Comando .uno:distributecolumns (ver código fuente) |
-| `sc_distributehorzcenter.svg` | `cmd/sc_distributehorzcenter.svg` | `.uno:distributehorzcenter` | distributehorzcenter | Comando .uno:distributehorzcenter (ver código fuente) |
-| `sc_distributehorzdistance.svg` | `cmd/sc_distributehorzdistance.svg` | `.uno:distributehorzdistance` | distributehorzdistance | Comando .uno:distributehorzdistance (ver código fuente) |
-| `sc_distributehorzleft.svg` | `cmd/sc_distributehorzleft.svg` | `.uno:distributehorzleft` | distributehorzleft | Comando .uno:distributehorzleft (ver código fuente) |
-| `sc_distributehorzright.svg` | `cmd/sc_distributehorzright.svg` | `.uno:distributehorzright` | distributehorzright | Comando .uno:distributehorzright (ver código fuente) |
-| `sc_distributerows.svg` | `cmd/sc_distributerows.svg` | `.uno:distributerows` | distributerows | Comando .uno:distributerows (ver código fuente) |
-| `sc_distributeselection.svg` | `cmd/sc_distributeselection.svg` | `.uno:distributeselection` | distributeselection | Comando .uno:distributeselection (ver código fuente) |
-| `sc_distributevertbottom.svg` | `cmd/sc_distributevertbottom.svg` | `.uno:distributevertbottom` | distributevertbottom | Comando .uno:distributevertbottom (ver código fuente) |
-| `sc_distributevertcenter.svg` | `cmd/sc_distributevertcenter.svg` | `.uno:distributevertcenter` | distributevertcenter | Comando .uno:distributevertcenter (ver código fuente) |
-| `sc_distributevertdistance.svg` | `cmd/sc_distributevertdistance.svg` | `.uno:distributevertdistance` | distributevertdistance | Comando .uno:distributevertdistance (ver código fuente) |
-| `sc_distributeverttop.svg` | `cmd/sc_distributeverttop.svg` | `.uno:distributeverttop` | distributeverttop | Comando .uno:distributeverttop (ver código fuente) |
-| `sc_doubleclicktextedit.svg` | `cmd/sc_doubleclicktextedit.svg` | `.uno:doubleclicktextedit` | doubleclicktextedit | Comando .uno:doubleclicktextedit (ver código fuente) |
-| `sc_downsearch.svg` | `cmd/sc_downsearch.svg` | `.uno:downsearch` | downsearch | Comando .uno:downsearch (ver código fuente) |
-| `sc_drawcaption.svg` | `cmd/sc_drawcaption.svg` | `.uno:drawcaption` | drawcaption | Comando .uno:drawcaption (ver código fuente) |
-| `sc_drawchart.svg` | `cmd/sc_drawchart.svg` | `.uno:drawchart` | drawchart | Comando .uno:drawchart (ver código fuente) |
-| `sc_dsbformletter.svg` | `cmd/sc_dsbformletter.svg` | `.uno:dsbformletter` | dsbformletter | Comando .uno:dsbformletter (ver código fuente) |
-| `sc_dsbinsertcontent.svg` | `cmd/sc_dsbinsertcontent.svg` | `.uno:dsbinsertcontent` | dsbinsertcontent | Comando .uno:dsbinsertcontent (ver código fuente) |
-| `sc_dsbrowserexplorer.svg` | `cmd/sc_dsbrowserexplorer.svg` | `.uno:dsbrowserexplorer` | dsbrowserexplorer | Comando .uno:dsbrowserexplorer (ver código fuente) |
-| `sc_duplicatepage.svg` | `cmd/sc_duplicatepage.svg` | `.uno:duplicatepage` | duplicatepage | Comando .uno:duplicatepage (ver código fuente) |
-| `sc_duplicatesheet.svg` | `cmd/sc_duplicatesheet.svg` | `.uno:duplicatesheet` | duplicatesheet | Comando .uno:duplicatesheet (ver código fuente) |
-| `sc_duplicateslide.svg` | `cmd/sc_duplicateslide.svg` | `.uno:duplicateslide` | duplicateslide | Comando .uno:duplicateslide (ver código fuente) |
-| `sc_edit.svg` | `cmd/sc_edit.svg` | `.uno:edit` | edit | Comando .uno:edit (ver código fuente) |
-| `sc_editannotation.svg` | `cmd/sc_editannotation.svg` | `.uno:editannotation` | editannotation | Comando .uno:editannotation (ver código fuente) |
-| `sc_editcurindex.svg` | `cmd/sc_editcurindex.svg` | `.uno:editcurindex` | editcurindex | Comando .uno:editcurindex (ver código fuente) |
-| `sc_editdoc.svg` | `cmd/sc_editdoc.svg` | `.uno:editdoc` | editdoc | Comando .uno:editdoc (ver código fuente) |
-| `sc_editframeset.svg` | `cmd/sc_editframeset.svg` | `.uno:editframeset` | editframeset | Comando .uno:editframeset (ver código fuente) |
-| `sc_editglossary.svg` | `cmd/sc_editglossary.svg` | `.uno:editglossary` | editglossary | Comando .uno:editglossary (ver código fuente) |
-| `sc_editheaderandfooter.svg` | `cmd/sc_editheaderandfooter.svg` | `.uno:editheaderandfooter` | editheaderandfooter | Comando .uno:editheaderandfooter (ver código fuente) |
-| `sc_editprintarea.svg` | `cmd/sc_editprintarea.svg` | `.uno:editprintarea` | editprintarea | Comando .uno:editprintarea (ver código fuente) |
-| `sc_editstyle.svg` | `cmd/ko/sc_editstyle.svg` | `.uno:editstyle` | editstyle | Comando .uno:editstyle (ver código fuente) |
-| `sc_editstyle.svg` | `cmd/sc_editstyle.svg` | `.uno:editstyle` | editstyle | Comando .uno:editstyle (ver código fuente) |
-| `sc_ellipse.svg` | `cmd/sc_ellipse.svg` | `.uno:ellipse` | ellipse | Comando .uno:ellipse (ver código fuente) |
-| `sc_ellipse_unfilled.svg` | `cmd/sc_ellipse_unfilled.svg` | `.uno:ellipse_unfilled` | ellipse_unfilled | Comando .uno:ellipse_unfilled (ver código fuente) |
-| `sc_ellipsecut.svg` | `cmd/sc_ellipsecut.svg` | `.uno:ellipsecut` | ellipsecut | Comando .uno:ellipsecut (ver código fuente) |
-| `sc_ellipsecut_unfilled.svg` | `cmd/sc_ellipsecut_unfilled.svg` | `.uno:ellipsecut_unfilled` | ellipsecut_unfilled | Comando .uno:ellipsecut_unfilled (ver código fuente) |
-| `sc_emphasischarstyle.svg` | `cmd/sc_emphasischarstyle.svg` | `.uno:emphasischarstyle` | emphasischarstyle | Comando .uno:emphasischarstyle (ver código fuente) |
-| `sc_entergroup.svg` | `cmd/sc_entergroup.svg` | `.uno:entergroup` | entergroup | Comando .uno:entergroup (ver código fuente) |
-| `sc_entirecell.svg` | `cmd/sc_entirecell.svg` | `.uno:entirecell` | entirecell | Comando .uno:entirecell (ver código fuente) |
-| `sc_entirecolumn.svg` | `cmd/sc_entirecolumn.svg` | `.uno:entirecolumn` | entirecolumn | Comando .uno:entirecolumn (ver código fuente) |
-| `sc_entirerow.svg` | `cmd/sc_entirerow.svg` | `.uno:entirerow` | entirerow | Comando .uno:entirerow (ver código fuente) |
-| `sc_equalizeheight.svg` | `cmd/sc_equalizeheight.svg` | `.uno:equalizeheight` | equalizeheight | Comando .uno:equalizeheight (ver código fuente) |
-| `sc_equalizewidth.svg` | `cmd/sc_equalizewidth.svg` | `.uno:equalizewidth` | equalizewidth | Comando .uno:equalizewidth (ver código fuente) |
-| `sc_errorcellstyles.svg` | `cmd/sc_errorcellstyles.svg` | `.uno:errorcellstyles` | errorcellstyles | Comando .uno:errorcellstyles (ver código fuente) |
-| `sc_euroconverter.svg` | `cmd/sc_euroconverter.svg` | `.uno:euroconverter` | euroconverter | Comando .uno:euroconverter (ver código fuente) |
-| `sc_executereport.svg` | `cmd/sc_executereport.svg` | `.uno:executereport` | executereport | Comando .uno:executereport (ver código fuente) |
-| `sc_expandpage.svg` | `cmd/sc_expandpage.svg` | `.uno:expandpage` | expandpage | Comando .uno:expandpage (ver código fuente) |
-| `sc_exportdialog.svg` | `cmd/sc_exportdialog.svg` | `.uno:exportdialog` | exportdialog | Comando .uno:exportdialog (ver código fuente) |
-| `sc_exportdirecttoepub.svg` | `cmd/sc_exportdirecttoepub.svg` | `.uno:exportdirecttoepub` | exportdirecttoepub | Comando .uno:exportdirecttoepub (ver código fuente) |
-| `sc_exportdirecttopdf.svg` | `cmd/sc_exportdirecttopdf.svg` | `.uno:exportdirecttopdf` | exportdirecttopdf | Comando .uno:exportdirecttopdf (ver código fuente) |
-| `sc_exportto.svg` | `cmd/sc_exportto.svg` | `.uno:exportto` | exportto | Comando .uno:exportto (ver código fuente) |
-| `sc_extendedhelp.svg` | `cmd/sc_extendedhelp.svg` | `.uno:extendedhelp` | extendedhelp | Comando .uno:extendedhelp (ver código fuente) |
-| `sc_extrusion3dcolor.svg` | `cmd/sc_extrusion3dcolor.svg` | `.uno:extrusion3dcolor` | extrusion3dcolor | Comando .uno:extrusion3dcolor (ver código fuente) |
-| `sc_extrusiondepthfloater.svg` | `cmd/sc_extrusiondepthfloater.svg` | `.uno:extrusiondepthfloater` | extrusiondepthfloater | Comando .uno:extrusiondepthfloater (ver código fuente) |
-| `sc_extrusiondirectionfloater.svg` | `cmd/sc_extrusiondirectionfloater.svg` | `.uno:extrusiondirectionfloater` | extrusiondirectionfloater | Comando .uno:extrusiondirectionfloater (ver código fuente) |
-| `sc_extrusionlightingfloater.svg` | `cmd/sc_extrusionlightingfloater.svg` | `.uno:extrusionlightingfloater` | extrusionlightingfloater | Comando .uno:extrusionlightingfloater (ver código fuente) |
-| `sc_extrusionsurfacefloater.svg` | `cmd/sc_extrusionsurfacefloater.svg` | `.uno:extrusionsurfacefloater` | extrusionsurfacefloater | Comando .uno:extrusionsurfacefloater (ver código fuente) |
-| `sc_extrusiontiltdown.svg` | `cmd/sc_extrusiontiltdown.svg` | `.uno:extrusiontiltdown` | extrusiontiltdown | Comando .uno:extrusiontiltdown (ver código fuente) |
-| `sc_extrusiontiltleft.svg` | `cmd/sc_extrusiontiltleft.svg` | `.uno:extrusiontiltleft` | extrusiontiltleft | Comando .uno:extrusiontiltleft (ver código fuente) |
-| `sc_extrusiontiltright.svg` | `cmd/sc_extrusiontiltright.svg` | `.uno:extrusiontiltright` | extrusiontiltright | Comando .uno:extrusiontiltright (ver código fuente) |
-| `sc_extrusiontiltup.svg` | `cmd/sc_extrusiontiltup.svg` | `.uno:extrusiontiltup` | extrusiontiltup | Comando .uno:extrusiontiltup (ver código fuente) |
-| `sc_fields.svg` | `cmd/sc_fields.svg` | `.uno:fields` | fields | Comando .uno:fields (ver código fuente) |
-| `sc_filecontrol.svg` | `cmd/sc_filecontrol.svg` | `.uno:filecontrol` | filecontrol | Comando .uno:filecontrol (ver código fuente) |
-| `sc_filefield.svg` | `cmd/sc_filefield.svg` | `.uno:filefield` | filefield | Comando .uno:filefield (ver código fuente) |
-| `sc_filldown.svg` | `cmd/sc_filldown.svg` | `.uno:filldown` | filldown | Comando .uno:filldown (ver código fuente) |
-| `sc_fillleft.svg` | `cmd/sc_fillleft.svg` | `.uno:fillleft` | fillleft | Comando .uno:fillleft (ver código fuente) |
-| `sc_fillright.svg` | `cmd/sc_fillright.svg` | `.uno:fillright` | fillright | Comando .uno:fillright (ver código fuente) |
-| `sc_fillshadow.svg` | `cmd/sc_fillshadow.svg` | `.uno:fillshadow` | fillshadow | Comando .uno:fillshadow (ver código fuente) |
-| `sc_fillup.svg` | `cmd/sc_fillup.svg` | `.uno:fillup` | fillup | Comando .uno:fillup (ver código fuente) |
-| `sc_firstrecord.svg` | `cmd/sc_firstrecord.svg` | `.uno:firstrecord` | firstrecord | Comando .uno:firstrecord (ver código fuente) |
-| `sc_flowchartshapes.flowchart-card.svg` | `cmd/sc_flowchartshapes.flowchart-card.svg` | `.uno:flowchartshapes.flowchart-card` | flowchartshapes.flowchart-card | Comando .uno:flowchartshapes.flowchart-card (ver código fuente) |
-| `sc_flowchartshapes.flowchart-collate.svg` | `cmd/sc_flowchartshapes.flowchart-collate.svg` | `.uno:flowchartshapes.flowchart-collate` | flowchartshapes.flowchart-collate | Comando .uno:flowchartshapes.flowchart-collate (ver código fuente) |
-| `sc_flowchartshapes.flowchart-data.svg` | `cmd/sc_flowchartshapes.flowchart-data.svg` | `.uno:flowchartshapes.flowchart-data` | flowchartshapes.flowchart-data | Comando .uno:flowchartshapes.flowchart-data (ver código fuente) |
-| `sc_flowchartshapes.flowchart-decision.svg` | `cmd/sc_flowchartshapes.flowchart-decision.svg` | `.uno:flowchartshapes.flowchart-decision` | flowchartshapes.flowchart-decision | Comando .uno:flowchartshapes.flowchart-decision (ver código fuente) |
-| `sc_flowchartshapes.flowchart-delay.svg` | `cmd/sc_flowchartshapes.flowchart-delay.svg` | `.uno:flowchartshapes.flowchart-delay` | flowchartshapes.flowchart-delay | Comando .uno:flowchartshapes.flowchart-delay (ver código fuente) |
-| `sc_flowchartshapes.flowchart-direct-access-storage.svg` | `cmd/sc_flowchartshapes.flowchart-direct-access-storage.svg` | `.uno:flowchartshapes.flowchart-direct-access-storage` | flowchartshapes.flowchart-direct-access-storage | Comando .uno:flowchartshapes.flowchart-direct-access-storage (ver código fuente) |
-| `sc_flowchartshapes.flowchart-display.svg` | `cmd/sc_flowchartshapes.flowchart-display.svg` | `.uno:flowchartshapes.flowchart-display` | flowchartshapes.flowchart-display | Comando .uno:flowchartshapes.flowchart-display (ver código fuente) |
-| `sc_flowchartshapes.flowchart-document.svg` | `cmd/sc_flowchartshapes.flowchart-document.svg` | `.uno:flowchartshapes.flowchart-document` | flowchartshapes.flowchart-document | Comando .uno:flowchartshapes.flowchart-document (ver código fuente) |
-| `sc_flowchartshapes.flowchart-internal-storage.svg` | `cmd/sc_flowchartshapes.flowchart-internal-storage.svg` | `.uno:flowchartshapes.flowchart-internal-storage` | flowchartshapes.flowchart-internal-storage | Comando .uno:flowchartshapes.flowchart-internal-storage (ver código fuente) |
-| `sc_flowchartshapes.flowchart-manual-input.svg` | `cmd/sc_flowchartshapes.flowchart-manual-input.svg` | `.uno:flowchartshapes.flowchart-manual-input` | flowchartshapes.flowchart-manual-input | Comando .uno:flowchartshapes.flowchart-manual-input (ver código fuente) |
-| `sc_flowchartshapes.flowchart-multidocument.svg` | `cmd/sc_flowchartshapes.flowchart-multidocument.svg` | `.uno:flowchartshapes.flowchart-multidocument` | flowchartshapes.flowchart-multidocument | Comando .uno:flowchartshapes.flowchart-multidocument (ver código fuente) |
-| `sc_flowchartshapes.flowchart-off-page-connector.svg` | `cmd/sc_flowchartshapes.flowchart-off-page-connector.svg` | `.uno:flowchartshapes.flowchart-off-page-connector` | flowchartshapes.flowchart-off-page-connector | Comando .uno:flowchartshapes.flowchart-off-page-connector (ver código fuente) |
-| `sc_flowchartshapes.flowchart-or.svg` | `cmd/sc_flowchartshapes.flowchart-or.svg` | `.uno:flowchartshapes.flowchart-or` | flowchartshapes.flowchart-or | Comando .uno:flowchartshapes.flowchart-or (ver código fuente) |
-| `sc_flowchartshapes.flowchart-predefined-process.svg` | `cmd/sc_flowchartshapes.flowchart-predefined-process.svg` | `.uno:flowchartshapes.flowchart-predefined-process` | flowchartshapes.flowchart-predefined-process | Comando .uno:flowchartshapes.flowchart-predefined-process (ver código fuente) |
-| `sc_flowchartshapes.flowchart-preparation.svg` | `cmd/sc_flowchartshapes.flowchart-preparation.svg` | `.uno:flowchartshapes.flowchart-preparation` | flowchartshapes.flowchart-preparation | Comando .uno:flowchartshapes.flowchart-preparation (ver código fuente) |
-| `sc_flowchartshapes.flowchart-punched-tape.svg` | `cmd/sc_flowchartshapes.flowchart-punched-tape.svg` | `.uno:flowchartshapes.flowchart-punched-tape` | flowchartshapes.flowchart-punched-tape | Comando .uno:flowchartshapes.flowchart-punched-tape (ver código fuente) |
-| `sc_flowchartshapes.flowchart-sequential-access.svg` | `cmd/sc_flowchartshapes.flowchart-sequential-access.svg` | `.uno:flowchartshapes.flowchart-sequential-access` | flowchartshapes.flowchart-sequential-access | Comando .uno:flowchartshapes.flowchart-sequential-access (ver código fuente) |
-| `sc_flowchartshapes.flowchart-sort.svg` | `cmd/sc_flowchartshapes.flowchart-sort.svg` | `.uno:flowchartshapes.flowchart-sort` | flowchartshapes.flowchart-sort | Comando .uno:flowchartshapes.flowchart-sort (ver código fuente) |
-| `sc_flowchartshapes.flowchart-stored-data.svg` | `cmd/sc_flowchartshapes.flowchart-stored-data.svg` | `.uno:flowchartshapes.flowchart-stored-data` | flowchartshapes.flowchart-stored-data | Comando .uno:flowchartshapes.flowchart-stored-data (ver código fuente) |
-| `sc_flowchartshapes.flowchart-summing-junction.svg` | `cmd/sc_flowchartshapes.flowchart-summing-junction.svg` | `.uno:flowchartshapes.flowchart-summing-junction` | flowchartshapes.flowchart-summing-junction | Comando .uno:flowchartshapes.flowchart-summing-junction (ver código fuente) |
-| `sc_flowchartshapes.flowchart-terminator.svg` | `cmd/sc_flowchartshapes.flowchart-terminator.svg` | `.uno:flowchartshapes.flowchart-terminator` | flowchartshapes.flowchart-terminator | Comando .uno:flowchartshapes.flowchart-terminator (ver código fuente) |
-| `sc_flowchartshapes.svg` | `cmd/sc_flowchartshapes.svg` | `.uno:flowchartshapes` | flowchartshapes | Comando .uno:flowchartshapes (ver código fuente) |
-| `sc_fontdialog.svg` | `cmd/ko/sc_fontdialog.svg` | `.uno:fontdialog` | fontdialog | Comando .uno:fontdialog (ver código fuente) |
-| `sc_fontdialog.svg` | `cmd/sc_fontdialog.svg` | `.uno:fontdialog` | fontdialog | Comando .uno:fontdialog (ver código fuente) |
-| `sc_fontwork.svg` | `cmd/sc_fontwork.svg` | `.uno:fontwork` | fontwork | Comando .uno:fontwork (ver código fuente) |
-| `sc_fontworkgalleryfloater.svg` | `cmd/sc_fontworkgalleryfloater.svg` | `.uno:fontworkgalleryfloater` | fontworkgalleryfloater | Comando .uno:fontworkgalleryfloater (ver código fuente) |
-| `sc_fontworksameletterheights.svg` | `cmd/sc_fontworksameletterheights.svg` | `.uno:fontworksameletterheights` | fontworksameletterheights | Comando .uno:fontworksameletterheights (ver código fuente) |
-| `sc_fontworkshapetype.fontwork-arch-down-curve.svg` | `cmd/sc_fontworkshapetype.fontwork-arch-down-curve.svg` | `.uno:fontworkshapetype.fontwork-arch-down-curve` | fontworkshapetype.fontwork-arch-down-curve | Comando .uno:fontworkshapetype.fontwork-arch-down-curve (ver código fuente) |
-| `sc_fontworkshapetype.fontwork-arch-down-pour.svg` | `cmd/sc_fontworkshapetype.fontwork-arch-down-pour.svg` | `.uno:fontworkshapetype.fontwork-arch-down-pour` | fontworkshapetype.fontwork-arch-down-pour | Comando .uno:fontworkshapetype.fontwork-arch-down-pour (ver código fuente) |
-| `sc_fontworkshapetype.fontwork-arch-left-curve.svg` | `cmd/sc_fontworkshapetype.fontwork-arch-left-curve.svg` | `.uno:fontworkshapetype.fontwork-arch-left-curve` | fontworkshapetype.fontwork-arch-left-curve | Comando .uno:fontworkshapetype.fontwork-arch-left-curve (ver código fuente) |
-| `sc_fontworkshapetype.fontwork-arch-left-pour.svg` | `cmd/sc_fontworkshapetype.fontwork-arch-left-pour.svg` | `.uno:fontworkshapetype.fontwork-arch-left-pour` | fontworkshapetype.fontwork-arch-left-pour | Comando .uno:fontworkshapetype.fontwork-arch-left-pour (ver código fuente) |
-| `sc_fontworkshapetype.fontwork-arch-right-curve.svg` | `cmd/sc_fontworkshapetype.fontwork-arch-right-curve.svg` | `.uno:fontworkshapetype.fontwork-arch-right-curve` | fontworkshapetype.fontwork-arch-right-curve | Comando .uno:fontworkshapetype.fontwork-arch-right-curve (ver código fuente) |
-| `sc_fontworkshapetype.fontwork-arch-right-pour.svg` | `cmd/sc_fontworkshapetype.fontwork-arch-right-pour.svg` | `.uno:fontworkshapetype.fontwork-arch-right-pour` | fontworkshapetype.fontwork-arch-right-pour | Comando .uno:fontworkshapetype.fontwork-arch-right-pour (ver código fuente) |
-| `sc_fontworkshapetype.fontwork-arch-up-curve.svg` | `cmd/sc_fontworkshapetype.fontwork-arch-up-curve.svg` | `.uno:fontworkshapetype.fontwork-arch-up-curve` | fontworkshapetype.fontwork-arch-up-curve | Comando .uno:fontworkshapetype.fontwork-arch-up-curve (ver código fuente) |
-| `sc_fontworkshapetype.fontwork-arch-up-pour.svg` | `cmd/sc_fontworkshapetype.fontwork-arch-up-pour.svg` | `.uno:fontworkshapetype.fontwork-arch-up-pour` | fontworkshapetype.fontwork-arch-up-pour | Comando .uno:fontworkshapetype.fontwork-arch-up-pour (ver código fuente) |
-| `sc_fontworkshapetype.fontwork-chevron-down.svg` | `cmd/sc_fontworkshapetype.fontwork-chevron-down.svg` | `.uno:fontworkshapetype.fontwork-chevron-down` | fontworkshapetype.fontwork-chevron-down | Comando .uno:fontworkshapetype.fontwork-chevron-down (ver código fuente) |
-| `sc_fontworkshapetype.fontwork-chevron-up.svg` | `cmd/sc_fontworkshapetype.fontwork-chevron-up.svg` | `.uno:fontworkshapetype.fontwork-chevron-up` | fontworkshapetype.fontwork-chevron-up | Comando .uno:fontworkshapetype.fontwork-chevron-up (ver código fuente) |
-| `sc_fontworkshapetype.fontwork-circle-curve.svg` | `cmd/sc_fontworkshapetype.fontwork-circle-curve.svg` | `.uno:fontworkshapetype.fontwork-circle-curve` | fontworkshapetype.fontwork-circle-curve | Comando .uno:fontworkshapetype.fontwork-circle-curve (ver código fuente) |
-| `sc_fontworkshapetype.fontwork-curve-down.svg` | `cmd/sc_fontworkshapetype.fontwork-curve-down.svg` | `.uno:fontworkshapetype.fontwork-curve-down` | fontworkshapetype.fontwork-curve-down | Comando .uno:fontworkshapetype.fontwork-curve-down (ver código fuente) |
-| `sc_fontworkshapetype.fontwork-curve-up.svg` | `cmd/sc_fontworkshapetype.fontwork-curve-up.svg` | `.uno:fontworkshapetype.fontwork-curve-up` | fontworkshapetype.fontwork-curve-up | Comando .uno:fontworkshapetype.fontwork-curve-up (ver código fuente) |
-| `sc_fontworkshapetype.fontwork-fade-left.svg` | `cmd/sc_fontworkshapetype.fontwork-fade-left.svg` | `.uno:fontworkshapetype.fontwork-fade-left` | fontworkshapetype.fontwork-fade-left | Comando .uno:fontworkshapetype.fontwork-fade-left (ver código fuente) |
-| `sc_fontworkshapetype.fontwork-fade-right.svg` | `cmd/sc_fontworkshapetype.fontwork-fade-right.svg` | `.uno:fontworkshapetype.fontwork-fade-right` | fontworkshapetype.fontwork-fade-right | Comando .uno:fontworkshapetype.fontwork-fade-right (ver código fuente) |
-| `sc_fontworkshapetype.fontwork-fade-up-and-left.svg` | `cmd/sc_fontworkshapetype.fontwork-fade-up-and-left.svg` | `.uno:fontworkshapetype.fontwork-fade-up-and-left` | fontworkshapetype.fontwork-fade-up-and-left | Comando .uno:fontworkshapetype.fontwork-fade-up-and-left (ver código fuente) |
-| `sc_fontworkshapetype.fontwork-fade-up-and-right.svg` | `cmd/sc_fontworkshapetype.fontwork-fade-up-and-right.svg` | `.uno:fontworkshapetype.fontwork-fade-up-and-right` | fontworkshapetype.fontwork-fade-up-and-right | Comando .uno:fontworkshapetype.fontwork-fade-up-and-right (ver código fuente) |
-| `sc_fontworkshapetype.fontwork-fade-up.svg` | `cmd/sc_fontworkshapetype.fontwork-fade-up.svg` | `.uno:fontworkshapetype.fontwork-fade-up` | fontworkshapetype.fontwork-fade-up | Comando .uno:fontworkshapetype.fontwork-fade-up (ver código fuente) |
-| `sc_fontworkshapetype.fontwork-inflate.svg` | `cmd/sc_fontworkshapetype.fontwork-inflate.svg` | `.uno:fontworkshapetype.fontwork-inflate` | fontworkshapetype.fontwork-inflate | Comando .uno:fontworkshapetype.fontwork-inflate (ver código fuente) |
-| `sc_fontworkshapetype.fontwork-open-circle-curve.svg` | `cmd/sc_fontworkshapetype.fontwork-open-circle-curve.svg` | `.uno:fontworkshapetype.fontwork-open-circle-curve` | fontworkshapetype.fontwork-open-circle-curve | Comando .uno:fontworkshapetype.fontwork-open-circle-curve (ver código fuente) |
-| `sc_fontworkshapetype.fontwork-open-circle-pour.svg` | `cmd/sc_fontworkshapetype.fontwork-open-circle-pour.svg` | `.uno:fontworkshapetype.fontwork-open-circle-pour` | fontworkshapetype.fontwork-open-circle-pour | Comando .uno:fontworkshapetype.fontwork-open-circle-pour (ver código fuente) |
-| `sc_fontworkshapetype.fontwork-plain-text.svg` | `cmd/sc_fontworkshapetype.fontwork-plain-text.svg` | `.uno:fontworkshapetype.fontwork-plain-text` | fontworkshapetype.fontwork-plain-text | Comando .uno:fontworkshapetype.fontwork-plain-text (ver código fuente) |
-| `sc_fontworkshapetype.fontwork-slant-down.svg` | `cmd/sc_fontworkshapetype.fontwork-slant-down.svg` | `.uno:fontworkshapetype.fontwork-slant-down` | fontworkshapetype.fontwork-slant-down | Comando .uno:fontworkshapetype.fontwork-slant-down (ver código fuente) |
-| `sc_fontworkshapetype.fontwork-slant-up.svg` | `cmd/sc_fontworkshapetype.fontwork-slant-up.svg` | `.uno:fontworkshapetype.fontwork-slant-up` | fontworkshapetype.fontwork-slant-up | Comando .uno:fontworkshapetype.fontwork-slant-up (ver código fuente) |
-| `sc_fontworkshapetype.fontwork-stop.svg` | `cmd/sc_fontworkshapetype.fontwork-stop.svg` | `.uno:fontworkshapetype.fontwork-stop` | fontworkshapetype.fontwork-stop | Comando .uno:fontworkshapetype.fontwork-stop (ver código fuente) |
-| `sc_fontworkshapetype.fontwork-triangle-down.svg` | `cmd/sc_fontworkshapetype.fontwork-triangle-down.svg` | `.uno:fontworkshapetype.fontwork-triangle-down` | fontworkshapetype.fontwork-triangle-down | Comando .uno:fontworkshapetype.fontwork-triangle-down (ver código fuente) |
-| `sc_fontworkshapetype.fontwork-wave.svg` | `cmd/sc_fontworkshapetype.fontwork-wave.svg` | `.uno:fontworkshapetype.fontwork-wave` | fontworkshapetype.fontwork-wave | Comando .uno:fontworkshapetype.fontwork-wave (ver código fuente) |
-| `sc_footnotedialog.svg` | `cmd/sc_footnotedialog.svg` | `.uno:footnotedialog` | footnotedialog | Comando .uno:footnotedialog (ver código fuente) |
-| `sc_formatcelldialog.svg` | `cmd/sc_formatcelldialog.svg` | `.uno:formatcelldialog` | formatcelldialog | Comando .uno:formatcelldialog (ver código fuente) |
-| `sc_formatcolumns.svg` | `cmd/sc_formatcolumns.svg` | `.uno:formatcolumns` | formatcolumns | Comando .uno:formatcolumns (ver código fuente) |
-| `sc_formatgroup.svg` | `cmd/sc_formatgroup.svg` | `.uno:formatgroup` | formatgroup | Comando .uno:formatgroup (ver código fuente) |
-| `sc_formatline.svg` | `cmd/sc_formatline.svg` | `.uno:formatline` | formatline | Comando .uno:formatline (ver código fuente) |
-| `sc_formatobjectmenu.svg` | `cmd/sc_formatobjectmenu.svg` | `.uno:formatobjectmenu` | formatobjectmenu | Comando .uno:formatobjectmenu (ver código fuente) |
-| `sc_formatpaintbrush.svg` | `cmd/sc_formatpaintbrush.svg` | `.uno:formatpaintbrush` | formatpaintbrush | Comando .uno:formatpaintbrush (ver código fuente) |
-| `sc_formattedfield.svg` | `cmd/sc_formattedfield.svg` | `.uno:formattedfield` | formattedfield | Comando .uno:formattedfield (ver código fuente) |
-| `sc_formatungroup.svg` | `cmd/sc_formatungroup.svg` | `.uno:formatungroup` | formatungroup | Comando .uno:formatungroup (ver código fuente) |
-| `sc_formdesigntools.svg` | `cmd/sc_formdesigntools.svg` | `.uno:formdesigntools` | formdesigntools | Comando .uno:formdesigntools (ver código fuente) |
-| `sc_formelcursor.svg` | `cmd/sc_formelcursor.svg` | `.uno:formelcursor` | formelcursor | Comando .uno:formelcursor (ver código fuente) |
-| `sc_formfiltered.svg` | `cmd/sc_formfiltered.svg` | `.uno:formfiltered` | formfiltered | Comando .uno:formfiltered (ver código fuente) |
-| `sc_formfilternavigator.svg` | `cmd/sc_formfilternavigator.svg` | `.uno:formfilternavigator` | formfilternavigator | Comando .uno:formfilternavigator (ver código fuente) |
-| `sc_formproperties.svg` | `cmd/sc_formproperties.svg` | `.uno:formproperties` | formproperties | Comando .uno:formproperties (ver código fuente) |
-| `sc_forward.svg` | `cmd/sc_forward.svg` | `.uno:forward` | forward | Comando .uno:forward (ver código fuente) |
-| `sc_framedialog.svg` | `cmd/sc_framedialog.svg` | `.uno:framedialog` | framedialog | Comando .uno:framedialog (ver código fuente) |
-| `sc_framelinecolor.svg` | `cmd/sc_framelinecolor.svg` | `.uno:framelinecolor` | framelinecolor | Comando .uno:framelinecolor (ver código fuente) |
-| `sc_freeline.svg` | `cmd/sc_freeline.svg` | `.uno:freeline` | freeline | Comando .uno:freeline (ver código fuente) |
-| `sc_freeline_unfilled.svg` | `cmd/sc_freeline_unfilled.svg` | `.uno:freeline_unfilled` | freeline_unfilled | Comando .uno:freeline_unfilled (ver código fuente) |
-| `sc_freezepanes.svg` | `cmd/sc_freezepanes.svg` | `.uno:freezepanes` | freezepanes | Comando .uno:freezepanes (ver código fuente) |
-| `sc_freezepanesfirstcolumn.svg` | `cmd/sc_freezepanesfirstcolumn.svg` | `.uno:freezepanesfirstcolumn` | freezepanesfirstcolumn | Comando .uno:freezepanesfirstcolumn (ver código fuente) |
-| `sc_freezepanesfirstrow.svg` | `cmd/sc_freezepanesfirstrow.svg` | `.uno:freezepanesfirstrow` | freezepanesfirstrow | Comando .uno:freezepanesfirstrow (ver código fuente) |
-| `sc_fullscreen.svg` | `cmd/sc_fullscreen.svg` | `.uno:fullscreen` | fullscreen | Comando .uno:fullscreen (ver código fuente) |
-| `sc_gallery.svg` | `cmd/sc_gallery.svg` | `.uno:gallery` | gallery | Comando .uno:gallery (ver código fuente) |
-| `sc_glueeditmode.svg` | `cmd/sc_glueeditmode.svg` | `.uno:glueeditmode` | glueeditmode | Comando .uno:glueeditmode (ver código fuente) |
-| `sc_glueescapedirectionbottom.svg` | `cmd/sc_glueescapedirectionbottom.svg` | `.uno:glueescapedirectionbottom` | glueescapedirectionbottom | Comando .uno:glueescapedirectionbottom (ver código fuente) |
-| `sc_glueescapedirectionleft.svg` | `cmd/sc_glueescapedirectionleft.svg` | `.uno:glueescapedirectionleft` | glueescapedirectionleft | Comando .uno:glueescapedirectionleft (ver código fuente) |
-| `sc_glueescapedirectionright.svg` | `cmd/sc_glueescapedirectionright.svg` | `.uno:glueescapedirectionright` | glueescapedirectionright | Comando .uno:glueescapedirectionright (ver código fuente) |
-| `sc_glueescapedirectiontop.svg` | `cmd/sc_glueescapedirectiontop.svg` | `.uno:glueescapedirectiontop` | glueescapedirectiontop | Comando .uno:glueescapedirectiontop (ver código fuente) |
-| `sc_gluehorzaligncenter.svg` | `cmd/sc_gluehorzaligncenter.svg` | `.uno:gluehorzaligncenter` | gluehorzaligncenter | Comando .uno:gluehorzaligncenter (ver código fuente) |
-| `sc_gluehorzalignleft.svg` | `cmd/sc_gluehorzalignleft.svg` | `.uno:gluehorzalignleft` | gluehorzalignleft | Comando .uno:gluehorzalignleft (ver código fuente) |
-| `sc_gluehorzalignright.svg` | `cmd/sc_gluehorzalignright.svg` | `.uno:gluehorzalignright` | gluehorzalignright | Comando .uno:gluehorzalignright (ver código fuente) |
-| `sc_glueinsertpoint.svg` | `cmd/sc_glueinsertpoint.svg` | `.uno:glueinsertpoint` | glueinsertpoint | Comando .uno:glueinsertpoint (ver código fuente) |
-| `sc_gluepercent.svg` | `cmd/sc_gluepercent.svg` | `.uno:gluepercent` | gluepercent | Comando .uno:gluepercent (ver código fuente) |
-| `sc_gluevertalignbottom.svg` | `cmd/sc_gluevertalignbottom.svg` | `.uno:gluevertalignbottom` | gluevertalignbottom | Comando .uno:gluevertalignbottom (ver código fuente) |
-| `sc_gluevertaligncenter.svg` | `cmd/sc_gluevertaligncenter.svg` | `.uno:gluevertaligncenter` | gluevertaligncenter | Comando .uno:gluevertaligncenter (ver código fuente) |
-| `sc_gluevertaligntop.svg` | `cmd/sc_gluevertaligntop.svg` | `.uno:gluevertaligntop` | gluevertaligntop | Comando .uno:gluevertaligntop (ver código fuente) |
-| `sc_goalseekdialog.svg` | `cmd/sc_goalseekdialog.svg` | `.uno:goalseekdialog` | goalseekdialog | Comando .uno:goalseekdialog (ver código fuente) |
-| `sc_goodcellstyles.svg` | `cmd/sc_goodcellstyles.svg` | `.uno:goodcellstyles` | goodcellstyles | Comando .uno:goodcellstyles (ver código fuente) |
-| `sc_gotoend.svg` | `cmd/sc_gotoend.svg` | `.uno:gotoend` | gotoend | Comando .uno:gotoend (ver código fuente) |
-| `sc_gotopage.svg` | `cmd/sc_gotopage.svg` | `.uno:gotopage` | gotopage | Comando .uno:gotopage (ver código fuente) |
-| `sc_gotostartoftable.svg` | `cmd/sc_gotostartoftable.svg` | `.uno:gotostartoftable` | gotostartoftable | Comando .uno:gotostartoftable (ver código fuente) |
-| `sc_grafblue.svg` | `cmd/sc_grafblue.svg` | `.uno:grafblue` | grafblue | Comando .uno:grafblue (ver código fuente) |
-| `sc_grafcontrast.svg` | `cmd/sc_grafcontrast.svg` | `.uno:grafcontrast` | grafcontrast | Comando .uno:grafcontrast (ver código fuente) |
-| `sc_grafgamma.svg` | `cmd/sc_grafgamma.svg` | `.uno:grafgamma` | grafgamma | Comando .uno:grafgamma (ver código fuente) |
-| `sc_grafgreen.svg` | `cmd/sc_grafgreen.svg` | `.uno:grafgreen` | grafgreen | Comando .uno:grafgreen (ver código fuente) |
-| `sc_grafluminance.svg` | `cmd/sc_grafluminance.svg` | `.uno:grafluminance` | grafluminance | Comando .uno:grafluminance (ver código fuente) |
-| `sc_grafred.svg` | `cmd/sc_grafred.svg` | `.uno:grafred` | grafred | Comando .uno:grafred (ver código fuente) |
-| `sc_graftransparence.svg` | `cmd/sc_graftransparence.svg` | `.uno:graftransparence` | graftransparence | Comando .uno:graftransparence (ver código fuente) |
-| `sc_graphic.svg` | `cmd/sc_graphic.svg` | `.uno:graphic` | graphic | Comando .uno:graphic (ver código fuente) |
-| `sc_graphicdialog.svg` | `cmd/sc_graphicdialog.svg` | `.uno:graphicdialog` | graphicdialog | Comando .uno:graphicdialog (ver código fuente) |
-| `sc_graphicfilterinvert.svg` | `cmd/sc_graphicfilterinvert.svg` | `.uno:graphicfilterinvert` | graphicfilterinvert | Comando .uno:graphicfilterinvert (ver código fuente) |
-| `sc_graphicfiltermosaic.svg` | `cmd/sc_graphicfiltermosaic.svg` | `.uno:graphicfiltermosaic` | graphicfiltermosaic | Comando .uno:graphicfiltermosaic (ver código fuente) |
-| `sc_graphicfilterpopart.svg` | `cmd/sc_graphicfilterpopart.svg` | `.uno:graphicfilterpopart` | graphicfilterpopart | Comando .uno:graphicfilterpopart (ver código fuente) |
-| `sc_graphicfilterrelief.svg` | `cmd/sc_graphicfilterrelief.svg` | `.uno:graphicfilterrelief` | graphicfilterrelief | Comando .uno:graphicfilterrelief (ver código fuente) |
-| `sc_graphicfilterremovenoise.svg` | `cmd/sc_graphicfilterremovenoise.svg` | `.uno:graphicfilterremovenoise` | graphicfilterremovenoise | Comando .uno:graphicfilterremovenoise (ver código fuente) |
-| `sc_graphicfiltersepia.svg` | `cmd/sc_graphicfiltersepia.svg` | `.uno:graphicfiltersepia` | graphicfiltersepia | Comando .uno:graphicfiltersepia (ver código fuente) |
-| `sc_graphicfiltersharpen.svg` | `cmd/sc_graphicfiltersharpen.svg` | `.uno:graphicfiltersharpen` | graphicfiltersharpen | Comando .uno:graphicfiltersharpen (ver código fuente) |
-| `sc_graphicfiltersmooth.svg` | `cmd/sc_graphicfiltersmooth.svg` | `.uno:graphicfiltersmooth` | graphicfiltersmooth | Comando .uno:graphicfiltersmooth (ver código fuente) |
-| `sc_graphicfiltersobel.svg` | `cmd/sc_graphicfiltersobel.svg` | `.uno:graphicfiltersobel` | graphicfiltersobel | Comando .uno:graphicfiltersobel (ver código fuente) |
-| `sc_graphicfiltersolarize.svg` | `cmd/sc_graphicfiltersolarize.svg` | `.uno:graphicfiltersolarize` | graphicfiltersolarize | Comando .uno:graphicfiltersolarize (ver código fuente) |
-| `sc_greatestheight.svg` | `cmd/sc_greatestheight.svg` | `.uno:greatestheight` | greatestheight | Comando .uno:greatestheight (ver código fuente) |
-| `sc_greatestwidth.svg` | `cmd/sc_greatestwidth.svg` | `.uno:greatestwidth` | greatestwidth | Comando .uno:greatestwidth (ver código fuente) |
-| `sc_griduse.svg` | `cmd/sc_griduse.svg` | `.uno:griduse` | griduse | Comando .uno:griduse (ver código fuente) |
-| `sc_gridvisible.svg` | `cmd/sc_gridvisible.svg` | `.uno:gridvisible` | gridvisible | Comando .uno:gridvisible (ver código fuente) |
-| `sc_group.svg` | `cmd/sc_group.svg` | `.uno:group` | group | Comando .uno:group (ver código fuente) |
-| `sc_groupbox.svg` | `cmd/sc_groupbox.svg` | `.uno:groupbox` | groupbox | Comando .uno:groupbox (ver código fuente) |
-| `sc_grow.svg` | `cmd/ko/sc_grow.svg` | `.uno:grow` | grow | Comando .uno:grow (ver código fuente) |
-| `sc_grow.svg` | `cmd/sc_grow.svg` | `.uno:grow` | grow | Comando .uno:grow (ver código fuente) |
-| `sc_halfsphere.svg` | `cmd/sc_halfsphere.svg` | `.uno:halfsphere` | halfsphere | Comando .uno:halfsphere (ver código fuente) |
-| `sc_handoutmode.svg` | `cmd/sc_handoutmode.svg` | `.uno:handoutmode` | handoutmode | Comando .uno:handoutmode (ver código fuente) |
-| `sc_hangingindent.svg` | `cmd/sc_hangingindent.svg` | `.uno:hangingindent` | hangingindent | Comando .uno:hangingindent (ver código fuente) |
-| `sc_heading1parastyle.svg` | `cmd/sc_heading1parastyle.svg` | `.uno:heading1parastyle` | heading1parastyle | Comando .uno:heading1parastyle (ver código fuente) |
-| `sc_heading2parastyle.svg` | `cmd/sc_heading2parastyle.svg` | `.uno:heading2parastyle` | heading2parastyle | Comando .uno:heading2parastyle (ver código fuente) |
-| `sc_heading3parastyle.svg` | `cmd/sc_heading3parastyle.svg` | `.uno:heading3parastyle` | heading3parastyle | Comando .uno:heading3parastyle (ver código fuente) |
-| `sc_heading4parastyle.svg` | `cmd/sc_heading4parastyle.svg` | `.uno:heading4parastyle` | heading4parastyle | Comando .uno:heading4parastyle (ver código fuente) |
-| `sc_heading5parastyle.svg` | `cmd/sc_heading5parastyle.svg` | `.uno:heading5parastyle` | heading5parastyle | Comando .uno:heading5parastyle (ver código fuente) |
-| `sc_heading6parastyle.svg` | `cmd/sc_heading6parastyle.svg` | `.uno:heading6parastyle` | heading6parastyle | Comando .uno:heading6parastyle (ver código fuente) |
-| `sc_helpindex.svg` | `cmd/sc_helpindex.svg` | `.uno:helpindex` | helpindex | Comando .uno:helpindex (ver código fuente) |
-| `sc_helplinesmove.svg` | `cmd/sc_helplinesmove.svg` | `.uno:helplinesmove` | helplinesmove | Comando .uno:helplinesmove (ver código fuente) |
-| `sc_helplinesuse.svg` | `cmd/sc_helplinesuse.svg` | `.uno:helplinesuse` | helplinesuse | Comando .uno:helplinesuse (ver código fuente) |
-| `sc_helplinesvisible.svg` | `cmd/sc_helplinesvisible.svg` | `.uno:helplinesvisible` | helplinesvisible | Comando .uno:helplinesvisible (ver código fuente) |
-| `sc_hfixedline.svg` | `cmd/sc_hfixedline.svg` | `.uno:hfixedline` | hfixedline | Comando .uno:hfixedline (ver código fuente) |
-| `sc_hide.svg` | `cmd/sc_hide.svg` | `.uno:hide` | hide | Comando .uno:hide (ver código fuente) |
-| `sc_hideallnotes.svg` | `cmd/sc_hideallnotes.svg` | `.uno:hideallnotes` | hideallnotes | Comando .uno:hideallnotes (ver código fuente) |
-| `sc_hidecolumn.svg` | `cmd/sc_hidecolumn.svg` | `.uno:hidecolumn` | hidecolumn | Comando .uno:hidecolumn (ver código fuente) |
-| `sc_hidedetail.svg` | `cmd/sc_hidedetail.svg` | `.uno:hidedetail` | hidedetail | Comando .uno:hidedetail (ver código fuente) |
-| `sc_hidenote.svg` | `cmd/sc_hidenote.svg` | `.uno:hidenote` | hidenote | Comando .uno:hidenote (ver código fuente) |
-| `sc_hiderow.svg` | `cmd/sc_hiderow.svg` | `.uno:hiderow` | hiderow | Comando .uno:hiderow (ver código fuente) |
-| `sc_hideslide.svg` | `cmd/sc_hideslide.svg` | `.uno:hideslide` | hideslide | Comando .uno:hideslide (ver código fuente) |
-| `sc_hidewhitespace.svg` | `cmd/sc_hidewhitespace.svg` | `.uno:hidewhitespace` | hidewhitespace | Comando .uno:hidewhitespace (ver código fuente) |
-| `sc_hscrollbar.svg` | `cmd/sc_hscrollbar.svg` | `.uno:hscrollbar` | hscrollbar | Comando .uno:hscrollbar (ver código fuente) |
-| `sc_hyphenate.svg` | `cmd/sc_hyphenate.svg` | `.uno:hyphenate` | hyphenate | Comando .uno:hyphenate (ver código fuente) |
-| `sc_iconsetformatdialog.svg` | `cmd/sc_iconsetformatdialog.svg` | `.uno:iconsetformatdialog` | iconsetformatdialog | Comando .uno:iconsetformatdialog (ver código fuente) |
-| `sc_imagebutton.svg` | `cmd/sc_imagebutton.svg` | `.uno:imagebutton` | imagebutton | Comando .uno:imagebutton (ver código fuente) |
-| `sc_imagecontrol.svg` | `cmd/sc_imagecontrol.svg` | `.uno:imagecontrol` | imagecontrol | Comando .uno:imagecontrol (ver código fuente) |
-| `sc_imagemapdialog.svg` | `cmd/sc_imagemapdialog.svg` | `.uno:imagemapdialog` | imagemapdialog | Comando .uno:imagemapdialog (ver código fuente) |
-| `sc_importdialog.svg` | `cmd/sc_importdialog.svg` | `.uno:importdialog` | importdialog | Comando .uno:importdialog (ver código fuente) |
-| `sc_importfromfile.svg` | `cmd/sc_importfromfile.svg` | `.uno:importfromfile` | importfromfile | Comando .uno:importfromfile (ver código fuente) |
-| `sc_incrementindent.svg` | `cmd/sc_incrementindent.svg` | `.uno:incrementindent` | incrementindent | Comando .uno:incrementindent (ver código fuente) |
-| `sc_incrementlevel.svg` | `cmd/sc_incrementlevel.svg` | `.uno:incrementlevel` | incrementlevel | Comando .uno:incrementlevel (ver código fuente) |
-| `sc_incrementsublevels.svg` | `cmd/sc_incrementsublevels.svg` | `.uno:incrementsublevels` | incrementsublevels | Comando .uno:incrementsublevels (ver código fuente) |
-| `sc_inscellsctrl.svg` | `cmd/sc_inscellsctrl.svg` | `.uno:inscellsctrl` | inscellsctrl | Comando .uno:inscellsctrl (ver código fuente) |
-| `sc_insert.svg` | `cmd/sc_insert.svg` | `.uno:insert` | insert | Comando .uno:insert (ver código fuente) |
-| `sc_insertauthoritiesentry.svg` | `cmd/sc_insertauthoritiesentry.svg` | `.uno:insertauthoritiesentry` | insertauthoritiesentry | Comando .uno:insertauthoritiesentry (ver código fuente) |
-| `sc_insertbookmark.svg` | `cmd/sc_insertbookmark.svg` | `.uno:insertbookmark` | insertbookmark | Comando .uno:insertbookmark (ver código fuente) |
-| `sc_insertbreak.svg` | `cmd/sc_insertbreak.svg` | `.uno:insertbreak` | insertbreak | Comando .uno:insertbreak (ver código fuente) |
-| `sc_insertcaptiondialog.svg` | `cmd/sc_insertcaptiondialog.svg` | `.uno:insertcaptiondialog` | insertcaptiondialog | Comando .uno:insertcaptiondialog (ver código fuente) |
-| `sc_insertcellsdown.svg` | `cmd/sc_insertcellsdown.svg` | `.uno:insertcellsdown` | insertcellsdown | Comando .uno:insertcellsdown (ver código fuente) |
-| `sc_insertcellsright.svg` | `cmd/sc_insertcellsright.svg` | `.uno:insertcellsright` | insertcellsright | Comando .uno:insertcellsright (ver código fuente) |
-| `sc_insertcolumnbreak.svg` | `cmd/sc_insertcolumnbreak.svg` | `.uno:insertcolumnbreak` | insertcolumnbreak | Comando .uno:insertcolumnbreak (ver código fuente) |
-| `sc_insertcolumnsafter.svg` | `cmd/sc_insertcolumnsafter.svg` | `.uno:insertcolumnsafter` | insertcolumnsafter | Comando .uno:insertcolumnsafter (ver código fuente) |
-| `sc_insertcolumnsbefore.svg` | `cmd/sc_insertcolumnsbefore.svg` | `.uno:insertcolumnsbefore` | insertcolumnsbefore | Comando .uno:insertcolumnsbefore (ver código fuente) |
-| `sc_insertdoc.svg` | `cmd/sc_insertdoc.svg` | `.uno:insertdoc` | insertdoc | Comando .uno:insertdoc (ver código fuente) |
-| `sc_insertdraw.svg` | `cmd/sc_insertdraw.svg` | `.uno:insertdraw` | insertdraw | Comando .uno:insertdraw (ver código fuente) |
-| `sc_insertendnote.svg` | `cmd/sc_insertendnote.svg` | `.uno:insertendnote` | insertendnote | Comando .uno:insertendnote (ver código fuente) |
-| `sc_insertenvelope.svg` | `cmd/sc_insertenvelope.svg` | `.uno:insertenvelope` | insertenvelope | Comando .uno:insertenvelope (ver código fuente) |
-| `sc_insertexternaldatasource.svg` | `cmd/sc_insertexternaldatasource.svg` | `.uno:insertexternaldatasource` | insertexternaldatasource | Comando .uno:insertexternaldatasource (ver código fuente) |
-| `sc_insertfieldctrl.svg` | `cmd/sc_insertfieldctrl.svg` | `.uno:insertfieldctrl` | insertfieldctrl | Comando .uno:insertfieldctrl (ver código fuente) |
-| `sc_insertfixedtext.svg` | `cmd/sc_insertfixedtext.svg` | `.uno:insertfixedtext` | insertfixedtext | Comando .uno:insertfixedtext (ver código fuente) |
-| `sc_insertfooter.svg` | `cmd/sc_insertfooter.svg` | `.uno:insertfooter` | insertfooter | Comando .uno:insertfooter (ver código fuente) |
-| `sc_insertfootnote.svg` | `cmd/sc_insertfootnote.svg` | `.uno:insertfootnote` | insertfootnote | Comando .uno:insertfootnote (ver código fuente) |
-| `sc_insertframe.svg` | `cmd/sc_insertframe.svg` | `.uno:insertframe` | insertframe | Comando .uno:insertframe (ver código fuente) |
-| `sc_insertgraphic.svg` | `cmd/sc_insertgraphic.svg` | `.uno:insertgraphic` | insertgraphic | Comando .uno:insertgraphic (ver código fuente) |
-| `sc_insertheader.svg` | `cmd/sc_insertheader.svg` | `.uno:insertheader` | insertheader | Comando .uno:insertheader (ver código fuente) |
-| `sc_inserthyperlink.svg` | `cmd/sc_inserthyperlink.svg` | `.uno:inserthyperlink` | inserthyperlink | Comando .uno:inserthyperlink (ver código fuente) |
-| `sc_inserthyperlinkcontrol.svg` | `cmd/sc_inserthyperlinkcontrol.svg` | `.uno:inserthyperlinkcontrol` | inserthyperlinkcontrol | Comando .uno:inserthyperlinkcontrol (ver código fuente) |
-| `sc_insertindexesentry.svg` | `cmd/sc_insertindexesentry.svg` | `.uno:insertindexesentry` | insertindexesentry | Comando .uno:insertindexesentry (ver código fuente) |
-| `sc_insertlinebreak.svg` | `cmd/sc_insertlinebreak.svg` | `.uno:insertlinebreak` | insertlinebreak | Comando .uno:insertlinebreak (ver código fuente) |
-| `sc_insertmasterpage.svg` | `cmd/sc_insertmasterpage.svg` | `.uno:insertmasterpage` | insertmasterpage | Comando .uno:insertmasterpage (ver código fuente) |
-| `sc_insertmath.svg` | `cmd/sc_insertmath.svg` | `.uno:insertmath` | insertmath | Comando .uno:insertmath (ver código fuente) |
-| `sc_insertmenutitles.svg` | `cmd/sc_insertmenutitles.svg` | `.uno:insertmenutitles` | insertmenutitles | Comando .uno:insertmenutitles (ver código fuente) |
-| `sc_insertmultiindex.svg` | `cmd/sc_insertmultiindex.svg` | `.uno:insertmultiindex` | insertmultiindex | Comando .uno:insertmultiindex (ver código fuente) |
-| `sc_insertneutralparagraph.svg` | `cmd/rltb/sc_insertneutralparagraph.svg` | `.uno:insertneutralparagraph` | insertneutralparagraph | Comando .uno:insertneutralparagraph (ver código fuente) |
-| `sc_insertneutralparagraph.svg` | `cmd/sc_insertneutralparagraph.svg` | `.uno:insertneutralparagraph` | insertneutralparagraph | Comando .uno:insertneutralparagraph (ver código fuente) |
-| `sc_insertobject.svg` | `cmd/sc_insertobject.svg` | `.uno:insertobject` | insertobject | Comando .uno:insertobject (ver código fuente) |
-| `sc_insertobjectfloatingframe.svg` | `cmd/sc_insertobjectfloatingframe.svg` | `.uno:insertobjectfloatingframe` | insertobjectfloatingframe | Comando .uno:insertobjectfloatingframe (ver código fuente) |
-| `sc_insertpage.svg` | `cmd/sc_insertpage.svg` | `.uno:insertpage` | insertpage | Comando .uno:insertpage (ver código fuente) |
-| `sc_insertpagebreak.svg` | `cmd/sc_insertpagebreak.svg` | `.uno:insertpagebreak` | insertpagebreak | Comando .uno:insertpagebreak (ver código fuente) |
-| `sc_insertpagecountfield.svg` | `cmd/sc_insertpagecountfield.svg` | `.uno:insertpagecountfield` | insertpagecountfield | Comando .uno:insertpagecountfield (ver código fuente) |
-| `sc_insertpagenumberfield.svg` | `cmd/sc_insertpagenumberfield.svg` | `.uno:insertpagenumberfield` | insertpagenumberfield | Comando .uno:insertpagenumberfield (ver código fuente) |
-| `sc_insertplugin.svg` | `cmd/sc_insertplugin.svg` | `.uno:insertplugin` | insertplugin | Comando .uno:insertplugin (ver código fuente) |
-| `sc_insertreferencefield.svg` | `cmd/sc_insertreferencefield.svg` | `.uno:insertreferencefield` | insertreferencefield | Comando .uno:insertreferencefield (ver código fuente) |
-| `sc_insertrowbreak.svg` | `cmd/sc_insertrowbreak.svg` | `.uno:insertrowbreak` | insertrowbreak | Comando .uno:insertrowbreak (ver código fuente) |
-| `sc_insertrowsafter.svg` | `cmd/sc_insertrowsafter.svg` | `.uno:insertrowsafter` | insertrowsafter | Comando .uno:insertrowsafter (ver código fuente) |
-| `sc_insertrowsbefore.svg` | `cmd/sc_insertrowsbefore.svg` | `.uno:insertrowsbefore` | insertrowsbefore | Comando .uno:insertrowsbefore (ver código fuente) |
-| `sc_insertsection.svg` | `cmd/sc_insertsection.svg` | `.uno:insertsection` | insertsection | Comando .uno:insertsection (ver código fuente) |
-| `sc_insertslide.svg` | `cmd/sc_insertslide.svg` | `.uno:insertslide` | insertslide | Comando .uno:insertslide (ver código fuente) |
-| `sc_insertslidecountfield.svg` | `cmd/sc_insertslidecountfield.svg` | `.uno:insertslidecountfield` | insertslidecountfield | Comando .uno:insertslidecountfield (ver código fuente) |
-| `sc_insertslidenumberfield.svg` | `cmd/sc_insertslidenumberfield.svg` | `.uno:insertslidenumberfield` | insertslidenumberfield | Comando .uno:insertslidenumberfield (ver código fuente) |
-| `sc_insertslidetitlefield.svg` | `cmd/sc_insertslidetitlefield.svg` | `.uno:insertslidetitlefield` | insertslidetitlefield | Comando .uno:insertslidetitlefield (ver código fuente) |
-| `sc_insertsound.svg` | `cmd/sc_insertsound.svg` | `.uno:insertsound` | insertsound | Comando .uno:insertsound (ver código fuente) |
-| `sc_insertspreadsheet.svg` | `cmd/sc_insertspreadsheet.svg` | `.uno:insertspreadsheet` | insertspreadsheet | Comando .uno:insertspreadsheet (ver código fuente) |
-| `sc_insertsymbol.svg` | `cmd/sc_insertsymbol.svg` | `.uno:insertsymbol` | insertsymbol | Comando .uno:insertsymbol (ver código fuente) |
-| `sc_inserttable.svg` | `cmd/sc_inserttable.svg` | `.uno:inserttable` | inserttable | Comando .uno:inserttable (ver código fuente) |
-| `sc_inserttitlefield.svg` | `cmd/sc_inserttitlefield.svg` | `.uno:inserttitlefield` | inserttitlefield | Comando .uno:inserttitlefield (ver código fuente) |
-| `sc_inserttopicfield.svg` | `cmd/sc_inserttopicfield.svg` | `.uno:inserttopicfield` | inserttopicfield | Comando .uno:inserttopicfield (ver código fuente) |
-| `sc_inserttreecontrol.svg` | `cmd/sc_inserttreecontrol.svg` | `.uno:inserttreecontrol` | inserttreecontrol | Comando .uno:inserttreecontrol (ver código fuente) |
-| `sc_insertvideo.svg` | `cmd/sc_insertvideo.svg` | `.uno:insertvideo` | insertvideo | Comando .uno:insertvideo (ver código fuente) |
-| `sc_inspectordeck.svg` | `cmd/sc_inspectordeck.svg` | `.uno:inspectordeck` | inspectordeck | Comando .uno:inspectordeck (ver código fuente) |
-| `sc_interactivegradient.svg` | `cmd/sc_interactivegradient.svg` | `.uno:interactivegradient` | interactivegradient | Comando .uno:interactivegradient (ver código fuente) |
-| `sc_interactivetransparence.svg` | `cmd/sc_interactivetransparence.svg` | `.uno:interactivetransparence` | interactivetransparence | Comando .uno:interactivetransparence (ver código fuente) |
-| `sc_intersect.svg` | `cmd/sc_intersect.svg` | `.uno:intersect` | intersect | Comando .uno:intersect (ver código fuente) |
-| `sc_italic.svg` | `cmd/de/sc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (ver código fuente) |
-| `sc_italic.svg` | `cmd/hu/sc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (ver código fuente) |
-| `sc_italic.svg` | `cmd/it/sc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (ver código fuente) |
-| `sc_italic.svg` | `cmd/km/sc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (ver código fuente) |
-| `sc_italic.svg` | `cmd/ko/sc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (ver código fuente) |
-| `sc_italic.svg` | `cmd/sc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (ver código fuente) |
-| `sc_italic.svg` | `cmd/sl/sc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (ver código fuente) |
-| `sc_italic.svg` | `cmd/tr/sc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (ver código fuente) |
-| `sc_jumpdownthislevel.svg` | `cmd/rltb/sc_jumpdownthislevel.svg` | `.uno:jumpdownthislevel` | jumpdownthislevel | Comando .uno:jumpdownthislevel (ver código fuente) |
-| `sc_jumpdownthislevel.svg` | `cmd/sc_jumpdownthislevel.svg` | `.uno:jumpdownthislevel` | jumpdownthislevel | Comando .uno:jumpdownthislevel (ver código fuente) |
-| `sc_jumpupthislevel.svg` | `cmd/rltb/sc_jumpupthislevel.svg` | `.uno:jumpupthislevel` | jumpupthislevel | Comando .uno:jumpupthislevel (ver código fuente) |
-| `sc_jumpupthislevel.svg` | `cmd/sc_jumpupthislevel.svg` | `.uno:jumpupthislevel` | jumpupthislevel | Comando .uno:jumpupthislevel (ver código fuente) |
-| `sc_label.svg` | `cmd/sc_label.svg` | `.uno:label` | label | Comando .uno:label (ver código fuente) |
-| `sc_lastrecord.svg` | `cmd/sc_lastrecord.svg` | `.uno:lastrecord` | lastrecord | Comando .uno:lastrecord (ver código fuente) |
-| `sc_leaveallgroups.svg` | `cmd/sc_leaveallgroups.svg` | `.uno:leaveallgroups` | leaveallgroups | Comando .uno:leaveallgroups (ver código fuente) |
-| `sc_leavegroup.svg` | `cmd/sc_leavegroup.svg` | `.uno:leavegroup` | leavegroup | Comando .uno:leavegroup (ver código fuente) |
-| `sc_legend.svg` | `cmd/sc_legend.svg` | `.uno:legend` | legend | Comando .uno:legend (ver código fuente) |
-| `sc_librelogo-clearscreen.svg` | `cmd/sc_librelogo-clearscreen.svg` | `.uno:librelogo-clearscreen` | librelogo-clearscreen | Comando .uno:librelogo-clearscreen (ver código fuente) |
-| `sc_librelogo-home.svg` | `cmd/sc_librelogo-home.svg` | `.uno:librelogo-home` | librelogo-home | Comando .uno:librelogo-home (ver código fuente) |
-| `sc_librelogo-left.svg` | `cmd/sc_librelogo-left.svg` | `.uno:librelogo-left` | librelogo-left | Comando .uno:librelogo-left (ver código fuente) |
-| `sc_librelogo-right.svg` | `cmd/sc_librelogo-right.svg` | `.uno:librelogo-right` | librelogo-right | Comando .uno:librelogo-right (ver código fuente) |
-| `sc_line.svg` | `cmd/sc_line.svg` | `.uno:line` | line | Comando .uno:line (ver código fuente) |
-| `sc_line_diagonal.svg` | `cmd/sc_line_diagonal.svg` | `.uno:line_diagonal` | line_diagonal | Comando .uno:line_diagonal (ver código fuente) |
-| `sc_linearrowcircle.svg` | `cmd/sc_linearrowcircle.svg` | `.uno:linearrowcircle` | linearrowcircle | Comando .uno:linearrowcircle (ver código fuente) |
-| `sc_linearrowend.svg` | `cmd/sc_linearrowend.svg` | `.uno:linearrowend` | linearrowend | Comando .uno:linearrowend (ver código fuente) |
-| `sc_linearrows.svg` | `cmd/sc_linearrows.svg` | `.uno:linearrows` | linearrows | Comando .uno:linearrows (ver código fuente) |
-| `sc_linearrowsquare.svg` | `cmd/sc_linearrowsquare.svg` | `.uno:linearrowsquare` | linearrowsquare | Comando .uno:linearrowsquare (ver código fuente) |
-| `sc_linearrowstart.svg` | `cmd/sc_linearrowstart.svg` | `.uno:linearrowstart` | linearrowstart | Comando .uno:linearrowstart (ver código fuente) |
-| `sc_linecirclearrow.svg` | `cmd/sc_linecirclearrow.svg` | `.uno:linecirclearrow` | linecirclearrow | Comando .uno:linecirclearrow (ver código fuente) |
-| `sc_lineendstyle.svg` | `cmd/sc_lineendstyle.svg` | `.uno:lineendstyle` | lineendstyle | Comando .uno:lineendstyle (ver código fuente) |
-| `sc_linenumberdialog.svg` | `cmd/ar/sc_linenumberdialog.svg` | `.uno:linenumberdialog` | linenumberdialog | Comando .uno:linenumberdialog (ver código fuente) |
-| `sc_linenumberdialog.svg` | `cmd/sc_linenumberdialog.svg` | `.uno:linenumberdialog` | linenumberdialog | Comando .uno:linenumberdialog (ver código fuente) |
-| `sc_linenumberingdialog.svg` | `cmd/ar/sc_linenumberingdialog.svg` | `.uno:linenumberingdialog` | linenumberingdialog | Comando .uno:linenumberingdialog (ver código fuente) |
-| `sc_linenumberingdialog.svg` | `cmd/sc_linenumberingdialog.svg` | `.uno:linenumberingdialog` | linenumberingdialog | Comando .uno:linenumberingdialog (ver código fuente) |
-| `sc_linesquarearrow.svg` | `cmd/sc_linesquarearrow.svg` | `.uno:linesquarearrow` | linesquarearrow | Comando .uno:linesquarearrow (ver código fuente) |
-| `sc_linestyle.svg` | `cmd/sc_linestyle.svg` | `.uno:linestyle` | linestyle | Comando .uno:linestyle (ver código fuente) |
-| `sc_linewidth.svg` | `cmd/sc_linewidth.svg` | `.uno:linewidth` | linewidth | Comando .uno:linewidth (ver código fuente) |
-| `sc_list_remove.svg` | `cmd/sc_list_remove.svg` | `.uno:list_remove` | list_remove | Comando .uno:list_remove (ver código fuente) |
-| `sc_listbox.svg` | `cmd/sc_listbox.svg` | `.uno:listbox` | listbox | Comando .uno:listbox (ver código fuente) |
-| `sc_loadbasic.svg` | `cmd/sc_loadbasic.svg` | `.uno:loadbasic` | loadbasic | Comando .uno:loadbasic (ver código fuente) |
-| `sc_lock.svg` | `cmd/sc_lock.svg` | `.uno:lock` | lock | Comando .uno:lock (ver código fuente) |
-| `sc_macrorecorder.svg` | `cmd/sc_macrorecorder.svg` | `.uno:macrorecorder` | macrorecorder | Comando .uno:macrorecorder (ver código fuente) |
-| `sc_mailmergecreatedocuments.svg` | `cmd/sc_mailmergecreatedocuments.svg` | `.uno:mailmergecreatedocuments` | mailmergecreatedocuments | Comando .uno:mailmergecreatedocuments (ver código fuente) |
-| `sc_mailmergeemaildocuments.svg` | `cmd/sc_mailmergeemaildocuments.svg` | `.uno:mailmergeemaildocuments` | mailmergeemaildocuments | Comando .uno:mailmergeemaildocuments (ver código fuente) |
-| `sc_mailmergeexcludeentry.svg` | `cmd/sc_mailmergeexcludeentry.svg` | `.uno:mailmergeexcludeentry` | mailmergeexcludeentry | Comando .uno:mailmergeexcludeentry (ver código fuente) |
-| `sc_mailmergeprintdocuments.svg` | `cmd/sc_mailmergeprintdocuments.svg` | `.uno:mailmergeprintdocuments` | mailmergeprintdocuments | Comando .uno:mailmergeprintdocuments (ver código fuente) |
-| `sc_mailmergesavedocuments.svg` | `cmd/sc_mailmergesavedocuments.svg` | `.uno:mailmergesavedocuments` | mailmergesavedocuments | Comando .uno:mailmergesavedocuments (ver código fuente) |
-| `sc_mailmergewizard.svg` | `cmd/sc_mailmergewizard.svg` | `.uno:mailmergewizard` | mailmergewizard | Comando .uno:mailmergewizard (ver código fuente) |
-| `sc_managebreakpoints.svg` | `cmd/sc_managebreakpoints.svg` | `.uno:managebreakpoints` | managebreakpoints | Comando .uno:managebreakpoints (ver código fuente) |
-| `sc_managelanguage.svg` | `cmd/sc_managelanguage.svg` | `.uno:managelanguage` | managelanguage | Comando .uno:managelanguage (ver código fuente) |
-| `sc_managexmlsource.svg` | `cmd/sc_managexmlsource.svg` | `.uno:managexmlsource` | managexmlsource | Comando .uno:managexmlsource (ver código fuente) |
-| `sc_marks.svg` | `cmd/sc_marks.svg` | `.uno:marks` | marks | Comando .uno:marks (ver código fuente) |
-| `sc_masterlayouts.svg` | `cmd/sc_masterlayouts.svg` | `.uno:masterlayouts` | masterlayouts | Comando .uno:masterlayouts (ver código fuente) |
-| `sc_masterpage.svg` | `cmd/sc_masterpage.svg` | `.uno:masterpage` | masterpage | Comando .uno:masterpage (ver código fuente) |
-| `sc_matchgroup.svg` | `cmd/sc_matchgroup.svg` | `.uno:matchgroup` | matchgroup | Comando .uno:matchgroup (ver código fuente) |
-| `sc_measureline.svg` | `cmd/sc_measureline.svg` | `.uno:measureline` | measureline | Comando .uno:measureline (ver código fuente) |
-| `sc_mediamute.svg` | `cmd/sc_mediamute.svg` | `.uno:mediamute` | mediamute | Comando .uno:mediamute (ver código fuente) |
-| `sc_mediapause.svg` | `cmd/sc_mediapause.svg` | `.uno:mediapause` | mediapause | Comando .uno:mediapause (ver código fuente) |
-| `sc_mediarepeat.svg` | `cmd/sc_mediarepeat.svg` | `.uno:mediarepeat` | mediarepeat | Comando .uno:mediarepeat (ver código fuente) |
-| `sc_menubar.svg` | `cmd/sc_menubar.svg` | `.uno:menubar` | menubar | Comando .uno:menubar (ver código fuente) |
-| `sc_merge.svg` | `cmd/sc_merge.svg` | `.uno:merge` | merge | Comando .uno:merge (ver código fuente) |
-| `sc_mergecells.svg` | `cmd/sc_mergecells.svg` | `.uno:mergecells` | mergecells | Comando .uno:mergecells (ver código fuente) |
-| `sc_mergedialog.svg` | `cmd/sc_mergedialog.svg` | `.uno:mergedialog` | mergedialog | Comando .uno:mergedialog (ver código fuente) |
-| `sc_mergedocuments.svg` | `cmd/sc_mergedocuments.svg` | `.uno:mergedocuments` | mergedocuments | Comando .uno:mergedocuments (ver código fuente) |
-| `sc_mergetable.svg` | `cmd/sc_mergetable.svg` | `.uno:mergetable` | mergetable | Comando .uno:mergetable (ver código fuente) |
-| `sc_mirror.svg` | `cmd/sc_mirror.svg` | `.uno:mirror` | mirror | Comando .uno:mirror (ver código fuente) |
-| `sc_mirrorvert.svg` | `cmd/sc_mirrorvert.svg` | `.uno:mirrorvert` | mirrorvert | Comando .uno:mirrorvert (ver código fuente) |
-| `sc_modifyframe.svg` | `cmd/sc_modifyframe.svg` | `.uno:modifyframe` | modifyframe | Comando .uno:modifyframe (ver código fuente) |
-| `sc_moduledialog.svg` | `cmd/sc_moduledialog.svg` | `.uno:moduledialog` | moduledialog | Comando .uno:moduledialog (ver código fuente) |
-| `sc_morecontrols.svg` | `cmd/sc_morecontrols.svg` | `.uno:morecontrols` | morecontrols | Comando .uno:morecontrols (ver código fuente) |
-| `sc_morphing.svg` | `cmd/sc_morphing.svg` | `.uno:morphing` | morphing | Comando .uno:morphing (ver código fuente) |
-| `sc_move.svg` | `cmd/sc_move.svg` | `.uno:move` | move | Comando .uno:move (ver código fuente) |
-| `sc_movedown.svg` | `cmd/sc_movedown.svg` | `.uno:movedown` | movedown | Comando .uno:movedown (ver código fuente) |
-| `sc_movedownsubitems.svg` | `cmd/sc_movedownsubitems.svg` | `.uno:movedownsubitems` | movedownsubitems | Comando .uno:movedownsubitems (ver código fuente) |
-| `sc_movepagefirst.svg` | `cmd/sc_movepagefirst.svg` | `.uno:movepagefirst` | movepagefirst | Comando .uno:movepagefirst (ver código fuente) |
-| `sc_movepagelast.svg` | `cmd/sc_movepagelast.svg` | `.uno:movepagelast` | movepagelast | Comando .uno:movepagelast (ver código fuente) |
-| `sc_moveup.svg` | `cmd/sc_moveup.svg` | `.uno:moveup` | moveup | Comando .uno:moveup (ver código fuente) |
-| `sc_moveupsubitems.svg` | `cmd/sc_moveupsubitems.svg` | `.uno:moveupsubitems` | moveupsubitems | Comando .uno:moveupsubitems (ver código fuente) |
-| `sc_name.svg` | `cmd/sc_name.svg` | `.uno:name` | name | Comando .uno:name (ver código fuente) |
-| `sc_navigationbar.svg` | `cmd/sc_navigationbar.svg` | `.uno:navigationbar` | navigationbar | Comando .uno:navigationbar (ver código fuente) |
-| `sc_navigator.svg` | `cmd/sc_navigator.svg` | `.uno:navigator` | navigator | Comando .uno:navigator (ver código fuente) |
-| `sc_neutralcellstyles.svg` | `cmd/sc_neutralcellstyles.svg` | `.uno:neutralcellstyles` | neutralcellstyles | Comando .uno:neutralcellstyles (ver código fuente) |
-| `sc_newarrangement.svg` | `cmd/sc_newarrangement.svg` | `.uno:newarrangement` | newarrangement | Comando .uno:newarrangement (ver código fuente) |
-| `sc_newdoc.svg` | `cmd/sc_newdoc.svg` | `.uno:newdoc` | newdoc | Comando .uno:newdoc (ver código fuente) |
-| `sc_newhtmldoc.svg` | `cmd/sc_newhtmldoc.svg` | `.uno:newhtmldoc` | newhtmldoc | Comando .uno:newhtmldoc (ver código fuente) |
-| `sc_newrecord.svg` | `cmd/ar/sc_newrecord.svg` | `.uno:newrecord` | newrecord | Comando .uno:newrecord (ver código fuente) |
-| `sc_newrecord.svg` | `cmd/sc_newrecord.svg` | `.uno:newrecord` | newrecord | Comando .uno:newrecord (ver código fuente) |
-| `sc_newwindow.svg` | `cmd/sc_newwindow.svg` | `.uno:newwindow` | newwindow | Comando .uno:newwindow (ver código fuente) |
-| `sc_nextannotation.svg` | `cmd/sc_nextannotation.svg` | `.uno:nextannotation` | nextannotation | Comando .uno:nextannotation (ver código fuente) |
-| `sc_nextrecord.svg` | `cmd/sc_nextrecord.svg` | `.uno:nextrecord` | nextrecord | Comando .uno:nextrecord (ver código fuente) |
-| `sc_nexttrackedchange.svg` | `cmd/sc_nexttrackedchange.svg` | `.uno:nexttrackedchange` | nexttrackedchange | Comando .uno:nexttrackedchange (ver código fuente) |
-| `sc_normalmultipanegui.svg` | `cmd/sc_normalmultipanegui.svg` | `.uno:normalmultipanegui` | normalmultipanegui | Comando .uno:normalmultipanegui (ver código fuente) |
-| `sc_normalviewmode.svg` | `cmd/sc_normalviewmode.svg` | `.uno:normalviewmode` | normalviewmode | Comando .uno:normalviewmode (ver código fuente) |
-| `sc_notesmasterpage.svg` | `cmd/sc_notesmasterpage.svg` | `.uno:notesmasterpage` | notesmasterpage | Comando .uno:notesmasterpage (ver código fuente) |
-| `sc_notesmode.svg` | `cmd/sc_notesmode.svg` | `.uno:notesmode` | notesmode | Comando .uno:notesmode (ver código fuente) |
-| `sc_numberformatcurrency.svg` | `cmd/sc_numberformatcurrency.svg` | `.uno:numberformatcurrency` | numberformatcurrency | Comando .uno:numberformatcurrency (ver código fuente) |
-| `sc_numberformatdate.svg` | `cmd/sc_numberformatdate.svg` | `.uno:numberformatdate` | numberformatdate | Comando .uno:numberformatdate (ver código fuente) |
-| `sc_numberformatdecdecimals.svg` | `cmd/de/sc_numberformatdecdecimals.svg` | `.uno:numberformatdecdecimals` | numberformatdecdecimals | Comando .uno:numberformatdecdecimals (ver código fuente) |
-| `sc_numberformatdecdecimals.svg` | `cmd/sc_numberformatdecdecimals.svg` | `.uno:numberformatdecdecimals` | numberformatdecdecimals | Comando .uno:numberformatdecdecimals (ver código fuente) |
-| `sc_numberformatdecimal.svg` | `cmd/de/sc_numberformatdecimal.svg` | `.uno:numberformatdecimal` | numberformatdecimal | Comando .uno:numberformatdecimal (ver código fuente) |
-| `sc_numberformatdecimal.svg` | `cmd/sc_numberformatdecimal.svg` | `.uno:numberformatdecimal` | numberformatdecimal | Comando .uno:numberformatdecimal (ver código fuente) |
-| `sc_numberformatincdecimals.svg` | `cmd/de/sc_numberformatincdecimals.svg` | `.uno:numberformatincdecimals` | numberformatincdecimals | Comando .uno:numberformatincdecimals (ver código fuente) |
-| `sc_numberformatincdecimals.svg` | `cmd/sc_numberformatincdecimals.svg` | `.uno:numberformatincdecimals` | numberformatincdecimals | Comando .uno:numberformatincdecimals (ver código fuente) |
-| `sc_numberformatpercent.svg` | `cmd/sc_numberformatpercent.svg` | `.uno:numberformatpercent` | numberformatpercent | Comando .uno:numberformatpercent (ver código fuente) |
-| `sc_numberformatscientific.svg` | `cmd/sc_numberformatscientific.svg` | `.uno:numberformatscientific` | numberformatscientific | Comando .uno:numberformatscientific (ver código fuente) |
-| `sc_numberformatstandard.svg` | `cmd/sc_numberformatstandard.svg` | `.uno:numberformatstandard` | numberformatstandard | Comando .uno:numberformatstandard (ver código fuente) |
-| `sc_numberformatthousands.svg` | `cmd/de/sc_numberformatthousands.svg` | `.uno:numberformatthousands` | numberformatthousands | Comando .uno:numberformatthousands (ver código fuente) |
-| `sc_numberformatthousands.svg` | `cmd/sc_numberformatthousands.svg` | `.uno:numberformatthousands` | numberformatthousands | Comando .uno:numberformatthousands (ver código fuente) |
-| `sc_numberformattime.svg` | `cmd/sc_numberformattime.svg` | `.uno:numberformattime` | numberformattime | Comando .uno:numberformattime (ver código fuente) |
-| `sc_numberingstart.svg` | `cmd/rltb/sc_numberingstart.svg` | `.uno:numberingstart` | numberingstart | Comando .uno:numberingstart (ver código fuente) |
-| `sc_numberingstart.svg` | `cmd/sc_numberingstart.svg` | `.uno:numberingstart` | numberingstart | Comando .uno:numberingstart (ver código fuente) |
-| `sc_objectalignleft.svg` | `cmd/sc_objectalignleft.svg` | `.uno:objectalignleft` | objectalignleft | Comando .uno:objectalignleft (ver código fuente) |
-| `sc_objectalignright.svg` | `cmd/sc_objectalignright.svg` | `.uno:objectalignright` | objectalignright | Comando .uno:objectalignright (ver código fuente) |
-| `sc_objectbackone.svg` | `cmd/sc_objectbackone.svg` | `.uno:objectbackone` | objectbackone | Comando .uno:objectbackone (ver código fuente) |
-| `sc_objectcatalog.svg` | `cmd/sc_objectcatalog.svg` | `.uno:objectcatalog` | objectcatalog | Comando .uno:objectcatalog (ver código fuente) |
-| `sc_objectforwardone.svg` | `cmd/sc_objectforwardone.svg` | `.uno:objectforwardone` | objectforwardone | Comando .uno:objectforwardone (ver código fuente) |
-| `sc_objectposition.svg` | `cmd/sc_objectposition.svg` | `.uno:objectposition` | objectposition | Comando .uno:objectposition (ver código fuente) |
-| `sc_objecttitledescription.svg` | `cmd/sc_objecttitledescription.svg` | `.uno:objecttitledescription` | objecttitledescription | Comando .uno:objecttitledescription (ver código fuente) |
-| `sc_ok.svg` | `cmd/sc_ok.svg` | `.uno:ok` | ok | Comando .uno:ok (ver código fuente) |
-| `sc_open.svg` | `cmd/sc_open.svg` | `.uno:open` | open | Comando .uno:open (ver código fuente) |
-| `sc_openreadonly.svg` | `cmd/sc_openreadonly.svg` | `.uno:openreadonly` | openreadonly | Comando .uno:openreadonly (ver código fuente) |
-| `sc_openremote.svg` | `cmd/sc_openremote.svg` | `.uno:openremote` | openremote | Comando .uno:openremote (ver código fuente) |
-| `sc_opentemplate.svg` | `cmd/sc_opentemplate.svg` | `.uno:opentemplate` | opentemplate | Comando .uno:opentemplate (ver código fuente) |
-| `sc_optimizetable.svg` | `cmd/sc_optimizetable.svg` | `.uno:optimizetable` | optimizetable | Comando .uno:optimizetable (ver código fuente) |
-| `sc_optionstreedialog.svg` | `cmd/sc_optionstreedialog.svg` | `.uno:optionstreedialog` | optionstreedialog | Comando .uno:optionstreedialog (ver código fuente) |
-| `sc_orientation.svg` | `cmd/sc_orientation.svg` | `.uno:orientation` | orientation | Comando .uno:orientation (ver código fuente) |
-| `sc_outlinebullet.svg` | `cmd/rltb/sc_outlinebullet.svg` | `.uno:outlinebullet` | outlinebullet | Comando .uno:outlinebullet (ver código fuente) |
-| `sc_outlinebullet.svg` | `cmd/sc_outlinebullet.svg` | `.uno:outlinebullet` | outlinebullet | Comando .uno:outlinebullet (ver código fuente) |
-| `sc_outlinecollapse.svg` | `cmd/sc_outlinecollapse.svg` | `.uno:outlinecollapse` | outlinecollapse | Comando .uno:outlinecollapse (ver código fuente) |
-| `sc_outlinecollapseall.svg` | `cmd/sc_outlinecollapseall.svg` | `.uno:outlinecollapseall` | outlinecollapseall | Comando .uno:outlinecollapseall (ver código fuente) |
-| `sc_outlineexpand.svg` | `cmd/sc_outlineexpand.svg` | `.uno:outlineexpand` | outlineexpand | Comando .uno:outlineexpand (ver código fuente) |
-| `sc_outlineexpandall.svg` | `cmd/sc_outlineexpandall.svg` | `.uno:outlineexpandall` | outlineexpandall | Comando .uno:outlineexpandall (ver código fuente) |
-| `sc_outlinefont.svg` | `cmd/ko/sc_outlinefont.svg` | `.uno:outlinefont` | outlinefont | Comando .uno:outlinefont (ver código fuente) |
-| `sc_outlinefont.svg` | `cmd/sc_outlinefont.svg` | `.uno:outlinefont` | outlinefont | Comando .uno:outlinefont (ver código fuente) |
-| `sc_outlineformat.svg` | `cmd/sc_outlineformat.svg` | `.uno:outlineformat` | outlineformat | Comando .uno:outlineformat (ver código fuente) |
-| `sc_outlinemode.svg` | `cmd/sc_outlinemode.svg` | `.uno:outlinemode` | outlinemode | Comando .uno:outlinemode (ver código fuente) |
-| `sc_outputqualityblackwhite.svg` | `cmd/sc_outputqualityblackwhite.svg` | `.uno:outputqualityblackwhite` | outputqualityblackwhite | Comando .uno:outputqualityblackwhite (ver código fuente) |
-| `sc_outputqualitygrayscale.svg` | `cmd/sc_outputqualitygrayscale.svg` | `.uno:outputqualitygrayscale` | outputqualitygrayscale | Comando .uno:outputqualitygrayscale (ver código fuente) |
-| `sc_overline.svg` | `cmd/ko/sc_overline.svg` | `.uno:overline` | overline | Comando .uno:overline (ver código fuente) |
-| `sc_overline.svg` | `cmd/sc_overline.svg` | `.uno:overline` | overline | Comando .uno:overline (ver código fuente) |
-| `sc_pagebreakmode.svg` | `cmd/sc_pagebreakmode.svg` | `.uno:pagebreakmode` | pagebreakmode | Comando .uno:pagebreakmode (ver código fuente) |
-| `sc_pagecolumntype.svg` | `cmd/sc_pagecolumntype.svg` | `.uno:pagecolumntype` | pagecolumntype | Comando .uno:pagecolumntype (ver código fuente) |
-| `sc_pagedialog.svg` | `cmd/sc_pagedialog.svg` | `.uno:pagedialog` | pagedialog | Comando .uno:pagedialog (ver código fuente) |
-| `sc_pagemargin.svg` | `cmd/sc_pagemargin.svg` | `.uno:pagemargin` | pagemargin | Comando .uno:pagemargin (ver código fuente) |
-| `sc_pagemode.svg` | `cmd/sc_pagemode.svg` | `.uno:pagemode` | pagemode | Comando .uno:pagemode (ver código fuente) |
-| `sc_pagesetup.svg` | `cmd/sc_pagesetup.svg` | `.uno:pagesetup` | pagesetup | Comando .uno:pagesetup (ver código fuente) |
-| `sc_paragraphdialog.svg` | `cmd/sc_paragraphdialog.svg` | `.uno:paragraphdialog` | paragraphdialog | Comando .uno:paragraphdialog (ver código fuente) |
-| `sc_paralefttoright.svg` | `cmd/sc_paralefttoright.svg` | `.uno:paralefttoright` | paralefttoright | Comando .uno:paralefttoright (ver código fuente) |
-| `sc_pararighttoleft.svg` | `cmd/sc_pararighttoleft.svg` | `.uno:pararighttoleft` | pararighttoleft | Comando .uno:pararighttoleft (ver código fuente) |
-| `sc_paraspacedecrease.svg` | `cmd/sc_paraspacedecrease.svg` | `.uno:paraspacedecrease` | paraspacedecrease | Comando .uno:paraspacedecrease (ver código fuente) |
-| `sc_paraspaceincrease.svg` | `cmd/sc_paraspaceincrease.svg` | `.uno:paraspaceincrease` | paraspaceincrease | Comando .uno:paraspaceincrease (ver código fuente) |
-| `sc_paste.svg` | `cmd/sc_paste.svg` | `.uno:paste` | paste | Comando .uno:paste (ver código fuente) |
-| `sc_pasteaslink.svg` | `cmd/sc_pasteaslink.svg` | `.uno:pasteaslink` | pasteaslink | Comando .uno:pasteaslink (ver código fuente) |
-| `sc_pasteonlyformula.svg` | `cmd/sc_pasteonlyformula.svg` | `.uno:pasteonlyformula` | pasteonlyformula | Comando .uno:pasteonlyformula (ver código fuente) |
-| `sc_pasteonlytext.svg` | `cmd/sc_pasteonlytext.svg` | `.uno:pasteonlytext` | pasteonlytext | Comando .uno:pasteonlytext (ver código fuente) |
-| `sc_pasteonlyvalue.svg` | `cmd/sc_pasteonlyvalue.svg` | `.uno:pasteonlyvalue` | pasteonlyvalue | Comando .uno:pasteonlyvalue (ver código fuente) |
-| `sc_pastespecial.svg` | `cmd/sc_pastespecial.svg` | `.uno:pastespecial` | pastespecial | Comando .uno:pastespecial (ver código fuente) |
-| `sc_pastetransposed.svg` | `cmd/sc_pastetransposed.svg` | `.uno:pastetransposed` | pastetransposed | Comando .uno:pastetransposed (ver código fuente) |
-| `sc_pasteunformatted.svg` | `cmd/sc_pasteunformatted.svg` | `.uno:pasteunformatted` | pasteunformatted | Comando .uno:pasteunformatted (ver código fuente) |
-| `sc_patternfield.svg` | `cmd/sc_patternfield.svg` | `.uno:patternfield` | patternfield | Comando .uno:patternfield (ver código fuente) |
-| `sc_photoalbumdialog.svg` | `cmd/sc_photoalbumdialog.svg` | `.uno:photoalbumdialog` | photoalbumdialog | Comando .uno:photoalbumdialog (ver código fuente) |
-| `sc_pickthrough.svg` | `cmd/sc_pickthrough.svg` | `.uno:pickthrough` | pickthrough | Comando .uno:pickthrough (ver código fuente) |
-| `sc_pie.svg` | `cmd/sc_pie.svg` | `.uno:pie` | pie | Comando .uno:pie (ver código fuente) |
-| `sc_pie_unfilled.svg` | `cmd/sc_pie_unfilled.svg` | `.uno:pie_unfilled` | pie_unfilled | Comando .uno:pie_unfilled (ver código fuente) |
-| `sc_polygon.svg` | `cmd/sc_polygon.svg` | `.uno:polygon` | polygon | Comando .uno:polygon (ver código fuente) |
-| `sc_polygon_diagonal.svg` | `cmd/sc_polygon_diagonal.svg` | `.uno:polygon_diagonal` | polygon_diagonal | Comando .uno:polygon_diagonal (ver código fuente) |
-| `sc_polygon_diagonal_unfilled.svg` | `cmd/sc_polygon_diagonal_unfilled.svg` | `.uno:polygon_diagonal_unfilled` | polygon_diagonal_unfilled | Comando .uno:polygon_diagonal_unfilled (ver código fuente) |
-| `sc_polygon_unfilled.svg` | `cmd/sc_polygon_unfilled.svg` | `.uno:polygon_unfilled` | polygon_unfilled | Comando .uno:polygon_unfilled (ver código fuente) |
-| `sc_position.svg` | `cmd/sc_position.svg` | `.uno:position` | position | Comando .uno:position (ver código fuente) |
-| `sc_preformattedparastyle.svg` | `cmd/sc_preformattedparastyle.svg` | `.uno:preformattedparastyle` | preformattedparastyle | Comando .uno:preformattedparastyle (ver código fuente) |
-| `sc_presentation.svg` | `cmd/sc_presentation.svg` | `.uno:presentation` | presentation | Comando .uno:presentation (ver código fuente) |
-| `sc_presentationcurrentslide.svg` | `cmd/sc_presentationcurrentslide.svg` | `.uno:presentationcurrentslide` | presentationcurrentslide | Comando .uno:presentationcurrentslide (ver código fuente) |
-| `sc_presentationdialog.svg` | `cmd/sc_presentationdialog.svg` | `.uno:presentationdialog` | presentationdialog | Comando .uno:presentationdialog (ver código fuente) |
-| `sc_presentationlayout.svg` | `cmd/sc_presentationlayout.svg` | `.uno:presentationlayout` | presentationlayout | Comando .uno:presentationlayout (ver código fuente) |
-| `sc_presentationminimizer.svg` | `cmd/sc_presentationminimizer.svg` | `.uno:presentationminimizer` | presentationminimizer | Comando .uno:presentationminimizer (ver código fuente) |
-| `sc_previousannotation.svg` | `cmd/sc_previousannotation.svg` | `.uno:previousannotation` | previousannotation | Comando .uno:previousannotation (ver código fuente) |
-| `sc_previoustrackedchange.svg` | `cmd/sc_previoustrackedchange.svg` | `.uno:previoustrackedchange` | previoustrackedchange | Comando .uno:previoustrackedchange (ver código fuente) |
-| `sc_prevrecord.svg` | `cmd/sc_prevrecord.svg` | `.uno:prevrecord` | prevrecord | Comando .uno:prevrecord (ver código fuente) |
-| `sc_print.svg` | `cmd/sc_print.svg` | `.uno:print` | print | Comando .uno:print (ver código fuente) |
-| `sc_printdefault.svg` | `cmd/sc_printdefault.svg` | `.uno:printdefault` | printdefault | Comando .uno:printdefault (ver código fuente) |
-| `sc_printersetup.svg` | `cmd/sc_printersetup.svg` | `.uno:printersetup` | printersetup | Comando .uno:printersetup (ver código fuente) |
-| `sc_printlayout.svg` | `cmd/sc_printlayout.svg` | `.uno:printlayout` | printlayout | Comando .uno:printlayout (ver código fuente) |
-| `sc_printpreview.svg` | `cmd/sc_printpreview.svg` | `.uno:printpreview` | printpreview | Comando .uno:printpreview (ver código fuente) |
-| `sc_progressbar.svg` | `cmd/sc_progressbar.svg` | `.uno:progressbar` | progressbar | Comando .uno:progressbar (ver código fuente) |
-| `sc_protect.svg` | `cmd/sc_protect.svg` | `.uno:protect` | protect | Comando .uno:protect (ver código fuente) |
-| `sc_protectbookmarks.svg` | `cmd/sc_protectbookmarks.svg` | `.uno:protectbookmarks` | protectbookmarks | Comando .uno:protectbookmarks (ver código fuente) |
-| `sc_protectfields.svg` | `cmd/sc_protectfields.svg` | `.uno:protectfields` | protectfields | Comando .uno:protectfields (ver código fuente) |
-| `sc_protecttracechangemode.svg` | `cmd/sc_protecttracechangemode.svg` | `.uno:protecttracechangemode` | protecttracechangemode | Comando .uno:protecttracechangemode (ver código fuente) |
-| `sc_pushbutton.svg` | `cmd/sc_pushbutton.svg` | `.uno:pushbutton` | pushbutton | Comando .uno:pushbutton (ver código fuente) |
-| `sc_queryrename.svg` | `cmd/sc_queryrename.svg` | `.uno:queryrename` | queryrename | Comando .uno:queryrename (ver código fuente) |
-| `sc_quit.svg` | `cmd/sc_quit.svg` | `.uno:quit` | quit | Comando .uno:quit (ver código fuente) |
-| `sc_quotecharstyle.svg` | `cmd/sc_quotecharstyle.svg` | `.uno:quotecharstyle` | quotecharstyle | Comando .uno:quotecharstyle (ver código fuente) |
-| `sc_quoteparastyle.svg` | `cmd/sc_quoteparastyle.svg` | `.uno:quoteparastyle` | quoteparastyle | Comando .uno:quoteparastyle (ver código fuente) |
-| `sc_radiobutton.svg` | `cmd/sc_radiobutton.svg` | `.uno:radiobutton` | radiobutton | Comando .uno:radiobutton (ver código fuente) |
-| `sc_recalcpivottable.svg` | `cmd/sc_recalcpivottable.svg` | `.uno:recalcpivottable` | recalcpivottable | Comando .uno:recalcpivottable (ver código fuente) |
-| `sc_recentfilelist.svg` | `cmd/sc_recentfilelist.svg` | `.uno:recentfilelist` | recentfilelist | Comando .uno:recentfilelist (ver código fuente) |
-| `sc_recsave.svg` | `cmd/ar/sc_recsave.svg` | `.uno:recsave` | recsave | Comando .uno:recsave (ver código fuente) |
-| `sc_recsave.svg` | `cmd/sc_recsave.svg` | `.uno:recsave` | recsave | Comando .uno:recsave (ver código fuente) |
-| `sc_recsearch.svg` | `cmd/sc_recsearch.svg` | `.uno:recsearch` | recsearch | Comando .uno:recsearch (ver código fuente) |
-| `sc_rect.svg` | `cmd/sc_rect.svg` | `.uno:rect` | rect | Comando .uno:rect (ver código fuente) |
-| `sc_rect_rounded.svg` | `cmd/sc_rect_rounded.svg` | `.uno:rect_rounded` | rect_rounded | Comando .uno:rect_rounded (ver código fuente) |
-| `sc_rect_rounded_unfilled.svg` | `cmd/sc_rect_rounded_unfilled.svg` | `.uno:rect_rounded_unfilled` | rect_rounded_unfilled | Comando .uno:rect_rounded_unfilled (ver código fuente) |
-| `sc_rect_unfilled.svg` | `cmd/sc_rect_unfilled.svg` | `.uno:rect_unfilled` | rect_unfilled | Comando .uno:rect_unfilled (ver código fuente) |
-| `sc_redactdoc.svg` | `cmd/sc_redactdoc.svg` | `.uno:redactdoc` | redactdoc | Comando .uno:redactdoc (ver código fuente) |
-| `sc_redactedexportblack.svg` | `cmd/sc_redactedexportblack.svg` | `.uno:redactedexportblack` | redactedexportblack | Comando .uno:redactedexportblack (ver código fuente) |
-| `sc_redactedexportwhite.svg` | `cmd/sc_redactedexportwhite.svg` | `.uno:redactedexportwhite` | redactedexportwhite | Comando .uno:redactedexportwhite (ver código fuente) |
-| `sc_redo.svg` | `cmd/sc_redo.svg` | `.uno:redo` | redo | Comando .uno:redo (ver código fuente) |
-| `sc_refreshformcontrol.svg` | `cmd/sc_refreshformcontrol.svg` | `.uno:refreshformcontrol` | refreshformcontrol | Comando .uno:refreshformcontrol (ver código fuente) |
-| `sc_rehearsetimings.svg` | `cmd/sc_rehearsetimings.svg` | `.uno:rehearsetimings` | rehearsetimings | Comando .uno:rehearsetimings (ver código fuente) |
-| `sc_rejectalltrackedchanges.svg` | `cmd/sc_rejectalltrackedchanges.svg` | `.uno:rejectalltrackedchanges` | rejectalltrackedchanges | Comando .uno:rejectalltrackedchanges (ver código fuente) |
-| `sc_rejecttrackedchange.svg` | `cmd/sc_rejecttrackedchange.svg` | `.uno:rejecttrackedchange` | rejecttrackedchange | Comando .uno:rejecttrackedchange (ver código fuente) |
-| `sc_rejecttrackedchangetonext.svg` | `cmd/sc_rejecttrackedchangetonext.svg` | `.uno:rejecttrackedchangetonext` | rejecttrackedchangetonext | Comando .uno:rejecttrackedchangetonext (ver código fuente) |
-| `sc_reload.svg` | `cmd/sc_reload.svg` | `.uno:reload` | reload | Comando .uno:reload (ver código fuente) |
-| `sc_remove.svg` | `cmd/sc_remove.svg` | `.uno:remove` | remove | Comando .uno:remove (ver código fuente) |
-| `sc_removebullets.svg` | `cmd/rltb/sc_removebullets.svg` | `.uno:removebullets` | removebullets | Comando .uno:removebullets (ver código fuente) |
-| `sc_removebullets.svg` | `cmd/sc_removebullets.svg` | `.uno:removebullets` | removebullets | Comando .uno:removebullets (ver código fuente) |
-| `sc_removefiltersort.svg` | `cmd/sc_removefiltersort.svg` | `.uno:removefiltersort` | removefiltersort | Comando .uno:removefiltersort (ver código fuente) |
-| `sc_removehyperlink.svg` | `cmd/sc_removehyperlink.svg` | `.uno:removehyperlink` | removehyperlink | Comando .uno:removehyperlink (ver código fuente) |
-| `sc_removetableof.svg` | `cmd/sc_removetableof.svg` | `.uno:removetableof` | removetableof | Comando .uno:removetableof (ver código fuente) |
-| `sc_renamemasterpage.svg` | `cmd/sc_renamemasterpage.svg` | `.uno:renamemasterpage` | renamemasterpage | Comando .uno:renamemasterpage (ver código fuente) |
-| `sc_renameobject.svg` | `cmd/sc_renameobject.svg` | `.uno:renameobject` | renameobject | Comando .uno:renameobject (ver código fuente) |
-| `sc_renamepage.svg` | `cmd/sc_renamepage.svg` | `.uno:renamepage` | renamepage | Comando .uno:renamepage (ver código fuente) |
-| `sc_renameslide.svg` | `cmd/sc_renameslide.svg` | `.uno:renameslide` | renameslide | Comando .uno:renameslide (ver código fuente) |
-| `sc_repeat.svg` | `cmd/sc_repeat.svg` | `.uno:repeat` | repeat | Comando .uno:repeat (ver código fuente) |
-| `sc_replycomment.svg` | `cmd/sc_replycomment.svg` | `.uno:replycomment` | replycomment | Comando .uno:replycomment (ver código fuente) |
-| `sc_reportnavigator.svg` | `cmd/sc_reportnavigator.svg` | `.uno:reportnavigator` | reportnavigator | Comando .uno:reportnavigator (ver código fuente) |
-| `sc_resetattributes.svg` | `cmd/ko/sc_resetattributes.svg` | `.uno:resetattributes` | resetattributes | Comando .uno:resetattributes (ver código fuente) |
-| `sc_resetattributes.svg` | `cmd/sc_resetattributes.svg` | `.uno:resetattributes` | resetattributes | Comando .uno:resetattributes (ver código fuente) |
-| `sc_reverseorder.svg` | `cmd/sc_reverseorder.svg` | `.uno:reverseorder` | reverseorder | Comando .uno:reverseorder (ver código fuente) |
-| `sc_romanliststyle.svg` | `cmd/ar/sc_romanliststyle.svg` | `.uno:romanliststyle` | romanliststyle | Comando .uno:romanliststyle (ver código fuente) |
-| `sc_romanliststyle.svg` | `cmd/sc_romanliststyle.svg` | `.uno:romanliststyle` | romanliststyle | Comando .uno:romanliststyle (ver código fuente) |
-| `sc_romanlowliststyle.svg` | `cmd/ar/sc_romanlowliststyle.svg` | `.uno:romanlowliststyle` | romanlowliststyle | Comando .uno:romanlowliststyle (ver código fuente) |
-| `sc_romanlowliststyle.svg` | `cmd/sc_romanlowliststyle.svg` | `.uno:romanlowliststyle` | romanlowliststyle | Comando .uno:romanlowliststyle (ver código fuente) |
-| `sc_rotateleft.svg` | `cmd/sc_rotateleft.svg` | `.uno:rotateleft` | rotateleft | Comando .uno:rotateleft (ver código fuente) |
-| `sc_rotateright.svg` | `cmd/sc_rotateright.svg` | `.uno:rotateright` | rotateright | Comando .uno:rotateright (ver código fuente) |
-| `sc_ruler.svg` | `cmd/sc_ruler.svg` | `.uno:ruler` | ruler | Comando .uno:ruler (ver código fuente) |
-| `sc_runbasic.svg` | `cmd/sc_runbasic.svg` | `.uno:runbasic` | runbasic | Comando .uno:runbasic (ver código fuente) |
-| `sc_runmacro.svg` | `cmd/sc_runmacro.svg` | `.uno:runmacro` | runmacro | Comando .uno:runmacro (ver código fuente) |
-| `sc_save.svg` | `cmd/sc_save.svg` | `.uno:save` | save | Comando .uno:save (ver código fuente) |
-| `sc_saveacopy.svg` | `cmd/sc_saveacopy.svg` | `.uno:saveacopy` | saveacopy | Comando .uno:saveacopy (ver código fuente) |
-| `sc_saveall.svg` | `cmd/sc_saveall.svg` | `.uno:saveall` | saveall | Comando .uno:saveall (ver código fuente) |
-| `sc_saveas.svg` | `cmd/sc_saveas.svg` | `.uno:saveas` | saveas | Comando .uno:saveas (ver código fuente) |
-| `sc_saveasremote.svg` | `cmd/sc_saveasremote.svg` | `.uno:saveasremote` | saveasremote | Comando .uno:saveasremote (ver código fuente) |
-| `sc_saveastemplate.svg` | `cmd/sc_saveastemplate.svg` | `.uno:saveastemplate` | saveastemplate | Comando .uno:saveastemplate (ver código fuente) |
-| `sc_savebackground.svg` | `cmd/sc_savebackground.svg` | `.uno:savebackground` | savebackground | Comando .uno:savebackground (ver código fuente) |
-| `sc_savebasicas.svg` | `cmd/sc_savebasicas.svg` | `.uno:savebasicas` | savebasicas | Comando .uno:savebasicas (ver código fuente) |
-| `sc_sbaexecutesql.svg` | `cmd/sc_sbaexecutesql.svg` | `.uno:sbaexecutesql` | sbaexecutesql | Comando .uno:sbaexecutesql (ver código fuente) |
-| `sc_sbanativesql.svg` | `cmd/sc_sbanativesql.svg` | `.uno:sbanativesql` | sbanativesql | Comando .uno:sbanativesql (ver código fuente) |
-| `sc_scaletext.svg` | `cmd/ko/sc_scaletext.svg` | `.uno:scaletext` | scaletext | Comando .uno:scaletext (ver código fuente) |
-| `sc_scaletext.svg` | `cmd/sc_scaletext.svg` | `.uno:scaletext` | scaletext | Comando .uno:scaletext (ver código fuente) |
-| `sc_scan.svg` | `cmd/sc_scan.svg` | `.uno:scan` | scan | Comando .uno:scan (ver código fuente) |
-| `sc_scriptorganizer.svg` | `cmd/sc_scriptorganizer.svg` | `.uno:scriptorganizer` | scriptorganizer | Comando .uno:scriptorganizer (ver código fuente) |
-| `sc_scrollbar.svg` | `cmd/sc_scrollbar.svg` | `.uno:scrollbar` | scrollbar | Comando .uno:scrollbar (ver código fuente) |
-| `sc_searchdialog.svg` | `cmd/sc_searchdialog.svg` | `.uno:searchdialog` | searchdialog | Comando .uno:searchdialog (ver código fuente) |
-| `sc_sectionshrink.svg` | `cmd/sc_sectionshrink.svg` | `.uno:sectionshrink` | sectionshrink | Comando .uno:sectionshrink (ver código fuente) |
-| `sc_sectionshrinkbottom.svg` | `cmd/sc_sectionshrinkbottom.svg` | `.uno:sectionshrinkbottom` | sectionshrinkbottom | Comando .uno:sectionshrinkbottom (ver código fuente) |
-| `sc_sectionshrinktop.svg` | `cmd/sc_sectionshrinktop.svg` | `.uno:sectionshrinktop` | sectionshrinktop | Comando .uno:sectionshrinktop (ver código fuente) |
-| `sc_selectall.svg` | `cmd/sc_selectall.svg` | `.uno:selectall` | selectall | Comando .uno:selectall (ver código fuente) |
-| `sc_selectbackground.svg` | `cmd/sc_selectbackground.svg` | `.uno:selectbackground` | selectbackground | Comando .uno:selectbackground (ver código fuente) |
-| `sc_selectdb.svg` | `cmd/sc_selectdb.svg` | `.uno:selectdb` | selectdb | Comando .uno:selectdb (ver código fuente) |
-| `sc_selectobject.svg` | `cmd/sc_selectobject.svg` | `.uno:selectobject` | selectobject | Comando .uno:selectobject (ver código fuente) |
-| `sc_selecttable.svg` | `cmd/sc_selecttable.svg` | `.uno:selecttable` | selecttable | Comando .uno:selecttable (ver código fuente) |
-| `sc_selecttables.svg` | `cmd/sc_selecttables.svg` | `.uno:selecttables` | selecttables | Comando .uno:selecttables (ver código fuente) |
-| `sc_sendfax.svg` | `cmd/sc_sendfax.svg` | `.uno:sendfax` | sendfax | Comando .uno:sendfax (ver código fuente) |
-| `sc_sendmail.svg` | `cmd/sc_sendmail.svg` | `.uno:sendmail` | sendmail | Comando .uno:sendmail (ver código fuente) |
-| `sc_sendtoback.svg` | `cmd/sc_sendtoback.svg` | `.uno:sendtoback` | sendtoback | Comando .uno:sendtoback (ver código fuente) |
-| `sc_setborderstyle.svg` | `cmd/sc_setborderstyle.svg` | `.uno:setborderstyle` | setborderstyle | Comando .uno:setborderstyle (ver código fuente) |
-| `sc_setdocumentproperties.svg` | `cmd/sc_setdocumentproperties.svg` | `.uno:setdocumentproperties` | setdocumentproperties | Comando .uno:setdocumentproperties (ver código fuente) |
-| `sc_setminimalcolumnwidth.svg` | `cmd/sc_setminimalcolumnwidth.svg` | `.uno:setminimalcolumnwidth` | setminimalcolumnwidth | Comando .uno:setminimalcolumnwidth (ver código fuente) |
-| `sc_setminimalrowheight.svg` | `cmd/sc_setminimalrowheight.svg` | `.uno:setminimalrowheight` | setminimalrowheight | Comando .uno:setminimalrowheight (ver código fuente) |
-| `sc_setobjecttobackground.svg` | `cmd/sc_setobjecttobackground.svg` | `.uno:setobjecttobackground` | setobjecttobackground | Comando .uno:setobjecttobackground (ver código fuente) |
-| `sc_setobjecttoforeground.svg` | `cmd/sc_setobjecttoforeground.svg` | `.uno:setobjecttoforeground` | setobjecttoforeground | Comando .uno:setobjecttoforeground (ver código fuente) |
-| `sc_setoptimalcolumnwidth.svg` | `cmd/sc_setoptimalcolumnwidth.svg` | `.uno:setoptimalcolumnwidth` | setoptimalcolumnwidth | Comando .uno:setoptimalcolumnwidth (ver código fuente) |
-| `sc_setoptimalrowheight.svg` | `cmd/sc_setoptimalrowheight.svg` | `.uno:setoptimalrowheight` | setoptimalrowheight | Comando .uno:setoptimalrowheight (ver código fuente) |
-| `sc_setoutline.svg` | `cmd/rltb/sc_setoutline.svg` | `.uno:setoutline` | setoutline | Comando .uno:setoutline (ver código fuente) |
-| `sc_setoutline.svg` | `cmd/sc_setoutline.svg` | `.uno:setoutline` | setoutline | Comando .uno:setoutline (ver código fuente) |
-| `sc_setreminder.svg` | `cmd/sc_setreminder.svg` | `.uno:setreminder` | setreminder | Comando .uno:setreminder (ver código fuente) |
-| `sc_shadowcursor.svg` | `cmd/sc_shadowcursor.svg` | `.uno:shadowcursor` | shadowcursor | Comando .uno:shadowcursor (ver código fuente) |
-| `sc_shadowed.svg` | `cmd/ko/sc_shadowed.svg` | `.uno:shadowed` | shadowed | Comando .uno:shadowed (ver código fuente) |
-| `sc_shadowed.svg` | `cmd/sc_shadowed.svg` | `.uno:shadowed` | shadowed | Comando .uno:shadowed (ver código fuente) |
-| `sc_sharedocument.svg` | `cmd/sc_sharedocument.svg` | `.uno:sharedocument` | sharedocument | Comando .uno:sharedocument (ver código fuente) |
-| `sc_shear.svg` | `cmd/sc_shear.svg` | `.uno:shear` | shear | Comando .uno:shear (ver código fuente) |
-| `sc_shell3d.svg` | `cmd/sc_shell3d.svg` | `.uno:shell3d` | shell3d | Comando .uno:shell3d (ver código fuente) |
-| `sc_shortcutkeysdialog.svg` | `cmd/sc_shortcutkeysdialog.svg` | `.uno:shortcutkeysdialog` | shortcutkeysdialog | Comando .uno:shortcutkeysdialog (ver código fuente) |
-| `sc_show.svg` | `cmd/sc_show.svg` | `.uno:show` | show | Comando .uno:show (ver código fuente) |
-| `sc_showannotations.svg` | `cmd/sc_showannotations.svg` | `.uno:showannotations` | showannotations | Comando .uno:showannotations (ver código fuente) |
-| `sc_showbookview.svg` | `cmd/sc_showbookview.svg` | `.uno:showbookview` | showbookview | Comando .uno:showbookview (ver código fuente) |
-| `sc_showcolumn.svg` | `cmd/sc_showcolumn.svg` | `.uno:showcolumn` | showcolumn | Comando .uno:showcolumn (ver código fuente) |
-| `sc_showdatanavigator.svg` | `cmd/sc_showdatanavigator.svg` | `.uno:showdatanavigator` | showdatanavigator | Comando .uno:showdatanavigator (ver código fuente) |
-| `sc_showdependents.svg` | `cmd/sc_showdependents.svg` | `.uno:showdependents` | showdependents | Comando .uno:showdependents (ver código fuente) |
-| `sc_showdetail.svg` | `cmd/sc_showdetail.svg` | `.uno:showdetail` | showdetail | Comando .uno:showdetail (ver código fuente) |
-| `sc_showerrors.svg` | `cmd/sc_showerrors.svg` | `.uno:showerrors` | showerrors | Comando .uno:showerrors (ver código fuente) |
-| `sc_showfmexplorer.svg` | `cmd/sc_showfmexplorer.svg` | `.uno:showfmexplorer` | showfmexplorer | Comando .uno:showfmexplorer (ver código fuente) |
-| `sc_showinvalid.svg` | `cmd/sc_showinvalid.svg` | `.uno:showinvalid` | showinvalid | Comando .uno:showinvalid (ver código fuente) |
-| `sc_showmultiplepages.svg` | `cmd/sc_showmultiplepages.svg` | `.uno:showmultiplepages` | showmultiplepages | Comando .uno:showmultiplepages (ver código fuente) |
-| `sc_shownote.svg` | `cmd/sc_shownote.svg` | `.uno:shownote` | shownote | Comando .uno:shownote (ver código fuente) |
-| `sc_showprecedents.svg` | `cmd/sc_showprecedents.svg` | `.uno:showprecedents` | showprecedents | Comando .uno:showprecedents (ver código fuente) |
-| `sc_showrow.svg` | `cmd/sc_showrow.svg` | `.uno:showrow` | showrow | Comando .uno:showrow (ver código fuente) |
-| `sc_showsinglepage.svg` | `cmd/sc_showsinglepage.svg` | `.uno:showsinglepage` | showsinglepage | Comando .uno:showsinglepage (ver código fuente) |
-| `sc_showslide.svg` | `cmd/sc_showslide.svg` | `.uno:showslide` | showslide | Comando .uno:showslide (ver código fuente) |
-| `sc_showtoolbar.svg` | `cmd/sc_showtoolbar.svg` | `.uno:showtoolbar` | showtoolbar | Comando .uno:showtoolbar (ver código fuente) |
-| `sc_showtrackedchanges.svg` | `cmd/sc_showtrackedchanges.svg` | `.uno:showtrackedchanges` | showtrackedchanges | Comando .uno:showtrackedchanges (ver código fuente) |
-| `sc_showtwopages.svg` | `cmd/sc_showtwopages.svg` | `.uno:showtwopages` | showtwopages | Comando .uno:showtwopages (ver código fuente) |
-| `sc_showwhitespace.svg` | `cmd/sc_showwhitespace.svg` | `.uno:showwhitespace` | showwhitespace | Comando .uno:showwhitespace (ver código fuente) |
-| `sc_shrink.svg` | `cmd/ko/sc_shrink.svg` | `.uno:shrink` | shrink | Comando .uno:shrink (ver código fuente) |
-| `sc_shrink.svg` | `cmd/sc_shrink.svg` | `.uno:shrink` | shrink | Comando .uno:shrink (ver código fuente) |
-| `sc_sidebar.svg` | `cmd/sc_sidebar.svg` | `.uno:sidebar` | sidebar | Comando .uno:sidebar (ver código fuente) |
-| `sc_signature.svg` | `cmd/sc_signature.svg` | `.uno:signature` | signature | Comando .uno:signature (ver código fuente) |
-| `sc_signaturelinedialog.svg` | `cmd/sc_signaturelinedialog.svg` | `.uno:signaturelinedialog` | signaturelinedialog | Comando .uno:signaturelinedialog (ver código fuente) |
-| `sc_signpdf.svg` | `cmd/sc_signpdf.svg` | `.uno:signpdf` | signpdf | Comando .uno:signpdf (ver código fuente) |
-| `sc_size.svg` | `cmd/sc_size.svg` | `.uno:size` | size | Comando .uno:size (ver código fuente) |
-| `sc_slidechangewindow.svg` | `cmd/sc_slidechangewindow.svg` | `.uno:slidechangewindow` | slidechangewindow | Comando .uno:slidechangewindow (ver código fuente) |
-| `sc_slidemasterpage.svg` | `cmd/sc_slidemasterpage.svg` | `.uno:slidemasterpage` | slidemasterpage | Comando .uno:slidemasterpage (ver código fuente) |
-| `sc_slidesetup.svg` | `cmd/sc_slidesetup.svg` | `.uno:slidesetup` | slidesetup | Comando .uno:slidesetup (ver código fuente) |
-| `sc_smallcaps.svg` | `cmd/sc_smallcaps.svg` | `.uno:smallcaps` | smallcaps | Comando .uno:smallcaps (ver código fuente) |
-| `sc_smallestheight.svg` | `cmd/sc_smallestheight.svg` | `.uno:smallestheight` | smallestheight | Comando .uno:smallestheight (ver código fuente) |
-| `sc_smallestwidth.svg` | `cmd/sc_smallestwidth.svg` | `.uno:smallestwidth` | smallestwidth | Comando .uno:smallestwidth (ver código fuente) |
-| `sc_snapborder.svg` | `cmd/sc_snapborder.svg` | `.uno:snapborder` | snapborder | Comando .uno:snapborder (ver código fuente) |
-| `sc_snapframe.svg` | `cmd/sc_snapframe.svg` | `.uno:snapframe` | snapframe | Comando .uno:snapframe (ver código fuente) |
-| `sc_snappoints.svg` | `cmd/sc_snappoints.svg` | `.uno:snappoints` | snappoints | Comando .uno:snappoints (ver código fuente) |
-| `sc_solidcreate.svg` | `cmd/sc_solidcreate.svg` | `.uno:solidcreate` | solidcreate | Comando .uno:solidcreate (ver código fuente) |
-| `sc_solverdialog.svg` | `cmd/sc_solverdialog.svg` | `.uno:solverdialog` | solverdialog | Comando .uno:solverdialog (ver código fuente) |
-| `sc_sortascending.svg` | `cmd/ko/sc_sortascending.svg` | `.uno:sortascending` | sortascending | Comando .uno:sortascending (ver código fuente) |
-| `sc_sortascending.svg` | `cmd/sc_sortascending.svg` | `.uno:sortascending` | sortascending | Comando .uno:sortascending (ver código fuente) |
-| `sc_sortdescending.svg` | `cmd/ko/sc_sortdescending.svg` | `.uno:sortdescending` | sortdescending | Comando .uno:sortdescending (ver código fuente) |
-| `sc_sortdescending.svg` | `cmd/sc_sortdescending.svg` | `.uno:sortdescending` | sortdescending | Comando .uno:sortdescending (ver código fuente) |
-| `sc_sourcecharstyle.svg` | `cmd/sc_sourcecharstyle.svg` | `.uno:sourcecharstyle` | sourcecharstyle | Comando .uno:sourcecharstyle (ver código fuente) |
-| `sc_spacepara1.svg` | `cmd/sc_spacepara1.svg` | `.uno:spacepara1` | spacepara1 | Comando .uno:spacepara1 (ver código fuente) |
-| `sc_spacepara15.svg` | `cmd/sc_spacepara15.svg` | `.uno:spacepara15` | spacepara15 | Comando .uno:spacepara15 (ver código fuente) |
-| `sc_spacepara2.svg` | `cmd/sc_spacepara2.svg` | `.uno:spacepara2` | spacepara2 | Comando .uno:spacepara2 (ver código fuente) |
-| `sc_spacing.svg` | `cmd/sc_spacing.svg` | `.uno:spacing` | spacing | Comando .uno:spacing (ver código fuente) |
-| `sc_spelling.svg` | `cmd/sc_spelling.svg` | `.uno:spelling` | spelling | Comando .uno:spelling (ver código fuente) |
-| `sc_spellonline.svg` | `cmd/sc_spellonline.svg` | `.uno:spellonline` | spellonline | Comando .uno:spellonline (ver código fuente) |
-| `sc_sphere.svg` | `cmd/sc_sphere.svg` | `.uno:sphere` | sphere | Comando .uno:sphere (ver código fuente) |
-| `sc_spinbutton.svg` | `cmd/sc_spinbutton.svg` | `.uno:spinbutton` | spinbutton | Comando .uno:spinbutton (ver código fuente) |
-| `sc_splitcell.svg` | `cmd/sc_splitcell.svg` | `.uno:splitcell` | splitcell | Comando .uno:splitcell (ver código fuente) |
-| `sc_splittable.svg` | `cmd/sc_splittable.svg` | `.uno:splittable` | splittable | Comando .uno:splittable (ver código fuente) |
-| `sc_splitwindow.svg` | `cmd/sc_splitwindow.svg` | `.uno:splitwindow` | splitwindow | Comando .uno:splitwindow (ver código fuente) |
-| `sc_square.svg` | `cmd/sc_square.svg` | `.uno:square` | square | Comando .uno:square (ver código fuente) |
-| `sc_square_rounded.svg` | `cmd/sc_square_rounded.svg` | `.uno:square_rounded` | square_rounded | Comando .uno:square_rounded (ver código fuente) |
-| `sc_square_rounded_unfilled.svg` | `cmd/sc_square_rounded_unfilled.svg` | `.uno:square_rounded_unfilled` | square_rounded_unfilled | Comando .uno:square_rounded_unfilled (ver código fuente) |
-| `sc_square_unfilled.svg` | `cmd/sc_square_unfilled.svg` | `.uno:square_unfilled` | square_unfilled | Comando .uno:square_unfilled (ver código fuente) |
-| `sc_stackwindow.svg` | `cmd/sc_stackwindow.svg` | `.uno:stackwindow` | stackwindow | Comando .uno:stackwindow (ver código fuente) |
-| `sc_starshapes.bang.svg` | `cmd/sc_starshapes.bang.svg` | `.uno:starshapes.bang` | starshapes.bang | Comando .uno:starshapes.bang (ver código fuente) |
-| `sc_starshapes.concave-star6.svg` | `cmd/sc_starshapes.concave-star6.svg` | `.uno:starshapes.concave-star6` | starshapes.concave-star6 | Comando .uno:starshapes.concave-star6 (ver código fuente) |
-| `sc_starshapes.doorplate.svg` | `cmd/sc_starshapes.doorplate.svg` | `.uno:starshapes.doorplate` | starshapes.doorplate | Comando .uno:starshapes.doorplate (ver código fuente) |
-| `sc_starshapes.horizontal-scroll.svg` | `cmd/sc_starshapes.horizontal-scroll.svg` | `.uno:starshapes.horizontal-scroll` | starshapes.horizontal-scroll | Comando .uno:starshapes.horizontal-scroll (ver código fuente) |
-| `sc_starshapes.signet.svg` | `cmd/sc_starshapes.signet.svg` | `.uno:starshapes.signet` | starshapes.signet | Comando .uno:starshapes.signet (ver código fuente) |
-| `sc_starshapes.star12.svg` | `cmd/sc_starshapes.star12.svg` | `.uno:starshapes.star12` | starshapes.star12 | Comando .uno:starshapes.star12 (ver código fuente) |
-| `sc_starshapes.star24.svg` | `cmd/sc_starshapes.star24.svg` | `.uno:starshapes.star24` | starshapes.star24 | Comando .uno:starshapes.star24 (ver código fuente) |
-| `sc_starshapes.star4.svg` | `cmd/sc_starshapes.star4.svg` | `.uno:starshapes.star4` | starshapes.star4 | Comando .uno:starshapes.star4 (ver código fuente) |
-| `sc_starshapes.star5.svg` | `cmd/sc_starshapes.star5.svg` | `.uno:starshapes.star5` | starshapes.star5 | Comando .uno:starshapes.star5 (ver código fuente) |
-| `sc_starshapes.star6.svg` | `cmd/sc_starshapes.star6.svg` | `.uno:starshapes.star6` | starshapes.star6 | Comando .uno:starshapes.star6 (ver código fuente) |
-| `sc_starshapes.star8.svg` | `cmd/sc_starshapes.star8.svg` | `.uno:starshapes.star8` | starshapes.star8 | Comando .uno:starshapes.star8 (ver código fuente) |
-| `sc_starshapes.svg` | `cmd/sc_starshapes.svg` | `.uno:starshapes` | starshapes | Comando .uno:starshapes (ver código fuente) |
-| `sc_starshapes.vertical-scroll.svg` | `cmd/sc_starshapes.vertical-scroll.svg` | `.uno:starshapes.vertical-scroll` | starshapes.vertical-scroll | Comando .uno:starshapes.vertical-scroll (ver código fuente) |
-| `sc_statisticsmenu.svg` | `cmd/sc_statisticsmenu.svg` | `.uno:statisticsmenu` | statisticsmenu | Comando .uno:statisticsmenu (ver código fuente) |
-| `sc_strikeout.svg` | `cmd/ko/sc_strikeout.svg` | `.uno:strikeout` | strikeout | Comando .uno:strikeout (ver código fuente) |
-| `sc_strikeout.svg` | `cmd/sc_strikeout.svg` | `.uno:strikeout` | strikeout | Comando .uno:strikeout (ver código fuente) |
-| `sc_strongemphasischarstyle.svg` | `cmd/sc_strongemphasischarstyle.svg` | `.uno:strongemphasischarstyle` | strongemphasischarstyle | Comando .uno:strongemphasischarstyle (ver código fuente) |
-| `sc_styleapply.svg` | `cmd/sc_styleapply.svg` | `.uno:styleapply` | styleapply | Comando .uno:styleapply (ver código fuente) |
-| `sc_stylenewbyexample.svg` | `cmd/ko/sc_stylenewbyexample.svg` | `.uno:stylenewbyexample` | stylenewbyexample | Comando .uno:stylenewbyexample (ver código fuente) |
-| `sc_stylenewbyexample.svg` | `cmd/sc_stylenewbyexample.svg` | `.uno:stylenewbyexample` | stylenewbyexample | Comando .uno:stylenewbyexample (ver código fuente) |
-| `sc_styleupdatebyexample.svg` | `cmd/ko/sc_styleupdatebyexample.svg` | `.uno:styleupdatebyexample` | styleupdatebyexample | Comando .uno:styleupdatebyexample (ver código fuente) |
-| `sc_styleupdatebyexample.svg` | `cmd/sc_styleupdatebyexample.svg` | `.uno:styleupdatebyexample` | styleupdatebyexample | Comando .uno:styleupdatebyexample (ver código fuente) |
-| `sc_subscript.svg` | `cmd/sc_subscript.svg` | `.uno:subscript` | subscript | Comando .uno:subscript (ver código fuente) |
-| `sc_substract.svg` | `cmd/sc_substract.svg` | `.uno:substract` | substract | Comando .uno:substract (ver código fuente) |
-| `sc_subtitleparastyle.svg` | `cmd/sc_subtitleparastyle.svg` | `.uno:subtitleparastyle` | subtitleparastyle | Comando .uno:subtitleparastyle (ver código fuente) |
-| `sc_superscript.svg` | `cmd/sc_superscript.svg` | `.uno:superscript` | superscript | Comando .uno:superscript (ver código fuente) |
-| `sc_switchcontroldesignmode.svg` | `cmd/sc_switchcontroldesignmode.svg` | `.uno:switchcontroldesignmode` | switchcontroldesignmode | Comando .uno:switchcontroldesignmode (ver código fuente) |
-| `sc_switchxformsdesignmode.svg` | `cmd/sc_switchxformsdesignmode.svg` | `.uno:switchxformsdesignmode` | switchxformsdesignmode | Comando .uno:switchxformsdesignmode (ver código fuente) |
-| `sc_symbolshapes.brace-pair.svg` | `cmd/sc_symbolshapes.brace-pair.svg` | `.uno:symbolshapes.brace-pair` | symbolshapes.brace-pair | Comando .uno:symbolshapes.brace-pair (ver código fuente) |
-| `sc_symbolshapes.bracket-pair.svg` | `cmd/sc_symbolshapes.bracket-pair.svg` | `.uno:symbolshapes.bracket-pair` | symbolshapes.bracket-pair | Comando .uno:symbolshapes.bracket-pair (ver código fuente) |
-| `sc_symbolshapes.cloud.svg` | `cmd/sc_symbolshapes.cloud.svg` | `.uno:symbolshapes.cloud` | symbolshapes.cloud | Comando .uno:symbolshapes.cloud (ver código fuente) |
-| `sc_symbolshapes.diamond-bevel.svg` | `cmd/sc_symbolshapes.diamond-bevel.svg` | `.uno:symbolshapes.diamond-bevel` | symbolshapes.diamond-bevel | Comando .uno:symbolshapes.diamond-bevel (ver código fuente) |
-| `sc_symbolshapes.flower.svg` | `cmd/sc_symbolshapes.flower.svg` | `.uno:symbolshapes.flower` | symbolshapes.flower | Comando .uno:symbolshapes.flower (ver código fuente) |
-| `sc_symbolshapes.forbidden.svg` | `cmd/sc_symbolshapes.forbidden.svg` | `.uno:symbolshapes.forbidden` | symbolshapes.forbidden | Comando .uno:symbolshapes.forbidden (ver código fuente) |
-| `sc_symbolshapes.heart.svg` | `cmd/sc_symbolshapes.heart.svg` | `.uno:symbolshapes.heart` | symbolshapes.heart | Comando .uno:symbolshapes.heart (ver código fuente) |
-| `sc_symbolshapes.left-brace.svg` | `cmd/sc_symbolshapes.left-brace.svg` | `.uno:symbolshapes.left-brace` | symbolshapes.left-brace | Comando .uno:symbolshapes.left-brace (ver código fuente) |
-| `sc_symbolshapes.left-bracket.svg` | `cmd/sc_symbolshapes.left-bracket.svg` | `.uno:symbolshapes.left-bracket` | symbolshapes.left-bracket | Comando .uno:symbolshapes.left-bracket (ver código fuente) |
-| `sc_symbolshapes.lightning.svg` | `cmd/sc_symbolshapes.lightning.svg` | `.uno:symbolshapes.lightning` | symbolshapes.lightning | Comando .uno:symbolshapes.lightning (ver código fuente) |
-| `sc_symbolshapes.moon.svg` | `cmd/sc_symbolshapes.moon.svg` | `.uno:symbolshapes.moon` | symbolshapes.moon | Comando .uno:symbolshapes.moon (ver código fuente) |
-| `sc_symbolshapes.octagon-bevel.svg` | `cmd/sc_symbolshapes.octagon-bevel.svg` | `.uno:symbolshapes.octagon-bevel` | symbolshapes.octagon-bevel | Comando .uno:symbolshapes.octagon-bevel (ver código fuente) |
-| `sc_symbolshapes.puzzle.svg` | `cmd/sc_symbolshapes.puzzle.svg` | `.uno:symbolshapes.puzzle` | symbolshapes.puzzle | Comando .uno:symbolshapes.puzzle (ver código fuente) |
-| `sc_symbolshapes.quad-bevel.svg` | `cmd/sc_symbolshapes.quad-bevel.svg` | `.uno:symbolshapes.quad-bevel` | symbolshapes.quad-bevel | Comando .uno:symbolshapes.quad-bevel (ver código fuente) |
-| `sc_symbolshapes.right-brace.svg` | `cmd/sc_symbolshapes.right-brace.svg` | `.uno:symbolshapes.right-brace` | symbolshapes.right-brace | Comando .uno:symbolshapes.right-brace (ver código fuente) |
-| `sc_symbolshapes.right-bracket.svg` | `cmd/sc_symbolshapes.right-bracket.svg` | `.uno:symbolshapes.right-bracket` | symbolshapes.right-bracket | Comando .uno:symbolshapes.right-bracket (ver código fuente) |
-| `sc_symbolshapes.sun.svg` | `cmd/sc_symbolshapes.sun.svg` | `.uno:symbolshapes.sun` | symbolshapes.sun | Comando .uno:symbolshapes.sun (ver código fuente) |
-| `sc_symbolshapes.svg` | `cmd/sc_symbolshapes.svg` | `.uno:symbolshapes` | symbolshapes | Comando .uno:symbolshapes (ver código fuente) |
-| `sc_tabdialog.svg` | `cmd/sc_tabdialog.svg` | `.uno:tabdialog` | tabdialog | Comando .uno:tabdialog (ver código fuente) |
-| `sc_tabledeselectall.svg` | `cmd/sc_tabledeselectall.svg` | `.uno:tabledeselectall` | tabledeselectall | Comando .uno:tabledeselectall (ver código fuente) |
-| `sc_tabledesign.svg` | `cmd/sc_tabledesign.svg` | `.uno:tabledesign` | tabledesign | Comando .uno:tabledesign (ver código fuente) |
-| `sc_tabledialog.svg` | `cmd/sc_tabledialog.svg` | `.uno:tabledialog` | tabledialog | Comando .uno:tabledialog (ver código fuente) |
-| `sc_tablemodefix.svg` | `cmd/sc_tablemodefix.svg` | `.uno:tablemodefix` | tablemodefix | Comando .uno:tablemodefix (ver código fuente) |
-| `sc_tablemodefixprop.svg` | `cmd/sc_tablemodefixprop.svg` | `.uno:tablemodefixprop` | tablemodefixprop | Comando .uno:tablemodefixprop (ver código fuente) |
-| `sc_tablemodevariable.svg` | `cmd/sc_tablemodevariable.svg` | `.uno:tablemodevariable` | tablemodevariable | Comando .uno:tablemodevariable (ver código fuente) |
-| `sc_tablenumberformatdialog.svg` | `cmd/sc_tablenumberformatdialog.svg` | `.uno:tablenumberformatdialog` | tablenumberformatdialog | Comando .uno:tablenumberformatdialog (ver código fuente) |
-| `sc_tableselectall.svg` | `cmd/sc_tableselectall.svg` | `.uno:tableselectall` | tableselectall | Comando .uno:tableselectall (ver código fuente) |
-| `sc_templatemanager.svg` | `cmd/sc_templatemanager.svg` | `.uno:templatemanager` | templatemanager | Comando .uno:templatemanager (ver código fuente) |
-| `sc_testmode.svg` | `cmd/sc_testmode.svg` | `.uno:testmode` | testmode | Comando .uno:testmode (ver código fuente) |
-| `sc_text.svg` | `cmd/ko/sc_text.svg` | `.uno:text` | text | Comando .uno:text (ver código fuente) |
-| `sc_text.svg` | `cmd/sc_text.svg` | `.uno:text` | text | Comando .uno:text (ver código fuente) |
-| `sc_text_marquee.svg` | `cmd/ko/sc_text_marquee.svg` | `.uno:text_marquee` | text_marquee | Comando .uno:text_marquee (ver código fuente) |
-| `sc_text_marquee.svg` | `cmd/sc_text_marquee.svg` | `.uno:text_marquee` | text_marquee | Comando .uno:text_marquee (ver código fuente) |
-| `sc_textbodyparastyle.svg` | `cmd/sc_textbodyparastyle.svg` | `.uno:textbodyparastyle` | textbodyparastyle | Comando .uno:textbodyparastyle (ver código fuente) |
-| `sc_textdirectionlefttoright.svg` | `cmd/ko/sc_textdirectionlefttoright.svg` | `.uno:textdirectionlefttoright` | textdirectionlefttoright | Comando .uno:textdirectionlefttoright (ver código fuente) |
-| `sc_textdirectionlefttoright.svg` | `cmd/sc_textdirectionlefttoright.svg` | `.uno:textdirectionlefttoright` | textdirectionlefttoright | Comando .uno:textdirectionlefttoright (ver código fuente) |
-| `sc_textdirectiontoptobottom.svg` | `cmd/ko/sc_textdirectiontoptobottom.svg` | `.uno:textdirectiontoptobottom` | textdirectiontoptobottom | Comando .uno:textdirectiontoptobottom (ver código fuente) |
-| `sc_textdirectiontoptobottom.svg` | `cmd/sc_textdirectiontoptobottom.svg` | `.uno:textdirectiontoptobottom` | textdirectiontoptobottom | Comando .uno:textdirectiontoptobottom (ver código fuente) |
-| `sc_texttocolumns.svg` | `cmd/sc_texttocolumns.svg` | `.uno:texttocolumns` | texttocolumns | Comando .uno:texttocolumns (ver código fuente) |
-| `sc_thesaurus.svg` | `cmd/sc_thesaurus.svg` | `.uno:thesaurus` | thesaurus | Comando .uno:thesaurus (ver código fuente) |
-| `sc_timefield.svg` | `cmd/sc_timefield.svg` | `.uno:timefield` | timefield | Comando .uno:timefield (ver código fuente) |
-| `sc_titlepagedialog.svg` | `cmd/sc_titlepagedialog.svg` | `.uno:titlepagedialog` | titlepagedialog | Comando .uno:titlepagedialog (ver código fuente) |
-| `sc_titleparastyle.svg` | `cmd/sc_titleparastyle.svg` | `.uno:titleparastyle` | titleparastyle | Comando .uno:titleparastyle (ver código fuente) |
-| `sc_toggleanchortype.svg` | `cmd/sc_toggleanchortype.svg` | `.uno:toggleanchortype` | toggleanchortype | Comando .uno:toggleanchortype (ver código fuente) |
-| `sc_toggleaxistitle.svg` | `cmd/sc_toggleaxistitle.svg` | `.uno:toggleaxistitle` | toggleaxistitle | Comando .uno:toggleaxistitle (ver código fuente) |
-| `sc_togglebreakpoint.svg` | `cmd/sc_togglebreakpoint.svg` | `.uno:togglebreakpoint` | togglebreakpoint | Comando .uno:togglebreakpoint (ver código fuente) |
-| `sc_toggleformula.svg` | `cmd/sc_toggleformula.svg` | `.uno:toggleformula` | toggleformula | Comando .uno:toggleformula (ver código fuente) |
-| `sc_togglegridhorizontal.svg` | `cmd/sc_togglegridhorizontal.svg` | `.uno:togglegridhorizontal` | togglegridhorizontal | Comando .uno:togglegridhorizontal (ver código fuente) |
-| `sc_togglegridvertical.svg` | `cmd/sc_togglegridvertical.svg` | `.uno:togglegridvertical` | togglegridvertical | Comando .uno:togglegridvertical (ver código fuente) |
-| `sc_togglelegend.svg` | `cmd/sc_togglelegend.svg` | `.uno:togglelegend` | togglelegend | Comando .uno:togglelegend (ver código fuente) |
-| `sc_togglemergecells.svg` | `cmd/sc_togglemergecells.svg` | `.uno:togglemergecells` | togglemergecells | Comando .uno:togglemergecells (ver código fuente) |
-| `sc_toggleobjectbeziermode.svg` | `cmd/sc_toggleobjectbeziermode.svg` | `.uno:toggleobjectbeziermode` | toggleobjectbeziermode | Comando .uno:toggleobjectbeziermode (ver código fuente) |
-| `sc_toggleobjectrotatemode.svg` | `cmd/sc_toggleobjectrotatemode.svg` | `.uno:toggleobjectrotatemode` | toggleobjectrotatemode | Comando .uno:toggleobjectrotatemode (ver código fuente) |
-| `sc_togglesheetgrid.svg` | `cmd/sc_togglesheetgrid.svg` | `.uno:togglesheetgrid` | togglesheetgrid | Comando .uno:togglesheetgrid (ver código fuente) |
-| `sc_toggletabbarvisibility.svg` | `cmd/sc_toggletabbarvisibility.svg` | `.uno:toggletabbarvisibility` | toggletabbarvisibility | Comando .uno:toggletabbarvisibility (ver código fuente) |
-| `sc_toggletitle.svg` | `cmd/sc_toggletitle.svg` | `.uno:toggletitle` | toggletitle | Comando .uno:toggletitle (ver código fuente) |
-| `sc_toolbarmode.svg` | `cmd/sc_toolbarmode.svg` | `.uno:toolbarmode` | toolbarmode | Comando .uno:toolbarmode (ver código fuente) |
-| `sc_toolprotectiondocument.svg` | `cmd/sc_toolprotectiondocument.svg` | `.uno:toolprotectiondocument` | toolprotectiondocument | Comando .uno:toolprotectiondocument (ver código fuente) |
-| `sc_torus.svg` | `cmd/sc_torus.svg` | `.uno:torus` | torus | Comando .uno:torus (ver código fuente) |
-| `sc_trackchanges.svg` | `cmd/sc_trackchanges.svg` | `.uno:trackchanges` | trackchanges | Comando .uno:trackchanges (ver código fuente) |
-| `sc_trackchangesbar.svg` | `cmd/sc_trackchangesbar.svg` | `.uno:trackchangesbar` | trackchangesbar | Comando .uno:trackchangesbar (ver código fuente) |
-| `sc_transformdialog.svg` | `cmd/sc_transformdialog.svg` | `.uno:transformdialog` | transformdialog | Comando .uno:transformdialog (ver código fuente) |
-| `sc_underline.svg` | `cmd/es/sc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (ver código fuente) |
-| `sc_underline.svg` | `cmd/hu/sc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (ver código fuente) |
-| `sc_underline.svg` | `cmd/km/sc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (ver código fuente) |
-| `sc_underline.svg` | `cmd/ko/sc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (ver código fuente) |
-| `sc_underline.svg` | `cmd/nl/sc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (ver código fuente) |
-| `sc_underline.svg` | `cmd/pl/sc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (ver código fuente) |
-| `sc_underline.svg` | `cmd/ru/sc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (ver código fuente) |
-| `sc_underline.svg` | `cmd/sc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (ver código fuente) |
-| `sc_underlinedouble.svg` | `cmd/es/sc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (ver código fuente) |
-| `sc_underlinedouble.svg` | `cmd/hu/sc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (ver código fuente) |
-| `sc_underlinedouble.svg` | `cmd/km/sc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (ver código fuente) |
-| `sc_underlinedouble.svg` | `cmd/ko/sc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (ver código fuente) |
-| `sc_underlinedouble.svg` | `cmd/nl/sc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (ver código fuente) |
-| `sc_underlinedouble.svg` | `cmd/pl/sc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (ver código fuente) |
-| `sc_underlinedouble.svg` | `cmd/ru/sc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (ver código fuente) |
-| `sc_underlinedouble.svg` | `cmd/sc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (ver código fuente) |
-| `sc_undo.svg` | `cmd/sc_undo.svg` | `.uno:undo` | undo | Comando .uno:undo (ver código fuente) |
-| `sc_ungroup.svg` | `cmd/sc_ungroup.svg` | `.uno:ungroup` | ungroup | Comando .uno:ungroup (ver código fuente) |
-| `sc_unhainframes.svg` | `cmd/sc_unhainframes.svg` | `.uno:unhainframes` | unhainframes | Comando .uno:unhainframes (ver código fuente) |
-| `sc_unsetcellsreadonly.svg` | `cmd/sc_unsetcellsreadonly.svg` | `.uno:unsetcellsreadonly` | unsetcellsreadonly | Comando .uno:unsetcellsreadonly (ver código fuente) |
-| `sc_updatecurindex.svg` | `cmd/sc_updatecurindex.svg` | `.uno:updatecurindex` | updatecurindex | Comando .uno:updatecurindex (ver código fuente) |
-| `sc_upsearch.svg` | `cmd/sc_upsearch.svg` | `.uno:upsearch` | upsearch | Comando .uno:upsearch (ver código fuente) |
-| `sc_urlbutton.svg` | `cmd/sc_urlbutton.svg` | `.uno:urlbutton` | urlbutton | Comando .uno:urlbutton (ver código fuente) |
-| `sc_validation.svg` | `cmd/sc_validation.svg` | `.uno:validation` | validation | Comando .uno:validation (ver código fuente) |
-| `sc_versiondialog.svg` | `cmd/sc_versiondialog.svg` | `.uno:versiondialog` | versiondialog | Comando .uno:versiondialog (ver código fuente) |
-| `sc_verticalcaption.svg` | `cmd/sc_verticalcaption.svg` | `.uno:verticalcaption` | verticalcaption | Comando .uno:verticalcaption (ver código fuente) |
-| `sc_verticaltext.svg` | `cmd/ko/sc_verticaltext.svg` | `.uno:verticaltext` | verticaltext | Comando .uno:verticaltext (ver código fuente) |
-| `sc_verticaltext.svg` | `cmd/sc_verticaltext.svg` | `.uno:verticaltext` | verticaltext | Comando .uno:verticaltext (ver código fuente) |
-| `sc_verticaltextfittosizetool.svg` | `cmd/sc_verticaltextfittosizetool.svg` | `.uno:verticaltextfittosizetool` | verticaltextfittosizetool | Comando .uno:verticaltextfittosizetool (ver código fuente) |
-| `sc_vfixedline.svg` | `cmd/sc_vfixedline.svg` | `.uno:vfixedline` | vfixedline | Comando .uno:vfixedline (ver código fuente) |
-| `sc_viewdatasourcebrowser.svg` | `cmd/sc_viewdatasourcebrowser.svg` | `.uno:viewdatasourcebrowser` | viewdatasourcebrowser | Comando .uno:viewdatasourcebrowser (ver código fuente) |
-| `sc_viewformasgrid.svg` | `cmd/sc_viewformasgrid.svg` | `.uno:viewformasgrid` | viewformasgrid | Comando .uno:viewformasgrid (ver código fuente) |
-| `sc_viewrowcolumnheaders.svg` | `cmd/sc_viewrowcolumnheaders.svg` | `.uno:viewrowcolumnheaders` | viewrowcolumnheaders | Comando .uno:viewrowcolumnheaders (ver código fuente) |
-| `sc_viewvaluehighlighting.svg` | `cmd/sc_viewvaluehighlighting.svg` | `.uno:viewvaluehighlighting` | viewvaluehighlighting | Comando .uno:viewvaluehighlighting (ver código fuente) |
-| `sc_vruler.svg` | `cmd/sc_vruler.svg` | `.uno:vruler` | vruler | Comando .uno:vruler (ver código fuente) |
-| `sc_warningcellstyles.svg` | `cmd/sc_warningcellstyles.svg` | `.uno:warningcellstyles` | warningcellstyles | Comando .uno:warningcellstyles (ver código fuente) |
-| `sc_watchwindow.svg` | `cmd/sc_watchwindow.svg` | `.uno:watchwindow` | watchwindow | Comando .uno:watchwindow (ver código fuente) |
-| `sc_watermark.svg` | `cmd/sc_watermark.svg` | `.uno:watermark` | watermark | Comando .uno:watermark (ver código fuente) |
-| `sc_window3d.svg` | `cmd/sc_window3d.svg` | `.uno:window3d` | window3d | Comando .uno:window3d (ver código fuente) |
-| `sc_wordcountdialog.svg` | `cmd/sc_wordcountdialog.svg` | `.uno:wordcountdialog` | wordcountdialog | Comando .uno:wordcountdialog (ver código fuente) |
-| `sc_wrapcontour.svg` | `cmd/sc_wrapcontour.svg` | `.uno:wrapcontour` | wrapcontour | Comando .uno:wrapcontour (ver código fuente) |
-| `sc_wrapideal.svg` | `cmd/sc_wrapideal.svg` | `.uno:wrapideal` | wrapideal | Comando .uno:wrapideal (ver código fuente) |
-| `sc_wrapleft.svg` | `cmd/sc_wrapleft.svg` | `.uno:wrapleft` | wrapleft | Comando .uno:wrapleft (ver código fuente) |
-| `sc_wrapoff.svg` | `cmd/sc_wrapoff.svg` | `.uno:wrapoff` | wrapoff | Comando .uno:wrapoff (ver código fuente) |
-| `sc_wrapon.svg` | `cmd/sc_wrapon.svg` | `.uno:wrapon` | wrapon | Comando .uno:wrapon (ver código fuente) |
-| `sc_wrapright.svg` | `cmd/sc_wrapright.svg` | `.uno:wrapright` | wrapright | Comando .uno:wrapright (ver código fuente) |
-| `sc_wraptext.svg` | `cmd/sc_wraptext.svg` | `.uno:wraptext` | wraptext | Comando .uno:wraptext (ver código fuente) |
-| `sc_wrapthrough.svg` | `cmd/sc_wrapthrough.svg` | `.uno:wrapthrough` | wrapthrough | Comando .uno:wrapthrough (ver código fuente) |
-| `sc_xlinecolor.svg` | `cmd/sc_xlinecolor.svg` | `.uno:xlinecolor` | xlinecolor | Comando .uno:xlinecolor (ver código fuente) |
-| `sc_zoom.svg` | `cmd/sc_zoom.svg` | `.uno:zoom` | zoom | Comando .uno:zoom (ver código fuente) |
-| `sc_zoom100percent.svg` | `cmd/sc_zoom100percent.svg` | `.uno:zoom100percent` | zoom100percent | Comando .uno:zoom100percent (ver código fuente) |
-| `sc_zoomin.svg` | `cmd/sc_zoomin.svg` | `.uno:zoomin` | zoomin | Comando .uno:zoomin (ver código fuente) |
-| `sc_zoommode.svg` | `cmd/sc_zoommode.svg` | `.uno:zoommode` | zoommode | Comando .uno:zoommode (ver código fuente) |
-| `sc_zoomnext.svg` | `cmd/sc_zoomnext.svg` | `.uno:zoomnext` | zoomnext | Comando .uno:zoomnext (ver código fuente) |
-| `sc_zoomobjects.svg` | `cmd/sc_zoomobjects.svg` | `.uno:zoomobjects` | zoomobjects | Comando .uno:zoomobjects (ver código fuente) |
-| `sc_zoomoptimal.svg` | `cmd/sc_zoomoptimal.svg` | `.uno:zoomoptimal` | zoomoptimal | Comando .uno:zoomoptimal (ver código fuente) |
-| `sc_zoomout.svg` | `cmd/sc_zoomout.svg` | `.uno:zoomout` | zoomout | Comando .uno:zoomout (ver código fuente) |
-| `sc_zoompage.svg` | `cmd/sc_zoompage.svg` | `.uno:zoompage` | zoompage | Comando .uno:zoompage (ver código fuente) |
-| `sc_zoompagewidth.svg` | `cmd/sc_zoompagewidth.svg` | `.uno:zoompagewidth` | zoompagewidth | Comando .uno:zoompagewidth (ver código fuente) |
-| `sc_zoompanning.svg` | `cmd/sc_zoompanning.svg` | `.uno:zoompanning` | zoompanning | Comando .uno:zoompanning (ver código fuente) |
-| `sc_zoomprevious.svg` | `cmd/sc_zoomprevious.svg` | `.uno:zoomprevious` | zoomprevious | Comando .uno:zoomprevious (ver código fuente) |
+| `sc_colorscaleformatdialog.svg` | `cmd/sc_colorscaleformatdialog.svg` | `.uno:colorscaleformatdialog` | colorscaleformatdialog | Comando .uno:colorscaleformatdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_colorsettings.svg` | `cmd/sc_colorsettings.svg` | `.uno:colorsettings` | colorsettings | Comando .uno:colorsettings (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_combine.svg` | `cmd/sc_combine.svg` | `.uno:combine` | combine | Comando .uno:combine (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_combobox.svg` | `cmd/sc_combobox.svg` | `.uno:combobox` | combobox | Comando .uno:combobox (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_commentchangetracking.svg` | `cmd/sc_commentchangetracking.svg` | `.uno:commentchangetracking` | commentchangetracking | Comando .uno:commentchangetracking (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_comparedocuments.svg` | `cmd/sc_comparedocuments.svg` | `.uno:comparedocuments` | comparedocuments | Comando .uno:comparedocuments (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_compilebasic.svg` | `cmd/sc_compilebasic.svg` | `.uno:compilebasic` | compilebasic | Comando .uno:compilebasic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_compressgraphic.svg` | `cmd/sc_compressgraphic.svg` | `.uno:compressgraphic` | compressgraphic | Comando .uno:compressgraphic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_conddateformatdialog.svg` | `cmd/sc_conddateformatdialog.svg` | `.uno:conddateformatdialog` | conddateformatdialog | Comando .uno:conddateformatdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_conditionalformatdialog.svg` | `cmd/sc_conditionalformatdialog.svg` | `.uno:conditionalformatdialog` | conditionalformatdialog | Comando .uno:conditionalformatdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_cone.svg` | `cmd/sc_cone.svg` | `.uno:cone` | cone | Comando .uno:cone (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_configuredialog.svg` | `cmd/sc_configuredialog.svg` | `.uno:configuredialog` | configuredialog | Comando .uno:configuredialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_connect.svg` | `cmd/sc_connect.svg` | `.uno:connect` | connect | Comando .uno:connect (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_connector.svg` | `cmd/sc_connector.svg` | `.uno:connector` | connector | Comando .uno:connector (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_connectorarrowend.svg` | `cmd/sc_connectorarrowend.svg` | `.uno:connectorarrowend` | connectorarrowend | Comando .uno:connectorarrowend (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_connectorarrows.svg` | `cmd/sc_connectorarrows.svg` | `.uno:connectorarrows` | connectorarrows | Comando .uno:connectorarrows (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_connectorarrowstart.svg` | `cmd/sc_connectorarrowstart.svg` | `.uno:connectorarrowstart` | connectorarrowstart | Comando .uno:connectorarrowstart (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_connectorcircleend.svg` | `cmd/sc_connectorcircleend.svg` | `.uno:connectorcircleend` | connectorcircleend | Comando .uno:connectorcircleend (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_connectorcirclestart.svg` | `cmd/sc_connectorcirclestart.svg` | `.uno:connectorcirclestart` | connectorcirclestart | Comando .uno:connectorcirclestart (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_connectorcurve.svg` | `cmd/sc_connectorcurve.svg` | `.uno:connectorcurve` | connectorcurve | Comando .uno:connectorcurve (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_connectorcurvearrowend.svg` | `cmd/sc_connectorcurvearrowend.svg` | `.uno:connectorcurvearrowend` | connectorcurvearrowend | Comando .uno:connectorcurvearrowend (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_connectorcurvearrows.svg` | `cmd/sc_connectorcurvearrows.svg` | `.uno:connectorcurvearrows` | connectorcurvearrows | Comando .uno:connectorcurvearrows (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_connectorcurvearrowstart.svg` | `cmd/sc_connectorcurvearrowstart.svg` | `.uno:connectorcurvearrowstart` | connectorcurvearrowstart | Comando .uno:connectorcurvearrowstart (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_connectorcurvecircleend.svg` | `cmd/sc_connectorcurvecircleend.svg` | `.uno:connectorcurvecircleend` | connectorcurvecircleend | Comando .uno:connectorcurvecircleend (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_connectorcurvecirclestart.svg` | `cmd/sc_connectorcurvecirclestart.svg` | `.uno:connectorcurvecirclestart` | connectorcurvecirclestart | Comando .uno:connectorcurvecirclestart (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_connectorline.svg` | `cmd/sc_connectorline.svg` | `.uno:connectorline` | connectorline | Comando .uno:connectorline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_connectorlinearrowend.svg` | `cmd/sc_connectorlinearrowend.svg` | `.uno:connectorlinearrowend` | connectorlinearrowend | Comando .uno:connectorlinearrowend (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_connectorlinearrows.svg` | `cmd/sc_connectorlinearrows.svg` | `.uno:connectorlinearrows` | connectorlinearrows | Comando .uno:connectorlinearrows (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_connectorlinearrowstart.svg` | `cmd/sc_connectorlinearrowstart.svg` | `.uno:connectorlinearrowstart` | connectorlinearrowstart | Comando .uno:connectorlinearrowstart (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_connectorlinecircleend.svg` | `cmd/sc_connectorlinecircleend.svg` | `.uno:connectorlinecircleend` | connectorlinecircleend | Comando .uno:connectorlinecircleend (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_connectorlinecirclestart.svg` | `cmd/sc_connectorlinecirclestart.svg` | `.uno:connectorlinecirclestart` | connectorlinecirclestart | Comando .uno:connectorlinecirclestart (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_connectorlines.svg` | `cmd/sc_connectorlines.svg` | `.uno:connectorlines` | connectorlines | Comando .uno:connectorlines (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_connectorlinesarrowend.svg` | `cmd/sc_connectorlinesarrowend.svg` | `.uno:connectorlinesarrowend` | connectorlinesarrowend | Comando .uno:connectorlinesarrowend (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_connectorlinesarrows.svg` | `cmd/sc_connectorlinesarrows.svg` | `.uno:connectorlinesarrows` | connectorlinesarrows | Comando .uno:connectorlinesarrows (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_connectorlinesarrowstart.svg` | `cmd/sc_connectorlinesarrowstart.svg` | `.uno:connectorlinesarrowstart` | connectorlinesarrowstart | Comando .uno:connectorlinesarrowstart (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_connectorlinescircleend.svg` | `cmd/sc_connectorlinescircleend.svg` | `.uno:connectorlinescircleend` | connectorlinescircleend | Comando .uno:connectorlinescircleend (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_connectorlinescirclestart.svg` | `cmd/sc_connectorlinescirclestart.svg` | `.uno:connectorlinescirclestart` | connectorlinescirclestart | Comando .uno:connectorlinescirclestart (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_continuenumbering.svg` | `cmd/ar/sc_continuenumbering.svg` | `.uno:continuenumbering` | continuenumbering | Comando .uno:continuenumbering (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_continuenumbering.svg` | `cmd/sc_continuenumbering.svg` | `.uno:continuenumbering` | continuenumbering | Comando .uno:continuenumbering (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_contourdialog.svg` | `cmd/sc_contourdialog.svg` | `.uno:contourdialog` | contourdialog | Comando .uno:contourdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_controlcodes.svg` | `cmd/sc_controlcodes.svg` | `.uno:controlcodes` | controlcodes | Comando .uno:controlcodes (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_controlproperties.svg` | `cmd/sc_controlproperties.svg` | `.uno:controlproperties` | controlproperties | Comando .uno:controlproperties (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_convertinto3d.svg` | `cmd/sc_convertinto3d.svg` | `.uno:convertinto3d` | convertinto3d | Comando .uno:convertinto3d (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_convertinto3dlathe.svg` | `cmd/sc_convertinto3dlathe.svg` | `.uno:convertinto3dlathe` | convertinto3dlathe | Comando .uno:convertinto3dlathe (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_copy.svg` | `cmd/sc_copy.svg` | `.uno:copy` | copy | Comando .uno:copy (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_copyobjects.svg` | `cmd/sc_copyobjects.svg` | `.uno:copyobjects` | copyobjects | Comando .uno:copyobjects (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_crookrotate.svg` | `cmd/sc_crookrotate.svg` | `.uno:crookrotate` | crookrotate | Comando .uno:crookrotate (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_crookslant.svg` | `cmd/sc_crookslant.svg` | `.uno:crookslant` | crookslant | Comando .uno:crookslant (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_crop.svg` | `cmd/sc_crop.svg` | `.uno:crop` | crop | Comando .uno:crop (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_cube.svg` | `cmd/sc_cube.svg` | `.uno:cube` | cube | Comando .uno:cube (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_currencyfield.svg` | `cmd/sc_currencyfield.svg` | `.uno:currencyfield` | currencyfield | Comando .uno:currencyfield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_customshowdialog.svg` | `cmd/sc_customshowdialog.svg` | `.uno:customshowdialog` | customshowdialog | Comando .uno:customshowdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_cut.svg` | `cmd/sc_cut.svg` | `.uno:cut` | cut | Comando .uno:cut (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_cylinder.svg` | `cmd/sc_cylinder.svg` | `.uno:cylinder` | cylinder | Comando .uno:cylinder (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_cyramid.svg` | `cmd/sc_cyramid.svg` | `.uno:cyramid` | cyramid | Comando .uno:cyramid (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dataarearefresh.svg` | `cmd/sc_dataarearefresh.svg` | `.uno:dataarearefresh` | dataarearefresh | Comando .uno:dataarearefresh (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_databarformatdialog.svg` | `cmd/sc_databarformatdialog.svg` | `.uno:databarformatdialog` | databarformatdialog | Comando .uno:databarformatdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dataconsolidate.svg` | `cmd/sc_dataconsolidate.svg` | `.uno:dataconsolidate` | dataconsolidate | Comando .uno:dataconsolidate (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_datadatapilotrun.svg` | `cmd/sc_datadatapilotrun.svg` | `.uno:datadatapilotrun` | datadatapilotrun | Comando .uno:datadatapilotrun (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_datafilterautofilter.svg` | `cmd/sc_datafilterautofilter.svg` | `.uno:datafilterautofilter` | datafilterautofilter | Comando .uno:datafilterautofilter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_datafilterspecialfilter.svg` | `cmd/sc_datafilterspecialfilter.svg` | `.uno:datafilterspecialfilter` | datafilterspecialfilter | Comando .uno:datafilterspecialfilter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_datafilterstandardfilter.svg` | `cmd/sc_datafilterstandardfilter.svg` | `.uno:datafilterstandardfilter` | datafilterstandardfilter | Comando .uno:datafilterstandardfilter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dataimport.svg` | `cmd/sc_dataimport.svg` | `.uno:dataimport` | dataimport | Comando .uno:dataimport (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dataincolumns.svg` | `cmd/sc_dataincolumns.svg` | `.uno:dataincolumns` | dataincolumns | Comando .uno:dataincolumns (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_datainrows.svg` | `cmd/sc_datainrows.svg` | `.uno:datainrows` | datainrows | Comando .uno:datainrows (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dataprovider.svg` | `cmd/sc_dataprovider.svg` | `.uno:dataprovider` | dataprovider | Comando .uno:dataprovider (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dataproviderrefresh.svg` | `cmd/sc_dataproviderrefresh.svg` | `.uno:dataproviderrefresh` | dataproviderrefresh | Comando .uno:dataproviderrefresh (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dataranges.svg` | `cmd/sc_dataranges.svg` | `.uno:dataranges` | dataranges | Comando .uno:dataranges (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_datasort.svg` | `cmd/ko/sc_datasort.svg` | `.uno:datasort` | datasort | Comando .uno:datasort (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_datasort.svg` | `cmd/sc_datasort.svg` | `.uno:datasort` | datasort | Comando .uno:datasort (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_datastreams.svg` | `cmd/sc_datastreams.svg` | `.uno:datastreams` | datastreams | Comando .uno:datastreams (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_datasubtotals.svg` | `cmd/sc_datasubtotals.svg` | `.uno:datasubtotals` | datasubtotals | Comando .uno:datasubtotals (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_datefield.svg` | `cmd/sc_datefield.svg` | `.uno:datefield` | datefield | Comando .uno:datefield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbaddrelation.svg` | `cmd/sc_dbaddrelation.svg` | `.uno:dbaddrelation` | dbaddrelation | Comando .uno:dbaddrelation (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbchangedesignmode.svg` | `cmd/sc_dbchangedesignmode.svg` | `.uno:dbchangedesignmode` | dbchangedesignmode | Comando .uno:dbchangedesignmode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbclearquery.svg` | `cmd/sc_dbclearquery.svg` | `.uno:dbclearquery` | dbclearquery | Comando .uno:dbclearquery (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbdistinctvalues.svg` | `cmd/sc_dbdistinctvalues.svg` | `.uno:dbdistinctvalues` | dbdistinctvalues | Comando .uno:dbdistinctvalues (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbformdelete.svg` | `cmd/sc_dbformdelete.svg` | `.uno:dbformdelete` | dbformdelete | Comando .uno:dbformdelete (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbformedit.svg` | `cmd/sc_dbformedit.svg` | `.uno:dbformedit` | dbformedit | Comando .uno:dbformedit (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbformopen.svg` | `cmd/sc_dbformopen.svg` | `.uno:dbformopen` | dbformopen | Comando .uno:dbformopen (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbformrename.svg` | `cmd/sc_dbformrename.svg` | `.uno:dbformrename` | dbformrename | Comando .uno:dbformrename (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbindexdesign.svg` | `cmd/sc_dbindexdesign.svg` | `.uno:dbindexdesign` | dbindexdesign | Comando .uno:dbindexdesign (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbnewform.svg` | `cmd/sc_dbnewform.svg` | `.uno:dbnewform` | dbnewform | Comando .uno:dbnewform (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbnewformautopilot.svg` | `cmd/sc_dbnewformautopilot.svg` | `.uno:dbnewformautopilot` | dbnewformautopilot | Comando .uno:dbnewformautopilot (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbnewquery.svg` | `cmd/sc_dbnewquery.svg` | `.uno:dbnewquery` | dbnewquery | Comando .uno:dbnewquery (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbnewqueryautopilot.svg` | `cmd/sc_dbnewqueryautopilot.svg` | `.uno:dbnewqueryautopilot` | dbnewqueryautopilot | Comando .uno:dbnewqueryautopilot (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbnewquerysql.svg` | `cmd/sc_dbnewquerysql.svg` | `.uno:dbnewquerysql` | dbnewquerysql | Comando .uno:dbnewquerysql (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbnewreport.svg` | `cmd/sc_dbnewreport.svg` | `.uno:dbnewreport` | dbnewreport | Comando .uno:dbnewreport (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbnewreportautopilot.svg` | `cmd/sc_dbnewreportautopilot.svg` | `.uno:dbnewreportautopilot` | dbnewreportautopilot | Comando .uno:dbnewreportautopilot (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbnewtable.svg` | `cmd/sc_dbnewtable.svg` | `.uno:dbnewtable` | dbnewtable | Comando .uno:dbnewtable (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbnewtableautopilot.svg` | `cmd/sc_dbnewtableautopilot.svg` | `.uno:dbnewtableautopilot` | dbnewtableautopilot | Comando .uno:dbnewtableautopilot (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbnewview.svg` | `cmd/sc_dbnewview.svg` | `.uno:dbnewview` | dbnewview | Comando .uno:dbnewview (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbnewviewsql.svg` | `cmd/sc_dbnewviewsql.svg` | `.uno:dbnewviewsql` | dbnewviewsql | Comando .uno:dbnewviewsql (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbquerydelete.svg` | `cmd/sc_dbquerydelete.svg` | `.uno:dbquerydelete` | dbquerydelete | Comando .uno:dbquerydelete (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbqueryedit.svg` | `cmd/sc_dbqueryedit.svg` | `.uno:dbqueryedit` | dbqueryedit | Comando .uno:dbqueryedit (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbqueryopen.svg` | `cmd/sc_dbqueryopen.svg` | `.uno:dbqueryopen` | dbqueryopen | Comando .uno:dbqueryopen (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbquerypropertiesdialog.svg` | `cmd/sc_dbquerypropertiesdialog.svg` | `.uno:dbquerypropertiesdialog` | dbquerypropertiesdialog | Comando .uno:dbquerypropertiesdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbqueryrename.svg` | `cmd/sc_dbqueryrename.svg` | `.uno:dbqueryrename` | dbqueryrename | Comando .uno:dbqueryrename (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbrelationdesign.svg` | `cmd/sc_dbrelationdesign.svg` | `.uno:dbrelationdesign` | dbrelationdesign | Comando .uno:dbrelationdesign (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbreportdelete.svg` | `cmd/sc_dbreportdelete.svg` | `.uno:dbreportdelete` | dbreportdelete | Comando .uno:dbreportdelete (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbreportedit.svg` | `cmd/sc_dbreportedit.svg` | `.uno:dbreportedit` | dbreportedit | Comando .uno:dbreportedit (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbreportopen.svg` | `cmd/sc_dbreportopen.svg` | `.uno:dbreportopen` | dbreportopen | Comando .uno:dbreportopen (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbreportrename.svg` | `cmd/sc_dbreportrename.svg` | `.uno:dbreportrename` | dbreportrename | Comando .uno:dbreportrename (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbsortingandgrouping.svg` | `cmd/sc_dbsortingandgrouping.svg` | `.uno:dbsortingandgrouping` | dbsortingandgrouping | Comando .uno:dbsortingandgrouping (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbtabledelete.svg` | `cmd/sc_dbtabledelete.svg` | `.uno:dbtabledelete` | dbtabledelete | Comando .uno:dbtabledelete (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbtableedit.svg` | `cmd/sc_dbtableedit.svg` | `.uno:dbtableedit` | dbtableedit | Comando .uno:dbtableedit (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbtableopen.svg` | `cmd/sc_dbtableopen.svg` | `.uno:dbtableopen` | dbtableopen | Comando .uno:dbtableopen (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbtablerename.svg` | `cmd/sc_dbtablerename.svg` | `.uno:dbtablerename` | dbtablerename | Comando .uno:dbtablerename (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbviewaliases.svg` | `cmd/sc_dbviewaliases.svg` | `.uno:dbviewaliases` | dbviewaliases | Comando .uno:dbviewaliases (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbviewforms.svg` | `cmd/sc_dbviewforms.svg` | `.uno:dbviewforms` | dbviewforms | Comando .uno:dbviewforms (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbviewfunctions.svg` | `cmd/sc_dbviewfunctions.svg` | `.uno:dbviewfunctions` | dbviewfunctions | Comando .uno:dbviewfunctions (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbviewqueries.svg` | `cmd/sc_dbviewqueries.svg` | `.uno:dbviewqueries` | dbviewqueries | Comando .uno:dbviewqueries (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbviewreports.svg` | `cmd/sc_dbviewreports.svg` | `.uno:dbviewreports` | dbviewreports | Comando .uno:dbviewreports (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbviewtablenames.svg` | `cmd/sc_dbviewtablenames.svg` | `.uno:dbviewtablenames` | dbviewtablenames | Comando .uno:dbviewtablenames (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dbviewtables.svg` | `cmd/sc_dbviewtables.svg` | `.uno:dbviewtables` | dbviewtables | Comando .uno:dbviewtables (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_decrementindent.svg` | `cmd/sc_decrementindent.svg` | `.uno:decrementindent` | decrementindent | Comando .uno:decrementindent (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_decrementlevel.svg` | `cmd/sc_decrementlevel.svg` | `.uno:decrementlevel` | decrementlevel | Comando .uno:decrementlevel (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_decrementsublevels.svg` | `cmd/sc_decrementsublevels.svg` | `.uno:decrementsublevels` | decrementsublevels | Comando .uno:decrementsublevels (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_defaultbullet.svg` | `cmd/rltb/sc_defaultbullet.svg` | `.uno:defaultbullet` | defaultbullet | Comando .uno:defaultbullet (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_defaultbullet.svg` | `cmd/sc_defaultbullet.svg` | `.uno:defaultbullet` | defaultbullet | Comando .uno:defaultbullet (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_defaultcharstyle.svg` | `cmd/sc_defaultcharstyle.svg` | `.uno:defaultcharstyle` | defaultcharstyle | Comando .uno:defaultcharstyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_defaultnumbering.svg` | `cmd/rltb/sc_defaultnumbering.svg` | `.uno:defaultnumbering` | defaultnumbering | Comando .uno:defaultnumbering (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_defaultnumbering.svg` | `cmd/sc_defaultnumbering.svg` | `.uno:defaultnumbering` | defaultnumbering | Comando .uno:defaultnumbering (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_definedbname.svg` | `cmd/sc_definedbname.svg` | `.uno:definedbname` | definedbname | Comando .uno:definedbname (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_definename.svg` | `cmd/sc_definename.svg` | `.uno:definename` | definename | Comando .uno:definename (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_defineprintarea.svg` | `cmd/sc_defineprintarea.svg` | `.uno:defineprintarea` | defineprintarea | Comando .uno:defineprintarea (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_delete.svg` | `cmd/sc_delete.svg` | `.uno:delete` | delete | Comando .uno:delete (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_deleteallannotation.svg` | `cmd/sc_deleteallannotation.svg` | `.uno:deleteallannotation` | deleteallannotation | Comando .uno:deleteallannotation (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_deleteallbreaks.svg` | `cmd/sc_deleteallbreaks.svg` | `.uno:deleteallbreaks` | deleteallbreaks | Comando .uno:deleteallbreaks (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_deleteannotation.svg` | `cmd/sc_deleteannotation.svg` | `.uno:deleteannotation` | deleteannotation | Comando .uno:deleteannotation (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_deletecell.svg` | `cmd/sc_deletecell.svg` | `.uno:deletecell` | deletecell | Comando .uno:deletecell (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_deletecolumns.svg` | `cmd/sc_deletecolumns.svg` | `.uno:deletecolumns` | deletecolumns | Comando .uno:deletecolumns (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_deletemasterpage.svg` | `cmd/sc_deletemasterpage.svg` | `.uno:deletemasterpage` | deletemasterpage | Comando .uno:deletemasterpage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_deletepage.svg` | `cmd/sc_deletepage.svg` | `.uno:deletepage` | deletepage | Comando .uno:deletepage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_deletepivottable.svg` | `cmd/sc_deletepivottable.svg` | `.uno:deletepivottable` | deletepivottable | Comando .uno:deletepivottable (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_deleteprintarea.svg` | `cmd/sc_deleteprintarea.svg` | `.uno:deleteprintarea` | deleteprintarea | Comando .uno:deleteprintarea (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_deleterecord.svg` | `cmd/ar/sc_deleterecord.svg` | `.uno:deleterecord` | deleterecord | Comando .uno:deleterecord (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_deleterecord.svg` | `cmd/sc_deleterecord.svg` | `.uno:deleterecord` | deleterecord | Comando .uno:deleterecord (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_deleterows.svg` | `cmd/sc_deleterows.svg` | `.uno:deleterows` | deleterows | Comando .uno:deleterows (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_deleteslide.svg` | `cmd/sc_deleteslide.svg` | `.uno:deleteslide` | deleteslide | Comando .uno:deleteslide (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_deletetable.svg` | `cmd/sc_deletetable.svg` | `.uno:deletetable` | deletetable | Comando .uno:deletetable (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_designerdialog.svg` | `cmd/ko/sc_designerdialog.svg` | `.uno:designerdialog` | designerdialog | Comando .uno:designerdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_designerdialog.svg` | `cmd/sc_designerdialog.svg` | `.uno:designerdialog` | designerdialog | Comando .uno:designerdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_developmenttoolsdockingwindow.svg` | `cmd/sc_developmenttoolsdockingwindow.svg` | `.uno:developmenttoolsdockingwindow` | developmenttoolsdockingwindow | Comando .uno:developmenttoolsdockingwindow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dia.svg` | `cmd/sc_dia.svg` | `.uno:dia` | dia | Comando .uno:dia (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_diaeffect.svg` | `cmd/sc_diaeffect.svg` | `.uno:diaeffect` | diaeffect | Comando .uno:diaeffect (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_diagramarea.svg` | `cmd/sc_diagramarea.svg` | `.uno:diagramarea` | diagramarea | Comando .uno:diagramarea (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_diagramaxis.svg` | `cmd/sc_diagramaxis.svg` | `.uno:diagramaxis` | diagramaxis | Comando .uno:diagramaxis (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_diagramaxisx.svg` | `cmd/sc_diagramaxisx.svg` | `.uno:diagramaxisx` | diagramaxisx | Comando .uno:diagramaxisx (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_diagramaxisxyz.svg` | `cmd/sc_diagramaxisxyz.svg` | `.uno:diagramaxisxyz` | diagramaxisxyz | Comando .uno:diagramaxisxyz (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_diagramaxisy.svg` | `cmd/sc_diagramaxisy.svg` | `.uno:diagramaxisy` | diagramaxisy | Comando .uno:diagramaxisy (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_diagramaxisz.svg` | `cmd/sc_diagramaxisz.svg` | `.uno:diagramaxisz` | diagramaxisz | Comando .uno:diagramaxisz (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_diagramdata.svg` | `cmd/sc_diagramdata.svg` | `.uno:diagramdata` | diagramdata | Comando .uno:diagramdata (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_diagramtype.svg` | `cmd/sc_diagramtype.svg` | `.uno:diagramtype` | diagramtype | Comando .uno:diagramtype (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_diagramwall.svg` | `cmd/sc_diagramwall.svg` | `.uno:diagramwall` | diagramwall | Comando .uno:diagramwall (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_diamode.svg` | `cmd/sc_diamode.svg` | `.uno:diamode` | diamode | Comando .uno:diamode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_diaspeed.svg` | `cmd/sc_diaspeed.svg` | `.uno:diaspeed` | diaspeed | Comando .uno:diaspeed (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_diatime.svg` | `cmd/sc_diatime.svg` | `.uno:diatime` | diatime | Comando .uno:diatime (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dismantle.svg` | `cmd/sc_dismantle.svg` | `.uno:dismantle` | dismantle | Comando .uno:dismantle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_displaymasterbackground.svg` | `cmd/sc_displaymasterbackground.svg` | `.uno:displaymasterbackground` | displaymasterbackground | Comando .uno:displaymasterbackground (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_displaymasterobjects.svg` | `cmd/sc_displaymasterobjects.svg` | `.uno:displaymasterobjects` | displaymasterobjects | Comando .uno:displaymasterobjects (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_displaymode.svg` | `cmd/sc_displaymode.svg` | `.uno:displaymode` | displaymode | Comando .uno:displaymode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_distributecolumns.svg` | `cmd/sc_distributecolumns.svg` | `.uno:distributecolumns` | distributecolumns | Comando .uno:distributecolumns (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_distributehorzcenter.svg` | `cmd/sc_distributehorzcenter.svg` | `.uno:distributehorzcenter` | distributehorzcenter | Comando .uno:distributehorzcenter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_distributehorzdistance.svg` | `cmd/sc_distributehorzdistance.svg` | `.uno:distributehorzdistance` | distributehorzdistance | Comando .uno:distributehorzdistance (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_distributehorzleft.svg` | `cmd/sc_distributehorzleft.svg` | `.uno:distributehorzleft` | distributehorzleft | Comando .uno:distributehorzleft (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_distributehorzright.svg` | `cmd/sc_distributehorzright.svg` | `.uno:distributehorzright` | distributehorzright | Comando .uno:distributehorzright (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_distributerows.svg` | `cmd/sc_distributerows.svg` | `.uno:distributerows` | distributerows | Comando .uno:distributerows (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_distributeselection.svg` | `cmd/sc_distributeselection.svg` | `.uno:distributeselection` | distributeselection | Comando .uno:distributeselection (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_distributevertbottom.svg` | `cmd/sc_distributevertbottom.svg` | `.uno:distributevertbottom` | distributevertbottom | Comando .uno:distributevertbottom (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_distributevertcenter.svg` | `cmd/sc_distributevertcenter.svg` | `.uno:distributevertcenter` | distributevertcenter | Comando .uno:distributevertcenter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_distributevertdistance.svg` | `cmd/sc_distributevertdistance.svg` | `.uno:distributevertdistance` | distributevertdistance | Comando .uno:distributevertdistance (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_distributeverttop.svg` | `cmd/sc_distributeverttop.svg` | `.uno:distributeverttop` | distributeverttop | Comando .uno:distributeverttop (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_doubleclicktextedit.svg` | `cmd/sc_doubleclicktextedit.svg` | `.uno:doubleclicktextedit` | doubleclicktextedit | Comando .uno:doubleclicktextedit (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_downsearch.svg` | `cmd/sc_downsearch.svg` | `.uno:downsearch` | downsearch | Comando .uno:downsearch (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_drawcaption.svg` | `cmd/sc_drawcaption.svg` | `.uno:drawcaption` | drawcaption | Comando .uno:drawcaption (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_drawchart.svg` | `cmd/sc_drawchart.svg` | `.uno:drawchart` | drawchart | Comando .uno:drawchart (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dsbformletter.svg` | `cmd/sc_dsbformletter.svg` | `.uno:dsbformletter` | dsbformletter | Comando .uno:dsbformletter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dsbinsertcontent.svg` | `cmd/sc_dsbinsertcontent.svg` | `.uno:dsbinsertcontent` | dsbinsertcontent | Comando .uno:dsbinsertcontent (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_dsbrowserexplorer.svg` | `cmd/sc_dsbrowserexplorer.svg` | `.uno:dsbrowserexplorer` | dsbrowserexplorer | Comando .uno:dsbrowserexplorer (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_duplicatepage.svg` | `cmd/sc_duplicatepage.svg` | `.uno:duplicatepage` | duplicatepage | Comando .uno:duplicatepage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_duplicatesheet.svg` | `cmd/sc_duplicatesheet.svg` | `.uno:duplicatesheet` | duplicatesheet | Comando .uno:duplicatesheet (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_duplicateslide.svg` | `cmd/sc_duplicateslide.svg` | `.uno:duplicateslide` | duplicateslide | Comando .uno:duplicateslide (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_edit.svg` | `cmd/sc_edit.svg` | `.uno:edit` | edit | Comando .uno:edit (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_editannotation.svg` | `cmd/sc_editannotation.svg` | `.uno:editannotation` | editannotation | Comando .uno:editannotation (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_editcurindex.svg` | `cmd/sc_editcurindex.svg` | `.uno:editcurindex` | editcurindex | Comando .uno:editcurindex (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_editdoc.svg` | `cmd/sc_editdoc.svg` | `.uno:editdoc` | editdoc | Comando .uno:editdoc (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_editframeset.svg` | `cmd/sc_editframeset.svg` | `.uno:editframeset` | editframeset | Comando .uno:editframeset (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_editglossary.svg` | `cmd/sc_editglossary.svg` | `.uno:editglossary` | editglossary | Comando .uno:editglossary (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_editheaderandfooter.svg` | `cmd/sc_editheaderandfooter.svg` | `.uno:editheaderandfooter` | editheaderandfooter | Comando .uno:editheaderandfooter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_editprintarea.svg` | `cmd/sc_editprintarea.svg` | `.uno:editprintarea` | editprintarea | Comando .uno:editprintarea (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_editstyle.svg` | `cmd/ko/sc_editstyle.svg` | `.uno:editstyle` | editstyle | Comando .uno:editstyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_editstyle.svg` | `cmd/sc_editstyle.svg` | `.uno:editstyle` | editstyle | Comando .uno:editstyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_ellipse.svg` | `cmd/sc_ellipse.svg` | `.uno:ellipse` | ellipse | Comando .uno:ellipse (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_ellipse_unfilled.svg` | `cmd/sc_ellipse_unfilled.svg` | `.uno:ellipse_unfilled` | ellipse_unfilled | Comando .uno:ellipse_unfilled (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_ellipsecut.svg` | `cmd/sc_ellipsecut.svg` | `.uno:ellipsecut` | ellipsecut | Comando .uno:ellipsecut (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_ellipsecut_unfilled.svg` | `cmd/sc_ellipsecut_unfilled.svg` | `.uno:ellipsecut_unfilled` | ellipsecut_unfilled | Comando .uno:ellipsecut_unfilled (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_emphasischarstyle.svg` | `cmd/sc_emphasischarstyle.svg` | `.uno:emphasischarstyle` | emphasischarstyle | Comando .uno:emphasischarstyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_entergroup.svg` | `cmd/sc_entergroup.svg` | `.uno:entergroup` | entergroup | Comando .uno:entergroup (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_entirecell.svg` | `cmd/sc_entirecell.svg` | `.uno:entirecell` | entirecell | Comando .uno:entirecell (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_entirecolumn.svg` | `cmd/sc_entirecolumn.svg` | `.uno:entirecolumn` | entirecolumn | Comando .uno:entirecolumn (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_entirerow.svg` | `cmd/sc_entirerow.svg` | `.uno:entirerow` | entirerow | Comando .uno:entirerow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_equalizeheight.svg` | `cmd/sc_equalizeheight.svg` | `.uno:equalizeheight` | equalizeheight | Comando .uno:equalizeheight (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_equalizewidth.svg` | `cmd/sc_equalizewidth.svg` | `.uno:equalizewidth` | equalizewidth | Comando .uno:equalizewidth (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_errorcellstyles.svg` | `cmd/sc_errorcellstyles.svg` | `.uno:errorcellstyles` | errorcellstyles | Comando .uno:errorcellstyles (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_euroconverter.svg` | `cmd/sc_euroconverter.svg` | `.uno:euroconverter` | euroconverter | Comando .uno:euroconverter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_executereport.svg` | `cmd/sc_executereport.svg` | `.uno:executereport` | executereport | Comando .uno:executereport (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_expandpage.svg` | `cmd/sc_expandpage.svg` | `.uno:expandpage` | expandpage | Comando .uno:expandpage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_exportdialog.svg` | `cmd/sc_exportdialog.svg` | `.uno:exportdialog` | exportdialog | Comando .uno:exportdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_exportdirecttoepub.svg` | `cmd/sc_exportdirecttoepub.svg` | `.uno:exportdirecttoepub` | exportdirecttoepub | Comando .uno:exportdirecttoepub (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_exportdirecttopdf.svg` | `cmd/sc_exportdirecttopdf.svg` | `.uno:exportdirecttopdf` | exportdirecttopdf | Comando .uno:exportdirecttopdf (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_exportto.svg` | `cmd/sc_exportto.svg` | `.uno:exportto` | exportto | Comando .uno:exportto (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_extendedhelp.svg` | `cmd/sc_extendedhelp.svg` | `.uno:extendedhelp` | extendedhelp | Comando .uno:extendedhelp (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_extrusion3dcolor.svg` | `cmd/sc_extrusion3dcolor.svg` | `.uno:extrusion3dcolor` | extrusion3dcolor | Comando .uno:extrusion3dcolor (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_extrusiondepthfloater.svg` | `cmd/sc_extrusiondepthfloater.svg` | `.uno:extrusiondepthfloater` | extrusiondepthfloater | Comando .uno:extrusiondepthfloater (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_extrusiondirectionfloater.svg` | `cmd/sc_extrusiondirectionfloater.svg` | `.uno:extrusiondirectionfloater` | extrusiondirectionfloater | Comando .uno:extrusiondirectionfloater (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_extrusionlightingfloater.svg` | `cmd/sc_extrusionlightingfloater.svg` | `.uno:extrusionlightingfloater` | extrusionlightingfloater | Comando .uno:extrusionlightingfloater (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_extrusionsurfacefloater.svg` | `cmd/sc_extrusionsurfacefloater.svg` | `.uno:extrusionsurfacefloater` | extrusionsurfacefloater | Comando .uno:extrusionsurfacefloater (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_extrusiontiltdown.svg` | `cmd/sc_extrusiontiltdown.svg` | `.uno:extrusiontiltdown` | extrusiontiltdown | Comando .uno:extrusiontiltdown (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_extrusiontiltleft.svg` | `cmd/sc_extrusiontiltleft.svg` | `.uno:extrusiontiltleft` | extrusiontiltleft | Comando .uno:extrusiontiltleft (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_extrusiontiltright.svg` | `cmd/sc_extrusiontiltright.svg` | `.uno:extrusiontiltright` | extrusiontiltright | Comando .uno:extrusiontiltright (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_extrusiontiltup.svg` | `cmd/sc_extrusiontiltup.svg` | `.uno:extrusiontiltup` | extrusiontiltup | Comando .uno:extrusiontiltup (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fields.svg` | `cmd/sc_fields.svg` | `.uno:fields` | fields | Comando .uno:fields (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_filecontrol.svg` | `cmd/sc_filecontrol.svg` | `.uno:filecontrol` | filecontrol | Comando .uno:filecontrol (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_filefield.svg` | `cmd/sc_filefield.svg` | `.uno:filefield` | filefield | Comando .uno:filefield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_filldown.svg` | `cmd/sc_filldown.svg` | `.uno:filldown` | filldown | Comando .uno:filldown (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fillleft.svg` | `cmd/sc_fillleft.svg` | `.uno:fillleft` | fillleft | Comando .uno:fillleft (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fillright.svg` | `cmd/sc_fillright.svg` | `.uno:fillright` | fillright | Comando .uno:fillright (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fillshadow.svg` | `cmd/sc_fillshadow.svg` | `.uno:fillshadow` | fillshadow | Comando .uno:fillshadow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fillup.svg` | `cmd/sc_fillup.svg` | `.uno:fillup` | fillup | Comando .uno:fillup (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_firstrecord.svg` | `cmd/sc_firstrecord.svg` | `.uno:firstrecord` | firstrecord | Comando .uno:firstrecord (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_flowchartshapes.flowchart-card.svg` | `cmd/sc_flowchartshapes.flowchart-card.svg` | `.uno:flowchartshapes.flowchart-card` | flowchartshapes.flowchart-card | Comando .uno:flowchartshapes.flowchart-card (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_flowchartshapes.flowchart-collate.svg` | `cmd/sc_flowchartshapes.flowchart-collate.svg` | `.uno:flowchartshapes.flowchart-collate` | flowchartshapes.flowchart-collate | Comando .uno:flowchartshapes.flowchart-collate (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_flowchartshapes.flowchart-data.svg` | `cmd/sc_flowchartshapes.flowchart-data.svg` | `.uno:flowchartshapes.flowchart-data` | flowchartshapes.flowchart-data | Comando .uno:flowchartshapes.flowchart-data (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_flowchartshapes.flowchart-decision.svg` | `cmd/sc_flowchartshapes.flowchart-decision.svg` | `.uno:flowchartshapes.flowchart-decision` | flowchartshapes.flowchart-decision | Comando .uno:flowchartshapes.flowchart-decision (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_flowchartshapes.flowchart-delay.svg` | `cmd/sc_flowchartshapes.flowchart-delay.svg` | `.uno:flowchartshapes.flowchart-delay` | flowchartshapes.flowchart-delay | Comando .uno:flowchartshapes.flowchart-delay (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_flowchartshapes.flowchart-direct-access-storage.svg` | `cmd/sc_flowchartshapes.flowchart-direct-access-storage.svg` | `.uno:flowchartshapes.flowchart-direct-access-storage` | flowchartshapes.flowchart-direct-access-storage | Comando .uno:flowchartshapes.flowchart-direct-access-storage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_flowchartshapes.flowchart-display.svg` | `cmd/sc_flowchartshapes.flowchart-display.svg` | `.uno:flowchartshapes.flowchart-display` | flowchartshapes.flowchart-display | Comando .uno:flowchartshapes.flowchart-display (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_flowchartshapes.flowchart-document.svg` | `cmd/sc_flowchartshapes.flowchart-document.svg` | `.uno:flowchartshapes.flowchart-document` | flowchartshapes.flowchart-document | Comando .uno:flowchartshapes.flowchart-document (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_flowchartshapes.flowchart-internal-storage.svg` | `cmd/sc_flowchartshapes.flowchart-internal-storage.svg` | `.uno:flowchartshapes.flowchart-internal-storage` | flowchartshapes.flowchart-internal-storage | Comando .uno:flowchartshapes.flowchart-internal-storage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_flowchartshapes.flowchart-manual-input.svg` | `cmd/sc_flowchartshapes.flowchart-manual-input.svg` | `.uno:flowchartshapes.flowchart-manual-input` | flowchartshapes.flowchart-manual-input | Comando .uno:flowchartshapes.flowchart-manual-input (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_flowchartshapes.flowchart-multidocument.svg` | `cmd/sc_flowchartshapes.flowchart-multidocument.svg` | `.uno:flowchartshapes.flowchart-multidocument` | flowchartshapes.flowchart-multidocument | Comando .uno:flowchartshapes.flowchart-multidocument (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_flowchartshapes.flowchart-off-page-connector.svg` | `cmd/sc_flowchartshapes.flowchart-off-page-connector.svg` | `.uno:flowchartshapes.flowchart-off-page-connector` | flowchartshapes.flowchart-off-page-connector | Comando .uno:flowchartshapes.flowchart-off-page-connector (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_flowchartshapes.flowchart-or.svg` | `cmd/sc_flowchartshapes.flowchart-or.svg` | `.uno:flowchartshapes.flowchart-or` | flowchartshapes.flowchart-or | Comando .uno:flowchartshapes.flowchart-or (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_flowchartshapes.flowchart-predefined-process.svg` | `cmd/sc_flowchartshapes.flowchart-predefined-process.svg` | `.uno:flowchartshapes.flowchart-predefined-process` | flowchartshapes.flowchart-predefined-process | Comando .uno:flowchartshapes.flowchart-predefined-process (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_flowchartshapes.flowchart-preparation.svg` | `cmd/sc_flowchartshapes.flowchart-preparation.svg` | `.uno:flowchartshapes.flowchart-preparation` | flowchartshapes.flowchart-preparation | Comando .uno:flowchartshapes.flowchart-preparation (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_flowchartshapes.flowchart-punched-tape.svg` | `cmd/sc_flowchartshapes.flowchart-punched-tape.svg` | `.uno:flowchartshapes.flowchart-punched-tape` | flowchartshapes.flowchart-punched-tape | Comando .uno:flowchartshapes.flowchart-punched-tape (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_flowchartshapes.flowchart-sequential-access.svg` | `cmd/sc_flowchartshapes.flowchart-sequential-access.svg` | `.uno:flowchartshapes.flowchart-sequential-access` | flowchartshapes.flowchart-sequential-access | Comando .uno:flowchartshapes.flowchart-sequential-access (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_flowchartshapes.flowchart-sort.svg` | `cmd/sc_flowchartshapes.flowchart-sort.svg` | `.uno:flowchartshapes.flowchart-sort` | flowchartshapes.flowchart-sort | Comando .uno:flowchartshapes.flowchart-sort (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_flowchartshapes.flowchart-stored-data.svg` | `cmd/sc_flowchartshapes.flowchart-stored-data.svg` | `.uno:flowchartshapes.flowchart-stored-data` | flowchartshapes.flowchart-stored-data | Comando .uno:flowchartshapes.flowchart-stored-data (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_flowchartshapes.flowchart-summing-junction.svg` | `cmd/sc_flowchartshapes.flowchart-summing-junction.svg` | `.uno:flowchartshapes.flowchart-summing-junction` | flowchartshapes.flowchart-summing-junction | Comando .uno:flowchartshapes.flowchart-summing-junction (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_flowchartshapes.flowchart-terminator.svg` | `cmd/sc_flowchartshapes.flowchart-terminator.svg` | `.uno:flowchartshapes.flowchart-terminator` | flowchartshapes.flowchart-terminator | Comando .uno:flowchartshapes.flowchart-terminator (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_flowchartshapes.svg` | `cmd/sc_flowchartshapes.svg` | `.uno:flowchartshapes` | flowchartshapes | Comando .uno:flowchartshapes (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontdialog.svg` | `cmd/ko/sc_fontdialog.svg` | `.uno:fontdialog` | fontdialog | Comando .uno:fontdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontdialog.svg` | `cmd/sc_fontdialog.svg` | `.uno:fontdialog` | fontdialog | Comando .uno:fontdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontwork.svg` | `cmd/sc_fontwork.svg` | `.uno:fontwork` | fontwork | Comando .uno:fontwork (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontworkgalleryfloater.svg` | `cmd/sc_fontworkgalleryfloater.svg` | `.uno:fontworkgalleryfloater` | fontworkgalleryfloater | Comando .uno:fontworkgalleryfloater (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontworksameletterheights.svg` | `cmd/sc_fontworksameletterheights.svg` | `.uno:fontworksameletterheights` | fontworksameletterheights | Comando .uno:fontworksameletterheights (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontworkshapetype.fontwork-arch-down-curve.svg` | `cmd/sc_fontworkshapetype.fontwork-arch-down-curve.svg` | `.uno:fontworkshapetype.fontwork-arch-down-curve` | fontworkshapetype.fontwork-arch-down-curve | Comando .uno:fontworkshapetype.fontwork-arch-down-curve (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontworkshapetype.fontwork-arch-down-pour.svg` | `cmd/sc_fontworkshapetype.fontwork-arch-down-pour.svg` | `.uno:fontworkshapetype.fontwork-arch-down-pour` | fontworkshapetype.fontwork-arch-down-pour | Comando .uno:fontworkshapetype.fontwork-arch-down-pour (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontworkshapetype.fontwork-arch-left-curve.svg` | `cmd/sc_fontworkshapetype.fontwork-arch-left-curve.svg` | `.uno:fontworkshapetype.fontwork-arch-left-curve` | fontworkshapetype.fontwork-arch-left-curve | Comando .uno:fontworkshapetype.fontwork-arch-left-curve (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontworkshapetype.fontwork-arch-left-pour.svg` | `cmd/sc_fontworkshapetype.fontwork-arch-left-pour.svg` | `.uno:fontworkshapetype.fontwork-arch-left-pour` | fontworkshapetype.fontwork-arch-left-pour | Comando .uno:fontworkshapetype.fontwork-arch-left-pour (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontworkshapetype.fontwork-arch-right-curve.svg` | `cmd/sc_fontworkshapetype.fontwork-arch-right-curve.svg` | `.uno:fontworkshapetype.fontwork-arch-right-curve` | fontworkshapetype.fontwork-arch-right-curve | Comando .uno:fontworkshapetype.fontwork-arch-right-curve (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontworkshapetype.fontwork-arch-right-pour.svg` | `cmd/sc_fontworkshapetype.fontwork-arch-right-pour.svg` | `.uno:fontworkshapetype.fontwork-arch-right-pour` | fontworkshapetype.fontwork-arch-right-pour | Comando .uno:fontworkshapetype.fontwork-arch-right-pour (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontworkshapetype.fontwork-arch-up-curve.svg` | `cmd/sc_fontworkshapetype.fontwork-arch-up-curve.svg` | `.uno:fontworkshapetype.fontwork-arch-up-curve` | fontworkshapetype.fontwork-arch-up-curve | Comando .uno:fontworkshapetype.fontwork-arch-up-curve (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontworkshapetype.fontwork-arch-up-pour.svg` | `cmd/sc_fontworkshapetype.fontwork-arch-up-pour.svg` | `.uno:fontworkshapetype.fontwork-arch-up-pour` | fontworkshapetype.fontwork-arch-up-pour | Comando .uno:fontworkshapetype.fontwork-arch-up-pour (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontworkshapetype.fontwork-chevron-down.svg` | `cmd/sc_fontworkshapetype.fontwork-chevron-down.svg` | `.uno:fontworkshapetype.fontwork-chevron-down` | fontworkshapetype.fontwork-chevron-down | Comando .uno:fontworkshapetype.fontwork-chevron-down (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontworkshapetype.fontwork-chevron-up.svg` | `cmd/sc_fontworkshapetype.fontwork-chevron-up.svg` | `.uno:fontworkshapetype.fontwork-chevron-up` | fontworkshapetype.fontwork-chevron-up | Comando .uno:fontworkshapetype.fontwork-chevron-up (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontworkshapetype.fontwork-circle-curve.svg` | `cmd/sc_fontworkshapetype.fontwork-circle-curve.svg` | `.uno:fontworkshapetype.fontwork-circle-curve` | fontworkshapetype.fontwork-circle-curve | Comando .uno:fontworkshapetype.fontwork-circle-curve (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontworkshapetype.fontwork-curve-down.svg` | `cmd/sc_fontworkshapetype.fontwork-curve-down.svg` | `.uno:fontworkshapetype.fontwork-curve-down` | fontworkshapetype.fontwork-curve-down | Comando .uno:fontworkshapetype.fontwork-curve-down (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontworkshapetype.fontwork-curve-up.svg` | `cmd/sc_fontworkshapetype.fontwork-curve-up.svg` | `.uno:fontworkshapetype.fontwork-curve-up` | fontworkshapetype.fontwork-curve-up | Comando .uno:fontworkshapetype.fontwork-curve-up (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontworkshapetype.fontwork-fade-left.svg` | `cmd/sc_fontworkshapetype.fontwork-fade-left.svg` | `.uno:fontworkshapetype.fontwork-fade-left` | fontworkshapetype.fontwork-fade-left | Comando .uno:fontworkshapetype.fontwork-fade-left (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontworkshapetype.fontwork-fade-right.svg` | `cmd/sc_fontworkshapetype.fontwork-fade-right.svg` | `.uno:fontworkshapetype.fontwork-fade-right` | fontworkshapetype.fontwork-fade-right | Comando .uno:fontworkshapetype.fontwork-fade-right (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontworkshapetype.fontwork-fade-up-and-left.svg` | `cmd/sc_fontworkshapetype.fontwork-fade-up-and-left.svg` | `.uno:fontworkshapetype.fontwork-fade-up-and-left` | fontworkshapetype.fontwork-fade-up-and-left | Comando .uno:fontworkshapetype.fontwork-fade-up-and-left (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontworkshapetype.fontwork-fade-up-and-right.svg` | `cmd/sc_fontworkshapetype.fontwork-fade-up-and-right.svg` | `.uno:fontworkshapetype.fontwork-fade-up-and-right` | fontworkshapetype.fontwork-fade-up-and-right | Comando .uno:fontworkshapetype.fontwork-fade-up-and-right (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontworkshapetype.fontwork-fade-up.svg` | `cmd/sc_fontworkshapetype.fontwork-fade-up.svg` | `.uno:fontworkshapetype.fontwork-fade-up` | fontworkshapetype.fontwork-fade-up | Comando .uno:fontworkshapetype.fontwork-fade-up (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontworkshapetype.fontwork-inflate.svg` | `cmd/sc_fontworkshapetype.fontwork-inflate.svg` | `.uno:fontworkshapetype.fontwork-inflate` | fontworkshapetype.fontwork-inflate | Comando .uno:fontworkshapetype.fontwork-inflate (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontworkshapetype.fontwork-open-circle-curve.svg` | `cmd/sc_fontworkshapetype.fontwork-open-circle-curve.svg` | `.uno:fontworkshapetype.fontwork-open-circle-curve` | fontworkshapetype.fontwork-open-circle-curve | Comando .uno:fontworkshapetype.fontwork-open-circle-curve (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontworkshapetype.fontwork-open-circle-pour.svg` | `cmd/sc_fontworkshapetype.fontwork-open-circle-pour.svg` | `.uno:fontworkshapetype.fontwork-open-circle-pour` | fontworkshapetype.fontwork-open-circle-pour | Comando .uno:fontworkshapetype.fontwork-open-circle-pour (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontworkshapetype.fontwork-plain-text.svg` | `cmd/sc_fontworkshapetype.fontwork-plain-text.svg` | `.uno:fontworkshapetype.fontwork-plain-text` | fontworkshapetype.fontwork-plain-text | Comando .uno:fontworkshapetype.fontwork-plain-text (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontworkshapetype.fontwork-slant-down.svg` | `cmd/sc_fontworkshapetype.fontwork-slant-down.svg` | `.uno:fontworkshapetype.fontwork-slant-down` | fontworkshapetype.fontwork-slant-down | Comando .uno:fontworkshapetype.fontwork-slant-down (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontworkshapetype.fontwork-slant-up.svg` | `cmd/sc_fontworkshapetype.fontwork-slant-up.svg` | `.uno:fontworkshapetype.fontwork-slant-up` | fontworkshapetype.fontwork-slant-up | Comando .uno:fontworkshapetype.fontwork-slant-up (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontworkshapetype.fontwork-stop.svg` | `cmd/sc_fontworkshapetype.fontwork-stop.svg` | `.uno:fontworkshapetype.fontwork-stop` | fontworkshapetype.fontwork-stop | Comando .uno:fontworkshapetype.fontwork-stop (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontworkshapetype.fontwork-triangle-down.svg` | `cmd/sc_fontworkshapetype.fontwork-triangle-down.svg` | `.uno:fontworkshapetype.fontwork-triangle-down` | fontworkshapetype.fontwork-triangle-down | Comando .uno:fontworkshapetype.fontwork-triangle-down (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fontworkshapetype.fontwork-wave.svg` | `cmd/sc_fontworkshapetype.fontwork-wave.svg` | `.uno:fontworkshapetype.fontwork-wave` | fontworkshapetype.fontwork-wave | Comando .uno:fontworkshapetype.fontwork-wave (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_footnotedialog.svg` | `cmd/sc_footnotedialog.svg` | `.uno:footnotedialog` | footnotedialog | Comando .uno:footnotedialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_formatcelldialog.svg` | `cmd/sc_formatcelldialog.svg` | `.uno:formatcelldialog` | formatcelldialog | Comando .uno:formatcelldialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_formatcolumns.svg` | `cmd/sc_formatcolumns.svg` | `.uno:formatcolumns` | formatcolumns | Comando .uno:formatcolumns (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_formatgroup.svg` | `cmd/sc_formatgroup.svg` | `.uno:formatgroup` | formatgroup | Comando .uno:formatgroup (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_formatline.svg` | `cmd/sc_formatline.svg` | `.uno:formatline` | formatline | Comando .uno:formatline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_formatobjectmenu.svg` | `cmd/sc_formatobjectmenu.svg` | `.uno:formatobjectmenu` | formatobjectmenu | Comando .uno:formatobjectmenu (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_formatpaintbrush.svg` | `cmd/sc_formatpaintbrush.svg` | `.uno:formatpaintbrush` | formatpaintbrush | Comando .uno:formatpaintbrush (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_formattedfield.svg` | `cmd/sc_formattedfield.svg` | `.uno:formattedfield` | formattedfield | Comando .uno:formattedfield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_formatungroup.svg` | `cmd/sc_formatungroup.svg` | `.uno:formatungroup` | formatungroup | Comando .uno:formatungroup (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_formdesigntools.svg` | `cmd/sc_formdesigntools.svg` | `.uno:formdesigntools` | formdesigntools | Comando .uno:formdesigntools (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_formelcursor.svg` | `cmd/sc_formelcursor.svg` | `.uno:formelcursor` | formelcursor | Comando .uno:formelcursor (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_formfiltered.svg` | `cmd/sc_formfiltered.svg` | `.uno:formfiltered` | formfiltered | Comando .uno:formfiltered (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_formfilternavigator.svg` | `cmd/sc_formfilternavigator.svg` | `.uno:formfilternavigator` | formfilternavigator | Comando .uno:formfilternavigator (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_formproperties.svg` | `cmd/sc_formproperties.svg` | `.uno:formproperties` | formproperties | Comando .uno:formproperties (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_forward.svg` | `cmd/sc_forward.svg` | `.uno:forward` | forward | Comando .uno:forward (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_framedialog.svg` | `cmd/sc_framedialog.svg` | `.uno:framedialog` | framedialog | Comando .uno:framedialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_framelinecolor.svg` | `cmd/sc_framelinecolor.svg` | `.uno:framelinecolor` | framelinecolor | Comando .uno:framelinecolor (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_freeline.svg` | `cmd/sc_freeline.svg` | `.uno:freeline` | freeline | Comando .uno:freeline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_freeline_unfilled.svg` | `cmd/sc_freeline_unfilled.svg` | `.uno:freeline_unfilled` | freeline_unfilled | Comando .uno:freeline_unfilled (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_freezepanes.svg` | `cmd/sc_freezepanes.svg` | `.uno:freezepanes` | freezepanes | Comando .uno:freezepanes (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_freezepanesfirstcolumn.svg` | `cmd/sc_freezepanesfirstcolumn.svg` | `.uno:freezepanesfirstcolumn` | freezepanesfirstcolumn | Comando .uno:freezepanesfirstcolumn (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_freezepanesfirstrow.svg` | `cmd/sc_freezepanesfirstrow.svg` | `.uno:freezepanesfirstrow` | freezepanesfirstrow | Comando .uno:freezepanesfirstrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_fullscreen.svg` | `cmd/sc_fullscreen.svg` | `.uno:fullscreen` | fullscreen | Comando .uno:fullscreen (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_gallery.svg` | `cmd/sc_gallery.svg` | `.uno:gallery` | gallery | Comando .uno:gallery (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_glueeditmode.svg` | `cmd/sc_glueeditmode.svg` | `.uno:glueeditmode` | glueeditmode | Comando .uno:glueeditmode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_glueescapedirectionbottom.svg` | `cmd/sc_glueescapedirectionbottom.svg` | `.uno:glueescapedirectionbottom` | glueescapedirectionbottom | Comando .uno:glueescapedirectionbottom (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_glueescapedirectionleft.svg` | `cmd/sc_glueescapedirectionleft.svg` | `.uno:glueescapedirectionleft` | glueescapedirectionleft | Comando .uno:glueescapedirectionleft (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_glueescapedirectionright.svg` | `cmd/sc_glueescapedirectionright.svg` | `.uno:glueescapedirectionright` | glueescapedirectionright | Comando .uno:glueescapedirectionright (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_glueescapedirectiontop.svg` | `cmd/sc_glueescapedirectiontop.svg` | `.uno:glueescapedirectiontop` | glueescapedirectiontop | Comando .uno:glueescapedirectiontop (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_gluehorzaligncenter.svg` | `cmd/sc_gluehorzaligncenter.svg` | `.uno:gluehorzaligncenter` | gluehorzaligncenter | Comando .uno:gluehorzaligncenter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_gluehorzalignleft.svg` | `cmd/sc_gluehorzalignleft.svg` | `.uno:gluehorzalignleft` | gluehorzalignleft | Comando .uno:gluehorzalignleft (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_gluehorzalignright.svg` | `cmd/sc_gluehorzalignright.svg` | `.uno:gluehorzalignright` | gluehorzalignright | Comando .uno:gluehorzalignright (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_glueinsertpoint.svg` | `cmd/sc_glueinsertpoint.svg` | `.uno:glueinsertpoint` | glueinsertpoint | Comando .uno:glueinsertpoint (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_gluepercent.svg` | `cmd/sc_gluepercent.svg` | `.uno:gluepercent` | gluepercent | Comando .uno:gluepercent (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_gluevertalignbottom.svg` | `cmd/sc_gluevertalignbottom.svg` | `.uno:gluevertalignbottom` | gluevertalignbottom | Comando .uno:gluevertalignbottom (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_gluevertaligncenter.svg` | `cmd/sc_gluevertaligncenter.svg` | `.uno:gluevertaligncenter` | gluevertaligncenter | Comando .uno:gluevertaligncenter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_gluevertaligntop.svg` | `cmd/sc_gluevertaligntop.svg` | `.uno:gluevertaligntop` | gluevertaligntop | Comando .uno:gluevertaligntop (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_goalseekdialog.svg` | `cmd/sc_goalseekdialog.svg` | `.uno:goalseekdialog` | goalseekdialog | Comando .uno:goalseekdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_goodcellstyles.svg` | `cmd/sc_goodcellstyles.svg` | `.uno:goodcellstyles` | goodcellstyles | Comando .uno:goodcellstyles (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_gotoend.svg` | `cmd/sc_gotoend.svg` | `.uno:gotoend` | gotoend | Comando .uno:gotoend (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_gotopage.svg` | `cmd/sc_gotopage.svg` | `.uno:gotopage` | gotopage | Comando .uno:gotopage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_gotostartoftable.svg` | `cmd/sc_gotostartoftable.svg` | `.uno:gotostartoftable` | gotostartoftable | Comando .uno:gotostartoftable (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_grafblue.svg` | `cmd/sc_grafblue.svg` | `.uno:grafblue` | grafblue | Comando .uno:grafblue (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_grafcontrast.svg` | `cmd/sc_grafcontrast.svg` | `.uno:grafcontrast` | grafcontrast | Comando .uno:grafcontrast (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_grafgamma.svg` | `cmd/sc_grafgamma.svg` | `.uno:grafgamma` | grafgamma | Comando .uno:grafgamma (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_grafgreen.svg` | `cmd/sc_grafgreen.svg` | `.uno:grafgreen` | grafgreen | Comando .uno:grafgreen (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_grafluminance.svg` | `cmd/sc_grafluminance.svg` | `.uno:grafluminance` | grafluminance | Comando .uno:grafluminance (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_grafred.svg` | `cmd/sc_grafred.svg` | `.uno:grafred` | grafred | Comando .uno:grafred (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_graftransparence.svg` | `cmd/sc_graftransparence.svg` | `.uno:graftransparence` | graftransparence | Comando .uno:graftransparence (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_graphic.svg` | `cmd/sc_graphic.svg` | `.uno:graphic` | graphic | Comando .uno:graphic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_graphicdialog.svg` | `cmd/sc_graphicdialog.svg` | `.uno:graphicdialog` | graphicdialog | Comando .uno:graphicdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_graphicfilterinvert.svg` | `cmd/sc_graphicfilterinvert.svg` | `.uno:graphicfilterinvert` | graphicfilterinvert | Comando .uno:graphicfilterinvert (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_graphicfiltermosaic.svg` | `cmd/sc_graphicfiltermosaic.svg` | `.uno:graphicfiltermosaic` | graphicfiltermosaic | Comando .uno:graphicfiltermosaic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_graphicfilterpopart.svg` | `cmd/sc_graphicfilterpopart.svg` | `.uno:graphicfilterpopart` | graphicfilterpopart | Comando .uno:graphicfilterpopart (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_graphicfilterrelief.svg` | `cmd/sc_graphicfilterrelief.svg` | `.uno:graphicfilterrelief` | graphicfilterrelief | Comando .uno:graphicfilterrelief (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_graphicfilterremovenoise.svg` | `cmd/sc_graphicfilterremovenoise.svg` | `.uno:graphicfilterremovenoise` | graphicfilterremovenoise | Comando .uno:graphicfilterremovenoise (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_graphicfiltersepia.svg` | `cmd/sc_graphicfiltersepia.svg` | `.uno:graphicfiltersepia` | graphicfiltersepia | Comando .uno:graphicfiltersepia (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_graphicfiltersharpen.svg` | `cmd/sc_graphicfiltersharpen.svg` | `.uno:graphicfiltersharpen` | graphicfiltersharpen | Comando .uno:graphicfiltersharpen (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_graphicfiltersmooth.svg` | `cmd/sc_graphicfiltersmooth.svg` | `.uno:graphicfiltersmooth` | graphicfiltersmooth | Comando .uno:graphicfiltersmooth (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_graphicfiltersobel.svg` | `cmd/sc_graphicfiltersobel.svg` | `.uno:graphicfiltersobel` | graphicfiltersobel | Comando .uno:graphicfiltersobel (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_graphicfiltersolarize.svg` | `cmd/sc_graphicfiltersolarize.svg` | `.uno:graphicfiltersolarize` | graphicfiltersolarize | Comando .uno:graphicfiltersolarize (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_greatestheight.svg` | `cmd/sc_greatestheight.svg` | `.uno:greatestheight` | greatestheight | Comando .uno:greatestheight (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_greatestwidth.svg` | `cmd/sc_greatestwidth.svg` | `.uno:greatestwidth` | greatestwidth | Comando .uno:greatestwidth (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_griduse.svg` | `cmd/sc_griduse.svg` | `.uno:griduse` | griduse | Comando .uno:griduse (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_gridvisible.svg` | `cmd/sc_gridvisible.svg` | `.uno:gridvisible` | gridvisible | Comando .uno:gridvisible (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_group.svg` | `cmd/sc_group.svg` | `.uno:group` | group | Comando .uno:group (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_groupbox.svg` | `cmd/sc_groupbox.svg` | `.uno:groupbox` | groupbox | Comando .uno:groupbox (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_grow.svg` | `cmd/ko/sc_grow.svg` | `.uno:grow` | grow | Comando .uno:grow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_grow.svg` | `cmd/sc_grow.svg` | `.uno:grow` | grow | Comando .uno:grow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_halfsphere.svg` | `cmd/sc_halfsphere.svg` | `.uno:halfsphere` | halfsphere | Comando .uno:halfsphere (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_handoutmode.svg` | `cmd/sc_handoutmode.svg` | `.uno:handoutmode` | handoutmode | Comando .uno:handoutmode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_hangingindent.svg` | `cmd/sc_hangingindent.svg` | `.uno:hangingindent` | hangingindent | Comando .uno:hangingindent (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_heading1parastyle.svg` | `cmd/sc_heading1parastyle.svg` | `.uno:heading1parastyle` | heading1parastyle | Comando .uno:heading1parastyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_heading2parastyle.svg` | `cmd/sc_heading2parastyle.svg` | `.uno:heading2parastyle` | heading2parastyle | Comando .uno:heading2parastyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_heading3parastyle.svg` | `cmd/sc_heading3parastyle.svg` | `.uno:heading3parastyle` | heading3parastyle | Comando .uno:heading3parastyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_heading4parastyle.svg` | `cmd/sc_heading4parastyle.svg` | `.uno:heading4parastyle` | heading4parastyle | Comando .uno:heading4parastyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_heading5parastyle.svg` | `cmd/sc_heading5parastyle.svg` | `.uno:heading5parastyle` | heading5parastyle | Comando .uno:heading5parastyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_heading6parastyle.svg` | `cmd/sc_heading6parastyle.svg` | `.uno:heading6parastyle` | heading6parastyle | Comando .uno:heading6parastyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_helpindex.svg` | `cmd/sc_helpindex.svg` | `.uno:helpindex` | helpindex | Comando .uno:helpindex (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_helplinesmove.svg` | `cmd/sc_helplinesmove.svg` | `.uno:helplinesmove` | helplinesmove | Comando .uno:helplinesmove (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_helplinesuse.svg` | `cmd/sc_helplinesuse.svg` | `.uno:helplinesuse` | helplinesuse | Comando .uno:helplinesuse (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_helplinesvisible.svg` | `cmd/sc_helplinesvisible.svg` | `.uno:helplinesvisible` | helplinesvisible | Comando .uno:helplinesvisible (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_hfixedline.svg` | `cmd/sc_hfixedline.svg` | `.uno:hfixedline` | hfixedline | Comando .uno:hfixedline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_hide.svg` | `cmd/sc_hide.svg` | `.uno:hide` | hide | Comando .uno:hide (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_hideallnotes.svg` | `cmd/sc_hideallnotes.svg` | `.uno:hideallnotes` | hideallnotes | Comando .uno:hideallnotes (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_hidecolumn.svg` | `cmd/sc_hidecolumn.svg` | `.uno:hidecolumn` | hidecolumn | Comando .uno:hidecolumn (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_hidedetail.svg` | `cmd/sc_hidedetail.svg` | `.uno:hidedetail` | hidedetail | Comando .uno:hidedetail (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_hidenote.svg` | `cmd/sc_hidenote.svg` | `.uno:hidenote` | hidenote | Comando .uno:hidenote (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_hiderow.svg` | `cmd/sc_hiderow.svg` | `.uno:hiderow` | hiderow | Comando .uno:hiderow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_hideslide.svg` | `cmd/sc_hideslide.svg` | `.uno:hideslide` | hideslide | Comando .uno:hideslide (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_hidewhitespace.svg` | `cmd/sc_hidewhitespace.svg` | `.uno:hidewhitespace` | hidewhitespace | Comando .uno:hidewhitespace (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_hscrollbar.svg` | `cmd/sc_hscrollbar.svg` | `.uno:hscrollbar` | hscrollbar | Comando .uno:hscrollbar (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_hyphenate.svg` | `cmd/sc_hyphenate.svg` | `.uno:hyphenate` | hyphenate | Comando .uno:hyphenate (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_iconsetformatdialog.svg` | `cmd/sc_iconsetformatdialog.svg` | `.uno:iconsetformatdialog` | iconsetformatdialog | Comando .uno:iconsetformatdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_imagebutton.svg` | `cmd/sc_imagebutton.svg` | `.uno:imagebutton` | imagebutton | Comando .uno:imagebutton (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_imagecontrol.svg` | `cmd/sc_imagecontrol.svg` | `.uno:imagecontrol` | imagecontrol | Comando .uno:imagecontrol (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_imagemapdialog.svg` | `cmd/sc_imagemapdialog.svg` | `.uno:imagemapdialog` | imagemapdialog | Comando .uno:imagemapdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_importdialog.svg` | `cmd/sc_importdialog.svg` | `.uno:importdialog` | importdialog | Comando .uno:importdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_importfromfile.svg` | `cmd/sc_importfromfile.svg` | `.uno:importfromfile` | importfromfile | Comando .uno:importfromfile (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_incrementindent.svg` | `cmd/sc_incrementindent.svg` | `.uno:incrementindent` | incrementindent | Comando .uno:incrementindent (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_incrementlevel.svg` | `cmd/sc_incrementlevel.svg` | `.uno:incrementlevel` | incrementlevel | Comando .uno:incrementlevel (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_incrementsublevels.svg` | `cmd/sc_incrementsublevels.svg` | `.uno:incrementsublevels` | incrementsublevels | Comando .uno:incrementsublevels (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_inscellsctrl.svg` | `cmd/sc_inscellsctrl.svg` | `.uno:inscellsctrl` | inscellsctrl | Comando .uno:inscellsctrl (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insert.svg` | `cmd/sc_insert.svg` | `.uno:insert` | insert | Comando .uno:insert (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertauthoritiesentry.svg` | `cmd/sc_insertauthoritiesentry.svg` | `.uno:insertauthoritiesentry` | insertauthoritiesentry | Comando .uno:insertauthoritiesentry (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertbookmark.svg` | `cmd/sc_insertbookmark.svg` | `.uno:insertbookmark` | insertbookmark | Comando .uno:insertbookmark (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertbreak.svg` | `cmd/sc_insertbreak.svg` | `.uno:insertbreak` | insertbreak | Comando .uno:insertbreak (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertcaptiondialog.svg` | `cmd/sc_insertcaptiondialog.svg` | `.uno:insertcaptiondialog` | insertcaptiondialog | Comando .uno:insertcaptiondialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertcellsdown.svg` | `cmd/sc_insertcellsdown.svg` | `.uno:insertcellsdown` | insertcellsdown | Comando .uno:insertcellsdown (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertcellsright.svg` | `cmd/sc_insertcellsright.svg` | `.uno:insertcellsright` | insertcellsright | Comando .uno:insertcellsright (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertcolumnbreak.svg` | `cmd/sc_insertcolumnbreak.svg` | `.uno:insertcolumnbreak` | insertcolumnbreak | Comando .uno:insertcolumnbreak (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertcolumnsafter.svg` | `cmd/sc_insertcolumnsafter.svg` | `.uno:insertcolumnsafter` | insertcolumnsafter | Comando .uno:insertcolumnsafter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertcolumnsbefore.svg` | `cmd/sc_insertcolumnsbefore.svg` | `.uno:insertcolumnsbefore` | insertcolumnsbefore | Comando .uno:insertcolumnsbefore (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertdoc.svg` | `cmd/sc_insertdoc.svg` | `.uno:insertdoc` | insertdoc | Comando .uno:insertdoc (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertdraw.svg` | `cmd/sc_insertdraw.svg` | `.uno:insertdraw` | insertdraw | Comando .uno:insertdraw (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertendnote.svg` | `cmd/sc_insertendnote.svg` | `.uno:insertendnote` | insertendnote | Comando .uno:insertendnote (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertenvelope.svg` | `cmd/sc_insertenvelope.svg` | `.uno:insertenvelope` | insertenvelope | Comando .uno:insertenvelope (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertexternaldatasource.svg` | `cmd/sc_insertexternaldatasource.svg` | `.uno:insertexternaldatasource` | insertexternaldatasource | Comando .uno:insertexternaldatasource (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertfieldctrl.svg` | `cmd/sc_insertfieldctrl.svg` | `.uno:insertfieldctrl` | insertfieldctrl | Comando .uno:insertfieldctrl (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertfixedtext.svg` | `cmd/sc_insertfixedtext.svg` | `.uno:insertfixedtext` | insertfixedtext | Comando .uno:insertfixedtext (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertfooter.svg` | `cmd/sc_insertfooter.svg` | `.uno:insertfooter` | insertfooter | Comando .uno:insertfooter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertfootnote.svg` | `cmd/sc_insertfootnote.svg` | `.uno:insertfootnote` | insertfootnote | Comando .uno:insertfootnote (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertframe.svg` | `cmd/sc_insertframe.svg` | `.uno:insertframe` | insertframe | Comando .uno:insertframe (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertgraphic.svg` | `cmd/sc_insertgraphic.svg` | `.uno:insertgraphic` | insertgraphic | Comando .uno:insertgraphic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertheader.svg` | `cmd/sc_insertheader.svg` | `.uno:insertheader` | insertheader | Comando .uno:insertheader (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_inserthyperlink.svg` | `cmd/sc_inserthyperlink.svg` | `.uno:inserthyperlink` | inserthyperlink | Comando .uno:inserthyperlink (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_inserthyperlinkcontrol.svg` | `cmd/sc_inserthyperlinkcontrol.svg` | `.uno:inserthyperlinkcontrol` | inserthyperlinkcontrol | Comando .uno:inserthyperlinkcontrol (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertindexesentry.svg` | `cmd/sc_insertindexesentry.svg` | `.uno:insertindexesentry` | insertindexesentry | Comando .uno:insertindexesentry (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertlinebreak.svg` | `cmd/sc_insertlinebreak.svg` | `.uno:insertlinebreak` | insertlinebreak | Comando .uno:insertlinebreak (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertmasterpage.svg` | `cmd/sc_insertmasterpage.svg` | `.uno:insertmasterpage` | insertmasterpage | Comando .uno:insertmasterpage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertmath.svg` | `cmd/sc_insertmath.svg` | `.uno:insertmath` | insertmath | Comando .uno:insertmath (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertmenutitles.svg` | `cmd/sc_insertmenutitles.svg` | `.uno:insertmenutitles` | insertmenutitles | Comando .uno:insertmenutitles (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertmultiindex.svg` | `cmd/sc_insertmultiindex.svg` | `.uno:insertmultiindex` | insertmultiindex | Comando .uno:insertmultiindex (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertneutralparagraph.svg` | `cmd/rltb/sc_insertneutralparagraph.svg` | `.uno:insertneutralparagraph` | insertneutralparagraph | Comando .uno:insertneutralparagraph (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertneutralparagraph.svg` | `cmd/sc_insertneutralparagraph.svg` | `.uno:insertneutralparagraph` | insertneutralparagraph | Comando .uno:insertneutralparagraph (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertobject.svg` | `cmd/sc_insertobject.svg` | `.uno:insertobject` | insertobject | Comando .uno:insertobject (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertobjectfloatingframe.svg` | `cmd/sc_insertobjectfloatingframe.svg` | `.uno:insertobjectfloatingframe` | insertobjectfloatingframe | Comando .uno:insertobjectfloatingframe (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertpage.svg` | `cmd/sc_insertpage.svg` | `.uno:insertpage` | insertpage | Comando .uno:insertpage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertpagebreak.svg` | `cmd/sc_insertpagebreak.svg` | `.uno:insertpagebreak` | insertpagebreak | Comando .uno:insertpagebreak (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertpagecountfield.svg` | `cmd/sc_insertpagecountfield.svg` | `.uno:insertpagecountfield` | insertpagecountfield | Comando .uno:insertpagecountfield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertpagenumberfield.svg` | `cmd/sc_insertpagenumberfield.svg` | `.uno:insertpagenumberfield` | insertpagenumberfield | Comando .uno:insertpagenumberfield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertplugin.svg` | `cmd/sc_insertplugin.svg` | `.uno:insertplugin` | insertplugin | Comando .uno:insertplugin (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertreferencefield.svg` | `cmd/sc_insertreferencefield.svg` | `.uno:insertreferencefield` | insertreferencefield | Comando .uno:insertreferencefield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertrowbreak.svg` | `cmd/sc_insertrowbreak.svg` | `.uno:insertrowbreak` | insertrowbreak | Comando .uno:insertrowbreak (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertrowsafter.svg` | `cmd/sc_insertrowsafter.svg` | `.uno:insertrowsafter` | insertrowsafter | Comando .uno:insertrowsafter (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertrowsbefore.svg` | `cmd/sc_insertrowsbefore.svg` | `.uno:insertrowsbefore` | insertrowsbefore | Comando .uno:insertrowsbefore (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertsection.svg` | `cmd/sc_insertsection.svg` | `.uno:insertsection` | insertsection | Comando .uno:insertsection (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertslide.svg` | `cmd/sc_insertslide.svg` | `.uno:insertslide` | insertslide | Comando .uno:insertslide (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertslidecountfield.svg` | `cmd/sc_insertslidecountfield.svg` | `.uno:insertslidecountfield` | insertslidecountfield | Comando .uno:insertslidecountfield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertslidenumberfield.svg` | `cmd/sc_insertslidenumberfield.svg` | `.uno:insertslidenumberfield` | insertslidenumberfield | Comando .uno:insertslidenumberfield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertslidetitlefield.svg` | `cmd/sc_insertslidetitlefield.svg` | `.uno:insertslidetitlefield` | insertslidetitlefield | Comando .uno:insertslidetitlefield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertsound.svg` | `cmd/sc_insertsound.svg` | `.uno:insertsound` | insertsound | Comando .uno:insertsound (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertspreadsheet.svg` | `cmd/sc_insertspreadsheet.svg` | `.uno:insertspreadsheet` | insertspreadsheet | Comando .uno:insertspreadsheet (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertsymbol.svg` | `cmd/sc_insertsymbol.svg` | `.uno:insertsymbol` | insertsymbol | Comando .uno:insertsymbol (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_inserttable.svg` | `cmd/sc_inserttable.svg` | `.uno:inserttable` | inserttable | Comando .uno:inserttable (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_inserttitlefield.svg` | `cmd/sc_inserttitlefield.svg` | `.uno:inserttitlefield` | inserttitlefield | Comando .uno:inserttitlefield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_inserttopicfield.svg` | `cmd/sc_inserttopicfield.svg` | `.uno:inserttopicfield` | inserttopicfield | Comando .uno:inserttopicfield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_inserttreecontrol.svg` | `cmd/sc_inserttreecontrol.svg` | `.uno:inserttreecontrol` | inserttreecontrol | Comando .uno:inserttreecontrol (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_insertvideo.svg` | `cmd/sc_insertvideo.svg` | `.uno:insertvideo` | insertvideo | Comando .uno:insertvideo (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_inspectordeck.svg` | `cmd/sc_inspectordeck.svg` | `.uno:inspectordeck` | inspectordeck | Comando .uno:inspectordeck (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_interactivegradient.svg` | `cmd/sc_interactivegradient.svg` | `.uno:interactivegradient` | interactivegradient | Comando .uno:interactivegradient (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_interactivetransparence.svg` | `cmd/sc_interactivetransparence.svg` | `.uno:interactivetransparence` | interactivetransparence | Comando .uno:interactivetransparence (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_intersect.svg` | `cmd/sc_intersect.svg` | `.uno:intersect` | intersect | Comando .uno:intersect (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_italic.svg` | `cmd/de/sc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_italic.svg` | `cmd/hu/sc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_italic.svg` | `cmd/it/sc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_italic.svg` | `cmd/km/sc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_italic.svg` | `cmd/ko/sc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_italic.svg` | `cmd/sc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_italic.svg` | `cmd/sl/sc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_italic.svg` | `cmd/tr/sc_italic.svg` | `.uno:italic` | italic | Comando .uno:italic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_jumpdownthislevel.svg` | `cmd/rltb/sc_jumpdownthislevel.svg` | `.uno:jumpdownthislevel` | jumpdownthislevel | Comando .uno:jumpdownthislevel (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_jumpdownthislevel.svg` | `cmd/sc_jumpdownthislevel.svg` | `.uno:jumpdownthislevel` | jumpdownthislevel | Comando .uno:jumpdownthislevel (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_jumpupthislevel.svg` | `cmd/rltb/sc_jumpupthislevel.svg` | `.uno:jumpupthislevel` | jumpupthislevel | Comando .uno:jumpupthislevel (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_jumpupthislevel.svg` | `cmd/sc_jumpupthislevel.svg` | `.uno:jumpupthislevel` | jumpupthislevel | Comando .uno:jumpupthislevel (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_label.svg` | `cmd/sc_label.svg` | `.uno:label` | label | Comando .uno:label (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_lastrecord.svg` | `cmd/sc_lastrecord.svg` | `.uno:lastrecord` | lastrecord | Comando .uno:lastrecord (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_leaveallgroups.svg` | `cmd/sc_leaveallgroups.svg` | `.uno:leaveallgroups` | leaveallgroups | Comando .uno:leaveallgroups (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_leavegroup.svg` | `cmd/sc_leavegroup.svg` | `.uno:leavegroup` | leavegroup | Comando .uno:leavegroup (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_legend.svg` | `cmd/sc_legend.svg` | `.uno:legend` | legend | Comando .uno:legend (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_librelogo-clearscreen.svg` | `cmd/sc_librelogo-clearscreen.svg` | `.uno:librelogo-clearscreen` | librelogo-clearscreen | Comando .uno:librelogo-clearscreen (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_librelogo-home.svg` | `cmd/sc_librelogo-home.svg` | `.uno:librelogo-home` | librelogo-home | Comando .uno:librelogo-home (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_librelogo-left.svg` | `cmd/sc_librelogo-left.svg` | `.uno:librelogo-left` | librelogo-left | Comando .uno:librelogo-left (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_librelogo-right.svg` | `cmd/sc_librelogo-right.svg` | `.uno:librelogo-right` | librelogo-right | Comando .uno:librelogo-right (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_line.svg` | `cmd/sc_line.svg` | `.uno:line` | line | Comando .uno:line (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_line_diagonal.svg` | `cmd/sc_line_diagonal.svg` | `.uno:line_diagonal` | line_diagonal | Comando .uno:line_diagonal (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_linearrowcircle.svg` | `cmd/sc_linearrowcircle.svg` | `.uno:linearrowcircle` | linearrowcircle | Comando .uno:linearrowcircle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_linearrowend.svg` | `cmd/sc_linearrowend.svg` | `.uno:linearrowend` | linearrowend | Comando .uno:linearrowend (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_linearrows.svg` | `cmd/sc_linearrows.svg` | `.uno:linearrows` | linearrows | Comando .uno:linearrows (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_linearrowsquare.svg` | `cmd/sc_linearrowsquare.svg` | `.uno:linearrowsquare` | linearrowsquare | Comando .uno:linearrowsquare (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_linearrowstart.svg` | `cmd/sc_linearrowstart.svg` | `.uno:linearrowstart` | linearrowstart | Comando .uno:linearrowstart (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_linecirclearrow.svg` | `cmd/sc_linecirclearrow.svg` | `.uno:linecirclearrow` | linecirclearrow | Comando .uno:linecirclearrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_lineendstyle.svg` | `cmd/sc_lineendstyle.svg` | `.uno:lineendstyle` | lineendstyle | Comando .uno:lineendstyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_linenumberdialog.svg` | `cmd/ar/sc_linenumberdialog.svg` | `.uno:linenumberdialog` | linenumberdialog | Comando .uno:linenumberdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_linenumberdialog.svg` | `cmd/sc_linenumberdialog.svg` | `.uno:linenumberdialog` | linenumberdialog | Comando .uno:linenumberdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_linenumberingdialog.svg` | `cmd/ar/sc_linenumberingdialog.svg` | `.uno:linenumberingdialog` | linenumberingdialog | Comando .uno:linenumberingdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_linenumberingdialog.svg` | `cmd/sc_linenumberingdialog.svg` | `.uno:linenumberingdialog` | linenumberingdialog | Comando .uno:linenumberingdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_linesquarearrow.svg` | `cmd/sc_linesquarearrow.svg` | `.uno:linesquarearrow` | linesquarearrow | Comando .uno:linesquarearrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_linestyle.svg` | `cmd/sc_linestyle.svg` | `.uno:linestyle` | linestyle | Comando .uno:linestyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_linewidth.svg` | `cmd/sc_linewidth.svg` | `.uno:linewidth` | linewidth | Comando .uno:linewidth (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_list_remove.svg` | `cmd/sc_list_remove.svg` | `.uno:list_remove` | list_remove | Comando .uno:list_remove (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_listbox.svg` | `cmd/sc_listbox.svg` | `.uno:listbox` | listbox | Comando .uno:listbox (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_loadbasic.svg` | `cmd/sc_loadbasic.svg` | `.uno:loadbasic` | loadbasic | Comando .uno:loadbasic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_lock.svg` | `cmd/sc_lock.svg` | `.uno:lock` | lock | Comando .uno:lock (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_macrorecorder.svg` | `cmd/sc_macrorecorder.svg` | `.uno:macrorecorder` | macrorecorder | Comando .uno:macrorecorder (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_mailmergecreatedocuments.svg` | `cmd/sc_mailmergecreatedocuments.svg` | `.uno:mailmergecreatedocuments` | mailmergecreatedocuments | Comando .uno:mailmergecreatedocuments (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_mailmergeemaildocuments.svg` | `cmd/sc_mailmergeemaildocuments.svg` | `.uno:mailmergeemaildocuments` | mailmergeemaildocuments | Comando .uno:mailmergeemaildocuments (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_mailmergeexcludeentry.svg` | `cmd/sc_mailmergeexcludeentry.svg` | `.uno:mailmergeexcludeentry` | mailmergeexcludeentry | Comando .uno:mailmergeexcludeentry (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_mailmergeprintdocuments.svg` | `cmd/sc_mailmergeprintdocuments.svg` | `.uno:mailmergeprintdocuments` | mailmergeprintdocuments | Comando .uno:mailmergeprintdocuments (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_mailmergesavedocuments.svg` | `cmd/sc_mailmergesavedocuments.svg` | `.uno:mailmergesavedocuments` | mailmergesavedocuments | Comando .uno:mailmergesavedocuments (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_mailmergewizard.svg` | `cmd/sc_mailmergewizard.svg` | `.uno:mailmergewizard` | mailmergewizard | Comando .uno:mailmergewizard (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_managebreakpoints.svg` | `cmd/sc_managebreakpoints.svg` | `.uno:managebreakpoints` | managebreakpoints | Comando .uno:managebreakpoints (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_managelanguage.svg` | `cmd/sc_managelanguage.svg` | `.uno:managelanguage` | managelanguage | Comando .uno:managelanguage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_managexmlsource.svg` | `cmd/sc_managexmlsource.svg` | `.uno:managexmlsource` | managexmlsource | Comando .uno:managexmlsource (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_marks.svg` | `cmd/sc_marks.svg` | `.uno:marks` | marks | Comando .uno:marks (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_masterlayouts.svg` | `cmd/sc_masterlayouts.svg` | `.uno:masterlayouts` | masterlayouts | Comando .uno:masterlayouts (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_masterpage.svg` | `cmd/sc_masterpage.svg` | `.uno:masterpage` | masterpage | Comando .uno:masterpage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_matchgroup.svg` | `cmd/sc_matchgroup.svg` | `.uno:matchgroup` | matchgroup | Comando .uno:matchgroup (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_measureline.svg` | `cmd/sc_measureline.svg` | `.uno:measureline` | measureline | Comando .uno:measureline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_mediamute.svg` | `cmd/sc_mediamute.svg` | `.uno:mediamute` | mediamute | Comando .uno:mediamute (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_mediapause.svg` | `cmd/sc_mediapause.svg` | `.uno:mediapause` | mediapause | Comando .uno:mediapause (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_mediarepeat.svg` | `cmd/sc_mediarepeat.svg` | `.uno:mediarepeat` | mediarepeat | Comando .uno:mediarepeat (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_menubar.svg` | `cmd/sc_menubar.svg` | `.uno:menubar` | menubar | Comando .uno:menubar (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_merge.svg` | `cmd/sc_merge.svg` | `.uno:merge` | merge | Comando .uno:merge (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_mergecells.svg` | `cmd/sc_mergecells.svg` | `.uno:mergecells` | mergecells | Comando .uno:mergecells (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_mergedialog.svg` | `cmd/sc_mergedialog.svg` | `.uno:mergedialog` | mergedialog | Comando .uno:mergedialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_mergedocuments.svg` | `cmd/sc_mergedocuments.svg` | `.uno:mergedocuments` | mergedocuments | Comando .uno:mergedocuments (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_mergetable.svg` | `cmd/sc_mergetable.svg` | `.uno:mergetable` | mergetable | Comando .uno:mergetable (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_mirror.svg` | `cmd/sc_mirror.svg` | `.uno:mirror` | mirror | Comando .uno:mirror (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_mirrorvert.svg` | `cmd/sc_mirrorvert.svg` | `.uno:mirrorvert` | mirrorvert | Comando .uno:mirrorvert (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_modifyframe.svg` | `cmd/sc_modifyframe.svg` | `.uno:modifyframe` | modifyframe | Comando .uno:modifyframe (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_moduledialog.svg` | `cmd/sc_moduledialog.svg` | `.uno:moduledialog` | moduledialog | Comando .uno:moduledialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_morecontrols.svg` | `cmd/sc_morecontrols.svg` | `.uno:morecontrols` | morecontrols | Comando .uno:morecontrols (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_morphing.svg` | `cmd/sc_morphing.svg` | `.uno:morphing` | morphing | Comando .uno:morphing (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_move.svg` | `cmd/sc_move.svg` | `.uno:move` | move | Comando .uno:move (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_movedown.svg` | `cmd/sc_movedown.svg` | `.uno:movedown` | movedown | Comando .uno:movedown (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_movedownsubitems.svg` | `cmd/sc_movedownsubitems.svg` | `.uno:movedownsubitems` | movedownsubitems | Comando .uno:movedownsubitems (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_movepagefirst.svg` | `cmd/sc_movepagefirst.svg` | `.uno:movepagefirst` | movepagefirst | Comando .uno:movepagefirst (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_movepagelast.svg` | `cmd/sc_movepagelast.svg` | `.uno:movepagelast` | movepagelast | Comando .uno:movepagelast (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_moveup.svg` | `cmd/sc_moveup.svg` | `.uno:moveup` | moveup | Comando .uno:moveup (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_moveupsubitems.svg` | `cmd/sc_moveupsubitems.svg` | `.uno:moveupsubitems` | moveupsubitems | Comando .uno:moveupsubitems (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_name.svg` | `cmd/sc_name.svg` | `.uno:name` | name | Comando .uno:name (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_navigationbar.svg` | `cmd/sc_navigationbar.svg` | `.uno:navigationbar` | navigationbar | Comando .uno:navigationbar (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_navigator.svg` | `cmd/sc_navigator.svg` | `.uno:navigator` | navigator | Comando .uno:navigator (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_neutralcellstyles.svg` | `cmd/sc_neutralcellstyles.svg` | `.uno:neutralcellstyles` | neutralcellstyles | Comando .uno:neutralcellstyles (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_newarrangement.svg` | `cmd/sc_newarrangement.svg` | `.uno:newarrangement` | newarrangement | Comando .uno:newarrangement (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_newdoc.svg` | `cmd/sc_newdoc.svg` | `.uno:newdoc` | newdoc | Comando .uno:newdoc (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_newhtmldoc.svg` | `cmd/sc_newhtmldoc.svg` | `.uno:newhtmldoc` | newhtmldoc | Comando .uno:newhtmldoc (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_newrecord.svg` | `cmd/ar/sc_newrecord.svg` | `.uno:newrecord` | newrecord | Comando .uno:newrecord (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_newrecord.svg` | `cmd/sc_newrecord.svg` | `.uno:newrecord` | newrecord | Comando .uno:newrecord (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_newwindow.svg` | `cmd/sc_newwindow.svg` | `.uno:newwindow` | newwindow | Comando .uno:newwindow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_nextannotation.svg` | `cmd/sc_nextannotation.svg` | `.uno:nextannotation` | nextannotation | Comando .uno:nextannotation (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_nextrecord.svg` | `cmd/sc_nextrecord.svg` | `.uno:nextrecord` | nextrecord | Comando .uno:nextrecord (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_nexttrackedchange.svg` | `cmd/sc_nexttrackedchange.svg` | `.uno:nexttrackedchange` | nexttrackedchange | Comando .uno:nexttrackedchange (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_normalmultipanegui.svg` | `cmd/sc_normalmultipanegui.svg` | `.uno:normalmultipanegui` | normalmultipanegui | Comando .uno:normalmultipanegui (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_normalviewmode.svg` | `cmd/sc_normalviewmode.svg` | `.uno:normalviewmode` | normalviewmode | Comando .uno:normalviewmode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_notesmasterpage.svg` | `cmd/sc_notesmasterpage.svg` | `.uno:notesmasterpage` | notesmasterpage | Comando .uno:notesmasterpage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_notesmode.svg` | `cmd/sc_notesmode.svg` | `.uno:notesmode` | notesmode | Comando .uno:notesmode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_numberformatcurrency.svg` | `cmd/sc_numberformatcurrency.svg` | `.uno:numberformatcurrency` | numberformatcurrency | Comando .uno:numberformatcurrency (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_numberformatdate.svg` | `cmd/sc_numberformatdate.svg` | `.uno:numberformatdate` | numberformatdate | Comando .uno:numberformatdate (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_numberformatdecdecimals.svg` | `cmd/de/sc_numberformatdecdecimals.svg` | `.uno:numberformatdecdecimals` | numberformatdecdecimals | Comando .uno:numberformatdecdecimals (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_numberformatdecdecimals.svg` | `cmd/sc_numberformatdecdecimals.svg` | `.uno:numberformatdecdecimals` | numberformatdecdecimals | Comando .uno:numberformatdecdecimals (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_numberformatdecimal.svg` | `cmd/de/sc_numberformatdecimal.svg` | `.uno:numberformatdecimal` | numberformatdecimal | Comando .uno:numberformatdecimal (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_numberformatdecimal.svg` | `cmd/sc_numberformatdecimal.svg` | `.uno:numberformatdecimal` | numberformatdecimal | Comando .uno:numberformatdecimal (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_numberformatincdecimals.svg` | `cmd/de/sc_numberformatincdecimals.svg` | `.uno:numberformatincdecimals` | numberformatincdecimals | Comando .uno:numberformatincdecimals (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_numberformatincdecimals.svg` | `cmd/sc_numberformatincdecimals.svg` | `.uno:numberformatincdecimals` | numberformatincdecimals | Comando .uno:numberformatincdecimals (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_numberformatpercent.svg` | `cmd/sc_numberformatpercent.svg` | `.uno:numberformatpercent` | numberformatpercent | Comando .uno:numberformatpercent (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_numberformatscientific.svg` | `cmd/sc_numberformatscientific.svg` | `.uno:numberformatscientific` | numberformatscientific | Comando .uno:numberformatscientific (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_numberformatstandard.svg` | `cmd/sc_numberformatstandard.svg` | `.uno:numberformatstandard` | numberformatstandard | Comando .uno:numberformatstandard (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_numberformatthousands.svg` | `cmd/de/sc_numberformatthousands.svg` | `.uno:numberformatthousands` | numberformatthousands | Comando .uno:numberformatthousands (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_numberformatthousands.svg` | `cmd/sc_numberformatthousands.svg` | `.uno:numberformatthousands` | numberformatthousands | Comando .uno:numberformatthousands (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_numberformattime.svg` | `cmd/sc_numberformattime.svg` | `.uno:numberformattime` | numberformattime | Comando .uno:numberformattime (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_numberingstart.svg` | `cmd/rltb/sc_numberingstart.svg` | `.uno:numberingstart` | numberingstart | Comando .uno:numberingstart (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_numberingstart.svg` | `cmd/sc_numberingstart.svg` | `.uno:numberingstart` | numberingstart | Comando .uno:numberingstart (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_objectalignleft.svg` | `cmd/sc_objectalignleft.svg` | `.uno:objectalignleft` | objectalignleft | Comando .uno:objectalignleft (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_objectalignright.svg` | `cmd/sc_objectalignright.svg` | `.uno:objectalignright` | objectalignright | Comando .uno:objectalignright (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_objectbackone.svg` | `cmd/sc_objectbackone.svg` | `.uno:objectbackone` | objectbackone | Comando .uno:objectbackone (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_objectcatalog.svg` | `cmd/sc_objectcatalog.svg` | `.uno:objectcatalog` | objectcatalog | Comando .uno:objectcatalog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_objectforwardone.svg` | `cmd/sc_objectforwardone.svg` | `.uno:objectforwardone` | objectforwardone | Comando .uno:objectforwardone (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_objectposition.svg` | `cmd/sc_objectposition.svg` | `.uno:objectposition` | objectposition | Comando .uno:objectposition (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_objecttitledescription.svg` | `cmd/sc_objecttitledescription.svg` | `.uno:objecttitledescription` | objecttitledescription | Comando .uno:objecttitledescription (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_ok.svg` | `cmd/sc_ok.svg` | `.uno:ok` | ok | Comando .uno:ok (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_open.svg` | `cmd/sc_open.svg` | `.uno:open` | open | Comando .uno:open (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_openreadonly.svg` | `cmd/sc_openreadonly.svg` | `.uno:openreadonly` | openreadonly | Comando .uno:openreadonly (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_openremote.svg` | `cmd/sc_openremote.svg` | `.uno:openremote` | openremote | Comando .uno:openremote (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_opentemplate.svg` | `cmd/sc_opentemplate.svg` | `.uno:opentemplate` | opentemplate | Comando .uno:opentemplate (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_optimizetable.svg` | `cmd/sc_optimizetable.svg` | `.uno:optimizetable` | optimizetable | Comando .uno:optimizetable (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_optionstreedialog.svg` | `cmd/sc_optionstreedialog.svg` | `.uno:optionstreedialog` | optionstreedialog | Comando .uno:optionstreedialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_orientation.svg` | `cmd/sc_orientation.svg` | `.uno:orientation` | orientation | Comando .uno:orientation (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_outlinebullet.svg` | `cmd/rltb/sc_outlinebullet.svg` | `.uno:outlinebullet` | outlinebullet | Comando .uno:outlinebullet (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_outlinebullet.svg` | `cmd/sc_outlinebullet.svg` | `.uno:outlinebullet` | outlinebullet | Comando .uno:outlinebullet (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_outlinecollapse.svg` | `cmd/sc_outlinecollapse.svg` | `.uno:outlinecollapse` | outlinecollapse | Comando .uno:outlinecollapse (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_outlinecollapseall.svg` | `cmd/sc_outlinecollapseall.svg` | `.uno:outlinecollapseall` | outlinecollapseall | Comando .uno:outlinecollapseall (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_outlineexpand.svg` | `cmd/sc_outlineexpand.svg` | `.uno:outlineexpand` | outlineexpand | Comando .uno:outlineexpand (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_outlineexpandall.svg` | `cmd/sc_outlineexpandall.svg` | `.uno:outlineexpandall` | outlineexpandall | Comando .uno:outlineexpandall (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_outlinefont.svg` | `cmd/ko/sc_outlinefont.svg` | `.uno:outlinefont` | outlinefont | Comando .uno:outlinefont (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_outlinefont.svg` | `cmd/sc_outlinefont.svg` | `.uno:outlinefont` | outlinefont | Comando .uno:outlinefont (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_outlineformat.svg` | `cmd/sc_outlineformat.svg` | `.uno:outlineformat` | outlineformat | Comando .uno:outlineformat (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_outlinemode.svg` | `cmd/sc_outlinemode.svg` | `.uno:outlinemode` | outlinemode | Comando .uno:outlinemode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_outputqualityblackwhite.svg` | `cmd/sc_outputqualityblackwhite.svg` | `.uno:outputqualityblackwhite` | outputqualityblackwhite | Comando .uno:outputqualityblackwhite (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_outputqualitygrayscale.svg` | `cmd/sc_outputqualitygrayscale.svg` | `.uno:outputqualitygrayscale` | outputqualitygrayscale | Comando .uno:outputqualitygrayscale (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_overline.svg` | `cmd/ko/sc_overline.svg` | `.uno:overline` | overline | Comando .uno:overline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_overline.svg` | `cmd/sc_overline.svg` | `.uno:overline` | overline | Comando .uno:overline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_pagebreakmode.svg` | `cmd/sc_pagebreakmode.svg` | `.uno:pagebreakmode` | pagebreakmode | Comando .uno:pagebreakmode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_pagecolumntype.svg` | `cmd/sc_pagecolumntype.svg` | `.uno:pagecolumntype` | pagecolumntype | Comando .uno:pagecolumntype (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_pagedialog.svg` | `cmd/sc_pagedialog.svg` | `.uno:pagedialog` | pagedialog | Comando .uno:pagedialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_pagemargin.svg` | `cmd/sc_pagemargin.svg` | `.uno:pagemargin` | pagemargin | Comando .uno:pagemargin (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_pagemode.svg` | `cmd/sc_pagemode.svg` | `.uno:pagemode` | pagemode | Comando .uno:pagemode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_pagesetup.svg` | `cmd/sc_pagesetup.svg` | `.uno:pagesetup` | pagesetup | Comando .uno:pagesetup (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_paragraphdialog.svg` | `cmd/sc_paragraphdialog.svg` | `.uno:paragraphdialog` | paragraphdialog | Comando .uno:paragraphdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_paralefttoright.svg` | `cmd/sc_paralefttoright.svg` | `.uno:paralefttoright` | paralefttoright | Comando .uno:paralefttoright (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_pararighttoleft.svg` | `cmd/sc_pararighttoleft.svg` | `.uno:pararighttoleft` | pararighttoleft | Comando .uno:pararighttoleft (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_paraspacedecrease.svg` | `cmd/sc_paraspacedecrease.svg` | `.uno:paraspacedecrease` | paraspacedecrease | Comando .uno:paraspacedecrease (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_paraspaceincrease.svg` | `cmd/sc_paraspaceincrease.svg` | `.uno:paraspaceincrease` | paraspaceincrease | Comando .uno:paraspaceincrease (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_paste.svg` | `cmd/sc_paste.svg` | `.uno:paste` | paste | Comando .uno:paste (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_pasteaslink.svg` | `cmd/sc_pasteaslink.svg` | `.uno:pasteaslink` | pasteaslink | Comando .uno:pasteaslink (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_pasteonlyformula.svg` | `cmd/sc_pasteonlyformula.svg` | `.uno:pasteonlyformula` | pasteonlyformula | Comando .uno:pasteonlyformula (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_pasteonlytext.svg` | `cmd/sc_pasteonlytext.svg` | `.uno:pasteonlytext` | pasteonlytext | Comando .uno:pasteonlytext (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_pasteonlyvalue.svg` | `cmd/sc_pasteonlyvalue.svg` | `.uno:pasteonlyvalue` | pasteonlyvalue | Comando .uno:pasteonlyvalue (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_pastespecial.svg` | `cmd/sc_pastespecial.svg` | `.uno:pastespecial` | pastespecial | Comando .uno:pastespecial (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_pastetransposed.svg` | `cmd/sc_pastetransposed.svg` | `.uno:pastetransposed` | pastetransposed | Comando .uno:pastetransposed (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_pasteunformatted.svg` | `cmd/sc_pasteunformatted.svg` | `.uno:pasteunformatted` | pasteunformatted | Comando .uno:pasteunformatted (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_patternfield.svg` | `cmd/sc_patternfield.svg` | `.uno:patternfield` | patternfield | Comando .uno:patternfield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_photoalbumdialog.svg` | `cmd/sc_photoalbumdialog.svg` | `.uno:photoalbumdialog` | photoalbumdialog | Comando .uno:photoalbumdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_pickthrough.svg` | `cmd/sc_pickthrough.svg` | `.uno:pickthrough` | pickthrough | Comando .uno:pickthrough (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_pie.svg` | `cmd/sc_pie.svg` | `.uno:pie` | pie | Comando .uno:pie (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_pie_unfilled.svg` | `cmd/sc_pie_unfilled.svg` | `.uno:pie_unfilled` | pie_unfilled | Comando .uno:pie_unfilled (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_polygon.svg` | `cmd/sc_polygon.svg` | `.uno:polygon` | polygon | Comando .uno:polygon (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_polygon_diagonal.svg` | `cmd/sc_polygon_diagonal.svg` | `.uno:polygon_diagonal` | polygon_diagonal | Comando .uno:polygon_diagonal (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_polygon_diagonal_unfilled.svg` | `cmd/sc_polygon_diagonal_unfilled.svg` | `.uno:polygon_diagonal_unfilled` | polygon_diagonal_unfilled | Comando .uno:polygon_diagonal_unfilled (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_polygon_unfilled.svg` | `cmd/sc_polygon_unfilled.svg` | `.uno:polygon_unfilled` | polygon_unfilled | Comando .uno:polygon_unfilled (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_position.svg` | `cmd/sc_position.svg` | `.uno:position` | position | Comando .uno:position (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_preformattedparastyle.svg` | `cmd/sc_preformattedparastyle.svg` | `.uno:preformattedparastyle` | preformattedparastyle | Comando .uno:preformattedparastyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_presentation.svg` | `cmd/sc_presentation.svg` | `.uno:presentation` | presentation | Comando .uno:presentation (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_presentationcurrentslide.svg` | `cmd/sc_presentationcurrentslide.svg` | `.uno:presentationcurrentslide` | presentationcurrentslide | Comando .uno:presentationcurrentslide (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_presentationdialog.svg` | `cmd/sc_presentationdialog.svg` | `.uno:presentationdialog` | presentationdialog | Comando .uno:presentationdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_presentationlayout.svg` | `cmd/sc_presentationlayout.svg` | `.uno:presentationlayout` | presentationlayout | Comando .uno:presentationlayout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_presentationminimizer.svg` | `cmd/sc_presentationminimizer.svg` | `.uno:presentationminimizer` | presentationminimizer | Comando .uno:presentationminimizer (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_previousannotation.svg` | `cmd/sc_previousannotation.svg` | `.uno:previousannotation` | previousannotation | Comando .uno:previousannotation (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_previoustrackedchange.svg` | `cmd/sc_previoustrackedchange.svg` | `.uno:previoustrackedchange` | previoustrackedchange | Comando .uno:previoustrackedchange (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_prevrecord.svg` | `cmd/sc_prevrecord.svg` | `.uno:prevrecord` | prevrecord | Comando .uno:prevrecord (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_print.svg` | `cmd/sc_print.svg` | `.uno:print` | print | Comando .uno:print (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_printdefault.svg` | `cmd/sc_printdefault.svg` | `.uno:printdefault` | printdefault | Comando .uno:printdefault (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_printersetup.svg` | `cmd/sc_printersetup.svg` | `.uno:printersetup` | printersetup | Comando .uno:printersetup (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_printlayout.svg` | `cmd/sc_printlayout.svg` | `.uno:printlayout` | printlayout | Comando .uno:printlayout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_printpreview.svg` | `cmd/sc_printpreview.svg` | `.uno:printpreview` | printpreview | Comando .uno:printpreview (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_progressbar.svg` | `cmd/sc_progressbar.svg` | `.uno:progressbar` | progressbar | Comando .uno:progressbar (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_protect.svg` | `cmd/sc_protect.svg` | `.uno:protect` | protect | Comando .uno:protect (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_protectbookmarks.svg` | `cmd/sc_protectbookmarks.svg` | `.uno:protectbookmarks` | protectbookmarks | Comando .uno:protectbookmarks (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_protectfields.svg` | `cmd/sc_protectfields.svg` | `.uno:protectfields` | protectfields | Comando .uno:protectfields (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_protecttracechangemode.svg` | `cmd/sc_protecttracechangemode.svg` | `.uno:protecttracechangemode` | protecttracechangemode | Comando .uno:protecttracechangemode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_pushbutton.svg` | `cmd/sc_pushbutton.svg` | `.uno:pushbutton` | pushbutton | Comando .uno:pushbutton (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_queryrename.svg` | `cmd/sc_queryrename.svg` | `.uno:queryrename` | queryrename | Comando .uno:queryrename (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_quit.svg` | `cmd/sc_quit.svg` | `.uno:quit` | quit | Comando .uno:quit (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_quotecharstyle.svg` | `cmd/sc_quotecharstyle.svg` | `.uno:quotecharstyle` | quotecharstyle | Comando .uno:quotecharstyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_quoteparastyle.svg` | `cmd/sc_quoteparastyle.svg` | `.uno:quoteparastyle` | quoteparastyle | Comando .uno:quoteparastyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_radiobutton.svg` | `cmd/sc_radiobutton.svg` | `.uno:radiobutton` | radiobutton | Comando .uno:radiobutton (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_recalcpivottable.svg` | `cmd/sc_recalcpivottable.svg` | `.uno:recalcpivottable` | recalcpivottable | Comando .uno:recalcpivottable (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_recentfilelist.svg` | `cmd/sc_recentfilelist.svg` | `.uno:recentfilelist` | recentfilelist | Comando .uno:recentfilelist (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_recsave.svg` | `cmd/ar/sc_recsave.svg` | `.uno:recsave` | recsave | Comando .uno:recsave (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_recsave.svg` | `cmd/sc_recsave.svg` | `.uno:recsave` | recsave | Comando .uno:recsave (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_recsearch.svg` | `cmd/sc_recsearch.svg` | `.uno:recsearch` | recsearch | Comando .uno:recsearch (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_rect.svg` | `cmd/sc_rect.svg` | `.uno:rect` | rect | Comando .uno:rect (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_rect_rounded.svg` | `cmd/sc_rect_rounded.svg` | `.uno:rect_rounded` | rect_rounded | Comando .uno:rect_rounded (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_rect_rounded_unfilled.svg` | `cmd/sc_rect_rounded_unfilled.svg` | `.uno:rect_rounded_unfilled` | rect_rounded_unfilled | Comando .uno:rect_rounded_unfilled (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_rect_unfilled.svg` | `cmd/sc_rect_unfilled.svg` | `.uno:rect_unfilled` | rect_unfilled | Comando .uno:rect_unfilled (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_redactdoc.svg` | `cmd/sc_redactdoc.svg` | `.uno:redactdoc` | redactdoc | Comando .uno:redactdoc (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_redactedexportblack.svg` | `cmd/sc_redactedexportblack.svg` | `.uno:redactedexportblack` | redactedexportblack | Comando .uno:redactedexportblack (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_redactedexportwhite.svg` | `cmd/sc_redactedexportwhite.svg` | `.uno:redactedexportwhite` | redactedexportwhite | Comando .uno:redactedexportwhite (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_redo.svg` | `cmd/sc_redo.svg` | `.uno:redo` | redo | Comando .uno:redo (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_refreshformcontrol.svg` | `cmd/sc_refreshformcontrol.svg` | `.uno:refreshformcontrol` | refreshformcontrol | Comando .uno:refreshformcontrol (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_rehearsetimings.svg` | `cmd/sc_rehearsetimings.svg` | `.uno:rehearsetimings` | rehearsetimings | Comando .uno:rehearsetimings (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_rejectalltrackedchanges.svg` | `cmd/sc_rejectalltrackedchanges.svg` | `.uno:rejectalltrackedchanges` | rejectalltrackedchanges | Comando .uno:rejectalltrackedchanges (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_rejecttrackedchange.svg` | `cmd/sc_rejecttrackedchange.svg` | `.uno:rejecttrackedchange` | rejecttrackedchange | Comando .uno:rejecttrackedchange (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_rejecttrackedchangetonext.svg` | `cmd/sc_rejecttrackedchangetonext.svg` | `.uno:rejecttrackedchangetonext` | rejecttrackedchangetonext | Comando .uno:rejecttrackedchangetonext (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_reload.svg` | `cmd/sc_reload.svg` | `.uno:reload` | reload | Comando .uno:reload (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_remove.svg` | `cmd/sc_remove.svg` | `.uno:remove` | remove | Comando .uno:remove (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_removebullets.svg` | `cmd/rltb/sc_removebullets.svg` | `.uno:removebullets` | removebullets | Comando .uno:removebullets (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_removebullets.svg` | `cmd/sc_removebullets.svg` | `.uno:removebullets` | removebullets | Comando .uno:removebullets (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_removefiltersort.svg` | `cmd/sc_removefiltersort.svg` | `.uno:removefiltersort` | removefiltersort | Comando .uno:removefiltersort (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_removehyperlink.svg` | `cmd/sc_removehyperlink.svg` | `.uno:removehyperlink` | removehyperlink | Comando .uno:removehyperlink (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_removetableof.svg` | `cmd/sc_removetableof.svg` | `.uno:removetableof` | removetableof | Comando .uno:removetableof (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_renamemasterpage.svg` | `cmd/sc_renamemasterpage.svg` | `.uno:renamemasterpage` | renamemasterpage | Comando .uno:renamemasterpage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_renameobject.svg` | `cmd/sc_renameobject.svg` | `.uno:renameobject` | renameobject | Comando .uno:renameobject (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_renamepage.svg` | `cmd/sc_renamepage.svg` | `.uno:renamepage` | renamepage | Comando .uno:renamepage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_renameslide.svg` | `cmd/sc_renameslide.svg` | `.uno:renameslide` | renameslide | Comando .uno:renameslide (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_repeat.svg` | `cmd/sc_repeat.svg` | `.uno:repeat` | repeat | Comando .uno:repeat (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_replycomment.svg` | `cmd/sc_replycomment.svg` | `.uno:replycomment` | replycomment | Comando .uno:replycomment (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_reportnavigator.svg` | `cmd/sc_reportnavigator.svg` | `.uno:reportnavigator` | reportnavigator | Comando .uno:reportnavigator (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_resetattributes.svg` | `cmd/ko/sc_resetattributes.svg` | `.uno:resetattributes` | resetattributes | Comando .uno:resetattributes (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_resetattributes.svg` | `cmd/sc_resetattributes.svg` | `.uno:resetattributes` | resetattributes | Comando .uno:resetattributes (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_reverseorder.svg` | `cmd/sc_reverseorder.svg` | `.uno:reverseorder` | reverseorder | Comando .uno:reverseorder (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_romanliststyle.svg` | `cmd/ar/sc_romanliststyle.svg` | `.uno:romanliststyle` | romanliststyle | Comando .uno:romanliststyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_romanliststyle.svg` | `cmd/sc_romanliststyle.svg` | `.uno:romanliststyle` | romanliststyle | Comando .uno:romanliststyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_romanlowliststyle.svg` | `cmd/ar/sc_romanlowliststyle.svg` | `.uno:romanlowliststyle` | romanlowliststyle | Comando .uno:romanlowliststyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_romanlowliststyle.svg` | `cmd/sc_romanlowliststyle.svg` | `.uno:romanlowliststyle` | romanlowliststyle | Comando .uno:romanlowliststyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_rotateleft.svg` | `cmd/sc_rotateleft.svg` | `.uno:rotateleft` | rotateleft | Comando .uno:rotateleft (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_rotateright.svg` | `cmd/sc_rotateright.svg` | `.uno:rotateright` | rotateright | Comando .uno:rotateright (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_ruler.svg` | `cmd/sc_ruler.svg` | `.uno:ruler` | ruler | Comando .uno:ruler (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_runbasic.svg` | `cmd/sc_runbasic.svg` | `.uno:runbasic` | runbasic | Comando .uno:runbasic (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_runmacro.svg` | `cmd/sc_runmacro.svg` | `.uno:runmacro` | runmacro | Comando .uno:runmacro (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_save.svg` | `cmd/sc_save.svg` | `.uno:save` | save | Comando .uno:save (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_saveacopy.svg` | `cmd/sc_saveacopy.svg` | `.uno:saveacopy` | saveacopy | Comando .uno:saveacopy (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_saveall.svg` | `cmd/sc_saveall.svg` | `.uno:saveall` | saveall | Comando .uno:saveall (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_saveas.svg` | `cmd/sc_saveas.svg` | `.uno:saveas` | saveas | Comando .uno:saveas (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_saveasremote.svg` | `cmd/sc_saveasremote.svg` | `.uno:saveasremote` | saveasremote | Comando .uno:saveasremote (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_saveastemplate.svg` | `cmd/sc_saveastemplate.svg` | `.uno:saveastemplate` | saveastemplate | Comando .uno:saveastemplate (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_savebackground.svg` | `cmd/sc_savebackground.svg` | `.uno:savebackground` | savebackground | Comando .uno:savebackground (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_savebasicas.svg` | `cmd/sc_savebasicas.svg` | `.uno:savebasicas` | savebasicas | Comando .uno:savebasicas (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_sbaexecutesql.svg` | `cmd/sc_sbaexecutesql.svg` | `.uno:sbaexecutesql` | sbaexecutesql | Comando .uno:sbaexecutesql (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_sbanativesql.svg` | `cmd/sc_sbanativesql.svg` | `.uno:sbanativesql` | sbanativesql | Comando .uno:sbanativesql (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_scaletext.svg` | `cmd/ko/sc_scaletext.svg` | `.uno:scaletext` | scaletext | Comando .uno:scaletext (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_scaletext.svg` | `cmd/sc_scaletext.svg` | `.uno:scaletext` | scaletext | Comando .uno:scaletext (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_scan.svg` | `cmd/sc_scan.svg` | `.uno:scan` | scan | Comando .uno:scan (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_scriptorganizer.svg` | `cmd/sc_scriptorganizer.svg` | `.uno:scriptorganizer` | scriptorganizer | Comando .uno:scriptorganizer (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_scrollbar.svg` | `cmd/sc_scrollbar.svg` | `.uno:scrollbar` | scrollbar | Comando .uno:scrollbar (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_searchdialog.svg` | `cmd/sc_searchdialog.svg` | `.uno:searchdialog` | searchdialog | Comando .uno:searchdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_sectionshrink.svg` | `cmd/sc_sectionshrink.svg` | `.uno:sectionshrink` | sectionshrink | Comando .uno:sectionshrink (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_sectionshrinkbottom.svg` | `cmd/sc_sectionshrinkbottom.svg` | `.uno:sectionshrinkbottom` | sectionshrinkbottom | Comando .uno:sectionshrinkbottom (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_sectionshrinktop.svg` | `cmd/sc_sectionshrinktop.svg` | `.uno:sectionshrinktop` | sectionshrinktop | Comando .uno:sectionshrinktop (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_selectall.svg` | `cmd/sc_selectall.svg` | `.uno:selectall` | selectall | Comando .uno:selectall (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_selectbackground.svg` | `cmd/sc_selectbackground.svg` | `.uno:selectbackground` | selectbackground | Comando .uno:selectbackground (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_selectdb.svg` | `cmd/sc_selectdb.svg` | `.uno:selectdb` | selectdb | Comando .uno:selectdb (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_selectobject.svg` | `cmd/sc_selectobject.svg` | `.uno:selectobject` | selectobject | Comando .uno:selectobject (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_selecttable.svg` | `cmd/sc_selecttable.svg` | `.uno:selecttable` | selecttable | Comando .uno:selecttable (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_selecttables.svg` | `cmd/sc_selecttables.svg` | `.uno:selecttables` | selecttables | Comando .uno:selecttables (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_sendfax.svg` | `cmd/sc_sendfax.svg` | `.uno:sendfax` | sendfax | Comando .uno:sendfax (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_sendmail.svg` | `cmd/sc_sendmail.svg` | `.uno:sendmail` | sendmail | Comando .uno:sendmail (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_sendtoback.svg` | `cmd/sc_sendtoback.svg` | `.uno:sendtoback` | sendtoback | Comando .uno:sendtoback (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_setborderstyle.svg` | `cmd/sc_setborderstyle.svg` | `.uno:setborderstyle` | setborderstyle | Comando .uno:setborderstyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_setdocumentproperties.svg` | `cmd/sc_setdocumentproperties.svg` | `.uno:setdocumentproperties` | setdocumentproperties | Comando .uno:setdocumentproperties (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_setminimalcolumnwidth.svg` | `cmd/sc_setminimalcolumnwidth.svg` | `.uno:setminimalcolumnwidth` | setminimalcolumnwidth | Comando .uno:setminimalcolumnwidth (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_setminimalrowheight.svg` | `cmd/sc_setminimalrowheight.svg` | `.uno:setminimalrowheight` | setminimalrowheight | Comando .uno:setminimalrowheight (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_setobjecttobackground.svg` | `cmd/sc_setobjecttobackground.svg` | `.uno:setobjecttobackground` | setobjecttobackground | Comando .uno:setobjecttobackground (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_setobjecttoforeground.svg` | `cmd/sc_setobjecttoforeground.svg` | `.uno:setobjecttoforeground` | setobjecttoforeground | Comando .uno:setobjecttoforeground (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_setoptimalcolumnwidth.svg` | `cmd/sc_setoptimalcolumnwidth.svg` | `.uno:setoptimalcolumnwidth` | setoptimalcolumnwidth | Comando .uno:setoptimalcolumnwidth (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_setoptimalrowheight.svg` | `cmd/sc_setoptimalrowheight.svg` | `.uno:setoptimalrowheight` | setoptimalrowheight | Comando .uno:setoptimalrowheight (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_setoutline.svg` | `cmd/rltb/sc_setoutline.svg` | `.uno:setoutline` | setoutline | Comando .uno:setoutline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_setoutline.svg` | `cmd/sc_setoutline.svg` | `.uno:setoutline` | setoutline | Comando .uno:setoutline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_setreminder.svg` | `cmd/sc_setreminder.svg` | `.uno:setreminder` | setreminder | Comando .uno:setreminder (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_shadowcursor.svg` | `cmd/sc_shadowcursor.svg` | `.uno:shadowcursor` | shadowcursor | Comando .uno:shadowcursor (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_shadowed.svg` | `cmd/ko/sc_shadowed.svg` | `.uno:shadowed` | shadowed | Comando .uno:shadowed (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_shadowed.svg` | `cmd/sc_shadowed.svg` | `.uno:shadowed` | shadowed | Comando .uno:shadowed (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_sharedocument.svg` | `cmd/sc_sharedocument.svg` | `.uno:sharedocument` | sharedocument | Comando .uno:sharedocument (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_shear.svg` | `cmd/sc_shear.svg` | `.uno:shear` | shear | Comando .uno:shear (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_shell3d.svg` | `cmd/sc_shell3d.svg` | `.uno:shell3d` | shell3d | Comando .uno:shell3d (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_shortcutkeysdialog.svg` | `cmd/sc_shortcutkeysdialog.svg` | `.uno:shortcutkeysdialog` | shortcutkeysdialog | Comando .uno:shortcutkeysdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_show.svg` | `cmd/sc_show.svg` | `.uno:show` | show | Comando .uno:show (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_showannotations.svg` | `cmd/sc_showannotations.svg` | `.uno:showannotations` | showannotations | Comando .uno:showannotations (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_showbookview.svg` | `cmd/sc_showbookview.svg` | `.uno:showbookview` | showbookview | Comando .uno:showbookview (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_showcolumn.svg` | `cmd/sc_showcolumn.svg` | `.uno:showcolumn` | showcolumn | Comando .uno:showcolumn (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_showdatanavigator.svg` | `cmd/sc_showdatanavigator.svg` | `.uno:showdatanavigator` | showdatanavigator | Comando .uno:showdatanavigator (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_showdependents.svg` | `cmd/sc_showdependents.svg` | `.uno:showdependents` | showdependents | Comando .uno:showdependents (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_showdetail.svg` | `cmd/sc_showdetail.svg` | `.uno:showdetail` | showdetail | Comando .uno:showdetail (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_showerrors.svg` | `cmd/sc_showerrors.svg` | `.uno:showerrors` | showerrors | Comando .uno:showerrors (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_showfmexplorer.svg` | `cmd/sc_showfmexplorer.svg` | `.uno:showfmexplorer` | showfmexplorer | Comando .uno:showfmexplorer (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_showinvalid.svg` | `cmd/sc_showinvalid.svg` | `.uno:showinvalid` | showinvalid | Comando .uno:showinvalid (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_showmultiplepages.svg` | `cmd/sc_showmultiplepages.svg` | `.uno:showmultiplepages` | showmultiplepages | Comando .uno:showmultiplepages (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_shownote.svg` | `cmd/sc_shownote.svg` | `.uno:shownote` | shownote | Comando .uno:shownote (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_showprecedents.svg` | `cmd/sc_showprecedents.svg` | `.uno:showprecedents` | showprecedents | Comando .uno:showprecedents (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_showrow.svg` | `cmd/sc_showrow.svg` | `.uno:showrow` | showrow | Comando .uno:showrow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_showsinglepage.svg` | `cmd/sc_showsinglepage.svg` | `.uno:showsinglepage` | showsinglepage | Comando .uno:showsinglepage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_showslide.svg` | `cmd/sc_showslide.svg` | `.uno:showslide` | showslide | Comando .uno:showslide (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_showtoolbar.svg` | `cmd/sc_showtoolbar.svg` | `.uno:showtoolbar` | showtoolbar | Comando .uno:showtoolbar (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_showtrackedchanges.svg` | `cmd/sc_showtrackedchanges.svg` | `.uno:showtrackedchanges` | showtrackedchanges | Comando .uno:showtrackedchanges (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_showtwopages.svg` | `cmd/sc_showtwopages.svg` | `.uno:showtwopages` | showtwopages | Comando .uno:showtwopages (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_showwhitespace.svg` | `cmd/sc_showwhitespace.svg` | `.uno:showwhitespace` | showwhitespace | Comando .uno:showwhitespace (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_shrink.svg` | `cmd/ko/sc_shrink.svg` | `.uno:shrink` | shrink | Comando .uno:shrink (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_shrink.svg` | `cmd/sc_shrink.svg` | `.uno:shrink` | shrink | Comando .uno:shrink (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_sidebar.svg` | `cmd/sc_sidebar.svg` | `.uno:sidebar` | sidebar | Comando .uno:sidebar (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_signature.svg` | `cmd/sc_signature.svg` | `.uno:signature` | signature | Comando .uno:signature (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_signaturelinedialog.svg` | `cmd/sc_signaturelinedialog.svg` | `.uno:signaturelinedialog` | signaturelinedialog | Comando .uno:signaturelinedialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_signpdf.svg` | `cmd/sc_signpdf.svg` | `.uno:signpdf` | signpdf | Comando .uno:signpdf (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_size.svg` | `cmd/sc_size.svg` | `.uno:size` | size | Comando .uno:size (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_slidechangewindow.svg` | `cmd/sc_slidechangewindow.svg` | `.uno:slidechangewindow` | slidechangewindow | Comando .uno:slidechangewindow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_slidemasterpage.svg` | `cmd/sc_slidemasterpage.svg` | `.uno:slidemasterpage` | slidemasterpage | Comando .uno:slidemasterpage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_slidesetup.svg` | `cmd/sc_slidesetup.svg` | `.uno:slidesetup` | slidesetup | Comando .uno:slidesetup (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_smallcaps.svg` | `cmd/sc_smallcaps.svg` | `.uno:smallcaps` | smallcaps | Comando .uno:smallcaps (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_smallestheight.svg` | `cmd/sc_smallestheight.svg` | `.uno:smallestheight` | smallestheight | Comando .uno:smallestheight (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_smallestwidth.svg` | `cmd/sc_smallestwidth.svg` | `.uno:smallestwidth` | smallestwidth | Comando .uno:smallestwidth (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_snapborder.svg` | `cmd/sc_snapborder.svg` | `.uno:snapborder` | snapborder | Comando .uno:snapborder (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_snapframe.svg` | `cmd/sc_snapframe.svg` | `.uno:snapframe` | snapframe | Comando .uno:snapframe (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_snappoints.svg` | `cmd/sc_snappoints.svg` | `.uno:snappoints` | snappoints | Comando .uno:snappoints (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_solidcreate.svg` | `cmd/sc_solidcreate.svg` | `.uno:solidcreate` | solidcreate | Comando .uno:solidcreate (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_solverdialog.svg` | `cmd/sc_solverdialog.svg` | `.uno:solverdialog` | solverdialog | Comando .uno:solverdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_sortascending.svg` | `cmd/ko/sc_sortascending.svg` | `.uno:sortascending` | sortascending | Comando .uno:sortascending (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_sortascending.svg` | `cmd/sc_sortascending.svg` | `.uno:sortascending` | sortascending | Comando .uno:sortascending (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_sortdescending.svg` | `cmd/ko/sc_sortdescending.svg` | `.uno:sortdescending` | sortdescending | Comando .uno:sortdescending (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_sortdescending.svg` | `cmd/sc_sortdescending.svg` | `.uno:sortdescending` | sortdescending | Comando .uno:sortdescending (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_sourcecharstyle.svg` | `cmd/sc_sourcecharstyle.svg` | `.uno:sourcecharstyle` | sourcecharstyle | Comando .uno:sourcecharstyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_spacepara1.svg` | `cmd/sc_spacepara1.svg` | `.uno:spacepara1` | spacepara1 | Comando .uno:spacepara1 (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_spacepara15.svg` | `cmd/sc_spacepara15.svg` | `.uno:spacepara15` | spacepara15 | Comando .uno:spacepara15 (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_spacepara2.svg` | `cmd/sc_spacepara2.svg` | `.uno:spacepara2` | spacepara2 | Comando .uno:spacepara2 (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_spacing.svg` | `cmd/sc_spacing.svg` | `.uno:spacing` | spacing | Comando .uno:spacing (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_spelling.svg` | `cmd/sc_spelling.svg` | `.uno:spelling` | spelling | Comando .uno:spelling (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_spellonline.svg` | `cmd/sc_spellonline.svg` | `.uno:spellonline` | spellonline | Comando .uno:spellonline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_sphere.svg` | `cmd/sc_sphere.svg` | `.uno:sphere` | sphere | Comando .uno:sphere (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_spinbutton.svg` | `cmd/sc_spinbutton.svg` | `.uno:spinbutton` | spinbutton | Comando .uno:spinbutton (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_splitcell.svg` | `cmd/sc_splitcell.svg` | `.uno:splitcell` | splitcell | Comando .uno:splitcell (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_splittable.svg` | `cmd/sc_splittable.svg` | `.uno:splittable` | splittable | Comando .uno:splittable (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_splitwindow.svg` | `cmd/sc_splitwindow.svg` | `.uno:splitwindow` | splitwindow | Comando .uno:splitwindow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_square.svg` | `cmd/sc_square.svg` | `.uno:square` | square | Comando .uno:square (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_square_rounded.svg` | `cmd/sc_square_rounded.svg` | `.uno:square_rounded` | square_rounded | Comando .uno:square_rounded (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_square_rounded_unfilled.svg` | `cmd/sc_square_rounded_unfilled.svg` | `.uno:square_rounded_unfilled` | square_rounded_unfilled | Comando .uno:square_rounded_unfilled (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_square_unfilled.svg` | `cmd/sc_square_unfilled.svg` | `.uno:square_unfilled` | square_unfilled | Comando .uno:square_unfilled (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_stackwindow.svg` | `cmd/sc_stackwindow.svg` | `.uno:stackwindow` | stackwindow | Comando .uno:stackwindow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_starshapes.bang.svg` | `cmd/sc_starshapes.bang.svg` | `.uno:starshapes.bang` | starshapes.bang | Comando .uno:starshapes.bang (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_starshapes.concave-star6.svg` | `cmd/sc_starshapes.concave-star6.svg` | `.uno:starshapes.concave-star6` | starshapes.concave-star6 | Comando .uno:starshapes.concave-star6 (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_starshapes.doorplate.svg` | `cmd/sc_starshapes.doorplate.svg` | `.uno:starshapes.doorplate` | starshapes.doorplate | Comando .uno:starshapes.doorplate (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_starshapes.horizontal-scroll.svg` | `cmd/sc_starshapes.horizontal-scroll.svg` | `.uno:starshapes.horizontal-scroll` | starshapes.horizontal-scroll | Comando .uno:starshapes.horizontal-scroll (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_starshapes.signet.svg` | `cmd/sc_starshapes.signet.svg` | `.uno:starshapes.signet` | starshapes.signet | Comando .uno:starshapes.signet (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_starshapes.star12.svg` | `cmd/sc_starshapes.star12.svg` | `.uno:starshapes.star12` | starshapes.star12 | Comando .uno:starshapes.star12 (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_starshapes.star24.svg` | `cmd/sc_starshapes.star24.svg` | `.uno:starshapes.star24` | starshapes.star24 | Comando .uno:starshapes.star24 (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_starshapes.star4.svg` | `cmd/sc_starshapes.star4.svg` | `.uno:starshapes.star4` | starshapes.star4 | Comando .uno:starshapes.star4 (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_starshapes.star5.svg` | `cmd/sc_starshapes.star5.svg` | `.uno:starshapes.star5` | starshapes.star5 | Comando .uno:starshapes.star5 (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_starshapes.star6.svg` | `cmd/sc_starshapes.star6.svg` | `.uno:starshapes.star6` | starshapes.star6 | Comando .uno:starshapes.star6 (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_starshapes.star8.svg` | `cmd/sc_starshapes.star8.svg` | `.uno:starshapes.star8` | starshapes.star8 | Comando .uno:starshapes.star8 (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_starshapes.svg` | `cmd/sc_starshapes.svg` | `.uno:starshapes` | starshapes | Comando .uno:starshapes (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_starshapes.vertical-scroll.svg` | `cmd/sc_starshapes.vertical-scroll.svg` | `.uno:starshapes.vertical-scroll` | starshapes.vertical-scroll | Comando .uno:starshapes.vertical-scroll (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_statisticsmenu.svg` | `cmd/sc_statisticsmenu.svg` | `.uno:statisticsmenu` | statisticsmenu | Comando .uno:statisticsmenu (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_strikeout.svg` | `cmd/ko/sc_strikeout.svg` | `.uno:strikeout` | strikeout | Comando .uno:strikeout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_strikeout.svg` | `cmd/sc_strikeout.svg` | `.uno:strikeout` | strikeout | Comando .uno:strikeout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_strongemphasischarstyle.svg` | `cmd/sc_strongemphasischarstyle.svg` | `.uno:strongemphasischarstyle` | strongemphasischarstyle | Comando .uno:strongemphasischarstyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_styleapply.svg` | `cmd/sc_styleapply.svg` | `.uno:styleapply` | styleapply | Comando .uno:styleapply (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_stylenewbyexample.svg` | `cmd/ko/sc_stylenewbyexample.svg` | `.uno:stylenewbyexample` | stylenewbyexample | Comando .uno:stylenewbyexample (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_stylenewbyexample.svg` | `cmd/sc_stylenewbyexample.svg` | `.uno:stylenewbyexample` | stylenewbyexample | Comando .uno:stylenewbyexample (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_styleupdatebyexample.svg` | `cmd/ko/sc_styleupdatebyexample.svg` | `.uno:styleupdatebyexample` | styleupdatebyexample | Comando .uno:styleupdatebyexample (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_styleupdatebyexample.svg` | `cmd/sc_styleupdatebyexample.svg` | `.uno:styleupdatebyexample` | styleupdatebyexample | Comando .uno:styleupdatebyexample (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_subscript.svg` | `cmd/sc_subscript.svg` | `.uno:subscript` | subscript | Comando .uno:subscript (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_substract.svg` | `cmd/sc_substract.svg` | `.uno:substract` | substract | Comando .uno:substract (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_subtitleparastyle.svg` | `cmd/sc_subtitleparastyle.svg` | `.uno:subtitleparastyle` | subtitleparastyle | Comando .uno:subtitleparastyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_superscript.svg` | `cmd/sc_superscript.svg` | `.uno:superscript` | superscript | Comando .uno:superscript (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_switchcontroldesignmode.svg` | `cmd/sc_switchcontroldesignmode.svg` | `.uno:switchcontroldesignmode` | switchcontroldesignmode | Comando .uno:switchcontroldesignmode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_switchxformsdesignmode.svg` | `cmd/sc_switchxformsdesignmode.svg` | `.uno:switchxformsdesignmode` | switchxformsdesignmode | Comando .uno:switchxformsdesignmode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_symbolshapes.brace-pair.svg` | `cmd/sc_symbolshapes.brace-pair.svg` | `.uno:symbolshapes.brace-pair` | symbolshapes.brace-pair | Comando .uno:symbolshapes.brace-pair (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_symbolshapes.bracket-pair.svg` | `cmd/sc_symbolshapes.bracket-pair.svg` | `.uno:symbolshapes.bracket-pair` | symbolshapes.bracket-pair | Comando .uno:symbolshapes.bracket-pair (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_symbolshapes.cloud.svg` | `cmd/sc_symbolshapes.cloud.svg` | `.uno:symbolshapes.cloud` | symbolshapes.cloud | Comando .uno:symbolshapes.cloud (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_symbolshapes.diamond-bevel.svg` | `cmd/sc_symbolshapes.diamond-bevel.svg` | `.uno:symbolshapes.diamond-bevel` | symbolshapes.diamond-bevel | Comando .uno:symbolshapes.diamond-bevel (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_symbolshapes.flower.svg` | `cmd/sc_symbolshapes.flower.svg` | `.uno:symbolshapes.flower` | symbolshapes.flower | Comando .uno:symbolshapes.flower (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_symbolshapes.forbidden.svg` | `cmd/sc_symbolshapes.forbidden.svg` | `.uno:symbolshapes.forbidden` | symbolshapes.forbidden | Comando .uno:symbolshapes.forbidden (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_symbolshapes.heart.svg` | `cmd/sc_symbolshapes.heart.svg` | `.uno:symbolshapes.heart` | symbolshapes.heart | Comando .uno:symbolshapes.heart (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_symbolshapes.left-brace.svg` | `cmd/sc_symbolshapes.left-brace.svg` | `.uno:symbolshapes.left-brace` | symbolshapes.left-brace | Comando .uno:symbolshapes.left-brace (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_symbolshapes.left-bracket.svg` | `cmd/sc_symbolshapes.left-bracket.svg` | `.uno:symbolshapes.left-bracket` | symbolshapes.left-bracket | Comando .uno:symbolshapes.left-bracket (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_symbolshapes.lightning.svg` | `cmd/sc_symbolshapes.lightning.svg` | `.uno:symbolshapes.lightning` | symbolshapes.lightning | Comando .uno:symbolshapes.lightning (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_symbolshapes.moon.svg` | `cmd/sc_symbolshapes.moon.svg` | `.uno:symbolshapes.moon` | symbolshapes.moon | Comando .uno:symbolshapes.moon (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_symbolshapes.octagon-bevel.svg` | `cmd/sc_symbolshapes.octagon-bevel.svg` | `.uno:symbolshapes.octagon-bevel` | symbolshapes.octagon-bevel | Comando .uno:symbolshapes.octagon-bevel (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_symbolshapes.puzzle.svg` | `cmd/sc_symbolshapes.puzzle.svg` | `.uno:symbolshapes.puzzle` | symbolshapes.puzzle | Comando .uno:symbolshapes.puzzle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_symbolshapes.quad-bevel.svg` | `cmd/sc_symbolshapes.quad-bevel.svg` | `.uno:symbolshapes.quad-bevel` | symbolshapes.quad-bevel | Comando .uno:symbolshapes.quad-bevel (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_symbolshapes.right-brace.svg` | `cmd/sc_symbolshapes.right-brace.svg` | `.uno:symbolshapes.right-brace` | symbolshapes.right-brace | Comando .uno:symbolshapes.right-brace (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_symbolshapes.right-bracket.svg` | `cmd/sc_symbolshapes.right-bracket.svg` | `.uno:symbolshapes.right-bracket` | symbolshapes.right-bracket | Comando .uno:symbolshapes.right-bracket (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_symbolshapes.sun.svg` | `cmd/sc_symbolshapes.sun.svg` | `.uno:symbolshapes.sun` | symbolshapes.sun | Comando .uno:symbolshapes.sun (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_symbolshapes.svg` | `cmd/sc_symbolshapes.svg` | `.uno:symbolshapes` | symbolshapes | Comando .uno:symbolshapes (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_tabdialog.svg` | `cmd/sc_tabdialog.svg` | `.uno:tabdialog` | tabdialog | Comando .uno:tabdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_tabledeselectall.svg` | `cmd/sc_tabledeselectall.svg` | `.uno:tabledeselectall` | tabledeselectall | Comando .uno:tabledeselectall (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_tabledesign.svg` | `cmd/sc_tabledesign.svg` | `.uno:tabledesign` | tabledesign | Comando .uno:tabledesign (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_tabledialog.svg` | `cmd/sc_tabledialog.svg` | `.uno:tabledialog` | tabledialog | Comando .uno:tabledialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_tablemodefix.svg` | `cmd/sc_tablemodefix.svg` | `.uno:tablemodefix` | tablemodefix | Comando .uno:tablemodefix (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_tablemodefixprop.svg` | `cmd/sc_tablemodefixprop.svg` | `.uno:tablemodefixprop` | tablemodefixprop | Comando .uno:tablemodefixprop (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_tablemodevariable.svg` | `cmd/sc_tablemodevariable.svg` | `.uno:tablemodevariable` | tablemodevariable | Comando .uno:tablemodevariable (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_tablenumberformatdialog.svg` | `cmd/sc_tablenumberformatdialog.svg` | `.uno:tablenumberformatdialog` | tablenumberformatdialog | Comando .uno:tablenumberformatdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_tableselectall.svg` | `cmd/sc_tableselectall.svg` | `.uno:tableselectall` | tableselectall | Comando .uno:tableselectall (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_templatemanager.svg` | `cmd/sc_templatemanager.svg` | `.uno:templatemanager` | templatemanager | Comando .uno:templatemanager (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_testmode.svg` | `cmd/sc_testmode.svg` | `.uno:testmode` | testmode | Comando .uno:testmode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_text.svg` | `cmd/ko/sc_text.svg` | `.uno:text` | text | Comando .uno:text (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_text.svg` | `cmd/sc_text.svg` | `.uno:text` | text | Comando .uno:text (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_text_marquee.svg` | `cmd/ko/sc_text_marquee.svg` | `.uno:text_marquee` | text_marquee | Comando .uno:text_marquee (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_text_marquee.svg` | `cmd/sc_text_marquee.svg` | `.uno:text_marquee` | text_marquee | Comando .uno:text_marquee (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_textbodyparastyle.svg` | `cmd/sc_textbodyparastyle.svg` | `.uno:textbodyparastyle` | textbodyparastyle | Comando .uno:textbodyparastyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_textdirectionlefttoright.svg` | `cmd/ko/sc_textdirectionlefttoright.svg` | `.uno:textdirectionlefttoright` | textdirectionlefttoright | Comando .uno:textdirectionlefttoright (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_textdirectionlefttoright.svg` | `cmd/sc_textdirectionlefttoright.svg` | `.uno:textdirectionlefttoright` | textdirectionlefttoright | Comando .uno:textdirectionlefttoright (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_textdirectiontoptobottom.svg` | `cmd/ko/sc_textdirectiontoptobottom.svg` | `.uno:textdirectiontoptobottom` | textdirectiontoptobottom | Comando .uno:textdirectiontoptobottom (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_textdirectiontoptobottom.svg` | `cmd/sc_textdirectiontoptobottom.svg` | `.uno:textdirectiontoptobottom` | textdirectiontoptobottom | Comando .uno:textdirectiontoptobottom (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_texttocolumns.svg` | `cmd/sc_texttocolumns.svg` | `.uno:texttocolumns` | texttocolumns | Comando .uno:texttocolumns (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_thesaurus.svg` | `cmd/sc_thesaurus.svg` | `.uno:thesaurus` | thesaurus | Comando .uno:thesaurus (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_timefield.svg` | `cmd/sc_timefield.svg` | `.uno:timefield` | timefield | Comando .uno:timefield (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_titlepagedialog.svg` | `cmd/sc_titlepagedialog.svg` | `.uno:titlepagedialog` | titlepagedialog | Comando .uno:titlepagedialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_titleparastyle.svg` | `cmd/sc_titleparastyle.svg` | `.uno:titleparastyle` | titleparastyle | Comando .uno:titleparastyle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_toggleanchortype.svg` | `cmd/sc_toggleanchortype.svg` | `.uno:toggleanchortype` | toggleanchortype | Comando .uno:toggleanchortype (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_toggleaxistitle.svg` | `cmd/sc_toggleaxistitle.svg` | `.uno:toggleaxistitle` | toggleaxistitle | Comando .uno:toggleaxistitle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_togglebreakpoint.svg` | `cmd/sc_togglebreakpoint.svg` | `.uno:togglebreakpoint` | togglebreakpoint | Comando .uno:togglebreakpoint (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_toggleformula.svg` | `cmd/sc_toggleformula.svg` | `.uno:toggleformula` | toggleformula | Comando .uno:toggleformula (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_togglegridhorizontal.svg` | `cmd/sc_togglegridhorizontal.svg` | `.uno:togglegridhorizontal` | togglegridhorizontal | Comando .uno:togglegridhorizontal (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_togglegridvertical.svg` | `cmd/sc_togglegridvertical.svg` | `.uno:togglegridvertical` | togglegridvertical | Comando .uno:togglegridvertical (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_togglelegend.svg` | `cmd/sc_togglelegend.svg` | `.uno:togglelegend` | togglelegend | Comando .uno:togglelegend (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_togglemergecells.svg` | `cmd/sc_togglemergecells.svg` | `.uno:togglemergecells` | togglemergecells | Comando .uno:togglemergecells (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_toggleobjectbeziermode.svg` | `cmd/sc_toggleobjectbeziermode.svg` | `.uno:toggleobjectbeziermode` | toggleobjectbeziermode | Comando .uno:toggleobjectbeziermode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_toggleobjectrotatemode.svg` | `cmd/sc_toggleobjectrotatemode.svg` | `.uno:toggleobjectrotatemode` | toggleobjectrotatemode | Comando .uno:toggleobjectrotatemode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_togglesheetgrid.svg` | `cmd/sc_togglesheetgrid.svg` | `.uno:togglesheetgrid` | togglesheetgrid | Comando .uno:togglesheetgrid (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_toggletabbarvisibility.svg` | `cmd/sc_toggletabbarvisibility.svg` | `.uno:toggletabbarvisibility` | toggletabbarvisibility | Comando .uno:toggletabbarvisibility (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_toggletitle.svg` | `cmd/sc_toggletitle.svg` | `.uno:toggletitle` | toggletitle | Comando .uno:toggletitle (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_toolbarmode.svg` | `cmd/sc_toolbarmode.svg` | `.uno:toolbarmode` | toolbarmode | Comando .uno:toolbarmode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_toolprotectiondocument.svg` | `cmd/sc_toolprotectiondocument.svg` | `.uno:toolprotectiondocument` | toolprotectiondocument | Comando .uno:toolprotectiondocument (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_torus.svg` | `cmd/sc_torus.svg` | `.uno:torus` | torus | Comando .uno:torus (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_trackchanges.svg` | `cmd/sc_trackchanges.svg` | `.uno:trackchanges` | trackchanges | Comando .uno:trackchanges (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_trackchangesbar.svg` | `cmd/sc_trackchangesbar.svg` | `.uno:trackchangesbar` | trackchangesbar | Comando .uno:trackchangesbar (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_transformdialog.svg` | `cmd/sc_transformdialog.svg` | `.uno:transformdialog` | transformdialog | Comando .uno:transformdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_underline.svg` | `cmd/es/sc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_underline.svg` | `cmd/hu/sc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_underline.svg` | `cmd/km/sc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_underline.svg` | `cmd/ko/sc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_underline.svg` | `cmd/nl/sc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_underline.svg` | `cmd/pl/sc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_underline.svg` | `cmd/ru/sc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_underline.svg` | `cmd/sc_underline.svg` | `.uno:underline` | underline | Comando .uno:underline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_underlinedouble.svg` | `cmd/es/sc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_underlinedouble.svg` | `cmd/hu/sc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_underlinedouble.svg` | `cmd/km/sc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_underlinedouble.svg` | `cmd/ko/sc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_underlinedouble.svg` | `cmd/nl/sc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_underlinedouble.svg` | `cmd/pl/sc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_underlinedouble.svg` | `cmd/ru/sc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_underlinedouble.svg` | `cmd/sc_underlinedouble.svg` | `.uno:underlinedouble` | underlinedouble | Comando .uno:underlinedouble (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_undo.svg` | `cmd/sc_undo.svg` | `.uno:undo` | undo | Comando .uno:undo (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_ungroup.svg` | `cmd/sc_ungroup.svg` | `.uno:ungroup` | ungroup | Comando .uno:ungroup (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_unhainframes.svg` | `cmd/sc_unhainframes.svg` | `.uno:unhainframes` | unhainframes | Comando .uno:unhainframes (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_unsetcellsreadonly.svg` | `cmd/sc_unsetcellsreadonly.svg` | `.uno:unsetcellsreadonly` | unsetcellsreadonly | Comando .uno:unsetcellsreadonly (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_updatecurindex.svg` | `cmd/sc_updatecurindex.svg` | `.uno:updatecurindex` | updatecurindex | Comando .uno:updatecurindex (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_upsearch.svg` | `cmd/sc_upsearch.svg` | `.uno:upsearch` | upsearch | Comando .uno:upsearch (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_urlbutton.svg` | `cmd/sc_urlbutton.svg` | `.uno:urlbutton` | urlbutton | Comando .uno:urlbutton (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_validation.svg` | `cmd/sc_validation.svg` | `.uno:validation` | validation | Comando .uno:validation (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_versiondialog.svg` | `cmd/sc_versiondialog.svg` | `.uno:versiondialog` | versiondialog | Comando .uno:versiondialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_verticalcaption.svg` | `cmd/sc_verticalcaption.svg` | `.uno:verticalcaption` | verticalcaption | Comando .uno:verticalcaption (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_verticaltext.svg` | `cmd/ko/sc_verticaltext.svg` | `.uno:verticaltext` | verticaltext | Comando .uno:verticaltext (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_verticaltext.svg` | `cmd/sc_verticaltext.svg` | `.uno:verticaltext` | verticaltext | Comando .uno:verticaltext (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_verticaltextfittosizetool.svg` | `cmd/sc_verticaltextfittosizetool.svg` | `.uno:verticaltextfittosizetool` | verticaltextfittosizetool | Comando .uno:verticaltextfittosizetool (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_vfixedline.svg` | `cmd/sc_vfixedline.svg` | `.uno:vfixedline` | vfixedline | Comando .uno:vfixedline (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_viewdatasourcebrowser.svg` | `cmd/sc_viewdatasourcebrowser.svg` | `.uno:viewdatasourcebrowser` | viewdatasourcebrowser | Comando .uno:viewdatasourcebrowser (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_viewformasgrid.svg` | `cmd/sc_viewformasgrid.svg` | `.uno:viewformasgrid` | viewformasgrid | Comando .uno:viewformasgrid (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_viewrowcolumnheaders.svg` | `cmd/sc_viewrowcolumnheaders.svg` | `.uno:viewrowcolumnheaders` | viewrowcolumnheaders | Comando .uno:viewrowcolumnheaders (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_viewvaluehighlighting.svg` | `cmd/sc_viewvaluehighlighting.svg` | `.uno:viewvaluehighlighting` | viewvaluehighlighting | Comando .uno:viewvaluehighlighting (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_vruler.svg` | `cmd/sc_vruler.svg` | `.uno:vruler` | vruler | Comando .uno:vruler (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_warningcellstyles.svg` | `cmd/sc_warningcellstyles.svg` | `.uno:warningcellstyles` | warningcellstyles | Comando .uno:warningcellstyles (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_watchwindow.svg` | `cmd/sc_watchwindow.svg` | `.uno:watchwindow` | watchwindow | Comando .uno:watchwindow (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_watermark.svg` | `cmd/sc_watermark.svg` | `.uno:watermark` | watermark | Comando .uno:watermark (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_window3d.svg` | `cmd/sc_window3d.svg` | `.uno:window3d` | window3d | Comando .uno:window3d (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_wordcountdialog.svg` | `cmd/sc_wordcountdialog.svg` | `.uno:wordcountdialog` | wordcountdialog | Comando .uno:wordcountdialog (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_wrapcontour.svg` | `cmd/sc_wrapcontour.svg` | `.uno:wrapcontour` | wrapcontour | Comando .uno:wrapcontour (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_wrapideal.svg` | `cmd/sc_wrapideal.svg` | `.uno:wrapideal` | wrapideal | Comando .uno:wrapideal (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_wrapleft.svg` | `cmd/sc_wrapleft.svg` | `.uno:wrapleft` | wrapleft | Comando .uno:wrapleft (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_wrapoff.svg` | `cmd/sc_wrapoff.svg` | `.uno:wrapoff` | wrapoff | Comando .uno:wrapoff (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_wrapon.svg` | `cmd/sc_wrapon.svg` | `.uno:wrapon` | wrapon | Comando .uno:wrapon (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_wrapright.svg` | `cmd/sc_wrapright.svg` | `.uno:wrapright` | wrapright | Comando .uno:wrapright (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_wraptext.svg` | `cmd/sc_wraptext.svg` | `.uno:wraptext` | wraptext | Comando .uno:wraptext (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_wrapthrough.svg` | `cmd/sc_wrapthrough.svg` | `.uno:wrapthrough` | wrapthrough | Comando .uno:wrapthrough (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_xlinecolor.svg` | `cmd/sc_xlinecolor.svg` | `.uno:xlinecolor` | xlinecolor | Comando .uno:xlinecolor (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_zoom.svg` | `cmd/sc_zoom.svg` | `.uno:zoom` | zoom | Comando .uno:zoom (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_zoom100percent.svg` | `cmd/sc_zoom100percent.svg` | `.uno:zoom100percent` | zoom100percent | Comando .uno:zoom100percent (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_zoomin.svg` | `cmd/sc_zoomin.svg` | `.uno:zoomin` | zoomin | Comando .uno:zoomin (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_zoommode.svg` | `cmd/sc_zoommode.svg` | `.uno:zoommode` | zoommode | Comando .uno:zoommode (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_zoomnext.svg` | `cmd/sc_zoomnext.svg` | `.uno:zoomnext` | zoomnext | Comando .uno:zoomnext (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_zoomobjects.svg` | `cmd/sc_zoomobjects.svg` | `.uno:zoomobjects` | zoomobjects | Comando .uno:zoomobjects (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_zoomoptimal.svg` | `cmd/sc_zoomoptimal.svg` | `.uno:zoomoptimal` | zoomoptimal | Comando .uno:zoomoptimal (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_zoomout.svg` | `cmd/sc_zoomout.svg` | `.uno:zoomout` | zoomout | Comando .uno:zoomout (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_zoompage.svg` | `cmd/sc_zoompage.svg` | `.uno:zoompage` | zoompage | Comando .uno:zoompage (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_zoompagewidth.svg` | `cmd/sc_zoompagewidth.svg` | `.uno:zoompagewidth` | zoompagewidth | Comando .uno:zoompagewidth (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_zoompanning.svg` | `cmd/sc_zoompanning.svg` | `.uno:zoompanning` | zoompanning | Comando .uno:zoompanning (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
+| `sc_zoomprevious.svg` | `cmd/sc_zoomprevious.svg` | `.uno:zoomprevious` | zoomprevious | Comando .uno:zoomprevious (see https://github.com/LibreOffice/core/tree/master/icon-themes for details) |
 | `scaletext.svg` | `cmd/32/ko/scaletext.svg` | `N/A` | Recurso interno - scaletext | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
 | `scaletext.svg` | `cmd/32/scaletext.svg` | `N/A` | Recurso interno - scaletext | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
 | `scalfont.svg` | `svtools/res/scalfont.svg` | `N/A` | Recurso interno - scalfont | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
