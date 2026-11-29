@@ -27,1303 +27,1303 @@ These icons are distributed under the Mozilla Public License 2.0 (MPL-2.0), the 
 
 | File Name | Path | .uno: Command | Description | Typical Menu Location |
 |-----------|------|---------------|-------------|----------------------|
-| `128x128_calc_doc-p.svg` | `sfx2/res/128x128_calc_doc-p.svg` | `N/A` | Recurso interno - 128x128_calc_doc-p | Requiere revisión en código fuente C++ |
-| `128x128_draw_doc-p.svg` | `sfx2/res/128x128_draw_doc-p.svg` | `N/A` | Recurso interno - 128x128_draw_doc-p | Requiere revisión en código fuente C++ |
-| `128x128_impress_doc-p.svg` | `sfx2/res/128x128_impress_doc-p.svg` | `N/A` | Recurso interno - 128x128_impress_doc-p | Requiere revisión en código fuente C++ |
-| `128x128_math_doc-p.svg` | `sfx2/res/128x128_math_doc-p.svg` | `N/A` | Recurso interno - 128x128_math_doc-p | Requiere revisión en código fuente C++ |
-| `128x128_writer_doc-p.svg` | `sfx2/res/128x128_writer_doc-p.svg` | `N/A` | Recurso interno - 128x128_writer_doc-p | Requiere revisión en código fuente C++ |
-| `3dgeo.svg` | `svx/res/3dgeo.svg` | `N/A` | Recurso interno - 3dgeo | Requiere revisión en código fuente C++ |
-| `CellBorder.svg` | `sc/res/sidebar/CellBorder.svg` | `N/A` | Recurso interno - CellBorder | Requiere revisión en código fuente C++ |
-| `CellBorderLineStyle_005.svg` | `sc/res/sidebar/CellBorderLineStyle_005.svg` | `N/A` | Recurso interno - CellBorderLineStyle_005 | Requiere revisión en código fuente C++ |
-| `CellBorderLineStyle_110.svg` | `sc/res/sidebar/CellBorderLineStyle_110.svg` | `N/A` | Recurso interno - CellBorderLineStyle_110 | Requiere revisión en código fuente C++ |
-| `CellBorderLineStyle_250.svg` | `sc/res/sidebar/CellBorderLineStyle_250.svg` | `N/A` | Recurso interno - CellBorderLineStyle_250 | Requiere revisión en código fuente C++ |
-| `CellBorderLineStyle_260.svg` | `sc/res/sidebar/CellBorderLineStyle_260.svg` | `N/A` | Recurso interno - CellBorderLineStyle_260 | Requiere revisión en código fuente C++ |
-| `CellBorderLineStyle_400.svg` | `sc/res/sidebar/CellBorderLineStyle_400.svg` | `N/A` | Recurso interno - CellBorderLineStyle_400 | Requiere revisión en código fuente C++ |
-| `CellBorderLineStyle_450.svg` | `sc/res/sidebar/CellBorderLineStyle_450.svg` | `N/A` | Recurso interno - CellBorderLineStyle_450 | Requiere revisión en código fuente C++ |
-| `CellBorderLineStyle_500.svg` | `sc/res/sidebar/CellBorderLineStyle_500.svg` | `N/A` | Recurso interno - CellBorderLineStyle_500 | Requiere revisión en código fuente C++ |
-| `CellBorderLineStyle_505.svg` | `sc/res/sidebar/CellBorderLineStyle_505.svg` | `N/A` | Recurso interno - CellBorderLineStyle_505 | Requiere revisión en código fuente C++ |
-| `CellBorderLineStyle_750.svg` | `sc/res/sidebar/CellBorderLineStyle_750.svg` | `N/A` | Recurso interno - CellBorderLineStyle_750 | Requiere revisión en código fuente C++ |
-| `CellBorder_All_18x18.svg` | `sc/res/sidebar/CellBorder_All_18x18.svg` | `N/A` | Recurso interno - CellBorder_All_18x18 | Requiere revisión en código fuente C++ |
-| `CellBorder_Bottom_18x18.svg` | `sc/res/sidebar/CellBorder_Bottom_18x18.svg` | `N/A` | Recurso interno - CellBorder_Bottom_18x18 | Requiere revisión en código fuente C++ |
-| `CellBorder_Bottom_Double_18x18.svg` | `sc/res/sidebar/CellBorder_Bottom_Double_18x18.svg` | `N/A` | Recurso interno - CellBorder_Bottom_Double_18x18 | Requiere revisión en código fuente C++ |
-| `CellBorder_Bottom_Thick_18x18.svg` | `sc/res/sidebar/CellBorder_Bottom_Thick_18x18.svg` | `N/A` | Recurso interno - CellBorder_Bottom_Thick_18x18 | Requiere revisión en código fuente C++ |
-| `CellBorder_CrissCross_18x18.svg` | `sc/res/sidebar/CellBorder_CrissCross_18x18.svg` | `N/A` | Recurso interno - CellBorder_CrissCross_18x18 | Requiere revisión en código fuente C++ |
-| `CellBorder_Empty_18x18.svg` | `sc/res/sidebar/CellBorder_Empty_18x18.svg` | `N/A` | Recurso interno - CellBorder_Empty_18x18 | Requiere revisión en código fuente C++ |
-| `CellBorder_FourBorders_18x18.svg` | `sc/res/sidebar/CellBorder_FourBorders_18x18.svg` | `N/A` | Recurso interno - CellBorder_FourBorders_18x18 | Requiere revisión en código fuente C++ |
-| `CellBorder_FourBorders_Thick_18x18.svg` | `sc/res/sidebar/CellBorder_FourBorders_Thick_18x18.svg` | `N/A` | Recurso interno - CellBorder_FourBorders_Thick_18x18 | Requiere revisión en código fuente C++ |
-| `CellBorder_LeftAndRight_18x18.svg` | `sc/res/sidebar/CellBorder_LeftAndRight_18x18.svg` | `N/A` | Recurso interno - CellBorder_LeftAndRight_18x18 | Requiere revisión en código fuente C++ |
-| `CellBorder_LeftDiagonal_18x18.svg` | `sc/res/sidebar/CellBorder_LeftDiagonal_18x18.svg` | `N/A` | Recurso interno - CellBorder_LeftDiagonal_18x18 | Requiere revisión en código fuente C++ |
-| `CellBorder_Left_18x18.svg` | `sc/res/sidebar/CellBorder_Left_18x18.svg` | `N/A` | Recurso interno - CellBorder_Left_18x18 | Requiere revisión en código fuente C++ |
-| `CellBorder_RightDiagonal_18x18.svg` | `sc/res/sidebar/CellBorder_RightDiagonal_18x18.svg` | `N/A` | Recurso interno - CellBorder_RightDiagonal_18x18 | Requiere revisión en código fuente C++ |
-| `CellBorder_Right_18x18.svg` | `sc/res/sidebar/CellBorder_Right_18x18.svg` | `N/A` | Recurso interno - CellBorder_Right_18x18 | Requiere revisión en código fuente C++ |
-| `CellBorder_TopAndBottom_18x18.svg` | `sc/res/sidebar/CellBorder_TopAndBottom_18x18.svg` | `N/A` | Recurso interno - CellBorder_TopAndBottom_18x18 | Requiere revisión en código fuente C++ |
-| `CellBorder_TopSingle_BottomDouble_18x18.svg` | `sc/res/sidebar/CellBorder_TopSingle_BottomDouble_18x18.svg` | `N/A` | Recurso interno - CellBorder_TopSingle_BottomDouble_18x18 | Requiere revisión en código fuente C++ |
-| `CellBorder_TopThin_BottomThick_18x18.svg` | `sc/res/sidebar/CellBorder_TopThin_BottomThick_18x18.svg` | `N/A` | Recurso interno - CellBorder_TopThin_BottomThick_18x18 | Requiere revisión en código fuente C++ |
-| `CellBorder_Top_18x18.svg` | `sc/res/sidebar/CellBorder_Top_18x18.svg` | `N/A` | Recurso interno - CellBorder_Top_18x18 | Requiere revisión en código fuente C++ |
-| `ColorModeNormal_16x16.svg` | `svx/res/symphony/ColorModeNormal_16x16.svg` | `N/A` | Recurso interno - ColorModeNormal_16x16 | Requiere revisión en código fuente C++ |
-| `ColorModeWaterMark_16x16.svg` | `svx/res/symphony/ColorModeWaterMark_16x16.svg` | `N/A` | Recurso interno - ColorModeWaterMark_16x16 | Requiere revisión en código fuente C++ |
-| `Highlight.svg` | `svx/res/symphony/Highlight.svg` | `N/A` | Recurso interno - Highlight | Requiere revisión en código fuente C++ |
-| `Indent2.svg` | `svx/res/symphony/Indent2.svg` | `N/A` | Recurso interno - Indent2 | Requiere revisión en código fuente C++ |
-| `Indent3.svg` | `svx/res/symphony/Indent3.svg` | `N/A` | Recurso interno - Indent3 | Requiere revisión en código fuente C++ |
-| `Indent4.svg` | `svx/res/symphony/Indent4.svg` | `N/A` | Recurso interno - Indent4 | Requiere revisión en código fuente C++ |
-| `Landscapecopy_24x24.svg` | `sw/res/sidebar/pageproppanel/Landscapecopy_24x24.svg` | `N/A` | Recurso interno - Landscapecopy_24x24 | Requiere revisión en código fuente C++ |
-| `Line_color.svg` | `sc/res/sidebar/Line_color.svg` | `N/A` | Recurso interno - Line_color | Requiere revisión en código fuente C++ |
-| `Line_color.svg` | `svx/res/symphony/Line_color.svg` | `N/A` | Recurso interno - Line_color | Requiere revisión en código fuente C++ |
-| `MergeEmptyHidden.svg` | `vcl/res/MergeEmptyHidden.svg` | `N/A` | Recurso interno - MergeEmptyHidden | Requiere revisión en código fuente C++ |
-| `MergeFirstCell.svg` | `vcl/res/MergeFirstCell.svg` | `N/A` | Recurso interno - MergeFirstCell | Requiere revisión en código fuente C++ |
-| `MergeKeepHidden.svg` | `vcl/res/MergeKeepHidden.svg` | `N/A` | Recurso interno - MergeKeepHidden | Requiere revisión en código fuente C++ |
-| `Quadratic.svg` | `svx/res/symphony/Quadratic.svg` | `N/A` | Recurso interno - Quadratic | Requiere revisión en código fuente C++ |
-| `Square.svg` | `svx/res/symphony/Square.svg` | `N/A` | Recurso interno - Square | Requiere revisión en código fuente C++ |
-| `a11y_check_issues_found.svg` | `svx/res/a11y_check_issues_found.svg` | `N/A` | Recurso interno - a11y_check_issues_found | Requiere revisión en código fuente C++ |
-| `a11y_check_issues_not_found.svg` | `svx/res/a11y_check_issues_not_found.svg` | `N/A` | Recurso interno - a11y_check_issues_not_found | Requiere revisión en código fuente C++ |
-| `absoluterecord.svg` | `cmd/32/absoluterecord.svg` | `N/A` | Recurso interno - absoluterecord | Requiere revisión en código fuente C++ |
-| `absoluterecord.svg` | `cmd/32/ar/absoluterecord.svg` | `N/A` | Recurso interno - absoluterecord | Requiere revisión en código fuente C++ |
-| `acceptalltrackedchanges.svg` | `cmd/32/acceptalltrackedchanges.svg` | `N/A` | Recurso interno - acceptalltrackedchanges | Requiere revisión en código fuente C++ |
-| `accepttrackedchange.svg` | `cmd/32/accepttrackedchange.svg` | `N/A` | Recurso interno - accepttrackedchange | Requiere revisión en código fuente C++ |
-| `accepttrackedchanges.svg` | `cmd/32/accepttrackedchanges.svg` | `N/A` | Recurso interno - accepttrackedchanges | Requiere revisión en código fuente C++ |
-| `accepttrackedchangetonext.svg` | `cmd/32/accepttrackedchangetonext.svg` | `N/A` | Recurso interno - accepttrackedchangetonext | Requiere revisión en código fuente C++ |
-| `actionmode.svg` | `cmd/32/actionmode.svg` | `N/A` | Recurso interno - actionmode | Requiere revisión en código fuente C++ |
-| `actiontemplates017.svg` | `sfx2/res/actiontemplates017.svg` | `N/A` | Recurso interno - actiontemplates017 | Requiere revisión en código fuente C++ |
-| `actionview029.svg` | `sfx2/res/actionview029.svg` | `N/A` | Recurso interno - actionview029 | Requiere revisión en código fuente C++ |
-| `adddirect.svg` | `cmd/32/adddirect.svg` | `N/A` | Recurso interno - adddirect | Requiere revisión en código fuente C++ |
-| `addfield.svg` | `cmd/32/addfield.svg` | `N/A` | Recurso interno - addfield | Requiere revisión en código fuente C++ |
-| `adding-selection.svg` | `svx/res/adding-selection.svg` | `N/A` | Recurso interno - adding-selection | Requiere revisión en código fuente C++ |
-| `additionsdialog.svg` | `cmd/32/additionsdialog.svg` | `N/A` | Recurso interno - additionsdialog | Requiere revisión en código fuente C++ |
-| `addprintarea.svg` | `cmd/32/addprintarea.svg` | `N/A` | Recurso interno - addprintarea | Requiere revisión en código fuente C++ |
-| `addressbooksource.svg` | `cmd/32/addressbooksource.svg` | `N/A` | Recurso interno - addressbooksource | Requiere revisión en código fuente C++ |
-| `addresspilot.svg` | `extensions/res/addresspilot.svg` | `N/A` | Recurso interno - addresspilot | Requiere revisión en código fuente C++ |
-| `addwatch.svg` | `cmd/32/addwatch.svg` | `N/A` | Recurso interno - addwatch | Requiere revisión en código fuente C++ |
-| `advancedmode.svg` | `cmd/32/advancedmode.svg` | `N/A` | Recurso interno - advancedmode | Requiere revisión en código fuente C++ |
-| `al21801.svg` | `starmath/res/al21801.svg` | `N/A` | Recurso interno - al21801 | Requiere revisión en código fuente C++ |
-| `al21802.svg` | `starmath/res/al21802.svg` | `N/A` | Recurso interno - al21802 | Requiere revisión en código fuente C++ |
-| `al21803.svg` | `starmath/res/al21803.svg` | `N/A` | Recurso interno - al21803 | Requiere revisión en código fuente C++ |
-| `al21804.svg` | `starmath/res/al21804.svg` | `N/A` | Recurso interno - al21804 | Requiere revisión en código fuente C++ |
-| `al21805.svg` | `starmath/res/al21805.svg` | `N/A` | Recurso interno - al21805 | Requiere revisión en código fuente C++ |
-| `al21806.svg` | `starmath/res/al21806.svg` | `N/A` | Recurso interno - al21806 | Requiere revisión en código fuente C++ |
-| `al21808.svg` | `starmath/res/al21808.svg` | `N/A` | Recurso interno - al21808 | Requiere revisión en código fuente C++ |
-| `al21809.svg` | `starmath/res/al21809.svg` | `N/A` | Recurso interno - al21809 | Requiere revisión en código fuente C++ |
-| `al21810.svg` | `starmath/res/al21810.svg` | `N/A` | Recurso interno - al21810 | Requiere revisión en código fuente C++ |
-| `al21811.svg` | `starmath/res/al21811.svg` | `N/A` | Recurso interno - al21811 | Requiere revisión en código fuente C++ |
-| `al21812.svg` | `starmath/res/al21812.svg` | `N/A` | Recurso interno - al21812 | Requiere revisión en código fuente C++ |
-| `al21813.svg` | `starmath/res/al21813.svg` | `N/A` | Recurso interno - al21813 | Requiere revisión en código fuente C++ |
-| `al21814.svg` | `starmath/res/al21814.svg` | `N/A` | Recurso interno - al21814 | Requiere revisión en código fuente C++ |
-| `al21821.svg` | `starmath/res/al21821.svg` | `N/A` | Recurso interno - al21821 | Requiere revisión en código fuente C++ |
-| `al21822.svg` | `starmath/res/al21822.svg` | `N/A` | Recurso interno - al21822 | Requiere revisión en código fuente C++ |
-| `al21823.svg` | `starmath/res/al21823.svg` | `N/A` | Recurso interno - al21823 | Requiere revisión en código fuente C++ |
-| `al21824.svg` | `starmath/res/al21824.svg` | `N/A` | Recurso interno - al21824 | Requiere revisión en código fuente C++ |
-| `al21825.svg` | `starmath/res/al21825.svg` | `N/A` | Recurso interno - al21825 | Requiere revisión en código fuente C++ |
-| `al21826.svg` | `starmath/res/al21826.svg` | `N/A` | Recurso interno - al21826 | Requiere revisión en código fuente C++ |
-| `alignblock.svg` | `cmd/32/alignblock.svg` | `N/A` | Recurso interno - alignblock | Requiere revisión en código fuente C++ |
-| `alignbottom.svg` | `cmd/32/alignbottom.svg` | `N/A` | Recurso interno - alignbottom | Requiere revisión en código fuente C++ |
-| `aligncenter.svg` | `cmd/32/aligncenter.svg` | `N/A` | Recurso interno - aligncenter | Requiere revisión en código fuente C++ |
-| `aligndown.svg` | `cmd/32/aligndown.svg` | `N/A` | Recurso interno - aligndown | Requiere revisión en código fuente C++ |
-| `alignhorizontalcenter.svg` | `cmd/32/alignhorizontalcenter.svg` | `N/A` | Recurso interno - alignhorizontalcenter | Requiere revisión en código fuente C++ |
-| `alignleft.svg` | `cmd/32/alignleft.svg` | `N/A` | Recurso interno - alignleft | Requiere revisión en código fuente C++ |
-| `alignmiddle.svg` | `cmd/32/alignmiddle.svg` | `N/A` | Recurso interno - alignmiddle | Requiere revisión en código fuente C++ |
-| `alignright.svg` | `cmd/32/alignright.svg` | `N/A` | Recurso interno - alignright | Requiere revisión en código fuente C++ |
-| `aligntop.svg` | `cmd/32/aligntop.svg` | `N/A` | Recurso interno - aligntop | Requiere revisión en código fuente C++ |
-| `alignup.svg` | `cmd/32/alignup.svg` | `N/A` | Recurso interno - alignup | Requiere revisión en código fuente C++ |
-| `alignverticalcenter.svg` | `cmd/32/alignverticalcenter.svg` | `N/A` | Recurso interno - alignverticalcenter | Requiere revisión en código fuente C++ |
-| `alphaliststyle.svg` | `cmd/32/alphaliststyle.svg` | `N/A` | Recurso interno - alphaliststyle | Requiere revisión en código fuente C++ |
-| `alphaliststyle.svg` | `cmd/32/ar/alphaliststyle.svg` | `N/A` | Recurso interno - alphaliststyle | Requiere revisión en código fuente C++ |
-| `alphalowliststyle.svg` | `cmd/32/alphalowliststyle.svg` | `N/A` | Recurso interno - alphalowliststyle | Requiere revisión en código fuente C++ |
-| `alphalowliststyle.svg` | `cmd/32/ar/alphalowliststyle.svg` | `N/A` | Recurso interno - alphalowliststyle | Requiere revisión en código fuente C++ |
-| `animationeffects.svg` | `cmd/32/animationeffects.svg` | `N/A` | Recurso interno - animationeffects | Requiere revisión en código fuente C++ |
-| `animationmode.svg` | `cmd/32/animationmode.svg` | `N/A` | Recurso interno - animationmode | Requiere revisión en código fuente C++ |
-| `animationobjects.svg` | `cmd/32/animationobjects.svg` | `N/A` | Recurso interno - animationobjects | Requiere revisión en código fuente C++ |
-| `ar_right.svg` | `starmath/res/ar_right.svg` | `N/A` | Recurso interno - ar_right | Requiere revisión en código fuente C++ |
-| `arc.svg` | `cmd/32/arc.svg` | `N/A` | Recurso interno - arc | Requiere revisión en código fuente C++ |
-| `areas3d_52x60.svg` | `chart2/res/areas3d_52x60.svg` | `N/A` | Recurso interno - areas3d_52x60 | Requiere revisión en código fuente C++ |
-| `areas_52x60.svg` | `chart2/res/areas_52x60.svg` | `N/A` | Recurso interno - areas_52x60 | Requiere revisión en código fuente C++ |
-| `areasfull3d_52x60.svg` | `chart2/res/areasfull3d_52x60.svg` | `N/A` | Recurso interno - areasfull3d_52x60 | Requiere revisión en código fuente C++ |
-| `areasfull_52x60.svg` | `chart2/res/areasfull_52x60.svg` | `N/A` | Recurso interno - areasfull_52x60 | Requiere revisión en código fuente C++ |
-| `areaspiled3d_52x60.svg` | `chart2/res/areaspiled3d_52x60.svg` | `N/A` | Recurso interno - areaspiled3d_52x60 | Requiere revisión en código fuente C++ |
-| `areaspiled_52x60.svg` | `chart2/res/areaspiled_52x60.svg` | `N/A` | Recurso interno - areaspiled_52x60 | Requiere revisión en código fuente C++ |
-| `arrowshapes.chevron.svg` | `cmd/32/arrowshapes.chevron.svg` | `N/A` | Recurso interno - arrowshapes.chevron | Requiere revisión en código fuente C++ |
-| `arrowshapes.circular-arrow.svg` | `cmd/32/arrowshapes.circular-arrow.svg` | `N/A` | Recurso interno - arrowshapes.circular-arrow | Requiere revisión en código fuente C++ |
-| `arrowshapes.corner-right-arrow.svg` | `cmd/32/arrowshapes.corner-right-arrow.svg` | `N/A` | Recurso interno - arrowshapes.corner-right-arrow | Requiere revisión en código fuente C++ |
-| `arrowshapes.down-arrow-callout.svg` | `cmd/32/arrowshapes.down-arrow-callout.svg` | `N/A` | Recurso interno - arrowshapes.down-arrow-callout | Requiere revisión en código fuente C++ |
-| `arrowshapes.down-arrow.svg` | `cmd/32/arrowshapes.down-arrow.svg` | `N/A` | Recurso interno - arrowshapes.down-arrow | Requiere revisión en código fuente C++ |
-| `arrowshapes.left-arrow-callout.svg` | `cmd/32/arrowshapes.left-arrow-callout.svg` | `N/A` | Recurso interno - arrowshapes.left-arrow-callout | Requiere revisión en código fuente C++ |
-| `arrowshapes.left-arrow.svg` | `cmd/32/arrowshapes.left-arrow.svg` | `N/A` | Recurso interno - arrowshapes.left-arrow | Requiere revisión en código fuente C++ |
-| `arrowshapes.left-right-arrow-callout.svg` | `cmd/32/arrowshapes.left-right-arrow-callout.svg` | `N/A` | Recurso interno - arrowshapes.left-right-arrow-callout | Requiere revisión en código fuente C++ |
-| `arrowshapes.notched-right-arrow.svg` | `cmd/32/arrowshapes.notched-right-arrow.svg` | `N/A` | Recurso interno - arrowshapes.notched-right-arrow | Requiere revisión en código fuente C++ |
-| `arrowshapes.pentagon-right.svg` | `cmd/32/arrowshapes.pentagon-right.svg` | `N/A` | Recurso interno - arrowshapes.pentagon-right | Requiere revisión en código fuente C++ |
-| `arrowshapes.quad-arrow-callout.svg` | `cmd/32/arrowshapes.quad-arrow-callout.svg` | `N/A` | Recurso interno - arrowshapes.quad-arrow-callout | Requiere revisión en código fuente C++ |
-| `arrowshapes.quad-arrow.svg` | `cmd/32/arrowshapes.quad-arrow.svg` | `N/A` | Recurso interno - arrowshapes.quad-arrow | Requiere revisión en código fuente C++ |
-| `arrowshapes.right-arrow-callout.svg` | `cmd/32/arrowshapes.right-arrow-callout.svg` | `N/A` | Recurso interno - arrowshapes.right-arrow-callout | Requiere revisión en código fuente C++ |
-| `arrowshapes.right-arrow.svg` | `cmd/32/arrowshapes.right-arrow.svg` | `N/A` | Recurso interno - arrowshapes.right-arrow | Requiere revisión en código fuente C++ |
-| `arrowshapes.s-sharped-arrow.svg` | `cmd/32/arrowshapes.s-sharped-arrow.svg` | `N/A` | Recurso interno - arrowshapes.s-sharped-arrow | Requiere revisión en código fuente C++ |
-| `arrowshapes.split-arrow.svg` | `cmd/32/arrowshapes.split-arrow.svg` | `N/A` | Recurso interno - arrowshapes.split-arrow | Requiere revisión en código fuente C++ |
-| `arrowshapes.split-round-arrow.svg` | `cmd/32/arrowshapes.split-round-arrow.svg` | `N/A` | Recurso interno - arrowshapes.split-round-arrow | Requiere revisión en código fuente C++ |
-| `arrowshapes.striped-right-arrow.svg` | `cmd/32/arrowshapes.striped-right-arrow.svg` | `N/A` | Recurso interno - arrowshapes.striped-right-arrow | Requiere revisión en código fuente C++ |
-| `arrowshapes.svg` | `cmd/32/arrowshapes.svg` | `N/A` | Recurso interno - arrowshapes | Requiere revisión en código fuente C++ |
-| `arrowshapes.up-arrow-callout.svg` | `cmd/32/arrowshapes.up-arrow-callout.svg` | `N/A` | Recurso interno - arrowshapes.up-arrow-callout | Requiere revisión en código fuente C++ |
-| `arrowshapes.up-arrow.svg` | `cmd/32/arrowshapes.up-arrow.svg` | `N/A` | Recurso interno - arrowshapes.up-arrow | Requiere revisión en código fuente C++ |
-| `arrowshapes.up-down-arrow-callout.svg` | `cmd/32/arrowshapes.up-down-arrow-callout.svg` | `N/A` | Recurso interno - arrowshapes.up-down-arrow-callout | Requiere revisión en código fuente C++ |
-| `arrowshapes.up-down-arrow.svg` | `cmd/32/arrowshapes.up-down-arrow.svg` | `N/A` | Recurso interno - arrowshapes.up-down-arrow | Requiere revisión en código fuente C++ |
-| `arrowshapes.up-right-arrow-callout.svg` | `cmd/32/arrowshapes.up-right-arrow-callout.svg` | `N/A` | Recurso interno - arrowshapes.up-right-arrow-callout | Requiere revisión en código fuente C++ |
-| `arrowshapes.up-right-arrow.svg` | `cmd/32/arrowshapes.up-right-arrow.svg` | `N/A` | Recurso interno - arrowshapes.up-right-arrow | Requiere revisión en código fuente C++ |
-| `arrowshapes.up-right-down-arrow.svg` | `cmd/32/arrowshapes.up-right-down-arrow.svg` | `N/A` | Recurso interno - arrowshapes.up-right-down-arrow | Requiere revisión en código fuente C++ |
-| `assignlayout.svg` | `cmd/32/assignlayout.svg` | `N/A` | Recurso interno - assignlayout | Requiere revisión en código fuente C++ |
-| `assignmacro.svg` | `cmd/32/assignmacro.svg` | `N/A` | Recurso interno - assignmacro | Requiere revisión en código fuente C++ |
-| `at21701.svg` | `starmath/res/at21701.svg` | `N/A` | Recurso interno - at21701 | Requiere revisión en código fuente C++ |
-| `at21702.svg` | `starmath/res/at21702.svg` | `N/A` | Recurso interno - at21702 | Requiere revisión en código fuente C++ |
-| `at21703.svg` | `starmath/res/at21703.svg` | `N/A` | Recurso interno - at21703 | Requiere revisión en código fuente C++ |
-| `at21704.svg` | `starmath/res/at21704.svg` | `N/A` | Recurso interno - at21704 | Requiere revisión en código fuente C++ |
-| `at21705.svg` | `starmath/res/at21705.svg` | `N/A` | Recurso interno - at21705 | Requiere revisión en código fuente C++ |
-| `at21706.svg` | `starmath/res/at21706.svg` | `N/A` | Recurso interno - at21706 | Requiere revisión en código fuente C++ |
-| `at21707.svg` | `starmath/res/at21707.svg` | `N/A` | Recurso interno - at21707 | Requiere revisión en código fuente C++ |
-| `at21708.svg` | `starmath/res/at21708.svg` | `N/A` | Recurso interno - at21708 | Requiere revisión en código fuente C++ |
-| `at21709.svg` | `starmath/res/at21709.svg` | `N/A` | Recurso interno - at21709 | Requiere revisión en código fuente C++ |
-| `at21710.svg` | `starmath/res/at21710.svg` | `N/A` | Recurso interno - at21710 | Requiere revisión en código fuente C++ |
-| `at21711.svg` | `starmath/res/at21711.svg` | `N/A` | Recurso interno - at21711 | Requiere revisión en código fuente C++ |
-| `at21712.svg` | `starmath/res/at21712.svg` | `N/A` | Recurso interno - at21712 | Requiere revisión en código fuente C++ |
-| `at21714.svg` | `starmath/res/at21714.svg` | `N/A` | Recurso interno - at21714 | Requiere revisión en código fuente C++ |
-| `at21715.svg` | `starmath/res/at21715.svg` | `N/A` | Recurso interno - at21715 | Requiere revisión en código fuente C++ |
-| `at21716.svg` | `starmath/res/at21716.svg` | `N/A` | Recurso interno - at21716 | Requiere revisión en código fuente C++ |
-| `at21722.svg` | `starmath/res/at21722.svg` | `N/A` | Recurso interno - at21722 | Requiere revisión en código fuente C++ |
-| `at21723.svg` | `starmath/res/at21723.svg` | `N/A` | Recurso interno - at21723 | Requiere revisión en código fuente C++ |
-| `at21724.svg` | `starmath/res/at21724.svg` | `N/A` | Recurso interno - at21724 | Requiere revisión en código fuente C++ |
-| `attributepagesize.svg` | `cmd/32/attributepagesize.svg` | `N/A` | Recurso interno - attributepagesize | Requiere revisión en código fuente C++ |
-| `auditingfillmode.svg` | `cmd/32/auditingfillmode.svg` | `N/A` | Recurso interno - auditingfillmode | Requiere revisión en código fuente C++ |
-| `auditmenu.svg` | `cmd/32/auditmenu.svg` | `N/A` | Recurso interno - auditmenu | Requiere revisión en código fuente C++ |
-| `autocontrolfocus.svg` | `cmd/32/autocontrolfocus.svg` | `N/A` | Recurso interno - autocontrolfocus | Requiere revisión en código fuente C++ |
-| `autocorrectdlg.svg` | `cmd/32/autocorrectdlg.svg` | `N/A` | Recurso interno - autocorrectdlg | Requiere revisión en código fuente C++ |
-| `autoformat.svg` | `cmd/32/autoformat.svg` | `N/A` | Recurso interno - autoformat | Requiere revisión en código fuente C++ |
-| `autooutline.svg` | `cmd/32/autooutline.svg` | `N/A` | Recurso interno - autooutline | Requiere revisión en código fuente C++ |
-| `autopilotmenu.svg` | `cmd/32/autopilotmenu.svg` | `N/A` | Recurso interno - autopilotmenu | Requiere revisión en código fuente C++ |
-| `autoredactdoc.svg` | `cmd/32/autoredactdoc.svg` | `N/A` | Recurso interno - autoredactdoc | Requiere revisión en código fuente C++ |
-| `autoscroll_e.svg` | `vcl/res/autoscroll_e.svg` | `N/A` | Recurso interno - autoscroll_e | Requiere revisión en código fuente C++ |
-| `autoscroll_n.svg` | `vcl/res/autoscroll_n.svg` | `N/A` | Recurso interno - autoscroll_n | Requiere revisión en código fuente C++ |
-| `autoscroll_ne.svg` | `vcl/res/autoscroll_ne.svg` | `N/A` | Recurso interno - autoscroll_ne | Requiere revisión en código fuente C++ |
-| `autoscroll_ns.svg` | `vcl/res/autoscroll_ns.svg` | `N/A` | Recurso interno - autoscroll_ns | Requiere revisión en código fuente C++ |
-| `autoscroll_nswe.svg` | `vcl/res/autoscroll_nswe.svg` | `N/A` | Recurso interno - autoscroll_nswe | Requiere revisión en código fuente C++ |
-| `autoscroll_nw.svg` | `vcl/res/autoscroll_nw.svg` | `N/A` | Recurso interno - autoscroll_nw | Requiere revisión en código fuente C++ |
-| `autoscroll_s.svg` | `vcl/res/autoscroll_s.svg` | `N/A` | Recurso interno - autoscroll_s | Requiere revisión en código fuente C++ |
-| `autoscroll_se.svg` | `vcl/res/autoscroll_se.svg` | `N/A` | Recurso interno - autoscroll_se | Requiere revisión en código fuente C++ |
-| `autoscroll_sw.svg` | `vcl/res/autoscroll_sw.svg` | `N/A` | Recurso interno - autoscroll_sw | Requiere revisión en código fuente C++ |
-| `autoscroll_w.svg` | `vcl/res/autoscroll_w.svg` | `N/A` | Recurso interno - autoscroll_w | Requiere revisión en código fuente C++ |
-| `autoscroll_we.svg` | `vcl/res/autoscroll_we.svg` | `N/A` | Recurso interno - autoscroll_we | Requiere revisión en código fuente C++ |
-| `autosum.svg` | `cmd/32/autosum.svg` | `N/A` | Recurso interno - autosum | Requiere revisión en código fuente C++ |
-| `av02048.svg` | `avmedia/res/av02048.svg` | `N/A` | Recurso interno - av02048 | Requiere revisión en código fuente C++ |
-| `av02053.svg` | `avmedia/res/av02053.svg` | `N/A` | Recurso interno - av02053 | Requiere revisión en código fuente C++ |
-| `avaudiologo.svg` | `avmedia/res/avaudiologo.svg` | `N/A` | Recurso interno - avaudiologo | Requiere revisión en código fuente C++ |
-| `avemptylogo.svg` | `avmedia/res/avemptylogo.svg` | `N/A` | Recurso interno - avemptylogo | Requiere revisión en código fuente C++ |
-| `avmediaplayer.svg` | `cmd/32/avmediaplayer.svg` | `N/A` | Recurso interno - avmediaplayer | Requiere revisión en código fuente C++ |
-| `axial.svg` | `svx/res/symphony/axial.svg` | `N/A` | Recurso interno - axial | Requiere revisión en código fuente C++ |
-| `backcolor.svg` | `cmd/32/backcolor.svg` | `N/A` | Recurso interno - backcolor | Requiere revisión en código fuente C++ |
-| `backgroundcolor.svg` | `cmd/32/backgroundcolor.svg` | `N/A` | Recurso interno - backgroundcolor | Requiere revisión en código fuente C++ |
-| `backward.svg` | `cmd/32/backward.svg` | `N/A` | Recurso interno - backward | Requiere revisión en código fuente C++ |
-| `badcellstyles.svg` | `cmd/32/badcellstyles.svg` | `N/A` | Recurso interno - badcellstyles | Requiere revisión en código fuente C++ |
-| `ballgreen_7.svg` | `res/ballgreen_7.svg` | `N/A` | Recurso interno - ballgreen_7 | Requiere revisión en código fuente C++ |
-| `ballred_7.svg` | `res/ballred_7.svg` | `N/A` | Recurso interno - ballred_7 | Requiere revisión en código fuente C++ |
-| `bar3d_52x60.svg` | `chart2/res/bar3d_52x60.svg` | `N/A` | Recurso interno - bar3d_52x60 | Requiere revisión en código fuente C++ |
-| `bar3ddeep_52x60.svg` | `chart2/res/bar3ddeep_52x60.svg` | `N/A` | Recurso interno - bar3ddeep_52x60 | Requiere revisión en código fuente C++ |
-| `bar_52x60.svg` | `chart2/res/bar_52x60.svg` | `N/A` | Recurso interno - bar_52x60 | Requiere revisión en código fuente C++ |
-| `barofpie_52x60.svg` | `chart2/res/barofpie_52x60.svg` | `N/A` | Recurso interno - barofpie_52x60 | Requiere revisión en código fuente C++ |
-| `barpercent3d_52x60.svg` | `chart2/res/barpercent3d_52x60.svg` | `N/A` | Recurso interno - barpercent3d_52x60 | Requiere revisión en código fuente C++ |
-| `barpercent_52x60.svg` | `chart2/res/barpercent_52x60.svg` | `N/A` | Recurso interno - barpercent_52x60 | Requiere revisión en código fuente C++ |
-| `barstack3d_52x60.svg` | `chart2/res/barstack3d_52x60.svg` | `N/A` | Recurso interno - barstack3d_52x60 | Requiere revisión en código fuente C++ |
-| `barstack_52x60.svg` | `chart2/res/barstack_52x60.svg` | `N/A` | Recurso interno - barstack_52x60 | Requiere revisión en código fuente C++ |
-| `basbrk.svg` | `res/basbrk.svg` | `N/A` | Recurso interno - basbrk | Requiere revisión en código fuente C++ |
-| `base128.svg` | `res/base128.svg` | `N/A` | Recurso interno - base128 | Requiere revisión en código fuente C++ |
-| `base_thumbnail_256.svg` | `res/base_thumbnail_256.svg` | `N/A` | Recurso interno - base_thumbnail_256 | Requiere revisión en código fuente C++ |
-| `basicideappear.svg` | `cmd/32/basicideappear.svg` | `N/A` | Recurso interno - basicideappear | Requiere revisión en código fuente C++ |
-| `basicshapes.block-arc.svg` | `cmd/32/basicshapes.block-arc.svg` | `N/A` | Recurso interno - basicshapes.block-arc | Requiere revisión en código fuente C++ |
-| `basicshapes.can.svg` | `cmd/32/basicshapes.can.svg` | `N/A` | Recurso interno - basicshapes.can | Requiere revisión en código fuente C++ |
-| `basicshapes.cross.svg` | `cmd/32/basicshapes.cross.svg` | `N/A` | Recurso interno - basicshapes.cross | Requiere revisión en código fuente C++ |
-| `basicshapes.cube.svg` | `cmd/32/basicshapes.cube.svg` | `N/A` | Recurso interno - basicshapes.cube | Requiere revisión en código fuente C++ |
-| `basicshapes.diamond.svg` | `cmd/32/basicshapes.diamond.svg` | `N/A` | Recurso interno - basicshapes.diamond | Requiere revisión en código fuente C++ |
-| `basicshapes.frame.svg` | `cmd/32/basicshapes.frame.svg` | `N/A` | Recurso interno - basicshapes.frame | Requiere revisión en código fuente C++ |
-| `basicshapes.hexagon.svg` | `cmd/32/basicshapes.hexagon.svg` | `N/A` | Recurso interno - basicshapes.hexagon | Requiere revisión en código fuente C++ |
-| `basicshapes.isosceles-triangle.svg` | `cmd/32/basicshapes.isosceles-triangle.svg` | `N/A` | Recurso interno - basicshapes.isosceles-triangle | Requiere revisión en código fuente C++ |
-| `basicshapes.octagon.svg` | `cmd/32/basicshapes.octagon.svg` | `N/A` | Recurso interno - basicshapes.octagon | Requiere revisión en código fuente C++ |
-| `basicshapes.paper.svg` | `cmd/32/basicshapes.paper.svg` | `N/A` | Recurso interno - basicshapes.paper | Requiere revisión en código fuente C++ |
-| `basicshapes.pentagon.svg` | `cmd/32/basicshapes.pentagon.svg` | `N/A` | Recurso interno - basicshapes.pentagon | Requiere revisión en código fuente C++ |
-| `basicshapes.right-triangle.svg` | `cmd/32/basicshapes.right-triangle.svg` | `N/A` | Recurso interno - basicshapes.right-triangle | Requiere revisión en código fuente C++ |
-| `basicshapes.ring.svg` | `cmd/32/basicshapes.ring.svg` | `N/A` | Recurso interno - basicshapes.ring | Requiere revisión en código fuente C++ |
-| `basicshapes.round-quadrat.svg` | `cmd/32/basicshapes.round-quadrat.svg` | `N/A` | Recurso interno - basicshapes.round-quadrat | Requiere revisión en código fuente C++ |
-| `basicshapes.sinusoid.svg` | `cmd/32/basicshapes.sinusoid.svg` | `N/A` | Recurso interno - basicshapes.sinusoid | Requiere revisión en código fuente C++ |
-| `basicshapes.trapezoid.svg` | `cmd/32/basicshapes.trapezoid.svg` | `N/A` | Recurso interno - basicshapes.trapezoid | Requiere revisión en código fuente C++ |
-| `basicstepinto.svg` | `cmd/32/basicstepinto.svg` | `N/A` | Recurso interno - basicstepinto | Requiere revisión en código fuente C++ |
-| `basicstepout.svg` | `cmd/32/basicstepout.svg` | `N/A` | Recurso interno - basicstepout | Requiere revisión en código fuente C++ |
-| `basicstepover.svg` | `cmd/32/basicstepover.svg` | `N/A` | Recurso interno - basicstepover | Requiere revisión en código fuente C++ |
-| `basicstop.svg` | `cmd/32/basicstop.svg` | `N/A` | Recurso interno - basicstop | Requiere revisión en código fuente C++ |
-| `basobj2.svg` | `res/basobj2.svg` | `N/A` | Recurso interno - basobj2 | Requiere revisión en código fuente C++ |
-| `baswatr.svg` | `res/baswatr.svg` | `N/A` | Recurso interno - baswatr | Requiere revisión en código fuente C++ |
-| `beforeobject.svg` | `cmd/32/beforeobject.svg` | `N/A` | Recurso interno - beforeobject | Requiere revisión en código fuente C++ |
-| `behindobject.svg` | `cmd/32/behindobject.svg` | `N/A` | Recurso interno - behindobject | Requiere revisión en código fuente C++ |
-| `bezier_unfilled.svg` | `cmd/32/bezier_unfilled.svg` | `N/A` | Recurso interno - bezier_unfilled | Requiere revisión en código fuente C++ |
-| `bezierappend.svg` | `cmd/32/bezierappend.svg` | `N/A` | Recurso interno - bezierappend | Requiere revisión en código fuente C++ |
-| `bezierclose.svg` | `cmd/32/bezierclose.svg` | `N/A` | Recurso interno - bezierclose | Requiere revisión en código fuente C++ |
-| `bezierconvert.svg` | `cmd/32/bezierconvert.svg` | `N/A` | Recurso interno - bezierconvert | Requiere revisión en código fuente C++ |
-| `beziercutline.svg` | `cmd/32/beziercutline.svg` | `N/A` | Recurso interno - beziercutline | Requiere revisión en código fuente C++ |
-| `bezierdelete.svg` | `cmd/32/bezierdelete.svg` | `N/A` | Recurso interno - bezierdelete | Requiere revisión en código fuente C++ |
-| `bezieredge.svg` | `cmd/32/bezieredge.svg` | `N/A` | Recurso interno - bezieredge | Requiere revisión en código fuente C++ |
-| `beziereliminatepoints.svg` | `cmd/32/beziereliminatepoints.svg` | `N/A` | Recurso interno - beziereliminatepoints | Requiere revisión en código fuente C++ |
-| `bezierfill.svg` | `cmd/32/bezierfill.svg` | `N/A` | Recurso interno - bezierfill | Requiere revisión en código fuente C++ |
-| `bezierinsert.svg` | `cmd/32/bezierinsert.svg` | `N/A` | Recurso interno - bezierinsert | Requiere revisión en código fuente C++ |
-| `beziermove.svg` | `cmd/32/beziermove.svg` | `N/A` | Recurso interno - beziermove | Requiere revisión en código fuente C++ |
-| `beziersmooth.svg` | `cmd/32/beziersmooth.svg` | `N/A` | Recurso interno - beziersmooth | Requiere revisión en código fuente C++ |
-| `beziersymmetric.svg` | `cmd/32/beziersymmetric.svg` | `N/A` | Recurso interno - beziersymmetric | Requiere revisión en código fuente C++ |
-| `bi21301.svg` | `starmath/res/bi21301.svg` | `N/A` | Recurso interno - bi21301 | Requiere revisión en código fuente C++ |
-| `bi21302.svg` | `starmath/res/bi21302.svg` | `N/A` | Recurso interno - bi21302 | Requiere revisión en código fuente C++ |
-| `bi21303.svg` | `starmath/res/bi21303.svg` | `N/A` | Recurso interno - bi21303 | Requiere revisión en código fuente C++ |
-| `bi21304.svg` | `starmath/res/bi21304.svg` | `N/A` | Recurso interno - bi21304 | Requiere revisión en código fuente C++ |
-| `bi21305.svg` | `starmath/res/bi21305.svg` | `N/A` | Recurso interno - bi21305 | Requiere revisión en código fuente C++ |
-| `bi21306.svg` | `starmath/res/bi21306.svg` | `N/A` | Recurso interno - bi21306 | Requiere revisión en código fuente C++ |
-| `bi21307.svg` | `starmath/res/bi21307.svg` | `N/A` | Recurso interno - bi21307 | Requiere revisión en código fuente C++ |
-| `bi21308.svg` | `starmath/res/bi21308.svg` | `N/A` | Recurso interno - bi21308 | Requiere revisión en código fuente C++ |
-| `bi21309.svg` | `starmath/res/bi21309.svg` | `N/A` | Recurso interno - bi21309 | Requiere revisión en código fuente C++ |
-| `bi21310.svg` | `starmath/res/bi21310.svg` | `N/A` | Recurso interno - bi21310 | Requiere revisión en código fuente C++ |
-| `bi21311.svg` | `starmath/res/bi21311.svg` | `N/A` | Recurso interno - bi21311 | Requiere revisión en código fuente C++ |
-| `bi21312.svg` | `starmath/res/bi21312.svg` | `N/A` | Recurso interno - bi21312 | Requiere revisión en código fuente C++ |
-| `bi21313.svg` | `starmath/res/bi21313.svg` | `N/A` | Recurso interno - bi21313 | Requiere revisión en código fuente C++ |
-| `bi21314.svg` | `starmath/res/bi21314.svg` | `N/A` | Recurso interno - bi21314 | Requiere revisión en código fuente C++ |
-| `bi21315.svg` | `starmath/res/bi21315.svg` | `N/A` | Recurso interno - bi21315 | Requiere revisión en código fuente C++ |
-| `bi21316.svg` | `starmath/res/bi21316.svg` | `N/A` | Recurso interno - bi21316 | Requiere revisión en código fuente C++ |
-| `bi21322.svg` | `starmath/res/bi21322.svg` | `N/A` | Recurso interno - bi21322 | Requiere revisión en código fuente C++ |
-| `bi21323.svg` | `starmath/res/bi21323.svg` | `N/A` | Recurso interno - bi21323 | Requiere revisión en código fuente C++ |
-| `bi21324.svg` | `starmath/res/bi21324.svg` | `N/A` | Recurso interno - bi21324 | Requiere revisión en código fuente C++ |
-| `bi21325.svg` | `starmath/res/bi21325.svg` | `N/A` | Recurso interno - bi21325 | Requiere revisión en código fuente C++ |
-| `bi21326.svg` | `starmath/res/bi21326.svg` | `N/A` | Recurso interno - bi21326 | Requiere revisión en código fuente C++ |
-| `bi21327.svg` | `starmath/res/bi21327.svg` | `N/A` | Recurso interno - bi21327 | Requiere revisión en código fuente C++ |
-| `bi21328.svg` | `starmath/res/bi21328.svg` | `N/A` | Recurso interno - bi21328 | Requiere revisión en código fuente C++ |
-| `bi21329.svg` | `starmath/res/bi21329.svg` | `N/A` | Recurso interno - bi21329 | Requiere revisión en código fuente C++ |
-| `bi21330.svg` | `starmath/res/bi21330.svg` | `N/A` | Recurso interno - bi21330 | Requiere revisión en código fuente C++ |
-| `bi21331.svg` | `starmath/res/bi21331.svg` | `N/A` | Recurso interno - bi21331 | Requiere revisión en código fuente C++ |
-| `bi21332.svg` | `starmath/res/bi21332.svg` | `N/A` | Recurso interno - bi21332 | Requiere revisión en código fuente C++ |
-| `bi21333.svg` | `starmath/res/bi21333.svg` | `N/A` | Recurso interno - bi21333 | Requiere revisión en código fuente C++ |
-| `bi21334.svg` | `starmath/res/bi21334.svg` | `N/A` | Recurso interno - bi21334 | Requiere revisión en código fuente C++ |
-| `bibliographycomponent.svg` | `cmd/32/bibliographycomponent.svg` | `N/A` | Recurso interno - bibliographycomponent | Requiere revisión en código fuente C++ |
-| `blank.svg` | `svx/res/symphony/blank.svg` | `N/A` | Recurso interno - blank | Requiere revisión en código fuente C++ |
-| `blend3d.svg` | `svx/res/blend3d.svg` | `N/A` | Recurso interno - blend3d | Requiere revisión en código fuente C++ |
-| `block-selection.svg` | `svx/res/block-selection.svg` | `N/A` | Recurso interno - block-selection | Requiere revisión en código fuente C++ |
-| `bmpmask.svg` | `cmd/32/bmpmask.svg` | `N/A` | Recurso interno - bmpmask | Requiere revisión en código fuente C++ |
-| `bold.svg` | `cmd/32/bold.svg` | `N/A` | Recurso interno - bold | Requiere revisión en código fuente C++ |
-| `bold.svg` | `cmd/32/de/bold.svg` | `N/A` | Recurso interno - bold | Requiere revisión en código fuente C++ |
-| `bold.svg` | `cmd/32/es/bold.svg` | `N/A` | Recurso interno - bold | Requiere revisión en código fuente C++ |
-| `bold.svg` | `cmd/32/fr/bold.svg` | `N/A` | Recurso interno - bold | Requiere revisión en código fuente C++ |
-| `bold.svg` | `cmd/32/km/bold.svg` | `N/A` | Recurso interno - bold | Requiere revisión en código fuente C++ |
-| `bold.svg` | `cmd/32/ko/bold.svg` | `N/A` | Recurso interno - bold | Requiere revisión en código fuente C++ |
-| `bold.svg` | `cmd/32/nl/bold.svg` | `N/A` | Recurso interno - bold | Requiere revisión en código fuente C++ |
-| `bold.svg` | `cmd/32/ru/bold.svg` | `N/A` | Recurso interno - bold | Requiere revisión en código fuente C++ |
-| `bold.svg` | `cmd/32/sl/bold.svg` | `N/A` | Recurso interno - bold | Requiere revisión en código fuente C++ |
-| `border_cell_all_32.svg` | `svx/res/border_cell_all_32.svg` | `N/A` | Recurso interno - border_cell_all_32 | Requiere revisión en código fuente C++ |
-| `border_cell_diag_32.svg` | `svx/res/border_cell_diag_32.svg` | `N/A` | Recurso interno - border_cell_diag_32 | Requiere revisión en código fuente C++ |
-| `border_cell_l_32.svg` | `svx/res/border_cell_l_32.svg` | `N/A` | Recurso interno - border_cell_l_32 | Requiere revisión en código fuente C++ |
-| `border_cell_lr_32.svg` | `svx/res/border_cell_lr_32.svg` | `N/A` | Recurso interno - border_cell_lr_32 | Requiere revisión en código fuente C++ |
-| `border_cell_none_32.svg` | `svx/res/border_cell_none_32.svg` | `N/A` | Recurso interno - border_cell_none_32 | Requiere revisión en código fuente C++ |
-| `border_cell_tb_32.svg` | `svx/res/border_cell_tb_32.svg` | `N/A` | Recurso interno - border_cell_tb_32 | Requiere revisión en código fuente C++ |
-| `borderdialog.svg` | `cmd/32/borderdialog.svg` | `N/A` | Recurso interno - borderdialog | Requiere revisión en código fuente C++ |
-| `break.svg` | `cmd/32/break.svg` | `N/A` | Recurso interno - break | Requiere revisión en código fuente C++ |
-| `brightlit_16.svg` | `svx/res/brightlit_16.svg` | `N/A` | Recurso interno - brightlit_16 | Requiere revisión en código fuente C++ |
-| `bringtofront.svg` | `cmd/32/bringtofront.svg` | `N/A` | Recurso interno - bringtofront | Requiere revisión en código fuente C++ |
-| `browseview.svg` | `cmd/32/browseview.svg` | `N/A` | Recurso interno - browseview | Requiere revisión en código fuente C++ |
-| `bubble_52x60.svg` | `chart2/res/bubble_52x60.svg` | `N/A` | Recurso interno - bubble_52x60 | Requiere revisión en código fuente C++ |
-| `bullet.svg` | `cmd/32/bullet.svg` | `N/A` | Recurso interno - bullet | Requiere revisión en código fuente C++ |
-| `bulletsandnumberingdialog.svg` | `cmd/32/bulletsandnumberingdialog.svg` | `N/A` | Recurso interno - bulletsandnumberingdialog | Requiere revisión en código fuente C++ |
-| `bulletsandnumberingdialog.svg` | `cmd/rltb/32/bulletsandnumberingdialog.svg` | `N/A` | Recurso interno - bulletsandnumberingdialog | Requiere revisión en código fuente C++ |
-| `calc128.svg` | `res/calc128.svg` | `N/A` | Recurso interno - calc128 | Requiere revisión en código fuente C++ |
-| `calculate.svg` | `cmd/32/calculate.svg` | `N/A` | Recurso interno - calculate | Requiere revisión en código fuente C++ |
-| `calculator_red.svg` | `sc/res/calculator_red.svg` | `N/A` | Recurso interno - calculator_red | Requiere revisión en código fuente C++ |
-| `calloutshapes.cloud-callout.svg` | `cmd/32/calloutshapes.cloud-callout.svg` | `N/A` | Recurso interno - calloutshapes.cloud-callout | Requiere revisión en código fuente C++ |
-| `calloutshapes.line-callout-1.svg` | `cmd/32/calloutshapes.line-callout-1.svg` | `N/A` | Recurso interno - calloutshapes.line-callout-1 | Requiere revisión en código fuente C++ |
-| `calloutshapes.line-callout-2.svg` | `cmd/32/calloutshapes.line-callout-2.svg` | `N/A` | Recurso interno - calloutshapes.line-callout-2 | Requiere revisión en código fuente C++ |
-| `calloutshapes.line-callout-3.svg` | `cmd/32/calloutshapes.line-callout-3.svg` | `N/A` | Recurso interno - calloutshapes.line-callout-3 | Requiere revisión en código fuente C++ |
-| `calloutshapes.rectangular-callout.svg` | `cmd/32/calloutshapes.rectangular-callout.svg` | `N/A` | Recurso interno - calloutshapes.rectangular-callout | Requiere revisión en código fuente C++ |
-| `calloutshapes.round-callout.svg` | `cmd/32/calloutshapes.round-callout.svg` | `N/A` | Recurso interno - calloutshapes.round-callout | Requiere revisión en código fuente C++ |
-| `calloutshapes.svg` | `cmd/32/calloutshapes.svg` | `N/A` | Recurso interno - calloutshapes | Requiere revisión en código fuente C++ |
-| `cancel.svg` | `cmd/32/cancel.svg` | `N/A` | Recurso interno - cancel | Requiere revisión en código fuente C++ |
-| `capturepoint.svg` | `cmd/32/capturepoint.svg` | `N/A` | Recurso interno - capturepoint | Requiere revisión en código fuente C++ |
-| `caution_12.svg` | `desktop/res/caution_12.svg` | `N/A` | Recurso interno - caution_12 | Requiere revisión en código fuente C++ |
-| `cd02.svg` | `svx/res/cd02.svg` | `N/A` | Recurso interno - cd02 | Requiere revisión en código fuente C++ |
-| `certificate_16.svg` | `xmlsecurity/res/certificate_16.svg` | `N/A` | Recurso interno - certificate_16 | Requiere revisión en código fuente C++ |
-| `certificate_40x56.svg` | `xmlsecurity/res/certificate_40x56.svg` | `N/A` | Recurso interno - certificate_40x56 | Requiere revisión en código fuente C++ |
-| `chain.svg` | `vcl/res/chain.svg` | `N/A` | Recurso interno - chain | Requiere revisión en código fuente C++ |
-| `chain_not_allowed.svg` | `vcl/res/chain_not_allowed.svg` | `N/A` | Recurso interno - chain_not_allowed | Requiere revisión en código fuente C++ |
-| `chainframes.svg` | `cmd/32/chainframes.svg` | `N/A` | Recurso interno - chainframes | Requiere revisión en código fuente C++ |
-| `changebezier.svg` | `cmd/32/changebezier.svg` | `N/A` | Recurso interno - changebezier | Requiere revisión en código fuente C++ |
-| `changecasetolower.svg` | `cmd/32/changecasetolower.svg` | `N/A` | Recurso interno - changecasetolower | Requiere revisión en código fuente C++ |
-| `changecasetoupper.svg` | `cmd/32/changecasetoupper.svg` | `N/A` | Recurso interno - changecasetoupper | Requiere revisión en código fuente C++ |
-| `changedatabasefield.svg` | `cmd/32/changedatabasefield.svg` | `N/A` | Recurso interno - changedatabasefield | Requiere revisión en código fuente C++ |
-| `changepicture.svg` | `cmd/32/changepicture.svg` | `N/A` | Recurso interno - changepicture | Requiere revisión en código fuente C++ |
-| `changepolygon.svg` | `cmd/32/changepolygon.svg` | `N/A` | Recurso interno - changepolygon | Requiere revisión en código fuente C++ |
-| `chapternumberingdialog.svg` | `cmd/32/ar/chapternumberingdialog.svg` | `N/A` | Recurso interno - chapternumberingdialog | Requiere revisión en código fuente C++ |
-| `chapternumberingdialog.svg` | `cmd/32/chapternumberingdialog.svg` | `N/A` | Recurso interno - chapternumberingdialog | Requiere revisión en código fuente C++ |
-| `charfontname.svg` | `cmd/32/charfontname.svg` | `N/A` | Recurso interno - charfontname | Requiere revisión en código fuente C++ |
-| `charfontname.svg` | `cmd/32/ko/charfontname.svg` | `N/A` | Recurso interno - charfontname | Requiere revisión en código fuente C++ |
-| `charmapcontrol.svg` | `cmd/32/charmapcontrol.svg` | `N/A` | Recurso interno - charmapcontrol | Requiere revisión en código fuente C++ |
-| `chart.svg` | `sd/res/chart.svg` | `N/A` | Recurso interno - chart | Requiere revisión en código fuente C++ |
-| `chart.svg` | `vcl/res/chart.svg` | `N/A` | Recurso interno - chart | Requiere revisión en código fuente C++ |
-| `check1.svg` | `vcl/res/check1.svg` | `N/A` | Recurso interno - check1 | Requiere revisión en código fuente C++ |
-| `check2.svg` | `vcl/res/check2.svg` | `N/A` | Recurso interno - check2 | Requiere revisión en código fuente C++ |
-| `check3.svg` | `vcl/res/check3.svg` | `N/A` | Recurso interno - check3 | Requiere revisión en código fuente C++ |
-| `check4.svg` | `vcl/res/check4.svg` | `N/A` | Recurso interno - check4 | Requiere revisión en código fuente C++ |
-| `check5.svg` | `vcl/res/check5.svg` | `N/A` | Recurso interno - check5 | Requiere revisión en código fuente C++ |
-| `check6.svg` | `vcl/res/check6.svg` | `N/A` | Recurso interno - check6 | Requiere revisión en código fuente C++ |
-| `check7.svg` | `vcl/res/check7.svg` | `N/A` | Recurso interno - check7 | Requiere revisión en código fuente C++ |
-| `check8.svg` | `vcl/res/check8.svg` | `N/A` | Recurso interno - check8 | Requiere revisión en código fuente C++ |
-| `check9.svg` | `vcl/res/check9.svg` | `N/A` | Recurso interno - check9 | Requiere revisión en código fuente C++ |
-| `checkbox.svg` | `cmd/32/checkbox.svg` | `N/A` | Recurso interno - checkbox | Requiere revisión en código fuente C++ |
-| `checkmono1.svg` | `vcl/res/checkmono1.svg` | `N/A` | Recurso interno - checkmono1 | Requiere revisión en código fuente C++ |
-| `checkmono2.svg` | `vcl/res/checkmono2.svg` | `N/A` | Recurso interno - checkmono2 | Requiere revisión en código fuente C++ |
-| `checkmono3.svg` | `vcl/res/checkmono3.svg` | `N/A` | Recurso interno - checkmono3 | Requiere revisión en código fuente C++ |
-| `checkmono4.svg` | `vcl/res/checkmono4.svg` | `N/A` | Recurso interno - checkmono4 | Requiere revisión en código fuente C++ |
-| `checkmono5.svg` | `vcl/res/checkmono5.svg` | `N/A` | Recurso interno - checkmono5 | Requiere revisión en código fuente C++ |
-| `checkmono6.svg` | `vcl/res/checkmono6.svg` | `N/A` | Recurso interno - checkmono6 | Requiere revisión en código fuente C++ |
-| `checkmono7.svg` | `vcl/res/checkmono7.svg` | `N/A` | Recurso interno - checkmono7 | Requiere revisión en código fuente C++ |
-| `checkmono8.svg` | `vcl/res/checkmono8.svg` | `N/A` | Recurso interno - checkmono8 | Requiere revisión en código fuente C++ |
-| `checkmono9.svg` | `vcl/res/checkmono9.svg` | `N/A` | Recurso interno - checkmono9 | Requiere revisión en código fuente C++ |
-| `chevron.svg` | `sfx2/res/chevron.svg` | `N/A` | Recurso interno - chevron | Requiere revisión en código fuente C++ |
-| `choosecontrols.svg` | `cmd/32/choosecontrols.svg` | `N/A` | Recurso interno - choosecontrols | Requiere revisión en código fuente C++ |
-| `choosedesign.svg` | `cmd/32/choosedesign.svg` | `N/A` | Recurso interno - choosedesign | Requiere revisión en código fuente C++ |
-| `choosemacro.svg` | `cmd/32/choosemacro.svg` | `N/A` | Recurso interno - choosemacro | Requiere revisión en código fuente C++ |
-| `choosepolygon.svg` | `cmd/32/choosepolygon.svg` | `N/A` | Recurso interno - choosepolygon | Requiere revisión en código fuente C++ |
-| `circle.svg` | `cmd/32/circle.svg` | `N/A` | Recurso interno - circle | Requiere revisión en código fuente C++ |
-| `circle_unfilled.svg` | `cmd/32/circle_unfilled.svg` | `N/A` | Recurso interno - circle_unfilled | Requiere revisión en código fuente C++ |
-| `circlearc.svg` | `cmd/32/circlearc.svg` | `N/A` | Recurso interno - circlearc | Requiere revisión en código fuente C++ |
-| `circlecut.svg` | `cmd/32/circlecut.svg` | `N/A` | Recurso interno - circlecut | Requiere revisión en código fuente C++ |
-| `circlecut_unfilled.svg` | `cmd/32/circlecut_unfilled.svg` | `N/A` | Recurso interno - circlecut_unfilled | Requiere revisión en código fuente C++ |
-| `circlepie.svg` | `cmd/32/circlepie.svg` | `N/A` | Recurso interno - circlepie | Requiere revisión en código fuente C++ |
-| `circlepie_unfilled.svg` | `cmd/32/circlepie_unfilled.svg` | `N/A` | Recurso interno - circlepie_unfilled | Requiere revisión en código fuente C++ |
-| `cleararrowdependents.svg` | `cmd/32/cleararrowdependents.svg` | `N/A` | Recurso interno - cleararrowdependents | Requiere revisión en código fuente C++ |
-| `cleararrowprecedents.svg` | `cmd/32/cleararrowprecedents.svg` | `N/A` | Recurso interno - cleararrowprecedents | Requiere revisión en código fuente C++ |
-| `cleararrows.svg` | `cmd/32/cleararrows.svg` | `N/A` | Recurso interno - cleararrows | Requiere revisión en código fuente C++ |
-| `click_16.svg` | `sd/res/click_16.svg` | `N/A` | Recurso interno - click_16 | Requiere revisión en código fuente C++ |
-| `closedoc.svg` | `cmd/32/closedoc.svg` | `N/A` | Recurso interno - closedoc | Requiere revisión en código fuente C++ |
-| `closedoc.svg` | `vcl/res/closedoc.svg` | `N/A` | Recurso interno - closedoc | Requiere revisión en código fuente C++ |
-| `closemasterview.svg` | `cmd/32/closemasterview.svg` | `N/A` | Recurso interno - closemasterview | Requiere revisión en código fuente C++ |
-| `closepreview.svg` | `cmd/32/closepreview.svg` | `N/A` | Recurso interno - closepreview | Requiere revisión en código fuente C++ |
-| `closer.svg` | `svtools/res/closer.svg` | `N/A` | Recurso interno - closer | Requiere revisión en código fuente C++ |
-| `co21901.svg` | `starmath/res/co21901.svg` | `N/A` | Recurso interno - co21901 | Requiere revisión en código fuente C++ |
-| `co21902.svg` | `starmath/res/co21902.svg` | `N/A` | Recurso interno - co21902 | Requiere revisión en código fuente C++ |
-| `co21903.svg` | `starmath/res/co21903.svg` | `N/A` | Recurso interno - co21903 | Requiere revisión en código fuente C++ |
-| `co21904.svg` | `starmath/res/co21904.svg` | `N/A` | Recurso interno - co21904 | Requiere revisión en código fuente C++ |
-| `co21905.svg` | `starmath/res/co21905.svg` | `N/A` | Recurso interno - co21905 | Requiere revisión en código fuente C++ |
-| `co21906.svg` | `starmath/res/co21906.svg` | `N/A` | Recurso interno - co21906 | Requiere revisión en código fuente C++ |
-| `co21907.svg` | `starmath/res/co21907.svg` | `N/A` | Recurso interno - co21907 | Requiere revisión en código fuente C++ |
-| `co21908.svg` | `starmath/res/co21908.svg` | `N/A` | Recurso interno - co21908 | Requiere revisión en código fuente C++ |
-| `co21909.svg` | `starmath/res/co21909.svg` | `N/A` | Recurso interno - co21909 | Requiere revisión en código fuente C++ |
-| `co21910.svg` | `starmath/res/co21910.svg` | `N/A` | Recurso interno - co21910 | Requiere revisión en código fuente C++ |
-| `co21911.svg` | `starmath/res/co21911.svg` | `N/A` | Recurso interno - co21911 | Requiere revisión en código fuente C++ |
-| `co21912.svg` | `starmath/res/co21912.svg` | `N/A` | Recurso interno - co21912 | Requiere revisión en código fuente C++ |
-| `co21916.svg` | `starmath/res/co21916.svg` | `N/A` | Recurso interno - co21916 | Requiere revisión en código fuente C++ |
-| `co21917.svg` | `starmath/res/co21917.svg` | `N/A` | Recurso interno - co21917 | Requiere revisión en código fuente C++ |
-| `co21918.svg` | `starmath/res/co21918.svg` | `N/A` | Recurso interno - co21918 | Requiere revisión en código fuente C++ |
-| `collate.svg` | `vcl/res/collate.svg` | `N/A` | Recurso interno - collate | Requiere revisión en código fuente C++ |
-| `color.svg` | `cmd/32/color.svg` | `N/A` | Recurso interno - color | Requiere revisión en código fuente C++ |
-| `color.svg` | `cmd/32/ko/color.svg` | `N/A` | Recurso interno - color | Requiere revisión en código fuente C++ |
-| `colorscaleformatdialog.svg` | `cmd/32/colorscaleformatdialog.svg` | `N/A` | Recurso interno - colorscaleformatdialog | Requiere revisión en código fuente C++ |
-| `colorsettings.svg` | `cmd/32/colorsettings.svg` | `N/A` | Recurso interno - colorsettings | Requiere revisión en código fuente C++ |
-| `colorsliderleft.svg` | `res/colorsliderleft.svg` | `N/A` | Recurso interno - colorsliderleft | Requiere revisión en código fuente C++ |
-| `colorsliderright.svg` | `res/colorsliderright.svg` | `N/A` | Recurso interno - colorsliderright | Requiere revisión en código fuente C++ |
-| `column1_24x24.svg` | `sw/res/sidebar/pageproppanel/column1_24x24.svg` | `N/A` | Recurso interno - column1_24x24 | Requiere revisión en código fuente C++ |
-| `column2_24x24.svg` | `sw/res/sidebar/pageproppanel/column2_24x24.svg` | `N/A` | Recurso interno - column2_24x24 | Requiere revisión en código fuente C++ |
-| `column3_24x24.svg` | `sw/res/sidebar/pageproppanel/column3_24x24.svg` | `N/A` | Recurso interno - column3_24x24 | Requiere revisión en código fuente C++ |
-| `column_L_1_24x24.svg` | `sw/res/sidebar/pageproppanel/column_L_1_24x24.svg` | `N/A` | Recurso interno - column_L_1_24x24 | Requiere revisión en código fuente C++ |
-| `column_L_2_24x24.svg` | `sw/res/sidebar/pageproppanel/column_L_2_24x24.svg` | `N/A` | Recurso interno - column_L_2_24x24 | Requiere revisión en código fuente C++ |
-| `column_L_3_24x24.svg` | `sw/res/sidebar/pageproppanel/column_L_3_24x24.svg` | `N/A` | Recurso interno - column_L_3_24x24 | Requiere revisión en código fuente C++ |
-| `column_L_copy_24x24.svg` | `sw/res/sidebar/pageproppanel/column_L_copy_24x24.svg` | `N/A` | Recurso interno - column_L_copy_24x24 | Requiere revisión en código fuente C++ |
-| `column_L_left_24x24.svg` | `sw/res/sidebar/pageproppanel/column_L_left_24x24.svg` | `N/A` | Recurso interno - column_L_left_24x24 | Requiere revisión en código fuente C++ |
-| `column_L_right_24x24.svg` | `sw/res/sidebar/pageproppanel/column_L_right_24x24.svg` | `N/A` | Recurso interno - column_L_right_24x24 | Requiere revisión en código fuente C++ |
-| `columncopy_24x24.svg` | `sw/res/sidebar/pageproppanel/columncopy_24x24.svg` | `N/A` | Recurso interno - columncopy_24x24 | Requiere revisión en código fuente C++ |
-| `columnleft_24x24.svg` | `sw/res/sidebar/pageproppanel/columnleft_24x24.svg` | `N/A` | Recurso interno - columnleft_24x24 | Requiere revisión en código fuente C++ |
-| `columnline_52x60.svg` | `chart2/res/columnline_52x60.svg` | `N/A` | Recurso interno - columnline_52x60 | Requiere revisión en código fuente C++ |
-| `columnpercent3d_52x60.svg` | `chart2/res/columnpercent3d_52x60.svg` | `N/A` | Recurso interno - columnpercent3d_52x60 | Requiere revisión en código fuente C++ |
-| `columnpercent_52x60.svg` | `chart2/res/columnpercent_52x60.svg` | `N/A` | Recurso interno - columnpercent_52x60 | Requiere revisión en código fuente C++ |
-| `columnright_24x24.svg` | `sw/res/sidebar/pageproppanel/columnright_24x24.svg` | `N/A` | Recurso interno - columnright_24x24 | Requiere revisión en código fuente C++ |
-| `columns3d_52x60.svg` | `chart2/res/columns3d_52x60.svg` | `N/A` | Recurso interno - columns3d_52x60 | Requiere revisión en código fuente C++ |
-| `columns3ddeep_52x60.svg` | `chart2/res/columns3ddeep_52x60.svg` | `N/A` | Recurso interno - columns3ddeep_52x60 | Requiere revisión en código fuente C++ |
-| `columns_52x60.svg` | `chart2/res/columns_52x60.svg` | `N/A` | Recurso interno - columns_52x60 | Requiere revisión en código fuente C++ |
-| `columnstack3d_52x60.svg` | `chart2/res/columnstack3d_52x60.svg` | `N/A` | Recurso interno - columnstack3d_52x60 | Requiere revisión en código fuente C++ |
-| `columnstack_52x60.svg` | `chart2/res/columnstack_52x60.svg` | `N/A` | Recurso interno - columnstack_52x60 | Requiere revisión en código fuente C++ |
-| `columnstackline_52x60.svg` | `chart2/res/columnstackline_52x60.svg` | `N/A` | Recurso interno - columnstackline_52x60 | Requiere revisión en código fuente C++ |
-| `combine.svg` | `cmd/32/combine.svg` | `N/A` | Recurso interno - combine | Requiere revisión en código fuente C++ |
-| `combobox.svg` | `cmd/32/combobox.svg` | `N/A` | Recurso interno - combobox | Requiere revisión en código fuente C++ |
-| `commentchangetracking.svg` | `cmd/32/commentchangetracking.svg` | `N/A` | Recurso interno - commentchangetracking | Requiere revisión en código fuente C++ |
-| `comparedocuments.svg` | `cmd/32/comparedocuments.svg` | `N/A` | Recurso interno - comparedocuments | Requiere revisión en código fuente C++ |
-| `compilebasic.svg` | `cmd/32/compilebasic.svg` | `N/A` | Recurso interno - compilebasic | Requiere revisión en código fuente C++ |
-| `component_16.svg` | `res/component_16.svg` | `N/A` | Recurso interno - component_16 | Requiere revisión en código fuente C++ |
-| `compressgraphic.svg` | `cmd/32/compressgraphic.svg` | `N/A` | Recurso interno - compressgraphic | Requiere revisión en código fuente C++ |
-| `conddateformatdialog.svg` | `cmd/32/conddateformatdialog.svg` | `N/A` | Recurso interno - conddateformatdialog | Requiere revisión en código fuente C++ |
-| `conditionalformatdialog.svg` | `cmd/32/conditionalformatdialog.svg` | `N/A` | Recurso interno - conditionalformatdialog | Requiere revisión en código fuente C++ |
-| `cone.svg` | `cmd/32/cone.svg` | `N/A` | Recurso interno - cone | Requiere revisión en código fuente C++ |
-| `cone_52x60.svg` | `chart2/res/cone_52x60.svg` | `N/A` | Recurso interno - cone_52x60 | Requiere revisión en código fuente C++ |
-| `conedeep_52x60.svg` | `chart2/res/conedeep_52x60.svg` | `N/A` | Recurso interno - conedeep_52x60 | Requiere revisión en código fuente C++ |
-| `conehori_52x60.svg` | `chart2/res/conehori_52x60.svg` | `N/A` | Recurso interno - conehori_52x60 | Requiere revisión en código fuente C++ |
-| `conehorideep_52x60.svg` | `chart2/res/conehorideep_52x60.svg` | `N/A` | Recurso interno - conehorideep_52x60 | Requiere revisión en código fuente C++ |
-| `conehoripercent_52x60.svg` | `chart2/res/conehoripercent_52x60.svg` | `N/A` | Recurso interno - conehoripercent_52x60 | Requiere revisión en código fuente C++ |
-| `conehoristack_52x60.svg` | `chart2/res/conehoristack_52x60.svg` | `N/A` | Recurso interno - conehoristack_52x60 | Requiere revisión en código fuente C++ |
-| `conepercent_52x60.svg` | `chart2/res/conepercent_52x60.svg` | `N/A` | Recurso interno - conepercent_52x60 | Requiere revisión en código fuente C++ |
-| `conestack_52x60.svg` | `chart2/res/conestack_52x60.svg` | `N/A` | Recurso interno - conestack_52x60 | Requiere revisión en código fuente C++ |
-| `configuredialog.svg` | `cmd/32/configuredialog.svg` | `N/A` | Recurso interno - configuredialog | Requiere revisión en código fuente C++ |
-| `connect.svg` | `cmd/32/connect.svg` | `N/A` | Recurso interno - connect | Requiere revisión en código fuente C++ |
-| `connector.svg` | `cmd/32/connector.svg` | `N/A` | Recurso interno - connector | Requiere revisión en código fuente C++ |
-| `connectorarrowend.svg` | `cmd/32/connectorarrowend.svg` | `N/A` | Recurso interno - connectorarrowend | Requiere revisión en código fuente C++ |
-| `connectorarrows.svg` | `cmd/32/connectorarrows.svg` | `N/A` | Recurso interno - connectorarrows | Requiere revisión en código fuente C++ |
-| `connectorarrowstart.svg` | `cmd/32/connectorarrowstart.svg` | `N/A` | Recurso interno - connectorarrowstart | Requiere revisión en código fuente C++ |
-| `connectorcircleend.svg` | `cmd/32/connectorcircleend.svg` | `N/A` | Recurso interno - connectorcircleend | Requiere revisión en código fuente C++ |
-| `connectorcircles.svg` | `cmd/32/connectorcircles.svg` | `N/A` | Recurso interno - connectorcircles | Requiere revisión en código fuente C++ |
-| `connectorcirclestart.svg` | `cmd/32/connectorcirclestart.svg` | `N/A` | Recurso interno - connectorcirclestart | Requiere revisión en código fuente C++ |
-| `connectorcurve.svg` | `cmd/32/connectorcurve.svg` | `N/A` | Recurso interno - connectorcurve | Requiere revisión en código fuente C++ |
-| `connectorcurvearrowend.svg` | `cmd/32/connectorcurvearrowend.svg` | `N/A` | Recurso interno - connectorcurvearrowend | Requiere revisión en código fuente C++ |
-| `connectorcurvearrows.svg` | `cmd/32/connectorcurvearrows.svg` | `N/A` | Recurso interno - connectorcurvearrows | Requiere revisión en código fuente C++ |
-| `connectorcurvearrowstart.svg` | `cmd/32/connectorcurvearrowstart.svg` | `N/A` | Recurso interno - connectorcurvearrowstart | Requiere revisión en código fuente C++ |
-| `connectorcurvecircleend.svg` | `cmd/32/connectorcurvecircleend.svg` | `N/A` | Recurso interno - connectorcurvecircleend | Requiere revisión en código fuente C++ |
-| `connectorcurvecircles.svg` | `cmd/32/connectorcurvecircles.svg` | `N/A` | Recurso interno - connectorcurvecircles | Requiere revisión en código fuente C++ |
-| `connectorcurvecirclestart.svg` | `cmd/32/connectorcurvecirclestart.svg` | `N/A` | Recurso interno - connectorcurvecirclestart | Requiere revisión en código fuente C++ |
-| `connectorline.svg` | `cmd/32/connectorline.svg` | `N/A` | Recurso interno - connectorline | Requiere revisión en código fuente C++ |
-| `connectorlinearrowend.svg` | `cmd/32/connectorlinearrowend.svg` | `N/A` | Recurso interno - connectorlinearrowend | Requiere revisión en código fuente C++ |
-| `connectorlinearrows.svg` | `cmd/32/connectorlinearrows.svg` | `N/A` | Recurso interno - connectorlinearrows | Requiere revisión en código fuente C++ |
-| `connectorlinearrowstart.svg` | `cmd/32/connectorlinearrowstart.svg` | `N/A` | Recurso interno - connectorlinearrowstart | Requiere revisión en código fuente C++ |
-| `connectorlinecircleend.svg` | `cmd/32/connectorlinecircleend.svg` | `N/A` | Recurso interno - connectorlinecircleend | Requiere revisión en código fuente C++ |
-| `connectorlinecirclestart.svg` | `cmd/32/connectorlinecirclestart.svg` | `N/A` | Recurso interno - connectorlinecirclestart | Requiere revisión en código fuente C++ |
-| `connectorlines.svg` | `cmd/32/connectorlines.svg` | `N/A` | Recurso interno - connectorlines | Requiere revisión en código fuente C++ |
-| `connectorlinesarrowend.svg` | `cmd/32/connectorlinesarrowend.svg` | `N/A` | Recurso interno - connectorlinesarrowend | Requiere revisión en código fuente C++ |
-| `connectorlinesarrows.svg` | `cmd/32/connectorlinesarrows.svg` | `N/A` | Recurso interno - connectorlinesarrows | Requiere revisión en código fuente C++ |
-| `connectorlinesarrowstart.svg` | `cmd/32/connectorlinesarrowstart.svg` | `N/A` | Recurso interno - connectorlinesarrowstart | Requiere revisión en código fuente C++ |
-| `connectorlinescircleend.svg` | `cmd/32/connectorlinescircleend.svg` | `N/A` | Recurso interno - connectorlinescircleend | Requiere revisión en código fuente C++ |
-| `connectorlinescirclestart.svg` | `cmd/32/connectorlinescirclestart.svg` | `N/A` | Recurso interno - connectorlinescirclestart | Requiere revisión en código fuente C++ |
-| `continuenumbering.svg` | `cmd/32/ar/continuenumbering.svg` | `N/A` | Recurso interno - continuenumbering | Requiere revisión en código fuente C++ |
-| `continuenumbering.svg` | `cmd/32/continuenumbering.svg` | `N/A` | Recurso interno - continuenumbering | Requiere revisión en código fuente C++ |
-| `contourdialog.svg` | `cmd/32/contourdialog.svg` | `N/A` | Recurso interno - contourdialog | Requiere revisión en código fuente C++ |
-| `controlcodes.svg` | `cmd/32/controlcodes.svg` | `N/A` | Recurso interno - controlcodes | Requiere revisión en código fuente C++ |
-| `controlproperties.svg` | `cmd/32/controlproperties.svg` | `N/A` | Recurso interno - controlproperties | Requiere revisión en código fuente C++ |
-| `convertinto3d.svg` | `cmd/32/convertinto3d.svg` | `N/A` | Recurso interno - convertinto3d | Requiere revisión en código fuente C++ |
-| `convertinto3dlathe.svg` | `cmd/32/convertinto3dlathe.svg` | `N/A` | Recurso interno - convertinto3dlathe | Requiere revisión en código fuente C++ |
-| `copy.svg` | `cmd/32/copy.svg` | `N/A` | Recurso interno - copy | Requiere revisión en código fuente C++ |
-| `copy_data.svg` | `vcl/res/copy_data.svg` | `N/A` | Recurso interno - copy_data | Requiere revisión en código fuente C++ |
-| `copy_data_link.svg` | `vcl/res/copy_data_link.svg` | `N/A` | Recurso interno - copy_data_link | Requiere revisión en código fuente C++ |
-| `copy_file.svg` | `vcl/res/copy_file.svg` | `N/A` | Recurso interno - copy_file | Requiere revisión en código fuente C++ |
-| `copy_file_link.svg` | `vcl/res/copy_file_link.svg` | `N/A` | Recurso interno - copy_file_link | Requiere revisión en código fuente C++ |
-| `copy_files.svg` | `vcl/res/copy_files.svg` | `N/A` | Recurso interno - copy_files | Requiere revisión en código fuente C++ |
-| `copyobjects.svg` | `cmd/32/copyobjects.svg` | `N/A` | Recurso interno - copyobjects | Requiere revisión en código fuente C++ |
-| `correlationcircle_52x60.svg` | `chart2/res/correlationcircle_52x60.svg` | `N/A` | Recurso interno - correlationcircle_52x60 | Requiere revisión en código fuente C++ |
-| `crook.svg` | `vcl/res/crook.svg` | `N/A` | Recurso interno - crook | Requiere revisión en código fuente C++ |
-| `crookrotate.svg` | `cmd/32/crookrotate.svg` | `N/A` | Recurso interno - crookrotate | Requiere revisión en código fuente C++ |
-| `crookslant.svg` | `cmd/32/crookslant.svg` | `N/A` | Recurso interno - crookslant | Requiere revisión en código fuente C++ |
-| `crop.svg` | `cmd/32/crop.svg` | `N/A` | Recurso interno - crop | Requiere revisión en código fuente C++ |
-| `crop.svg` | `vcl/res/crop.svg` | `N/A` | Recurso interno - crop | Requiere revisión en código fuente C++ |
-| `cropmarkers.svg` | `svx/res/cropmarkers.svg` | `N/A` | Recurso interno - cropmarkers | Requiere revisión en código fuente C++ |
-| `cube.svg` | `cmd/32/cube.svg` | `N/A` | Recurso interno - cube | Requiere revisión en código fuente C++ |
-| `currencyfield.svg` | `cmd/32/currencyfield.svg` | `N/A` | Recurso interno - currencyfield | Requiere revisión en código fuente C++ |
-| `customshowdialog.svg` | `cmd/32/customshowdialog.svg` | `N/A` | Recurso interno - customshowdialog | Requiere revisión en código fuente C++ |
-| `cut.svg` | `cmd/32/cut.svg` | `N/A` | Recurso interno - cut | Requiere revisión en código fuente C++ |
-| `cylinder.svg` | `cmd/32/cylinder.svg` | `N/A` | Recurso interno - cylinder | Requiere revisión en código fuente C++ |
-| `cylinder_52x60.svg` | `chart2/res/cylinder_52x60.svg` | `N/A` | Recurso interno - cylinder_52x60 | Requiere revisión en código fuente C++ |
-| `cylinderdeep_52x60.svg` | `chart2/res/cylinderdeep_52x60.svg` | `N/A` | Recurso interno - cylinderdeep_52x60 | Requiere revisión en código fuente C++ |
-| `cylinderhori_52x60.svg` | `chart2/res/cylinderhori_52x60.svg` | `N/A` | Recurso interno - cylinderhori_52x60 | Requiere revisión en código fuente C++ |
-| `cylinderhorideep_52x60.svg` | `chart2/res/cylinderhorideep_52x60.svg` | `N/A` | Recurso interno - cylinderhorideep_52x60 | Requiere revisión en código fuente C++ |
-| `cylinderhoriprocent_52x60.svg` | `chart2/res/cylinderhoriprocent_52x60.svg` | `N/A` | Recurso interno - cylinderhoriprocent_52x60 | Requiere revisión en código fuente C++ |
-| `cylinderhoristack_52x60.svg` | `chart2/res/cylinderhoristack_52x60.svg` | `N/A` | Recurso interno - cylinderhoristack_52x60 | Requiere revisión en código fuente C++ |
-| `cylinderpercent_52x60.svg` | `chart2/res/cylinderpercent_52x60.svg` | `N/A` | Recurso interno - cylinderpercent_52x60 | Requiere revisión en código fuente C++ |
-| `cylinderstack_52x60.svg` | `chart2/res/cylinderstack_52x60.svg` | `N/A` | Recurso interno - cylinderstack_52x60 | Requiere revisión en código fuente C++ |
-| `cyramid.svg` | `cmd/32/cyramid.svg` | `N/A` | Recurso interno - cyramid | Requiere revisión en código fuente C++ |
-| `da01.svg` | `res/da01.svg` | `N/A` | Recurso interno - da01 | Requiere revisión en código fuente C++ |
-| `da02.svg` | `res/da02.svg` | `N/A` | Recurso interno - da02 | Requiere revisión en código fuente C++ |
-| `da03.svg` | `res/da03.svg` | `N/A` | Recurso interno - da03 | Requiere revisión en código fuente C++ |
-| `da04.svg` | `res/da04.svg` | `N/A` | Recurso interno - da04 | Requiere revisión en código fuente C++ |
-| `da05.svg` | `res/da05.svg` | `N/A` | Recurso interno - da05 | Requiere revisión en código fuente C++ |
-| `da06.svg` | `res/da06.svg` | `N/A` | Recurso interno - da06 | Requiere revisión en código fuente C++ |
-| `dataarearefresh.svg` | `cmd/32/dataarearefresh.svg` | `N/A` | Recurso interno - dataarearefresh | Requiere revisión en código fuente C++ |
-| `databarformatdialog.svg` | `cmd/32/databarformatdialog.svg` | `N/A` | Recurso interno - databarformatdialog | Requiere revisión en código fuente C++ |
-| `dataconsolidate.svg` | `cmd/32/dataconsolidate.svg` | `N/A` | Recurso interno - dataconsolidate | Requiere revisión en código fuente C++ |
-| `datadatapilotrun.svg` | `cmd/32/datadatapilotrun.svg` | `N/A` | Recurso interno - datadatapilotrun | Requiere revisión en código fuente C++ |
-| `dataeditor_icon05.svg` | `chart2/res/dataeditor_icon05.svg` | `N/A` | Recurso interno - dataeditor_icon05 | Requiere revisión en código fuente C++ |
-| `dataeditor_icon06.svg` | `chart2/res/dataeditor_icon06.svg` | `N/A` | Recurso interno - dataeditor_icon06 | Requiere revisión en código fuente C++ |
-| `dataeditor_icon07.svg` | `chart2/res/dataeditor_icon07.svg` | `N/A` | Recurso interno - dataeditor_icon07 | Requiere revisión en código fuente C++ |
-| `dataeditor_icon08.svg` | `chart2/res/dataeditor_icon08.svg` | `N/A` | Recurso interno - dataeditor_icon08 | Requiere revisión en código fuente C++ |
-| `dataeditor_icon09.svg` | `chart2/res/dataeditor_icon09.svg` | `N/A` | Recurso interno - dataeditor_icon09 | Requiere revisión en código fuente C++ |
-| `datafilterautofilter.svg` | `cmd/32/datafilterautofilter.svg` | `N/A` | Recurso interno - datafilterautofilter | Requiere revisión en código fuente C++ |
-| `datafilterspecialfilter.svg` | `cmd/32/datafilterspecialfilter.svg` | `N/A` | Recurso interno - datafilterspecialfilter | Requiere revisión en código fuente C++ |
-| `datafilterstandardfilter.svg` | `cmd/32/datafilterstandardfilter.svg` | `N/A` | Recurso interno - datafilterstandardfilter | Requiere revisión en código fuente C++ |
-| `dataimport.svg` | `cmd/32/dataimport.svg` | `N/A` | Recurso interno - dataimport | Requiere revisión en código fuente C++ |
-| `dataincolumns.svg` | `cmd/32/dataincolumns.svg` | `N/A` | Recurso interno - dataincolumns | Requiere revisión en código fuente C++ |
-| `datainrows.svg` | `cmd/32/datainrows.svg` | `N/A` | Recurso interno - datainrows | Requiere revisión en código fuente C++ |
-| `dataprovider.svg` | `cmd/32/dataprovider.svg` | `N/A` | Recurso interno - dataprovider | Requiere revisión en código fuente C++ |
-| `dataproviderrefresh.svg` | `cmd/32/dataproviderrefresh.svg` | `N/A` | Recurso interno - dataproviderrefresh | Requiere revisión en código fuente C++ |
-| `dataranges.svg` | `cmd/32/dataranges.svg` | `N/A` | Recurso interno - dataranges | Requiere revisión en código fuente C++ |
-| `datasort.svg` | `cmd/32/datasort.svg` | `N/A` | Recurso interno - datasort | Requiere revisión en código fuente C++ |
-| `datasort.svg` | `cmd/32/ko/datasort.svg` | `N/A` | Recurso interno - datasort | Requiere revisión en código fuente C++ |
-| `datastreams.svg` | `cmd/32/datastreams.svg` | `N/A` | Recurso interno - datastreams | Requiere revisión en código fuente C++ |
-| `datasubtotals.svg` | `cmd/32/datasubtotals.svg` | `N/A` | Recurso interno - datasubtotals | Requiere revisión en código fuente C++ |
-| `datefield.svg` | `cmd/32/datefield.svg` | `N/A` | Recurso interno - datefield | Requiere revisión en código fuente C++ |
-| `dbaddrelation.svg` | `cmd/32/dbaddrelation.svg` | `N/A` | Recurso interno - dbaddrelation | Requiere revisión en código fuente C++ |
-| `dbchangedesignmode.svg` | `cmd/32/dbchangedesignmode.svg` | `N/A` | Recurso interno - dbchangedesignmode | Requiere revisión en código fuente C++ |
-| `dbclearquery.svg` | `cmd/32/dbclearquery.svg` | `N/A` | Recurso interno - dbclearquery | Requiere revisión en código fuente C++ |
-| `dbdistinctvalues.svg` | `cmd/32/dbdistinctvalues.svg` | `N/A` | Recurso interno - dbdistinctvalues | Requiere revisión en código fuente C++ |
-| `dbformdelete.svg` | `cmd/32/dbformdelete.svg` | `N/A` | Recurso interno - dbformdelete | Requiere revisión en código fuente C++ |
-| `dbformedit.svg` | `cmd/32/dbformedit.svg` | `N/A` | Recurso interno - dbformedit | Requiere revisión en código fuente C++ |
-| `dbformopen.svg` | `cmd/32/dbformopen.svg` | `N/A` | Recurso interno - dbformopen | Requiere revisión en código fuente C++ |
-| `dbformrename.svg` | `cmd/32/dbformrename.svg` | `N/A` | Recurso interno - dbformrename | Requiere revisión en código fuente C++ |
-| `dbindexdesign.svg` | `cmd/32/dbindexdesign.svg` | `N/A` | Recurso interno - dbindexdesign | Requiere revisión en código fuente C++ |
-| `dbnewform.svg` | `cmd/32/dbnewform.svg` | `N/A` | Recurso interno - dbnewform | Requiere revisión en código fuente C++ |
-| `dbnewformautopilot.svg` | `cmd/32/dbnewformautopilot.svg` | `N/A` | Recurso interno - dbnewformautopilot | Requiere revisión en código fuente C++ |
-| `dbnewquery.svg` | `cmd/32/dbnewquery.svg` | `N/A` | Recurso interno - dbnewquery | Requiere revisión en código fuente C++ |
-| `dbnewqueryautopilot.svg` | `cmd/32/dbnewqueryautopilot.svg` | `N/A` | Recurso interno - dbnewqueryautopilot | Requiere revisión en código fuente C++ |
-| `dbnewquerysql.svg` | `cmd/32/dbnewquerysql.svg` | `N/A` | Recurso interno - dbnewquerysql | Requiere revisión en código fuente C++ |
-| `dbnewreport.svg` | `cmd/32/dbnewreport.svg` | `N/A` | Recurso interno - dbnewreport | Requiere revisión en código fuente C++ |
-| `dbnewreportautopilot.svg` | `cmd/32/dbnewreportautopilot.svg` | `N/A` | Recurso interno - dbnewreportautopilot | Requiere revisión en código fuente C++ |
-| `dbnewtable.svg` | `cmd/32/dbnewtable.svg` | `N/A` | Recurso interno - dbnewtable | Requiere revisión en código fuente C++ |
-| `dbnewtableautopilot.svg` | `cmd/32/dbnewtableautopilot.svg` | `N/A` | Recurso interno - dbnewtableautopilot | Requiere revisión en código fuente C++ |
-| `dbnewview.svg` | `cmd/32/dbnewview.svg` | `N/A` | Recurso interno - dbnewview | Requiere revisión en código fuente C++ |
-| `dbnewviewsql.svg` | `cmd/32/dbnewviewsql.svg` | `N/A` | Recurso interno - dbnewviewsql | Requiere revisión en código fuente C++ |
-| `dbquerydelete.svg` | `cmd/32/dbquerydelete.svg` | `N/A` | Recurso interno - dbquerydelete | Requiere revisión en código fuente C++ |
-| `dbqueryedit.svg` | `cmd/32/dbqueryedit.svg` | `N/A` | Recurso interno - dbqueryedit | Requiere revisión en código fuente C++ |
-| `dbqueryopen.svg` | `cmd/32/dbqueryopen.svg` | `N/A` | Recurso interno - dbqueryopen | Requiere revisión en código fuente C++ |
-| `dbquerypropertiesdialog.svg` | `cmd/32/dbquerypropertiesdialog.svg` | `N/A` | Recurso interno - dbquerypropertiesdialog | Requiere revisión en código fuente C++ |
-| `dbqueryrename.svg` | `cmd/32/dbqueryrename.svg` | `N/A` | Recurso interno - dbqueryrename | Requiere revisión en código fuente C++ |
-| `dbrelationdesign.svg` | `cmd/32/dbrelationdesign.svg` | `N/A` | Recurso interno - dbrelationdesign | Requiere revisión en código fuente C++ |
-| `dbreportdelete.svg` | `cmd/32/dbreportdelete.svg` | `N/A` | Recurso interno - dbreportdelete | Requiere revisión en código fuente C++ |
-| `dbreportedit.svg` | `cmd/32/dbreportedit.svg` | `N/A` | Recurso interno - dbreportedit | Requiere revisión en código fuente C++ |
-| `dbreportopen.svg` | `cmd/32/dbreportopen.svg` | `N/A` | Recurso interno - dbreportopen | Requiere revisión en código fuente C++ |
-| `dbreportrename.svg` | `cmd/32/dbreportrename.svg` | `N/A` | Recurso interno - dbreportrename | Requiere revisión en código fuente C++ |
-| `dbsortingandgrouping.svg` | `cmd/32/dbsortingandgrouping.svg` | `N/A` | Recurso interno - dbsortingandgrouping | Requiere revisión en código fuente C++ |
-| `dbtabledelete.svg` | `cmd/32/dbtabledelete.svg` | `N/A` | Recurso interno - dbtabledelete | Requiere revisión en código fuente C++ |
-| `dbtableedit.svg` | `cmd/32/dbtableedit.svg` | `N/A` | Recurso interno - dbtableedit | Requiere revisión en código fuente C++ |
-| `dbtableopen.svg` | `cmd/32/dbtableopen.svg` | `N/A` | Recurso interno - dbtableopen | Requiere revisión en código fuente C++ |
-| `dbtablerename.svg` | `cmd/32/dbtablerename.svg` | `N/A` | Recurso interno - dbtablerename | Requiere revisión en código fuente C++ |
-| `dbviewaliases.svg` | `cmd/32/dbviewaliases.svg` | `N/A` | Recurso interno - dbviewaliases | Requiere revisión en código fuente C++ |
-| `dbviewforms.svg` | `cmd/32/dbviewforms.svg` | `N/A` | Recurso interno - dbviewforms | Requiere revisión en código fuente C++ |
-| `dbviewfunctions.svg` | `cmd/32/dbviewfunctions.svg` | `N/A` | Recurso interno - dbviewfunctions | Requiere revisión en código fuente C++ |
-| `dbviewqueries.svg` | `cmd/32/dbviewqueries.svg` | `N/A` | Recurso interno - dbviewqueries | Requiere revisión en código fuente C++ |
-| `dbviewreports.svg` | `cmd/32/dbviewreports.svg` | `N/A` | Recurso interno - dbviewreports | Requiere revisión en código fuente C++ |
-| `dbviewtablenames.svg` | `cmd/32/dbviewtablenames.svg` | `N/A` | Recurso interno - dbviewtablenames | Requiere revisión en código fuente C++ |
-| `dbviewtables.svg` | `cmd/32/dbviewtables.svg` | `N/A` | Recurso interno - dbviewtables | Requiere revisión en código fuente C++ |
-| `decrementindent.svg` | `cmd/32/decrementindent.svg` | `N/A` | Recurso interno - decrementindent | Requiere revisión en código fuente C++ |
-| `decrementlevel.svg` | `cmd/32/decrementlevel.svg` | `N/A` | Recurso interno - decrementlevel | Requiere revisión en código fuente C++ |
-| `decrementsublevels.svg` | `cmd/32/decrementsublevels.svg` | `N/A` | Recurso interno - decrementsublevels | Requiere revisión en código fuente C++ |
-| `defaultbullet.svg` | `cmd/32/defaultbullet.svg` | `N/A` | Recurso interno - defaultbullet | Requiere revisión en código fuente C++ |
-| `defaultbullet.svg` | `cmd/rltb/32/defaultbullet.svg` | `N/A` | Recurso interno - defaultbullet | Requiere revisión en código fuente C++ |
-| `defaultcharstyle.svg` | `cmd/32/defaultcharstyle.svg` | `N/A` | Recurso interno - defaultcharstyle | Requiere revisión en código fuente C++ |
-| `defaultnumbering.svg` | `cmd/32/defaultnumbering.svg` | `N/A` | Recurso interno - defaultnumbering | Requiere revisión en código fuente C++ |
-| `defaultnumbering.svg` | `cmd/rltb/32/defaultnumbering.svg` | `N/A` | Recurso interno - defaultnumbering | Requiere revisión en código fuente C++ |
-| `definedbname.svg` | `cmd/32/definedbname.svg` | `N/A` | Recurso interno - definedbname | Requiere revisión en código fuente C++ |
-| `definename.svg` | `cmd/32/definename.svg` | `N/A` | Recurso interno - definename | Requiere revisión en código fuente C++ |
-| `defineprintarea.svg` | `cmd/32/defineprintarea.svg` | `N/A` | Recurso interno - defineprintarea | Requiere revisión en código fuente C++ |
-| `del1bmp.svg` | `sd/res/del1bmp.svg` | `N/A` | Recurso interno - del1bmp | Requiere revisión en código fuente C++ |
-| `delall.svg` | `sd/res/delall.svg` | `N/A` | Recurso interno - delall | Requiere revisión en código fuente C++ |
-| `delete.svg` | `cmd/32/delete.svg` | `N/A` | Recurso interno - delete | Requiere revisión en código fuente C++ |
-| `deleteallannotation.svg` | `cmd/32/deleteallannotation.svg` | `N/A` | Recurso interno - deleteallannotation | Requiere revisión en código fuente C++ |
-| `deleteallbreaks.svg` | `cmd/32/deleteallbreaks.svg` | `N/A` | Recurso interno - deleteallbreaks | Requiere revisión en código fuente C++ |
-| `deleteannotation.svg` | `cmd/32/deleteannotation.svg` | `N/A` | Recurso interno - deleteannotation | Requiere revisión en código fuente C++ |
-| `deletecell.svg` | `cmd/32/deletecell.svg` | `N/A` | Recurso interno - deletecell | Requiere revisión en código fuente C++ |
-| `deletecolumns.svg` | `cmd/32/deletecolumns.svg` | `N/A` | Recurso interno - deletecolumns | Requiere revisión en código fuente C++ |
-| `deletemasterpage.svg` | `cmd/32/deletemasterpage.svg` | `N/A` | Recurso interno - deletemasterpage | Requiere revisión en código fuente C++ |
-| `deletepage.svg` | `cmd/32/deletepage.svg` | `N/A` | Recurso interno - deletepage | Requiere revisión en código fuente C++ |
-| `deletepivottable.svg` | `cmd/32/deletepivottable.svg` | `N/A` | Recurso interno - deletepivottable | Requiere revisión en código fuente C++ |
-| `deleteprintarea.svg` | `cmd/32/deleteprintarea.svg` | `N/A` | Recurso interno - deleteprintarea | Requiere revisión en código fuente C++ |
-| `deleterecord.svg` | `cmd/32/ar/deleterecord.svg` | `N/A` | Recurso interno - deleterecord | Requiere revisión en código fuente C++ |
-| `deleterecord.svg` | `cmd/32/deleterecord.svg` | `N/A` | Recurso interno - deleterecord | Requiere revisión en código fuente C++ |
-| `deleterows.svg` | `cmd/32/deleterows.svg` | `N/A` | Recurso interno - deleterows | Requiere revisión en código fuente C++ |
-| `deleteslide.svg` | `cmd/32/deleteslide.svg` | `N/A` | Recurso interno - deleteslide | Requiere revisión en código fuente C++ |
-| `deletetable.svg` | `cmd/32/deletetable.svg` | `N/A` | Recurso interno - deletetable | Requiere revisión en código fuente C++ |
-| `designerdialog.svg` | `cmd/32/designerdialog.svg` | `N/A` | Recurso interno - designerdialog | Requiere revisión en código fuente C++ |
-| `designerdialog.svg` | `cmd/32/ko/designerdialog.svg` | `N/A` | Recurso interno - designerdialog | Requiere revisión en código fuente C++ |
-| `detective.svg` | `vcl/res/detective.svg` | `N/A` | Recurso interno - detective | Requiere revisión en código fuente C++ |
-| `developmenttoolsdockingwindow.svg` | `cmd/32/developmenttoolsdockingwindow.svg` | `N/A` | Recurso interno - developmenttoolsdockingwindow | Requiere revisión en código fuente C++ |
-| `dia.svg` | `cmd/32/dia.svg` | `N/A` | Recurso interno - dia | Requiere revisión en código fuente C++ |
-| `diaeffect.svg` | `cmd/32/diaeffect.svg` | `N/A` | Recurso interno - diaeffect | Requiere revisión en código fuente C++ |
-| `diagramarea.svg` | `cmd/32/diagramarea.svg` | `N/A` | Recurso interno - diagramarea | Requiere revisión en código fuente C++ |
-| `diagramaxis.svg` | `cmd/32/diagramaxis.svg` | `N/A` | Recurso interno - diagramaxis | Requiere revisión en código fuente C++ |
-| `diagramaxisx.svg` | `cmd/32/diagramaxisx.svg` | `N/A` | Recurso interno - diagramaxisx | Requiere revisión en código fuente C++ |
-| `diagramaxisxyz.svg` | `cmd/32/diagramaxisxyz.svg` | `N/A` | Recurso interno - diagramaxisxyz | Requiere revisión en código fuente C++ |
-| `diagramaxisy.svg` | `cmd/32/diagramaxisy.svg` | `N/A` | Recurso interno - diagramaxisy | Requiere revisión en código fuente C++ |
-| `diagramaxisz.svg` | `cmd/32/diagramaxisz.svg` | `N/A` | Recurso interno - diagramaxisz | Requiere revisión en código fuente C++ |
-| `diagramdata.svg` | `cmd/32/diagramdata.svg` | `N/A` | Recurso interno - diagramdata | Requiere revisión en código fuente C++ |
-| `diagramtype.svg` | `cmd/32/diagramtype.svg` | `N/A` | Recurso interno - diagramtype | Requiere revisión en código fuente C++ |
-| `diagramwall.svg` | `cmd/32/diagramwall.svg` | `N/A` | Recurso interno - diagramwall | Requiere revisión en código fuente C++ |
-| `dialogfolder_16.svg` | `res/dialogfolder_16.svg` | `N/A` | Recurso interno - dialogfolder_16 | Requiere revisión en código fuente C++ |
-| `dialogfoldernot_16.svg` | `res/dialogfoldernot_16.svg` | `N/A` | Recurso interno - dialogfoldernot_16 | Requiere revisión en código fuente C++ |
-| `diamode.svg` | `cmd/32/diamode.svg` | `N/A` | Recurso interno - diamode | Requiere revisión en código fuente C++ |
-| `diaspeed.svg` | `cmd/32/diaspeed.svg` | `N/A` | Recurso interno - diaspeed | Requiere revisión en código fuente C++ |
-| `diatime.svg` | `cmd/32/diatime.svg` | `N/A` | Recurso interno - diatime | Requiere revisión en código fuente C++ |
-| `dimlit_16.svg` | `svx/res/dimlit_16.svg` | `N/A` | Recurso interno - dimlit_16 | Requiere revisión en código fuente C++ |
-| `directioneast_22.svg` | `svx/res/directioneast_22.svg` | `N/A` | Recurso interno - directioneast_22 | Requiere revisión en código fuente C++ |
-| `directionnorth_22.svg` | `svx/res/directionnorth_22.svg` | `N/A` | Recurso interno - directionnorth_22 | Requiere revisión en código fuente C++ |
-| `directionnortheast_22.svg` | `svx/res/directionnortheast_22.svg` | `N/A` | Recurso interno - directionnortheast_22 | Requiere revisión en código fuente C++ |
-| `directionnorthwest_22.svg` | `svx/res/directionnorthwest_22.svg` | `N/A` | Recurso interno - directionnorthwest_22 | Requiere revisión en código fuente C++ |
-| `directionsouth_22.svg` | `svx/res/directionsouth_22.svg` | `N/A` | Recurso interno - directionsouth_22 | Requiere revisión en código fuente C++ |
-| `directionsoutheast_22.svg` | `svx/res/directionsoutheast_22.svg` | `N/A` | Recurso interno - directionsoutheast_22 | Requiere revisión en código fuente C++ |
-| `directionsouthwest_22.svg` | `svx/res/directionsouthwest_22.svg` | `N/A` | Recurso interno - directionsouthwest_22 | Requiere revisión en código fuente C++ |
-| `directionstraight_22.svg` | `svx/res/directionstraight_22.svg` | `N/A` | Recurso interno - directionstraight_22 | Requiere revisión en código fuente C++ |
-| `directionwest_22.svg` | `svx/res/directionwest_22.svg` | `N/A` | Recurso interno - directionwest_22 | Requiere revisión en código fuente C++ |
-| `dismantle.svg` | `cmd/32/dismantle.svg` | `N/A` | Recurso interno - dismantle | Requiere revisión en código fuente C++ |
-| `displaymasterbackground.svg` | `cmd/32/displaymasterbackground.svg` | `N/A` | Recurso interno - displaymasterbackground | Requiere revisión en código fuente C++ |
-| `displaymasterobjects.svg` | `cmd/32/displaymasterobjects.svg` | `N/A` | Recurso interno - displaymasterobjects | Requiere revisión en código fuente C++ |
-| `displaymode.svg` | `cmd/32/displaymode.svg` | `N/A` | Recurso interno - displaymode | Requiere revisión en código fuente C++ |
-| `dist101.svg` | `starmath/res/dist101.svg` | `N/A` | Recurso interno - dist101 | Requiere revisión en código fuente C++ |
-| `dist102.svg` | `starmath/res/dist102.svg` | `N/A` | Recurso interno - dist102 | Requiere revisión en código fuente C++ |
-| `dist103.svg` | `starmath/res/dist103.svg` | `N/A` | Recurso interno - dist103 | Requiere revisión en código fuente C++ |
-| `dist104.svg` | `starmath/res/dist104.svg` | `N/A` | Recurso interno - dist104 | Requiere revisión en código fuente C++ |
-| `dist11.svg` | `starmath/res/dist11.svg` | `N/A` | Recurso interno - dist11 | Requiere revisión en código fuente C++ |
-| `dist12.svg` | `starmath/res/dist12.svg` | `N/A` | Recurso interno - dist12 | Requiere revisión en código fuente C++ |
-| `dist13.svg` | `starmath/res/dist13.svg` | `N/A` | Recurso interno - dist13 | Requiere revisión en código fuente C++ |
-| `dist21.svg` | `starmath/res/dist21.svg` | `N/A` | Recurso interno - dist21 | Requiere revisión en código fuente C++ |
-| `dist22.svg` | `starmath/res/dist22.svg` | `N/A` | Recurso interno - dist22 | Requiere revisión en código fuente C++ |
-| `dist31.svg` | `starmath/res/dist31.svg` | `N/A` | Recurso interno - dist31 | Requiere revisión en código fuente C++ |
-| `dist32.svg` | `starmath/res/dist32.svg` | `N/A` | Recurso interno - dist32 | Requiere revisión en código fuente C++ |
-| `dist41.svg` | `starmath/res/dist41.svg` | `N/A` | Recurso interno - dist41 | Requiere revisión en código fuente C++ |
-| `dist42.svg` | `starmath/res/dist42.svg` | `N/A` | Recurso interno - dist42 | Requiere revisión en código fuente C++ |
-| `dist51.svg` | `starmath/res/dist51.svg` | `N/A` | Recurso interno - dist51 | Requiere revisión en código fuente C++ |
-| `dist52.svg` | `starmath/res/dist52.svg` | `N/A` | Recurso interno - dist52 | Requiere revisión en código fuente C++ |
-| `dist61.svg` | `starmath/res/dist61.svg` | `N/A` | Recurso interno - dist61 | Requiere revisión en código fuente C++ |
-| `dist62.svg` | `starmath/res/dist62.svg` | `N/A` | Recurso interno - dist62 | Requiere revisión en código fuente C++ |
-| `dist71.svg` | `starmath/res/dist71.svg` | `N/A` | Recurso interno - dist71 | Requiere revisión en código fuente C++ |
-| `dist72.svg` | `starmath/res/dist72.svg` | `N/A` | Recurso interno - dist72 | Requiere revisión en código fuente C++ |
-| `dist81.svg` | `starmath/res/dist81.svg` | `N/A` | Recurso interno - dist81 | Requiere revisión en código fuente C++ |
-| `dist82.svg` | `starmath/res/dist82.svg` | `N/A` | Recurso interno - dist82 | Requiere revisión en código fuente C++ |
-| `dist91.svg` | `starmath/res/dist91.svg` | `N/A` | Recurso interno - dist91 | Requiere revisión en código fuente C++ |
-| `dist92.svg` | `starmath/res/dist92.svg` | `N/A` | Recurso interno - dist92 | Requiere revisión en código fuente C++ |
-| `distributecolumns.svg` | `cmd/32/distributecolumns.svg` | `N/A` | Recurso interno - distributecolumns | Requiere revisión en código fuente C++ |
-| `distributehorzcenter.svg` | `cmd/32/distributehorzcenter.svg` | `N/A` | Recurso interno - distributehorzcenter | Requiere revisión en código fuente C++ |
-| `distributehorzdistance.svg` | `cmd/32/distributehorzdistance.svg` | `N/A` | Recurso interno - distributehorzdistance | Requiere revisión en código fuente C++ |
-| `distributehorzleft.svg` | `cmd/32/distributehorzleft.svg` | `N/A` | Recurso interno - distributehorzleft | Requiere revisión en código fuente C++ |
-| `distributehorzright.svg` | `cmd/32/distributehorzright.svg` | `N/A` | Recurso interno - distributehorzright | Requiere revisión en código fuente C++ |
-| `distributerows.svg` | `cmd/32/distributerows.svg` | `N/A` | Recurso interno - distributerows | Requiere revisión en código fuente C++ |
-| `distributeselection.svg` | `cmd/32/distributeselection.svg` | `N/A` | Recurso interno - distributeselection | Requiere revisión en código fuente C++ |
-| `distributevertbottom.svg` | `cmd/32/distributevertbottom.svg` | `N/A` | Recurso interno - distributevertbottom | Requiere revisión en código fuente C++ |
-| `distributevertcenter.svg` | `cmd/32/distributevertcenter.svg` | `N/A` | Recurso interno - distributevertcenter | Requiere revisión en código fuente C++ |
-| `distributevertdistance.svg` | `cmd/32/distributevertdistance.svg` | `N/A` | Recurso interno - distributevertdistance | Requiere revisión en código fuente C++ |
-| `distributeverttop.svg` | `cmd/32/distributeverttop.svg` | `N/A` | Recurso interno - distributeverttop | Requiere revisión en código fuente C++ |
-| `doc_modified_feedback.svg` | `svx/res/doc_modified_feedback.svg` | `N/A` | Recurso interno - doc_modified_feedback | Requiere revisión en código fuente C++ |
-| `doc_modified_no.svg` | `svx/res/doc_modified_no.svg` | `N/A` | Recurso interno - doc_modified_no | Requiere revisión en código fuente C++ |
-| `doc_modified_yes.svg` | `svx/res/doc_modified_yes.svg` | `N/A` | Recurso interno - doc_modified_yes | Requiere revisión en código fuente C++ |
-| `docclose.svg` | `sd/res/docclose.svg` | `N/A` | Recurso interno - docclose | Requiere revisión en código fuente C++ |
-| `docopen.svg` | `sd/res/docopen.svg` | `N/A` | Recurso interno - docopen | Requiere revisión en código fuente C++ |
-| `doctext.svg` | `sd/res/doctext.svg` | `N/A` | Recurso interno - doctext | Requiere revisión en código fuente C++ |
-| `documentsizeA3_24x24.svg` | `sw/res/sidebar/pageproppanel/documentsizeA3_24x24.svg` | `N/A` | Recurso interno - documentsizeA3_24x24 | Requiere revisión en código fuente C++ |
-| `documentsizeA4_24x24.svg` | `sw/res/sidebar/pageproppanel/documentsizeA4_24x24.svg` | `N/A` | Recurso interno - documentsizeA4_24x24 | Requiere revisión en código fuente C++ |
-| `documentsizeA5_24x24.svg` | `sw/res/sidebar/pageproppanel/documentsizeA5_24x24.svg` | `N/A` | Recurso interno - documentsizeA5_24x24 | Requiere revisión en código fuente C++ |
-| `documentsizeB4_24x24.svg` | `sw/res/sidebar/pageproppanel/documentsizeB4_24x24.svg` | `N/A` | Recurso interno - documentsizeB4_24x24 | Requiere revisión en código fuente C++ |
-| `documentsizeB5_24x24.svg` | `sw/res/sidebar/pageproppanel/documentsizeB5_24x24.svg` | `N/A` | Recurso interno - documentsizeB5_24x24 | Requiere revisión en código fuente C++ |
-| `documentsizeC5_24x24.svg` | `sw/res/sidebar/pageproppanel/documentsizeC5_24x24.svg` | `N/A` | Recurso interno - documentsizeC5_24x24 | Requiere revisión en código fuente C++ |
-| `documentsize_L_A3_24x24.svg` | `sw/res/sidebar/pageproppanel/documentsize_L_A3_24x24.svg` | `N/A` | Recurso interno - documentsize_L_A3_24x24 | Requiere revisión en código fuente C++ |
-| `documentsize_L_A4_24x24.svg` | `sw/res/sidebar/pageproppanel/documentsize_L_A4_24x24.svg` | `N/A` | Recurso interno - documentsize_L_A4_24x24 | Requiere revisión en código fuente C++ |
-| `documentsize_L_A5_24x24.svg` | `sw/res/sidebar/pageproppanel/documentsize_L_A5_24x24.svg` | `N/A` | Recurso interno - documentsize_L_A5_24x24 | Requiere revisión en código fuente C++ |
-| `documentsize_L_B4_24x24.svg` | `sw/res/sidebar/pageproppanel/documentsize_L_B4_24x24.svg` | `N/A` | Recurso interno - documentsize_L_B4_24x24 | Requiere revisión en código fuente C++ |
-| `documentsize_L_B5_24x24.svg` | `sw/res/sidebar/pageproppanel/documentsize_L_B5_24x24.svg` | `N/A` | Recurso interno - documentsize_L_B5_24x24 | Requiere revisión en código fuente C++ |
-| `documentsize_L_C5_24x24.svg` | `sw/res/sidebar/pageproppanel/documentsize_L_C5_24x24.svg` | `N/A` | Recurso interno - documentsize_L_C5_24x24 | Requiere revisión en código fuente C++ |
-| `documentsize_L_copy_24x24.svg` | `sw/res/sidebar/pageproppanel/documentsize_L_copy_24x24.svg` | `N/A` | Recurso interno - documentsize_L_copy_24x24 | Requiere revisión en código fuente C++ |
-| `documentsizecopy_24x24.svg` | `sw/res/sidebar/pageproppanel/documentsizecopy_24x24.svg` | `N/A` | Recurso interno - documentsizecopy_24x24 | Requiere revisión en código fuente C++ |
-| `donut3d_52x60.svg` | `chart2/res/donut3d_52x60.svg` | `N/A` | Recurso interno - donut3d_52x60 | Requiere revisión en código fuente C++ |
-| `donut3dexploded_52x60.svg` | `chart2/res/donut3dexploded_52x60.svg` | `N/A` | Recurso interno - donut3dexploded_52x60 | Requiere revisión en código fuente C++ |
-| `donut_52x60.svg` | `chart2/res/donut_52x60.svg` | `N/A` | Recurso interno - donut_52x60 | Requiere revisión en código fuente C++ |
-| `donutexploded_52x60.svg` | `chart2/res/donutexploded_52x60.svg` | `N/A` | Recurso interno - donutexploded_52x60 | Requiere revisión en código fuente C++ |
-| `doubleclicktextedit.svg` | `cmd/32/doubleclicktextedit.svg` | `N/A` | Recurso interno - doubleclicktextedit | Requiere revisión en código fuente C++ |
-| `doublepage.svg` | `sw/res/doublepage.svg` | `N/A` | Recurso interno - doublepage | Requiere revisión en código fuente C++ |
-| `doublepage_a.svg` | `sw/res/doublepage_a.svg` | `N/A` | Recurso interno - doublepage_a | Requiere revisión en código fuente C++ |
-| `doublesi.svg` | `svx/res/doublesi.svg` | `N/A` | Recurso interno - doublesi | Requiere revisión en código fuente C++ |
-| `downsearch.svg` | `cmd/32/downsearch.svg` | `N/A` | Recurso interno - downsearch | Requiere revisión en código fuente C++ |
-| `draw128.svg` | `res/draw128.svg` | `N/A` | Recurso interno - draw128 | Requiere revisión en código fuente C++ |
-| `draw_arc.svg` | `vcl/res/draw_arc.svg` | `N/A` | Recurso interno - draw_arc | Requiere revisión en código fuente C++ |
-| `draw_bezier.svg` | `vcl/res/draw_bezier.svg` | `N/A` | Recurso interno - draw_bezier | Requiere revisión en código fuente C++ |
-| `draw_caption.svg` | `vcl/res/draw_caption.svg` | `N/A` | Recurso interno - draw_caption | Requiere revisión en código fuente C++ |
-| `draw_circle_cut.svg` | `vcl/res/draw_circle_cut.svg` | `N/A` | Recurso interno - draw_circle_cut | Requiere revisión en código fuente C++ |
-| `draw_connect.svg` | `vcl/res/draw_connect.svg` | `N/A` | Recurso interno - draw_connect | Requiere revisión en código fuente C++ |
-| `draw_ellipse.svg` | `vcl/res/draw_ellipse.svg` | `N/A` | Recurso interno - draw_ellipse | Requiere revisión en código fuente C++ |
-| `draw_freehand.svg` | `vcl/res/draw_freehand.svg` | `N/A` | Recurso interno - draw_freehand | Requiere revisión en código fuente C++ |
-| `draw_line.svg` | `vcl/res/draw_line.svg` | `N/A` | Recurso interno - draw_line | Requiere revisión en código fuente C++ |
-| `draw_pie.svg` | `vcl/res/draw_pie.svg` | `N/A` | Recurso interno - draw_pie | Requiere revisión en código fuente C++ |
-| `draw_polygon.svg` | `vcl/res/draw_polygon.svg` | `N/A` | Recurso interno - draw_polygon | Requiere revisión en código fuente C++ |
-| `draw_rect.svg` | `vcl/res/draw_rect.svg` | `N/A` | Recurso interno - draw_rect | Requiere revisión en código fuente C++ |
-| `draw_text.svg` | `vcl/res/draw_text.svg` | `N/A` | Recurso interno - draw_text | Requiere revisión en código fuente C++ |
-| `drawcaption.svg` | `cmd/32/drawcaption.svg` | `N/A` | Recurso interno - drawcaption | Requiere revisión en código fuente C++ |
-| `drawchart.svg` | `cmd/32/drawchart.svg` | `N/A` | Recurso interno - drawchart | Requiere revisión en código fuente C++ |
-| `dsbformletter.svg` | `cmd/32/dsbformletter.svg` | `N/A` | Recurso interno - dsbformletter | Requiere revisión en código fuente C++ |
-| `dsbinsertcontent.svg` | `cmd/32/dsbinsertcontent.svg` | `N/A` | Recurso interno - dsbinsertcontent | Requiere revisión en código fuente C++ |
-| `dsbrowserexplorer.svg` | `cmd/32/dsbrowserexplorer.svg` | `N/A` | Recurso interno - dsbrowserexplorer | Requiere revisión en código fuente C++ |
-| `duplicatepage.svg` | `cmd/32/duplicatepage.svg` | `N/A` | Recurso interno - duplicatepage | Requiere revisión en código fuente C++ |
-| `duplicatesheet.svg` | `cmd/32/duplicatesheet.svg` | `N/A` | Recurso interno - duplicatesheet | Requiere revisión en código fuente C++ |
-| `duplicateslide.svg` | `cmd/32/duplicateslide.svg` | `N/A` | Recurso interno - duplicateslide | Requiere revisión en código fuente C++ |
-| `ed01.svg` | `svtools/res/ed01.svg` | `N/A` | Recurso interno - ed01 | Requiere revisión en código fuente C++ |
-| `ed02.svg` | `svtools/res/ed02.svg` | `N/A` | Recurso interno - ed02 | Requiere revisión en código fuente C++ |
-| `ed03.svg` | `svtools/res/ed03.svg` | `N/A` | Recurso interno - ed03 | Requiere revisión en código fuente C++ |
-| `ed04.svg` | `svtools/res/ed04.svg` | `N/A` | Recurso interno - ed04 | Requiere revisión en código fuente C++ |
-| `ed05.svg` | `svtools/res/ed05.svg` | `N/A` | Recurso interno - ed05 | Requiere revisión en código fuente C++ |
-| `ed07.svg` | `svtools/res/ed07.svg` | `N/A` | Recurso interno - ed07 | Requiere revisión en código fuente C++ |
-| `ed08.svg` | `svtools/res/ed08.svg` | `N/A` | Recurso interno - ed08 | Requiere revisión en código fuente C++ |
-| `ed09.svg` | `svtools/res/ed09.svg` | `N/A` | Recurso interno - ed09 | Requiere revisión en código fuente C++ |
-| `edit.svg` | `cmd/32/edit.svg` | `N/A` | Recurso interno - edit | Requiere revisión en código fuente C++ |
-| `editannotation.svg` | `cmd/32/editannotation.svg` | `N/A` | Recurso interno - editannotation | Requiere revisión en código fuente C++ |
-| `editcurindex.svg` | `cmd/32/editcurindex.svg` | `N/A` | Recurso interno - editcurindex | Requiere revisión en código fuente C++ |
-| `editdoc.svg` | `cmd/32/editdoc.svg` | `N/A` | Recurso interno - editdoc | Requiere revisión en código fuente C++ |
-| `editframeset.svg` | `cmd/32/editframeset.svg` | `N/A` | Recurso interno - editframeset | Requiere revisión en código fuente C++ |
-| `editglossary.svg` | `cmd/32/editglossary.svg` | `N/A` | Recurso interno - editglossary | Requiere revisión en código fuente C++ |
-| `editheaderandfooter.svg` | `cmd/32/editheaderandfooter.svg` | `N/A` | Recurso interno - editheaderandfooter | Requiere revisión en código fuente C++ |
-| `editprintarea.svg` | `cmd/32/editprintarea.svg` | `N/A` | Recurso interno - editprintarea | Requiere revisión en código fuente C++ |
-| `editstyle.svg` | `cmd/32/editstyle.svg` | `N/A` | Recurso interno - editstyle | Requiere revisión en código fuente C++ |
-| `editstyle.svg` | `cmd/32/ko/editstyle.svg` | `N/A` | Recurso interno - editstyle | Requiere revisión en código fuente C++ |
-| `effect_16.svg` | `sd/res/effect_16.svg` | `N/A` | Recurso interno - effect_16 | Requiere revisión en código fuente C++ |
-| `effectfade_16.svg` | `sd/res/effectfade_16.svg` | `N/A` | Recurso interno - effectfade_16 | Requiere revisión en código fuente C++ |
-| `effectole_16.svg` | `sd/res/effectole_16.svg` | `N/A` | Recurso interno - effectole_16 | Requiere revisión en código fuente C++ |
-| `effectpath_16.svg` | `sd/res/effectpath_16.svg` | `N/A` | Recurso interno - effectpath_16 | Requiere revisión en código fuente C++ |
-| `effectshape_16.svg` | `sd/res/effectshape_16.svg` | `N/A` | Recurso interno - effectshape_16 | Requiere revisión en código fuente C++ |
-| `ellipse.svg` | `cmd/32/ellipse.svg` | `N/A` | Recurso interno - ellipse | Requiere revisión en código fuente C++ |
-| `ellipse_unfilled.svg` | `cmd/32/ellipse_unfilled.svg` | `N/A` | Recurso interno - ellipse_unfilled | Requiere revisión en código fuente C++ |
-| `ellipsecut.svg` | `cmd/32/ellipsecut.svg` | `N/A` | Recurso interno - ellipsecut | Requiere revisión en código fuente C++ |
-| `ellipsecut_unfilled.svg` | `cmd/32/ellipsecut_unfilled.svg` | `N/A` | Recurso interno - ellipsecut_unfilled | Requiere revisión en código fuente C++ |
-| `ellipsoid.svg` | `svx/res/symphony/ellipsoid.svg` | `N/A` | Recurso interno - ellipsoid | Requiere revisión en código fuente C++ |
-| `emphasischarstyle.svg` | `cmd/32/emphasischarstyle.svg` | `N/A` | Recurso interno - emphasischarstyle | Requiere revisión en código fuente C++ |
-| `emptypage.svg` | `sw/res/emptypage.svg` | `N/A` | Recurso interno - emptypage | Requiere revisión en código fuente C++ |
-| `emptypage_a.svg` | `sw/res/emptypage_a.svg` | `N/A` | Recurso interno - emptypage_a | Requiere revisión en código fuente C++ |
-| `entergroup.svg` | `cmd/32/entergroup.svg` | `N/A` | Recurso interno - entergroup | Requiere revisión en código fuente C++ |
-| `entirecell.svg` | `cmd/32/entirecell.svg` | `N/A` | Recurso interno - entirecell | Requiere revisión en código fuente C++ |
-| `entirecolumn.svg` | `cmd/32/entirecolumn.svg` | `N/A` | Recurso interno - entirecolumn | Requiere revisión en código fuente C++ |
-| `entirerow.svg` | `cmd/32/entirerow.svg` | `N/A` | Recurso interno - entirerow | Requiere revisión en código fuente C++ |
-| `envhc_l.svg` | `sw/res/envhc_l.svg` | `N/A` | Recurso interno - envhc_l | Requiere revisión en código fuente C++ |
-| `envhc_u.svg` | `sw/res/envhc_u.svg` | `N/A` | Recurso interno - envhc_u | Requiere revisión en código fuente C++ |
-| `envhl_l.svg` | `sw/res/envhl_l.svg` | `N/A` | Recurso interno - envhl_l | Requiere revisión en código fuente C++ |
-| `envhl_u.svg` | `sw/res/envhl_u.svg` | `N/A` | Recurso interno - envhl_u | Requiere revisión en código fuente C++ |
-| `envhr_l.svg` | `sw/res/envhr_l.svg` | `N/A` | Recurso interno - envhr_l | Requiere revisión en código fuente C++ |
-| `envhr_u.svg` | `sw/res/envhr_u.svg` | `N/A` | Recurso interno - envhr_u | Requiere revisión en código fuente C++ |
-| `envvc_l.svg` | `sw/res/envvc_l.svg` | `N/A` | Recurso interno - envvc_l | Requiere revisión en código fuente C++ |
-| `envvc_u.svg` | `sw/res/envvc_u.svg` | `N/A` | Recurso interno - envvc_u | Requiere revisión en código fuente C++ |
-| `envvl_l.svg` | `sw/res/envvl_l.svg` | `N/A` | Recurso interno - envvl_l | Requiere revisión en código fuente C++ |
-| `envvl_u.svg` | `sw/res/envvl_u.svg` | `N/A` | Recurso interno - envvl_u | Requiere revisión en código fuente C++ |
-| `envvr_l.svg` | `sw/res/envvr_l.svg` | `N/A` | Recurso interno - envvr_l | Requiere revisión en código fuente C++ |
-| `envvr_u.svg` | `sw/res/envvr_u.svg` | `N/A` | Recurso interno - envvr_u | Requiere revisión en código fuente C++ |
-| `equalizeheight.svg` | `cmd/32/equalizeheight.svg` | `N/A` | Recurso interno - equalizeheight | Requiere revisión en código fuente C++ |
-| `equalizewidth.svg` | `cmd/32/equalizewidth.svg` | `N/A` | Recurso interno - equalizewidth | Requiere revisión en código fuente C++ |
-| `error.svg` | `vcl/res/error.svg` | `N/A` | Recurso interno - error | Requiere revisión en código fuente C++ |
-| `errorbothhori_30.svg` | `chart2/res/errorbothhori_30.svg` | `N/A` | Recurso interno - errorbothhori_30 | Requiere revisión en código fuente C++ |
-| `errorbothverti_30.svg` | `chart2/res/errorbothverti_30.svg` | `N/A` | Recurso interno - errorbothverti_30 | Requiere revisión en código fuente C++ |
-| `errorbox.svg` | `vcl/res/errorbox.svg` | `N/A` | Recurso interno - errorbox | Requiere revisión en código fuente C++ |
-| `errordown_30.svg` | `chart2/res/errordown_30.svg` | `N/A` | Recurso interno - errordown_30 | Requiere revisión en código fuente C++ |
-| `errorleft_30.svg` | `chart2/res/errorleft_30.svg` | `N/A` | Recurso interno - errorleft_30 | Requiere revisión en código fuente C++ |
-| `errorright_30.svg` | `chart2/res/errorright_30.svg` | `N/A` | Recurso interno - errorright_30 | Requiere revisión en código fuente C++ |
-| `errorup_30.svg` | `chart2/res/errorup_30.svg` | `N/A` | Recurso interno - errorup_30 | Requiere revisión en código fuente C++ |
-| `euroconverter.svg` | `cmd/32/euroconverter.svg` | `N/A` | Recurso interno - euroconverter | Requiere revisión en código fuente C++ |
-| `executereport.svg` | `cmd/32/executereport.svg` | `N/A` | Recurso interno - executereport | Requiere revisión en código fuente C++ |
-| `expandpage.svg` | `cmd/32/expandpage.svg` | `N/A` | Recurso interno - expandpage | Requiere revisión en código fuente C++ |
-| `exportdialog.svg` | `cmd/32/exportdialog.svg` | `N/A` | Recurso interno - exportdialog | Requiere revisión en código fuente C++ |
-| `exportdirecttoepub.svg` | `cmd/32/exportdirecttoepub.svg` | `N/A` | Recurso interno - exportdirecttoepub | Requiere revisión en código fuente C++ |
-| `exportdirecttopdf.svg` | `cmd/32/exportdirecttopdf.svg` | `N/A` | Recurso interno - exportdirecttopdf | Requiere revisión en código fuente C++ |
-| `exportto.svg` | `cmd/32/exportto.svg` | `N/A` | Recurso interno - exportto | Requiere revisión en código fuente C++ |
-| `extendedhelp.svg` | `cmd/32/extendedhelp.svg` | `N/A` | Recurso interno - extendedhelp | Requiere revisión en código fuente C++ |
-| `extending-selection.svg` | `svx/res/extending-selection.svg` | `N/A` | Recurso interno - extending-selection | Requiere revisión en código fuente C++ |
-| `extrusion05inch_16.svg` | `svx/res/extrusion05inch_16.svg` | `N/A` | Recurso interno - extrusion05inch_16 | Requiere revisión en código fuente C++ |
-| `extrusion0inch_16.svg` | `svx/res/extrusion0inch_16.svg` | `N/A` | Recurso interno - extrusion0inch_16 | Requiere revisión en código fuente C++ |
-| `extrusion1inch_16.svg` | `svx/res/extrusion1inch_16.svg` | `N/A` | Recurso interno - extrusion1inch_16 | Requiere revisión en código fuente C++ |
-| `extrusion2inch_16.svg` | `svx/res/extrusion2inch_16.svg` | `N/A` | Recurso interno - extrusion2inch_16 | Requiere revisión en código fuente C++ |
-| `extrusion3dcolor.svg` | `cmd/32/extrusion3dcolor.svg` | `N/A` | Recurso interno - extrusion3dcolor | Requiere revisión en código fuente C++ |
-| `extrusion4inch_16.svg` | `svx/res/extrusion4inch_16.svg` | `N/A` | Recurso interno - extrusion4inch_16 | Requiere revisión en código fuente C++ |
-| `extrusiondepthfloater.svg` | `cmd/32/extrusiondepthfloater.svg` | `N/A` | Recurso interno - extrusiondepthfloater | Requiere revisión en código fuente C++ |
-| `extrusiondirectionfloater.svg` | `cmd/32/extrusiondirectionfloater.svg` | `N/A` | Recurso interno - extrusiondirectionfloater | Requiere revisión en código fuente C++ |
-| `extrusioninfinity_16.svg` | `svx/res/extrusioninfinity_16.svg` | `N/A` | Recurso interno - extrusioninfinity_16 | Requiere revisión en código fuente C++ |
-| `extrusionlightingfloater.svg` | `cmd/32/extrusionlightingfloater.svg` | `N/A` | Recurso interno - extrusionlightingfloater | Requiere revisión en código fuente C++ |
-| `extrusionsurfacefloater.svg` | `cmd/32/extrusionsurfacefloater.svg` | `N/A` | Recurso interno - extrusionsurfacefloater | Requiere revisión en código fuente C++ |
-| `extrusiontiltdown.svg` | `cmd/32/extrusiontiltdown.svg` | `N/A` | Recurso interno - extrusiontiltdown | Requiere revisión en código fuente C++ |
-| `extrusiontiltleft.svg` | `cmd/32/extrusiontiltleft.svg` | `N/A` | Recurso interno - extrusiontiltleft | Requiere revisión en código fuente C++ |
-| `extrusiontiltright.svg` | `cmd/32/extrusiontiltright.svg` | `N/A` | Recurso interno - extrusiontiltright | Requiere revisión en código fuente C++ |
-| `extrusiontiltup.svg` | `cmd/32/extrusiontiltup.svg` | `N/A` | Recurso interno - extrusiontiltup | Requiere revisión en código fuente C++ |
-| `exwarning.svg` | `dbaccess/res/exwarning.svg` | `N/A` | Recurso interno - exwarning | Requiere revisión en código fuente C++ |
-| `fade_effect_indicator.svg` | `sd/res/fade_effect_indicator.svg` | `N/A` | Recurso interno - fade_effect_indicator | Requiere revisión en código fuente C++ |
-| `fatcross.svg` | `vcl/res/fatcross.svg` | `N/A` | Recurso interno - fatcross | Requiere revisión en código fuente C++ |
-| `fields.svg` | `cmd/32/fields.svg` | `N/A` | Recurso interno - fields | Requiere revisión en código fuente C++ |
-| `filecontrol.svg` | `cmd/32/filecontrol.svg` | `N/A` | Recurso interno - filecontrol | Requiere revisión en código fuente C++ |
-| `filefield.svg` | `cmd/32/filefield.svg` | `N/A` | Recurso interno - filefield | Requiere revisión en código fuente C++ |
-| `fill.svg` | `vcl/res/fill.svg` | `N/A` | Recurso interno - fill | Requiere revisión en código fuente C++ |
-| `fill_color.svg` | `sc/res/sidebar/fill_color.svg` | `N/A` | Recurso interno - fill_color | Requiere revisión en código fuente C++ |
-| `filldown.svg` | `cmd/32/filldown.svg` | `N/A` | Recurso interno - filldown | Requiere revisión en código fuente C++ |
-| `fillleft.svg` | `cmd/32/fillleft.svg` | `N/A` | Recurso interno - fillleft | Requiere revisión en código fuente C++ |
-| `fillright.svg` | `cmd/32/fillright.svg` | `N/A` | Recurso interno - fillright | Requiere revisión en código fuente C++ |
-| `fillshadow.svg` | `cmd/32/fillshadow.svg` | `N/A` | Recurso interno - fillshadow | Requiere revisión en código fuente C++ |
-| `fillup.svg` | `cmd/32/fillup.svg` | `N/A` | Recurso interno - fillup | Requiere revisión en código fuente C++ |
-| `firstrecord.svg` | `cmd/32/firstrecord.svg` | `N/A` | Recurso interno - firstrecord | Requiere revisión en código fuente C++ |
-| `flowchartshapes.flowchart-card.svg` | `cmd/32/flowchartshapes.flowchart-card.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-card | Requiere revisión en código fuente C++ |
-| `flowchartshapes.flowchart-collate.svg` | `cmd/32/flowchartshapes.flowchart-collate.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-collate | Requiere revisión en código fuente C++ |
-| `flowchartshapes.flowchart-data.svg` | `cmd/32/flowchartshapes.flowchart-data.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-data | Requiere revisión en código fuente C++ |
-| `flowchartshapes.flowchart-decision.svg` | `cmd/32/flowchartshapes.flowchart-decision.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-decision | Requiere revisión en código fuente C++ |
-| `flowchartshapes.flowchart-delay.svg` | `cmd/32/flowchartshapes.flowchart-delay.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-delay | Requiere revisión en código fuente C++ |
-| `flowchartshapes.flowchart-direct-access-storage.svg` | `cmd/32/flowchartshapes.flowchart-direct-access-storage.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-direct-access-storage | Requiere revisión en código fuente C++ |
-| `flowchartshapes.flowchart-display.svg` | `cmd/32/flowchartshapes.flowchart-display.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-display | Requiere revisión en código fuente C++ |
-| `flowchartshapes.flowchart-document.svg` | `cmd/32/flowchartshapes.flowchart-document.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-document | Requiere revisión en código fuente C++ |
-| `flowchartshapes.flowchart-internal-storage.svg` | `cmd/32/flowchartshapes.flowchart-internal-storage.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-internal-storage | Requiere revisión en código fuente C++ |
-| `flowchartshapes.flowchart-manual-input.svg` | `cmd/32/flowchartshapes.flowchart-manual-input.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-manual-input | Requiere revisión en código fuente C++ |
-| `flowchartshapes.flowchart-multidocument.svg` | `cmd/32/flowchartshapes.flowchart-multidocument.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-multidocument | Requiere revisión en código fuente C++ |
-| `flowchartshapes.flowchart-off-page-connector.svg` | `cmd/32/flowchartshapes.flowchart-off-page-connector.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-off-page-connector | Requiere revisión en código fuente C++ |
-| `flowchartshapes.flowchart-or.svg` | `cmd/32/flowchartshapes.flowchart-or.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-or | Requiere revisión en código fuente C++ |
-| `flowchartshapes.flowchart-predefined-process.svg` | `cmd/32/flowchartshapes.flowchart-predefined-process.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-predefined-process | Requiere revisión en código fuente C++ |
-| `flowchartshapes.flowchart-preparation.svg` | `cmd/32/flowchartshapes.flowchart-preparation.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-preparation | Requiere revisión en código fuente C++ |
-| `flowchartshapes.flowchart-punched-tape.svg` | `cmd/32/flowchartshapes.flowchart-punched-tape.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-punched-tape | Requiere revisión en código fuente C++ |
-| `flowchartshapes.flowchart-sequential-access.svg` | `cmd/32/flowchartshapes.flowchart-sequential-access.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-sequential-access | Requiere revisión en código fuente C++ |
-| `flowchartshapes.flowchart-sort.svg` | `cmd/32/flowchartshapes.flowchart-sort.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-sort | Requiere revisión en código fuente C++ |
-| `flowchartshapes.flowchart-stored-data.svg` | `cmd/32/flowchartshapes.flowchart-stored-data.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-stored-data | Requiere revisión en código fuente C++ |
-| `flowchartshapes.flowchart-summing-junction.svg` | `cmd/32/flowchartshapes.flowchart-summing-junction.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-summing-junction | Requiere revisión en código fuente C++ |
-| `flowchartshapes.flowchart-terminator.svg` | `cmd/32/flowchartshapes.flowchart-terminator.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-terminator | Requiere revisión en código fuente C++ |
-| `flowchartshapes.svg` | `cmd/32/flowchartshapes.svg` | `N/A` | Recurso interno - flowchartshapes | Requiere revisión en código fuente C++ |
-| `fo21601.svg` | `starmath/res/fo21601.svg` | `N/A` | Recurso interno - fo21601 | Requiere revisión en código fuente C++ |
-| `fo21602.svg` | `starmath/res/fo21602.svg` | `N/A` | Recurso interno - fo21602 | Requiere revisión en código fuente C++ |
-| `fo21603.svg` | `starmath/res/fo21603.svg` | `N/A` | Recurso interno - fo21603 | Requiere revisión en código fuente C++ |
-| `fo21604.svg` | `starmath/res/fo21604.svg` | `N/A` | Recurso interno - fo21604 | Requiere revisión en código fuente C++ |
-| `fo21605.svg` | `starmath/res/fo21605.svg` | `N/A` | Recurso interno - fo21605 | Requiere revisión en código fuente C++ |
-| `fo21606.svg` | `starmath/res/fo21606.svg` | `N/A` | Recurso interno - fo21606 | Requiere revisión en código fuente C++ |
-| `fo21607.svg` | `starmath/res/fo21607.svg` | `N/A` | Recurso interno - fo21607 | Requiere revisión en código fuente C++ |
-| `fo21609.svg` | `starmath/res/fo21609.svg` | `N/A` | Recurso interno - fo21609 | Requiere revisión en código fuente C++ |
-| `fo21610.svg` | `starmath/res/fo21610.svg` | `N/A` | Recurso interno - fo21610 | Requiere revisión en código fuente C++ |
-| `fo21611.svg` | `starmath/res/fo21611.svg` | `N/A` | Recurso interno - fo21611 | Requiere revisión en código fuente C++ |
-| `fo21613.svg` | `starmath/res/fo21613.svg` | `N/A` | Recurso interno - fo21613 | Requiere revisión en código fuente C++ |
-| `fo21614.svg` | `starmath/res/fo21614.svg` | `N/A` | Recurso interno - fo21614 | Requiere revisión en código fuente C++ |
-| `fo21615.svg` | `starmath/res/fo21615.svg` | `N/A` | Recurso interno - fo21615 | Requiere revisión en código fuente C++ |
-| `foilh01.svg` | `sd/res/foilh01.svg` | `N/A` | Recurso interno - foilh01 | Requiere revisión en código fuente C++ |
-| `foilh02.svg` | `sd/res/foilh02.svg` | `N/A` | Recurso interno - foilh02 | Requiere revisión en código fuente C++ |
-| `foilh03.svg` | `sd/res/foilh03.svg` | `N/A` | Recurso interno - foilh03 | Requiere revisión en código fuente C++ |
-| `foilh04.svg` | `sd/res/foilh04.svg` | `N/A` | Recurso interno - foilh04 | Requiere revisión en código fuente C++ |
-| `foilh06.svg` | `sd/res/foilh06.svg` | `N/A` | Recurso interno - foilh06 | Requiere revisión en código fuente C++ |
-| `foilh09.svg` | `sd/res/foilh09.svg` | `N/A` | Recurso interno - foilh09 | Requiere revisión en código fuente C++ |
-| `foiln01.svg` | `sd/res/foiln01.svg` | `N/A` | Recurso interno - foiln01 | Requiere revisión en código fuente C++ |
-| `foilnone.svg` | `sd/res/foilnone.svg` | `N/A` | Recurso interno - foilnone | Requiere revisión en código fuente C++ |
-| `folder.svg` | `svtools/res/folder.svg` | `N/A` | Recurso interno - folder | Requiere revisión en código fuente C++ |
-| `folder_32.svg` | `framework/res/folder_32.svg` | `N/A` | Recurso interno - folder_32 | Requiere revisión en código fuente C++ |
-| `fontdialog.svg` | `cmd/32/fontdialog.svg` | `N/A` | Recurso interno - fontdialog | Requiere revisión en código fuente C++ |
-| `fontdialog.svg` | `cmd/32/ko/fontdialog.svg` | `N/A` | Recurso interno - fontdialog | Requiere revisión en código fuente C++ |
-| `fontwork.svg` | `cmd/32/fontwork.svg` | `N/A` | Recurso interno - fontwork | Requiere revisión en código fuente C++ |
-| `fontworkgalleryfloater.svg` | `cmd/32/fontworkgalleryfloater.svg` | `N/A` | Recurso interno - fontworkgalleryfloater | Requiere revisión en código fuente C++ |
-| `fontworksameletterheights.svg` | `cmd/32/fontworksameletterheights.svg` | `N/A` | Recurso interno - fontworksameletterheights | Requiere revisión en código fuente C++ |
-| `fontworkshapetype.fontwork-arch-down-curve.svg` | `cmd/32/fontworkshapetype.fontwork-arch-down-curve.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-arch-down-curve | Requiere revisión en código fuente C++ |
-| `fontworkshapetype.fontwork-arch-down-pour.svg` | `cmd/32/fontworkshapetype.fontwork-arch-down-pour.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-arch-down-pour | Requiere revisión en código fuente C++ |
-| `fontworkshapetype.fontwork-arch-left-curve.svg` | `cmd/32/fontworkshapetype.fontwork-arch-left-curve.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-arch-left-curve | Requiere revisión en código fuente C++ |
-| `fontworkshapetype.fontwork-arch-left-pour.svg` | `cmd/32/fontworkshapetype.fontwork-arch-left-pour.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-arch-left-pour | Requiere revisión en código fuente C++ |
-| `fontworkshapetype.fontwork-arch-right-curve.svg` | `cmd/32/fontworkshapetype.fontwork-arch-right-curve.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-arch-right-curve | Requiere revisión en código fuente C++ |
-| `fontworkshapetype.fontwork-arch-right-pour.svg` | `cmd/32/fontworkshapetype.fontwork-arch-right-pour.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-arch-right-pour | Requiere revisión en código fuente C++ |
-| `fontworkshapetype.fontwork-arch-up-curve.svg` | `cmd/32/fontworkshapetype.fontwork-arch-up-curve.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-arch-up-curve | Requiere revisión en código fuente C++ |
-| `fontworkshapetype.fontwork-arch-up-pour.svg` | `cmd/32/fontworkshapetype.fontwork-arch-up-pour.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-arch-up-pour | Requiere revisión en código fuente C++ |
-| `fontworkshapetype.fontwork-chevron-down.svg` | `cmd/32/fontworkshapetype.fontwork-chevron-down.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-chevron-down | Requiere revisión en código fuente C++ |
-| `fontworkshapetype.fontwork-chevron-up.svg` | `cmd/32/fontworkshapetype.fontwork-chevron-up.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-chevron-up | Requiere revisión en código fuente C++ |
-| `fontworkshapetype.fontwork-circle-curve.svg` | `cmd/32/fontworkshapetype.fontwork-circle-curve.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-circle-curve | Requiere revisión en código fuente C++ |
-| `fontworkshapetype.fontwork-curve-down.svg` | `cmd/32/fontworkshapetype.fontwork-curve-down.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-curve-down | Requiere revisión en código fuente C++ |
-| `fontworkshapetype.fontwork-curve-up.svg` | `cmd/32/fontworkshapetype.fontwork-curve-up.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-curve-up | Requiere revisión en código fuente C++ |
-| `fontworkshapetype.fontwork-fade-left.svg` | `cmd/32/fontworkshapetype.fontwork-fade-left.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-fade-left | Requiere revisión en código fuente C++ |
-| `fontworkshapetype.fontwork-fade-right.svg` | `cmd/32/fontworkshapetype.fontwork-fade-right.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-fade-right | Requiere revisión en código fuente C++ |
-| `fontworkshapetype.fontwork-fade-up-and-left.svg` | `cmd/32/fontworkshapetype.fontwork-fade-up-and-left.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-fade-up-and-left | Requiere revisión en código fuente C++ |
-| `fontworkshapetype.fontwork-fade-up-and-right.svg` | `cmd/32/fontworkshapetype.fontwork-fade-up-and-right.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-fade-up-and-right | Requiere revisión en código fuente C++ |
-| `fontworkshapetype.fontwork-fade-up.svg` | `cmd/32/fontworkshapetype.fontwork-fade-up.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-fade-up | Requiere revisión en código fuente C++ |
-| `fontworkshapetype.fontwork-inflate.svg` | `cmd/32/fontworkshapetype.fontwork-inflate.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-inflate | Requiere revisión en código fuente C++ |
-| `fontworkshapetype.fontwork-open-circle-curve.svg` | `cmd/32/fontworkshapetype.fontwork-open-circle-curve.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-open-circle-curve | Requiere revisión en código fuente C++ |
-| `fontworkshapetype.fontwork-open-circle-pour.svg` | `cmd/32/fontworkshapetype.fontwork-open-circle-pour.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-open-circle-pour | Requiere revisión en código fuente C++ |
-| `fontworkshapetype.fontwork-plain-text.svg` | `cmd/32/fontworkshapetype.fontwork-plain-text.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-plain-text | Requiere revisión en código fuente C++ |
-| `fontworkshapetype.fontwork-slant-down.svg` | `cmd/32/fontworkshapetype.fontwork-slant-down.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-slant-down | Requiere revisión en código fuente C++ |
-| `fontworkshapetype.fontwork-slant-up.svg` | `cmd/32/fontworkshapetype.fontwork-slant-up.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-slant-up | Requiere revisión en código fuente C++ |
-| `fontworkshapetype.fontwork-stop.svg` | `cmd/32/fontworkshapetype.fontwork-stop.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-stop | Requiere revisión en código fuente C++ |
-| `fontworkshapetype.fontwork-triangle-down.svg` | `cmd/32/fontworkshapetype.fontwork-triangle-down.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-triangle-down | Requiere revisión en código fuente C++ |
-| `fontworkshapetype.fontwork-wave.svg` | `cmd/32/fontworkshapetype.fontwork-wave.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-wave | Requiere revisión en código fuente C++ |
-| `footnotedialog.svg` | `cmd/32/footnotedialog.svg` | `N/A` | Recurso interno - footnotedialog | Requiere revisión en código fuente C++ |
-| `formarrangefree_42.svg` | `wizards/res/formarrangefree_42.svg` | `N/A` | Recurso interno - formarrangefree_42 | Requiere revisión en código fuente C++ |
-| `formarrangelistside_42.svg` | `wizards/res/formarrangelistside_42.svg` | `N/A` | Recurso interno - formarrangelistside_42 | Requiere revisión en código fuente C++ |
-| `formarrangelisttop_42.svg` | `wizards/res/formarrangelisttop_42.svg` | `N/A` | Recurso interno - formarrangelisttop_42 | Requiere revisión en código fuente C++ |
-| `formarrangetable_42.svg` | `wizards/res/formarrangetable_42.svg` | `N/A` | Recurso interno - formarrangetable_42 | Requiere revisión en código fuente C++ |
-| `format_L_copy_24x24.svg` | `sw/res/sidebar/pageproppanel/format_L_copy_24x24.svg` | `N/A` | Recurso interno - format_L_copy_24x24 | Requiere revisión en código fuente C++ |
-| `format_L_mirror_24x24.svg` | `sw/res/sidebar/pageproppanel/format_L_mirror_24x24.svg` | `N/A` | Recurso interno - format_L_mirror_24x24 | Requiere revisión en código fuente C++ |
-| `format_L_narrow_24x24.svg` | `sw/res/sidebar/pageproppanel/format_L_narrow_24x24.svg` | `N/A` | Recurso interno - format_L_narrow_24x24 | Requiere revisión en código fuente C++ |
-| `format_L_nomal_24x24.svg` | `sw/res/sidebar/pageproppanel/format_L_nomal_24x24.svg` | `N/A` | Recurso interno - format_L_nomal_24x24 | Requiere revisión en código fuente C++ |
-| `format_L_wide_24x24.svg` | `sw/res/sidebar/pageproppanel/format_L_wide_24x24.svg` | `N/A` | Recurso interno - format_L_wide_24x24 | Requiere revisión en código fuente C++ |
-| `formatcelldialog.svg` | `cmd/32/formatcelldialog.svg` | `N/A` | Recurso interno - formatcelldialog | Requiere revisión en código fuente C++ |
-| `formatcolumns.svg` | `cmd/32/formatcolumns.svg` | `N/A` | Recurso interno - formatcolumns | Requiere revisión en código fuente C++ |
-| `formatcopy_24x24.svg` | `sw/res/sidebar/pageproppanel/formatcopy_24x24.svg` | `N/A` | Recurso interno - formatcopy_24x24 | Requiere revisión en código fuente C++ |
-| `formatgroup.svg` | `cmd/32/formatgroup.svg` | `N/A` | Recurso interno - formatgroup | Requiere revisión en código fuente C++ |
-| `formatline.svg` | `cmd/32/formatline.svg` | `N/A` | Recurso interno - formatline | Requiere revisión en código fuente C++ |
-| `formatmirror_24x24.svg` | `sw/res/sidebar/pageproppanel/formatmirror_24x24.svg` | `N/A` | Recurso interno - formatmirror_24x24 | Requiere revisión en código fuente C++ |
-| `formatnarrow_24x24.svg` | `sw/res/sidebar/pageproppanel/formatnarrow_24x24.svg` | `N/A` | Recurso interno - formatnarrow_24x24 | Requiere revisión en código fuente C++ |
-| `formatnormal_24x24.svg` | `sw/res/sidebar/pageproppanel/formatnormal_24x24.svg` | `N/A` | Recurso interno - formatnormal_24x24 | Requiere revisión en código fuente C++ |
-| `formatobjectmenu.svg` | `cmd/32/formatobjectmenu.svg` | `N/A` | Recurso interno - formatobjectmenu | Requiere revisión en código fuente C++ |
-| `formatpaintbrush.svg` | `cmd/32/formatpaintbrush.svg` | `N/A` | Recurso interno - formatpaintbrush | Requiere revisión en código fuente C++ |
-| `formattedfield.svg` | `cmd/32/formattedfield.svg` | `N/A` | Recurso interno - formattedfield | Requiere revisión en código fuente C++ |
-| `formatungroup.svg` | `cmd/32/formatungroup.svg` | `N/A` | Recurso interno - formatungroup | Requiere revisión en código fuente C++ |
-| `formatwide_24x24.svg` | `sw/res/sidebar/pageproppanel/formatwide_24x24.svg` | `N/A` | Recurso interno - formatwide_24x24 | Requiere revisión en código fuente C++ |
-| `formdesigntools.svg` | `cmd/32/formdesigntools.svg` | `N/A` | Recurso interno - formdesigntools | Requiere revisión en código fuente C++ |
-| `formelcursor.svg` | `cmd/32/formelcursor.svg` | `N/A` | Recurso interno - formelcursor | Requiere revisión en código fuente C++ |
-| `formfiltered.svg` | `cmd/32/formfiltered.svg` | `N/A` | Recurso interno - formfiltered | Requiere revisión en código fuente C++ |
-| `formfilternavigator.svg` | `cmd/32/formfilternavigator.svg` | `N/A` | Recurso interno - formfilternavigator | Requiere revisión en código fuente C++ |
-| `formproperties.svg` | `cmd/32/formproperties.svg` | `N/A` | Recurso interno - formproperties | Requiere revisión en código fuente C++ |
-| `forward.svg` | `cmd/32/forward.svg` | `N/A` | Recurso interno - forward | Requiere revisión en código fuente C++ |
-| `fp015.svg` | `fpicker/res/fp015.svg` | `N/A` | Recurso interno - fp015 | Requiere revisión en código fuente C++ |
-| `fp015.svg` | `res/fp015.svg` | `N/A` | Recurso interno - fp015 | Requiere revisión en código fuente C++ |
-| `fr01.svg` | `svx/res/fr01.svg` | `N/A` | Recurso interno - fr01 | Requiere revisión en código fuente C++ |
-| `fr010.svg` | `svx/res/fr010.svg` | `N/A` | Recurso interno - fr010 | Requiere revisión en código fuente C++ |
-| `fr011.svg` | `svx/res/fr011.svg` | `N/A` | Recurso interno - fr011 | Requiere revisión en código fuente C++ |
-| `fr012.svg` | `svx/res/fr012.svg` | `N/A` | Recurso interno - fr012 | Requiere revisión en código fuente C++ |
-| `fr013.svg` | `svx/res/fr013.svg` | `N/A` | Recurso interno - fr013 | Requiere revisión en código fuente C++ |
-| `fr014.svg` | `svx/res/fr014.svg` | `N/A` | Recurso interno - fr014 | Requiere revisión en código fuente C++ |
-| `fr015.svg` | `svx/res/fr015.svg` | `N/A` | Recurso interno - fr015 | Requiere revisión en código fuente C++ |
-| `fr02.svg` | `svx/res/fr02.svg` | `N/A` | Recurso interno - fr02 | Requiere revisión en código fuente C++ |
-| `fr03.svg` | `svx/res/fr03.svg` | `N/A` | Recurso interno - fr03 | Requiere revisión en código fuente C++ |
-| `fr04.svg` | `svx/res/fr04.svg` | `N/A` | Recurso interno - fr04 | Requiere revisión en código fuente C++ |
-| `fr05.svg` | `svx/res/fr05.svg` | `N/A` | Recurso interno - fr05 | Requiere revisión en código fuente C++ |
-| `fr06.svg` | `svx/res/fr06.svg` | `N/A` | Recurso interno - fr06 | Requiere revisión en código fuente C++ |
-| `fr07.svg` | `svx/res/fr07.svg` | `N/A` | Recurso interno - fr07 | Requiere revisión en código fuente C++ |
-| `fr08.svg` | `svx/res/fr08.svg` | `N/A` | Recurso interno - fr08 | Requiere revisión en código fuente C++ |
-| `fr09.svg` | `svx/res/fr09.svg` | `N/A` | Recurso interno - fr09 | Requiere revisión en código fuente C++ |
-| `framedialog.svg` | `cmd/32/framedialog.svg` | `N/A` | Recurso interno - framedialog | Requiere revisión en código fuente C++ |
-| `framelinecolor.svg` | `cmd/32/framelinecolor.svg` | `N/A` | Recurso interno - framelinecolor | Requiere revisión en código fuente C++ |
-| `freeline.svg` | `cmd/32/freeline.svg` | `N/A` | Recurso interno - freeline | Requiere revisión en código fuente C++ |
-| `freeline_unfilled.svg` | `cmd/32/freeline_unfilled.svg` | `N/A` | Recurso interno - freeline_unfilled | Requiere revisión en código fuente C++ |
-| `freezepanes.svg` | `cmd/32/freezepanes.svg` | `N/A` | Recurso interno - freezepanes | Requiere revisión en código fuente C++ |
-| `freezepanesfirstcolumn.svg` | `cmd/32/freezepanesfirstcolumn.svg` | `N/A` | Recurso interno - freezepanesfirstcolumn | Requiere revisión en código fuente C++ |
-| `freezepanesfirstrow.svg` | `cmd/32/freezepanesfirstrow.svg` | `N/A` | Recurso interno - freezepanesfirstrow | Requiere revisión en código fuente C++ |
-| `frmsel1.svg` | `svx/res/frmsel1.svg` | `N/A` | Recurso interno - frmsel1 | Requiere revisión en código fuente C++ |
-| `frmsel10.svg` | `svx/res/frmsel10.svg` | `N/A` | Recurso interno - frmsel10 | Requiere revisión en código fuente C++ |
-| `frmsel11.svg` | `svx/res/frmsel11.svg` | `N/A` | Recurso interno - frmsel11 | Requiere revisión en código fuente C++ |
-| `frmsel12.svg` | `svx/res/frmsel12.svg` | `N/A` | Recurso interno - frmsel12 | Requiere revisión en código fuente C++ |
-| `frmsel13.svg` | `svx/res/frmsel13.svg` | `N/A` | Recurso interno - frmsel13 | Requiere revisión en código fuente C++ |
-| `frmsel14.svg` | `svx/res/frmsel14.svg` | `N/A` | Recurso interno - frmsel14 | Requiere revisión en código fuente C++ |
-| `frmsel15.svg` | `svx/res/frmsel15.svg` | `N/A` | Recurso interno - frmsel15 | Requiere revisión en código fuente C++ |
-| `frmsel16.svg` | `svx/res/frmsel16.svg` | `N/A` | Recurso interno - frmsel16 | Requiere revisión en código fuente C++ |
-| `frmsel2.svg` | `svx/res/frmsel2.svg` | `N/A` | Recurso interno - frmsel2 | Requiere revisión en código fuente C++ |
-| `frmsel3.svg` | `svx/res/frmsel3.svg` | `N/A` | Recurso interno - frmsel3 | Requiere revisión en código fuente C++ |
-| `frmsel4.svg` | `svx/res/frmsel4.svg` | `N/A` | Recurso interno - frmsel4 | Requiere revisión en código fuente C++ |
-| `frmsel5.svg` | `svx/res/frmsel5.svg` | `N/A` | Recurso interno - frmsel5 | Requiere revisión en código fuente C++ |
-| `frmsel6.svg` | `svx/res/frmsel6.svg` | `N/A` | Recurso interno - frmsel6 | Requiere revisión en código fuente C++ |
-| `frmsel7.svg` | `svx/res/frmsel7.svg` | `N/A` | Recurso interno - frmsel7 | Requiere revisión en código fuente C++ |
-| `frmsel8.svg` | `svx/res/frmsel8.svg` | `N/A` | Recurso interno - frmsel8 | Requiere revisión en código fuente C++ |
-| `frmsel9.svg` | `svx/res/frmsel9.svg` | `N/A` | Recurso interno - frmsel9 | Requiere revisión en código fuente C++ |
-| `fu21501.svg` | `starmath/res/fu21501.svg` | `N/A` | Recurso interno - fu21501 | Requiere revisión en código fuente C++ |
-| `fu21502.svg` | `starmath/res/fu21502.svg` | `N/A` | Recurso interno - fu21502 | Requiere revisión en código fuente C++ |
-| `fu21503.svg` | `starmath/res/fu21503.svg` | `N/A` | Recurso interno - fu21503 | Requiere revisión en código fuente C++ |
-| `fu21504.svg` | `starmath/res/fu21504.svg` | `N/A` | Recurso interno - fu21504 | Requiere revisión en código fuente C++ |
-| `fu21505.svg` | `starmath/res/fu21505.svg` | `N/A` | Recurso interno - fu21505 | Requiere revisión en código fuente C++ |
-| `fu21506.svg` | `starmath/res/fu21506.svg` | `N/A` | Recurso interno - fu21506 | Requiere revisión en código fuente C++ |
-| `fu21507.svg` | `starmath/res/fu21507.svg` | `N/A` | Recurso interno - fu21507 | Requiere revisión en código fuente C++ |
-| `fu21508.svg` | `starmath/res/fu21508.svg` | `N/A` | Recurso interno - fu21508 | Requiere revisión en código fuente C++ |
-| `fu21509.svg` | `starmath/res/fu21509.svg` | `N/A` | Recurso interno - fu21509 | Requiere revisión en código fuente C++ |
-| `fu21510.svg` | `starmath/res/fu21510.svg` | `N/A` | Recurso interno - fu21510 | Requiere revisión en código fuente C++ |
-| `fu21511.svg` | `starmath/res/fu21511.svg` | `N/A` | Recurso interno - fu21511 | Requiere revisión en código fuente C++ |
-| `fu21512.svg` | `starmath/res/fu21512.svg` | `N/A` | Recurso interno - fu21512 | Requiere revisión en código fuente C++ |
-| `fu21513.svg` | `starmath/res/fu21513.svg` | `N/A` | Recurso interno - fu21513 | Requiere revisión en código fuente C++ |
-| `fu21514.svg` | `starmath/res/fu21514.svg` | `N/A` | Recurso interno - fu21514 | Requiere revisión en código fuente C++ |
-| `fu21515.svg` | `starmath/res/fu21515.svg` | `N/A` | Recurso interno - fu21515 | Requiere revisión en código fuente C++ |
-| `fu21516.svg` | `starmath/res/fu21516.svg` | `N/A` | Recurso interno - fu21516 | Requiere revisión en código fuente C++ |
-| `fu21517.svg` | `starmath/res/fu21517.svg` | `N/A` | Recurso interno - fu21517 | Requiere revisión en código fuente C++ |
-| `fu21518.svg` | `starmath/res/fu21518.svg` | `N/A` | Recurso interno - fu21518 | Requiere revisión en código fuente C++ |
-| `fu21519.svg` | `starmath/res/fu21519.svg` | `N/A` | Recurso interno - fu21519 | Requiere revisión en código fuente C++ |
-| `fu21520.svg` | `starmath/res/fu21520.svg` | `N/A` | Recurso interno - fu21520 | Requiere revisión en código fuente C++ |
-| `fu21521.svg` | `starmath/res/fu21521.svg` | `N/A` | Recurso interno - fu21521 | Requiere revisión en código fuente C++ |
-| `fu21522.svg` | `starmath/res/fu21522.svg` | `N/A` | Recurso interno - fu21522 | Requiere revisión en código fuente C++ |
-| `fu21523.svg` | `starmath/res/fu21523.svg` | `N/A` | Recurso interno - fu21523 | Requiere revisión en código fuente C++ |
-| `fu21524.svg` | `starmath/res/fu21524.svg` | `N/A` | Recurso interno - fu21524 | Requiere revisión en código fuente C++ |
-| `fu21908.svg` | `starmath/res/fu21908.svg` | `N/A` | Recurso interno - fu21908 | Requiere revisión en código fuente C++ |
-| `fullscreen.svg` | `cmd/32/fullscreen.svg` | `N/A` | Recurso interno - fullscreen | Requiere revisión en código fuente C++ |
-| `funnel_52x60.svg` | `chart2/res/funnel_52x60.svg` | `N/A` | Recurso interno - funnel_52x60 | Requiere revisión en código fuente C++ |
-| `fw01.svg` | `svx/res/fw01.svg` | `N/A` | Recurso interno - fw01 | Requiere revisión en código fuente C++ |
-| `fw010.svg` | `svx/res/fw010.svg` | `N/A` | Recurso interno - fw010 | Requiere revisión en código fuente C++ |
-| `fw011.svg` | `svx/res/fw011.svg` | `N/A` | Recurso interno - fw011 | Requiere revisión en código fuente C++ |
-| `fw012.svg` | `svx/res/fw012.svg` | `N/A` | Recurso interno - fw012 | Requiere revisión en código fuente C++ |
-| `fw013.svg` | `svx/res/fw013.svg` | `N/A` | Recurso interno - fw013 | Requiere revisión en código fuente C++ |
-| `fw014.svg` | `svx/res/fw014.svg` | `N/A` | Recurso interno - fw014 | Requiere revisión en código fuente C++ |
-| `fw015.svg` | `svx/res/fw015.svg` | `N/A` | Recurso interno - fw015 | Requiere revisión en código fuente C++ |
-| `fw016.svg` | `svx/res/fw016.svg` | `N/A` | Recurso interno - fw016 | Requiere revisión en código fuente C++ |
-| `fw017.svg` | `svx/res/fw017.svg` | `N/A` | Recurso interno - fw017 | Requiere revisión en código fuente C++ |
-| `fw018.svg` | `svx/res/fw018.svg` | `N/A` | Recurso interno - fw018 | Requiere revisión en código fuente C++ |
-| `fw019.svg` | `svx/res/fw019.svg` | `N/A` | Recurso interno - fw019 | Requiere revisión en código fuente C++ |
-| `fw02.svg` | `svx/res/fw02.svg` | `N/A` | Recurso interno - fw02 | Requiere revisión en código fuente C++ |
-| `fw020.svg` | `svx/res/fw020.svg` | `N/A` | Recurso interno - fw020 | Requiere revisión en código fuente C++ |
-| `fw021.svg` | `svx/res/fw021.svg` | `N/A` | Recurso interno - fw021 | Requiere revisión en código fuente C++ |
-| `fw03.svg` | `svx/res/fw03.svg` | `N/A` | Recurso interno - fw03 | Requiere revisión en código fuente C++ |
-| `fw04.svg` | `svx/res/fw04.svg` | `N/A` | Recurso interno - fw04 | Requiere revisión en código fuente C++ |
-| `fw05.svg` | `svx/res/fw05.svg` | `N/A` | Recurso interno - fw05 | Requiere revisión en código fuente C++ |
-| `fw06.svg` | `svx/res/fw06.svg` | `N/A` | Recurso interno - fw06 | Requiere revisión en código fuente C++ |
-| `fwbhcirc.svg` | `svx/res/fwbhcirc.svg` | `N/A` | Recurso interno - fwbhcirc | Requiere revisión en código fuente C++ |
-| `fwbotarc.svg` | `svx/res/fwbotarc.svg` | `N/A` | Recurso interno - fwbotarc | Requiere revisión en código fuente C++ |
-| `fwbuttn1.svg` | `svx/res/fwbuttn1.svg` | `N/A` | Recurso interno - fwbuttn1 | Requiere revisión en código fuente C++ |
-| `fwbuttn2.svg` | `svx/res/fwbuttn2.svg` | `N/A` | Recurso interno - fwbuttn2 | Requiere revisión en código fuente C++ |
-| `fwbuttn3.svg` | `svx/res/fwbuttn3.svg` | `N/A` | Recurso interno - fwbuttn3 | Requiere revisión en código fuente C++ |
-| `fwbuttn4.svg` | `svx/res/fwbuttn4.svg` | `N/A` | Recurso interno - fwbuttn4 | Requiere revisión en código fuente C++ |
-| `fwlftarc.svg` | `svx/res/fwlftarc.svg` | `N/A` | Recurso interno - fwlftarc | Requiere revisión en código fuente C++ |
-| `fwlhcirc.svg` | `svx/res/fwlhcirc.svg` | `N/A` | Recurso interno - fwlhcirc | Requiere revisión en código fuente C++ |
-| `fwrgtarc.svg` | `svx/res/fwrgtarc.svg` | `N/A` | Recurso interno - fwrgtarc | Requiere revisión en código fuente C++ |
-| `fwrhcirc.svg` | `svx/res/fwrhcirc.svg` | `N/A` | Recurso interno - fwrhcirc | Requiere revisión en código fuente C++ |
-| `fwthcirc.svg` | `res/fwthcirc.svg` | `N/A` | Recurso interno - fwthcirc | Requiere revisión en código fuente C++ |
-| `fwtoparc.svg` | `svx/res/fwtoparc.svg` | `N/A` | Recurso interno - fwtoparc | Requiere revisión en código fuente C++ |
-| `galdefl.svg` | `svx/res/galdefl.svg` | `N/A` | Recurso interno - galdefl | Requiere revisión en código fuente C++ |
-| `galdefs.svg` | `svx/res/galdefs.svg` | `N/A` | Recurso interno - galdefs | Requiere revisión en código fuente C++ |
-| `galdetail.svg` | `svx/res/galdetail.svg` | `N/A` | Recurso interno - galdetail | Requiere revisión en código fuente C++ |
-| `galicon.svg` | `svx/res/galicon.svg` | `N/A` | Recurso interno - galicon | Requiere revisión en código fuente C++ |
-| `gallery.svg` | `cmd/32/gallery.svg` | `N/A` | Recurso interno - gallery | Requiere revisión en código fuente C++ |
-| `gallist.svg` | `svx/res/gallist.svg` | `N/A` | Recurso interno - gallist | Requiere revisión en código fuente C++ |
-| `galmedia.svg` | `svx/res/galmedia.svg` | `N/A` | Recurso interno - galmedia | Requiere revisión en código fuente C++ |
-| `galnorl.svg` | `svx/res/galnorl.svg` | `N/A` | Recurso interno - galnorl | Requiere revisión en código fuente C++ |
-| `galnors.svg` | `svx/res/galnors.svg` | `N/A` | Recurso interno - galnors | Requiere revisión en código fuente C++ |
-| `galrdol.svg` | `svx/res/galrdol.svg` | `N/A` | Recurso interno - galrdol | Requiere revisión en código fuente C++ |
-| `galrdos.svg` | `svx/res/galrdos.svg` | `N/A` | Recurso interno - galrdos | Requiere revisión en código fuente C++ |
-| `get1obj.svg` | `sd/res/get1obj.svg` | `N/A` | Recurso interno - get1obj | Requiere revisión en código fuente C++ |
-| `getallob.svg` | `sd/res/getallob.svg` | `N/A` | Recurso interno - getallob | Requiere revisión en código fuente C++ |
-| `glueeditmode.svg` | `cmd/32/glueeditmode.svg` | `N/A` | Recurso interno - glueeditmode | Requiere revisión en código fuente C++ |
-| `glueescapedirectionbottom.svg` | `cmd/32/glueescapedirectionbottom.svg` | `N/A` | Recurso interno - glueescapedirectionbottom | Requiere revisión en código fuente C++ |
-| `glueescapedirectionleft.svg` | `cmd/32/glueescapedirectionleft.svg` | `N/A` | Recurso interno - glueescapedirectionleft | Requiere revisión en código fuente C++ |
-| `glueescapedirectionright.svg` | `cmd/32/glueescapedirectionright.svg` | `N/A` | Recurso interno - glueescapedirectionright | Requiere revisión en código fuente C++ |
-| `glueescapedirectiontop.svg` | `cmd/32/glueescapedirectiontop.svg` | `N/A` | Recurso interno - glueescapedirectiontop | Requiere revisión en código fuente C++ |
-| `gluehorzaligncenter.svg` | `cmd/32/gluehorzaligncenter.svg` | `N/A` | Recurso interno - gluehorzaligncenter | Requiere revisión en código fuente C++ |
-| `gluehorzalignleft.svg` | `cmd/32/gluehorzalignleft.svg` | `N/A` | Recurso interno - gluehorzalignleft | Requiere revisión en código fuente C++ |
-| `gluehorzalignright.svg` | `cmd/32/gluehorzalignright.svg` | `N/A` | Recurso interno - gluehorzalignright | Requiere revisión en código fuente C++ |
-| `glueinsertpoint.svg` | `cmd/32/glueinsertpoint.svg` | `N/A` | Recurso interno - glueinsertpoint | Requiere revisión en código fuente C++ |
-| `gluepercent.svg` | `cmd/32/gluepercent.svg` | `N/A` | Recurso interno - gluepercent | Requiere revisión en código fuente C++ |
-| `gluevertalignbottom.svg` | `cmd/32/gluevertalignbottom.svg` | `N/A` | Recurso interno - gluevertalignbottom | Requiere revisión en código fuente C++ |
-| `gluevertaligncenter.svg` | `cmd/32/gluevertaligncenter.svg` | `N/A` | Recurso interno - gluevertaligncenter | Requiere revisión en código fuente C++ |
-| `gluevertaligntop.svg` | `cmd/32/gluevertaligntop.svg` | `N/A` | Recurso interno - gluevertaligntop | Requiere revisión en código fuente C++ |
-| `goalseekdialog.svg` | `cmd/32/goalseekdialog.svg` | `N/A` | Recurso interno - goalseekdialog | Requiere revisión en código fuente C++ |
-| `goodcellstyles.svg` | `cmd/32/goodcellstyles.svg` | `N/A` | Recurso interno - goodcellstyles | Requiere revisión en código fuente C++ |
-| `gotoend.svg` | `cmd/32/gotoend.svg` | `N/A` | Recurso interno - gotoend | Requiere revisión en código fuente C++ |
-| `gotopage.svg` | `cmd/32/gotopage.svg` | `N/A` | Recurso interno - gotopage | Requiere revisión en código fuente C++ |
-| `gotostartoftable.svg` | `cmd/32/gotostartoftable.svg` | `N/A` | Recurso interno - gotostartoftable | Requiere revisión en código fuente C++ |
-| `grafblue.svg` | `cmd/32/grafblue.svg` | `N/A` | Recurso interno - grafblue | Requiere revisión en código fuente C++ |
-| `grafcontrast.svg` | `cmd/32/grafcontrast.svg` | `N/A` | Recurso interno - grafcontrast | Requiere revisión en código fuente C++ |
-| `grafgamma.svg` | `cmd/32/grafgamma.svg` | `N/A` | Recurso interno - grafgamma | Requiere revisión en código fuente C++ |
-| `grafgreen.svg` | `cmd/32/grafgreen.svg` | `N/A` | Recurso interno - grafgreen | Requiere revisión en código fuente C++ |
-| `grafikde.svg` | `res/grafikde.svg` | `N/A` | Recurso interno - grafikde | Requiere revisión en código fuente C++ |
-| `grafikei.svg` | `res/grafikei.svg` | `N/A` | Recurso interno - grafikei | Requiere revisión en código fuente C++ |
-| `grafluminance.svg` | `cmd/32/grafluminance.svg` | `N/A` | Recurso interno - grafluminance | Requiere revisión en código fuente C++ |
-| `grafred.svg` | `cmd/32/grafred.svg` | `N/A` | Recurso interno - grafred | Requiere revisión en código fuente C++ |
-| `graftransparence.svg` | `cmd/32/graftransparence.svg` | `N/A` | Recurso interno - graftransparence | Requiere revisión en código fuente C++ |
-| `graphic.svg` | `cmd/32/graphic.svg` | `N/A` | Recurso interno - graphic | Requiere revisión en código fuente C++ |
-| `graphic.svg` | `sd/res/graphic.svg` | `N/A` | Recurso interno - graphic | Requiere revisión en código fuente C++ |
-| `graphicdialog.svg` | `cmd/32/graphicdialog.svg` | `N/A` | Recurso interno - graphicdialog | Requiere revisión en código fuente C++ |
-| `graphicfilterinvert.svg` | `cmd/32/graphicfilterinvert.svg` | `N/A` | Recurso interno - graphicfilterinvert | Requiere revisión en código fuente C++ |
-| `graphicfiltermosaic.svg` | `cmd/32/graphicfiltermosaic.svg` | `N/A` | Recurso interno - graphicfiltermosaic | Requiere revisión en código fuente C++ |
-| `graphicfilterpopart.svg` | `cmd/32/graphicfilterpopart.svg` | `N/A` | Recurso interno - graphicfilterpopart | Requiere revisión en código fuente C++ |
-| `graphicfilterrelief.svg` | `cmd/32/graphicfilterrelief.svg` | `N/A` | Recurso interno - graphicfilterrelief | Requiere revisión en código fuente C++ |
-| `graphicfilterremovenoise.svg` | `cmd/32/graphicfilterremovenoise.svg` | `N/A` | Recurso interno - graphicfilterremovenoise | Requiere revisión en código fuente C++ |
-| `graphicfiltersepia.svg` | `cmd/32/graphicfiltersepia.svg` | `N/A` | Recurso interno - graphicfiltersepia | Requiere revisión en código fuente C++ |
-| `graphicfiltersharpen.svg` | `cmd/32/graphicfiltersharpen.svg` | `N/A` | Recurso interno - graphicfiltersharpen | Requiere revisión en código fuente C++ |
-| `graphicfiltersmooth.svg` | `cmd/32/graphicfiltersmooth.svg` | `N/A` | Recurso interno - graphicfiltersmooth | Requiere revisión en código fuente C++ |
-| `graphicfiltersobel.svg` | `cmd/32/graphicfiltersobel.svg` | `N/A` | Recurso interno - graphicfiltersobel | Requiere revisión en código fuente C++ |
-| `graphicfiltersolarize.svg` | `cmd/32/graphicfiltersolarize.svg` | `N/A` | Recurso interno - graphicfiltersolarize | Requiere revisión en código fuente C++ |
-| `greatestheight.svg` | `cmd/32/greatestheight.svg` | `N/A` | Recurso interno - greatestheight | Requiere revisión en código fuente C++ |
-| `greatestwidth.svg` | `cmd/32/greatestwidth.svg` | `N/A` | Recurso interno - greatestwidth | Requiere revisión en código fuente C++ |
-| `griduse.svg` | `cmd/32/griduse.svg` | `N/A` | Recurso interno - griduse | Requiere revisión en código fuente C++ |
-| `gridvisible.svg` | `cmd/32/gridvisible.svg` | `N/A` | Recurso interno - gridvisible | Requiere revisión en código fuente C++ |
-| `grip.svg` | `sfx2/res/grip.svg` | `N/A` | Recurso interno - grip | Requiere revisión en código fuente C++ |
-| `group.svg` | `cmd/32/group.svg` | `N/A` | Recurso interno - group | Requiere revisión en código fuente C++ |
-| `groupbox.svg` | `cmd/32/groupbox.svg` | `N/A` | Recurso interno - groupbox | Requiere revisión en código fuente C++ |
-| `grow.svg` | `cmd/32/grow.svg` | `N/A` | Recurso interno - grow | Requiere revisión en código fuente C++ |
-| `grow.svg` | `cmd/32/ko/grow.svg` | `N/A` | Recurso interno - grow | Requiere revisión en código fuente C++ |
-| `h_shear.svg` | `vcl/res/h_shear.svg` | `N/A` | Recurso interno - h_shear | Requiere revisión en código fuente C++ |
-| `halfsphere.svg` | `cmd/32/halfsphere.svg` | `N/A` | Recurso interno - halfsphere | Requiere revisión en código fuente C++ |
-| `handle.svg` | `extensions/res/scanner/handle.svg` | `N/A` | Recurso interno - handle | Requiere revisión en código fuente C++ |
-| `handoutmode.svg` | `cmd/32/handoutmode.svg` | `N/A` | Recurso interno - handoutmode | Requiere revisión en código fuente C++ |
-| `hangingindent.svg` | `cmd/32/hangingindent.svg` | `N/A` | Recurso interno - hangingindent | Requiere revisión en código fuente C++ |
-| `harddisk_16.svg` | `res/harddisk_16.svg` | `N/A` | Recurso interno - harddisk_16 | Requiere revisión en código fuente C++ |
-| `heading1parastyle.svg` | `cmd/32/heading1parastyle.svg` | `N/A` | Recurso interno - heading1parastyle | Requiere revisión en código fuente C++ |
-| `heading2parastyle.svg` | `cmd/32/heading2parastyle.svg` | `N/A` | Recurso interno - heading2parastyle | Requiere revisión en código fuente C++ |
-| `heading3parastyle.svg` | `cmd/32/heading3parastyle.svg` | `N/A` | Recurso interno - heading3parastyle | Requiere revisión en código fuente C++ |
-| `heading4parastyle.svg` | `cmd/32/heading4parastyle.svg` | `N/A` | Recurso interno - heading4parastyle | Requiere revisión en código fuente C++ |
-| `heading5parastyle.svg` | `cmd/32/heading5parastyle.svg` | `N/A` | Recurso interno - heading5parastyle | Requiere revisión en código fuente C++ |
-| `heading6parastyle.svg` | `cmd/32/heading6parastyle.svg` | `N/A` | Recurso interno - heading6parastyle | Requiere revisión en código fuente C++ |
-| `help.svg` | `vcl/res/help.svg` | `N/A` | Recurso interno - help | Requiere revisión en código fuente C++ |
-| `helpindex.svg` | `cmd/32/helpindex.svg` | `N/A` | Recurso interno - helpindex | Requiere revisión en código fuente C++ |
-| `helplinesmove.svg` | `cmd/32/helplinesmove.svg` | `N/A` | Recurso interno - helplinesmove | Requiere revisión en código fuente C++ |
-| `helplinesuse.svg` | `cmd/32/helplinesuse.svg` | `N/A` | Recurso interno - helplinesuse | Requiere revisión en código fuente C++ |
-| `helplinesvisible.svg` | `cmd/32/helplinesvisible.svg` | `N/A` | Recurso interno - helplinesvisible | Requiere revisión en código fuente C++ |
-| `hfixedline.svg` | `cmd/32/hfixedline.svg` | `N/A` | Recurso interno - hfixedline | Requiere revisión en código fuente C++ |
-| `hide.svg` | `cmd/32/hide.svg` | `N/A` | Recurso interno - hide | Requiere revisión en código fuente C++ |
-| `hide_whitespace.svg` | `vcl/res/hide_whitespace.svg` | `N/A` | Recurso interno - hide_whitespace | Requiere revisión en código fuente C++ |
-| `hideallnotes.svg` | `cmd/32/hideallnotes.svg` | `N/A` | Recurso interno - hideallnotes | Requiere revisión en código fuente C++ |
-| `hidecolumn.svg` | `cmd/32/hidecolumn.svg` | `N/A` | Recurso interno - hidecolumn | Requiere revisión en código fuente C++ |
-| `hidedetail.svg` | `cmd/32/hidedetail.svg` | `N/A` | Recurso interno - hidedetail | Requiere revisión en código fuente C++ |
-| `hidenote.svg` | `cmd/32/hidenote.svg` | `N/A` | Recurso interno - hidenote | Requiere revisión en código fuente C++ |
-| `hiderow.svg` | `cmd/32/hiderow.svg` | `N/A` | Recurso interno - hiderow | Requiere revisión en código fuente C++ |
-| `hideslide.svg` | `cmd/32/hideslide.svg` | `N/A` | Recurso interno - hideslide | Requiere revisión en código fuente C++ |
-| `hidewhitespace.svg` | `cmd/32/hidewhitespace.svg` | `N/A` | Recurso interno - hidewhitespace | Requiere revisión en código fuente C++ |
-| `hldocntp.svg` | `res/hldocntp.svg` | `N/A` | Recurso interno - hldocntp | Requiere revisión en código fuente C++ |
-| `hldoctp.svg` | `res/hldoctp.svg` | `N/A` | Recurso interno - hldoctp | Requiere revisión en código fuente C++ |
-| `hlmailtp.svg` | `res/hlmailtp.svg` | `N/A` | Recurso interno - hlmailtp | Requiere revisión en código fuente C++ |
-| `hlpbookclosed.svg` | `sfx2/res/hlpbookclosed.svg` | `N/A` | Recurso interno - hlpbookclosed | Requiere revisión en código fuente C++ |
-| `hlpbookopen.svg` | `sfx2/res/hlpbookopen.svg` | `N/A` | Recurso interno - hlpbookopen | Requiere revisión en código fuente C++ |
-| `hlplhorz.svg` | `sd/res/hlplhorz.svg` | `N/A` | Recurso interno - hlplhorz | Requiere revisión en código fuente C++ |
-| `hlplvert.svg` | `sd/res/hlplvert.svg` | `N/A` | Recurso interno - hlplvert | Requiere revisión en código fuente C++ |
-| `hlppoint.svg` | `sd/res/hlppoint.svg` | `N/A` | Recurso interno - hlppoint | Requiere revisión en código fuente C++ |
-| `hscrollbar.svg` | `cmd/32/hscrollbar.svg` | `N/A` | Recurso interno - hscrollbar | Requiere revisión en código fuente C++ |
-| `hyphenate.svg` | `cmd/32/hyphenate.svg` | `N/A` | Recurso interno - hyphenate | Requiere revisión en código fuente C++ |
-| `icon-set-bars-empty.svg` | `sc/res/icon-set-bars-empty.svg` | `N/A` | Recurso interno - icon-set-bars-empty | Requiere revisión en código fuente C++ |
-| `icon-set-bars-full.svg` | `sc/res/icon-set-bars-full.svg` | `N/A` | Recurso interno - icon-set-bars-full | Requiere revisión en código fuente C++ |
-| `icon-set-bars-half.svg` | `sc/res/icon-set-bars-half.svg` | `N/A` | Recurso interno - icon-set-bars-half | Requiere revisión en código fuente C++ |
-| `icon-set-bars-one-quarter.svg` | `sc/res/icon-set-bars-one-quarter.svg` | `N/A` | Recurso interno - icon-set-bars-one-quarter | Requiere revisión en código fuente C++ |
-| `icon-set-bars-three-quarters.svg` | `sc/res/icon-set-bars-three-quarters.svg` | `N/A` | Recurso interno - icon-set-bars-three-quarters | Requiere revisión en código fuente C++ |
-| `icon-set-circles1-gray.svg` | `sc/res/icon-set-circles1-gray.svg` | `N/A` | Recurso interno - icon-set-circles1-gray | Requiere revisión en código fuente C++ |
-| `icon-set-circles1-green.svg` | `sc/res/icon-set-circles1-green.svg` | `N/A` | Recurso interno - icon-set-circles1-green | Requiere revisión en código fuente C++ |
-| `icon-set-circles1-red.svg` | `sc/res/icon-set-circles1-red.svg` | `N/A` | Recurso interno - icon-set-circles1-red | Requiere revisión en código fuente C++ |
-| `icon-set-circles1-yellow.svg` | `sc/res/icon-set-circles1-yellow.svg` | `N/A` | Recurso interno - icon-set-circles1-yellow | Requiere revisión en código fuente C++ |
-| `icon-set-circles2-dark-gray.svg` | `sc/res/icon-set-circles2-dark-gray.svg` | `N/A` | Recurso interno - icon-set-circles2-dark-gray | Requiere revisión en código fuente C++ |
-| `icon-set-circles2-dark-red.svg` | `sc/res/icon-set-circles2-dark-red.svg` | `N/A` | Recurso interno - icon-set-circles2-dark-red | Requiere revisión en código fuente C++ |
-| `icon-set-circles2-light-gray.svg` | `sc/res/icon-set-circles2-light-gray.svg` | `N/A` | Recurso interno - icon-set-circles2-light-gray | Requiere revisión en código fuente C++ |
-| `icon-set-circles2-light-red.svg` | `sc/res/icon-set-circles2-light-red.svg` | `N/A` | Recurso interno - icon-set-circles2-light-red | Requiere revisión en código fuente C++ |
-| `icon-set-colorarrows-down.svg` | `sc/res/icon-set-colorarrows-down.svg` | `N/A` | Recurso interno - icon-set-colorarrows-down | Requiere revisión en código fuente C++ |
-| `icon-set-colorarrows-same.svg` | `sc/res/icon-set-colorarrows-same.svg` | `N/A` | Recurso interno - icon-set-colorarrows-same | Requiere revisión en código fuente C++ |
-| `icon-set-colorarrows-slightly-down.svg` | `sc/res/icon-set-colorarrows-slightly-down.svg` | `N/A` | Recurso interno - icon-set-colorarrows-slightly-down | Requiere revisión en código fuente C++ |
-| `icon-set-colorarrows-slightly-up.svg` | `sc/res/icon-set-colorarrows-slightly-up.svg` | `N/A` | Recurso interno - icon-set-colorarrows-slightly-up | Requiere revisión en código fuente C++ |
-| `icon-set-colorarrows-up.svg` | `sc/res/icon-set-colorarrows-up.svg` | `N/A` | Recurso interno - icon-set-colorarrows-up | Requiere revisión en código fuente C++ |
-| `icon-set-flags-green.svg` | `sc/res/icon-set-flags-green.svg` | `N/A` | Recurso interno - icon-set-flags-green | Requiere revisión en código fuente C++ |
-| `icon-set-flags-red.svg` | `sc/res/icon-set-flags-red.svg` | `N/A` | Recurso interno - icon-set-flags-red | Requiere revisión en código fuente C++ |
-| `icon-set-flags-yellow.svg` | `sc/res/icon-set-flags-yellow.svg` | `N/A` | Recurso interno - icon-set-flags-yellow | Requiere revisión en código fuente C++ |
-| `icon-set-grayarrows-down.svg` | `sc/res/icon-set-grayarrows-down.svg` | `N/A` | Recurso interno - icon-set-grayarrows-down | Requiere revisión en código fuente C++ |
-| `icon-set-grayarrows-same.svg` | `sc/res/icon-set-grayarrows-same.svg` | `N/A` | Recurso interno - icon-set-grayarrows-same | Requiere revisión en código fuente C++ |
-| `icon-set-grayarrows-slightly-down.svg` | `sc/res/icon-set-grayarrows-slightly-down.svg` | `N/A` | Recurso interno - icon-set-grayarrows-slightly-down | Requiere revisión en código fuente C++ |
-| `icon-set-grayarrows-slightly-up.svg` | `sc/res/icon-set-grayarrows-slightly-up.svg` | `N/A` | Recurso interno - icon-set-grayarrows-slightly-up | Requiere revisión en código fuente C++ |
-| `icon-set-grayarrows-up.svg` | `sc/res/icon-set-grayarrows-up.svg` | `N/A` | Recurso interno - icon-set-grayarrows-up | Requiere revisión en código fuente C++ |
-| `icon-set-negative-red-smilie.svg` | `sc/res/icon-set-negative-red-smilie.svg` | `N/A` | Recurso interno - icon-set-negative-red-smilie | Requiere revisión en código fuente C++ |
-| `icon-set-negative-yellow-smilie.svg` | `sc/res/icon-set-negative-yellow-smilie.svg` | `N/A` | Recurso interno - icon-set-negative-yellow-smilie | Requiere revisión en código fuente C++ |
-| `icon-set-neutral-yellow-smilie.svg` | `sc/res/icon-set-neutral-yellow-smilie.svg` | `N/A` | Recurso interno - icon-set-neutral-yellow-smilie | Requiere revisión en código fuente C++ |
-| `icon-set-pies-empty.svg` | `sc/res/icon-set-pies-empty.svg` | `N/A` | Recurso interno - icon-set-pies-empty | Requiere revisión en código fuente C++ |
-| `icon-set-pies-full.svg` | `sc/res/icon-set-pies-full.svg` | `N/A` | Recurso interno - icon-set-pies-full | Requiere revisión en código fuente C++ |
-| `icon-set-pies-half.svg` | `sc/res/icon-set-pies-half.svg` | `N/A` | Recurso interno - icon-set-pies-half | Requiere revisión en código fuente C++ |
-| `icon-set-pies-one-quarter.svg` | `sc/res/icon-set-pies-one-quarter.svg` | `N/A` | Recurso interno - icon-set-pies-one-quarter | Requiere revisión en código fuente C++ |
-| `icon-set-pies-three-quarters.svg` | `sc/res/icon-set-pies-three-quarters.svg` | `N/A` | Recurso interno - icon-set-pies-three-quarters | Requiere revisión en código fuente C++ |
-| `icon-set-positive-green-smilie.svg` | `sc/res/icon-set-positive-green-smilie.svg` | `N/A` | Recurso interno - icon-set-positive-green-smilie | Requiere revisión en código fuente C++ |
-| `icon-set-positive-yellow-smilie.svg` | `sc/res/icon-set-positive-yellow-smilie.svg` | `N/A` | Recurso interno - icon-set-positive-yellow-smilie | Requiere revisión en código fuente C++ |
-| `icon-set-shapes-circle.svg` | `sc/res/icon-set-shapes-circle.svg` | `N/A` | Recurso interno - icon-set-shapes-circle | Requiere revisión en código fuente C++ |
-| `icon-set-shapes-diamond.svg` | `sc/res/icon-set-shapes-diamond.svg` | `N/A` | Recurso interno - icon-set-shapes-diamond | Requiere revisión en código fuente C++ |
-| `icon-set-shapes-triangle.svg` | `sc/res/icon-set-shapes-triangle.svg` | `N/A` | Recurso interno - icon-set-shapes-triangle | Requiere revisión en código fuente C++ |
-| `icon-set-squares-empty.svg` | `sc/res/icon-set-squares-empty.svg` | `N/A` | Recurso interno - icon-set-squares-empty | Requiere revisión en código fuente C++ |
-| `icon-set-squares-full.svg` | `sc/res/icon-set-squares-full.svg` | `N/A` | Recurso interno - icon-set-squares-full | Requiere revisión en código fuente C++ |
-| `icon-set-squares-half.svg` | `sc/res/icon-set-squares-half.svg` | `N/A` | Recurso interno - icon-set-squares-half | Requiere revisión en código fuente C++ |
-| `icon-set-squares-one-quarter.svg` | `sc/res/icon-set-squares-one-quarter.svg` | `N/A` | Recurso interno - icon-set-squares-one-quarter | Requiere revisión en código fuente C++ |
-| `icon-set-squares-three-quarters.svg` | `sc/res/icon-set-squares-three-quarters.svg` | `N/A` | Recurso interno - icon-set-squares-three-quarters | Requiere revisión en código fuente C++ |
-| `icon-set-stars-empty.svg` | `sc/res/icon-set-stars-empty.svg` | `N/A` | Recurso interno - icon-set-stars-empty | Requiere revisión en código fuente C++ |
-| `icon-set-stars-full.svg` | `sc/res/icon-set-stars-full.svg` | `N/A` | Recurso interno - icon-set-stars-full | Requiere revisión en código fuente C++ |
-| `icon-set-stars-half.svg` | `sc/res/icon-set-stars-half.svg` | `N/A` | Recurso interno - icon-set-stars-half | Requiere revisión en código fuente C++ |
-| `icon-set-symbols1-check.svg` | `sc/res/icon-set-symbols1-check.svg` | `N/A` | Recurso interno - icon-set-symbols1-check | Requiere revisión en código fuente C++ |
-| `icon-set-symbols1-cross.svg` | `sc/res/icon-set-symbols1-cross.svg` | `N/A` | Recurso interno - icon-set-symbols1-cross | Requiere revisión en código fuente C++ |
-| `icon-set-symbols1-exclamation-mark.svg` | `sc/res/icon-set-symbols1-exclamation-mark.svg` | `N/A` | Recurso interno - icon-set-symbols1-exclamation-mark | Requiere revisión en código fuente C++ |
-| `icon-set-trafficlights-green.svg` | `sc/res/icon-set-trafficlights-green.svg` | `N/A` | Recurso interno - icon-set-trafficlights-green | Requiere revisión en código fuente C++ |
-| `icon-set-trafficlights-red.svg` | `sc/res/icon-set-trafficlights-red.svg` | `N/A` | Recurso interno - icon-set-trafficlights-red | Requiere revisión en código fuente C++ |
-| `icon-set-trafficlights-yellow.svg` | `sc/res/icon-set-trafficlights-yellow.svg` | `N/A` | Recurso interno - icon-set-trafficlights-yellow | Requiere revisión en código fuente C++ |
-| `icon-set-triangles-down.svg` | `sc/res/icon-set-triangles-down.svg` | `N/A` | Recurso interno - icon-set-triangles-down | Requiere revisión en código fuente C++ |
-| `icon-set-triangles-same.svg` | `sc/res/icon-set-triangles-same.svg` | `N/A` | Recurso interno - icon-set-triangles-same | Requiere revisión en código fuente C++ |
-| `icon-set-triangles-up.svg` | `sc/res/icon-set-triangles-up.svg` | `N/A` | Recurso interno - icon-set-triangles-up | Requiere revisión en código fuente C++ |
-| `icon_normal.svg` | `svx/res/symphony/icon_normal.svg` | `N/A` | Recurso interno - icon_normal | Requiere revisión en código fuente C++ |
-| `iconsetformatdialog.svg` | `cmd/32/iconsetformatdialog.svg` | `N/A` | Recurso interno - iconsetformatdialog | Requiere revisión en código fuente C++ |
-| `id016.svg` | `svx/res/id016.svg` | `N/A` | Recurso interno - id016 | Requiere revisión en código fuente C++ |
-| `im21106.svg` | `starmath/res/im21106.svg` | `N/A` | Recurso interno - im21106 | Requiere revisión en código fuente C++ |
-| `im30822.svg` | `res/im30822.svg` | `N/A` | Recurso interno - im30822 | Requiere revisión en código fuente C++ |
-| `im30823.svg` | `res/im30823.svg` | `N/A` | Recurso interno - im30823 | Requiere revisión en código fuente C++ |
-| `im30826.svg` | `res/im30826.svg` | `N/A` | Recurso interno - im30826 | Requiere revisión en código fuente C++ |
-| `im30827.svg` | `res/im30827.svg` | `N/A` | Recurso interno - im30827 | Requiere revisión en código fuente C++ |
-| `im30838.svg` | `res/im30838.svg` | `N/A` | Recurso interno - im30838 | Requiere revisión en código fuente C++ |
-| `im30839.svg` | `res/im30839.svg` | `N/A` | Recurso interno - im30839 | Requiere revisión en código fuente C++ |
-| `im30840.svg` | `res/im30840.svg` | `N/A` | Recurso interno - im30840 | Requiere revisión en código fuente C++ |
-| `im30841.svg` | `res/im30841.svg` | `N/A` | Recurso interno - im30841 | Requiere revisión en código fuente C++ |
-| `image-example.svg` | `sw/res/image-example.svg` | `N/A` | Recurso interno - image-example | Requiere revisión en código fuente C++ |
-| `image.svg` | `sd/res/image.svg` | `N/A` | Recurso interno - image | Requiere revisión en código fuente C++ |
-| `imagebutton.svg` | `cmd/32/imagebutton.svg` | `N/A` | Recurso interno - imagebutton | Requiere revisión en código fuente C++ |
-| `imagecontrol.svg` | `cmd/32/imagecontrol.svg` | `N/A` | Recurso interno - imagecontrol | Requiere revisión en código fuente C++ |
-| `imagemapdialog.svg` | `cmd/32/imagemapdialog.svg` | `N/A` | Recurso interno - imagemapdialog | Requiere revisión en código fuente C++ |
-| `importdialog.svg` | `cmd/32/importdialog.svg` | `N/A` | Recurso interno - importdialog | Requiere revisión en código fuente C++ |
-| `importfromfile.svg` | `cmd/32/importfromfile.svg` | `N/A` | Recurso interno - importfromfile | Requiere revisión en código fuente C++ |
-| `impress128.svg` | `res/impress128.svg` | `N/A` | Recurso interno - impress128 | Requiere revisión en código fuente C++ |
-| `incrementindent.svg` | `cmd/32/incrementindent.svg` | `N/A` | Recurso interno - incrementindent | Requiere revisión en código fuente C++ |
-| `incrementlevel.svg` | `cmd/32/incrementlevel.svg` | `N/A` | Recurso interno - incrementlevel | Requiere revisión en código fuente C++ |
-| `incrementsublevels.svg` | `cmd/32/incrementsublevels.svg` | `N/A` | Recurso interno - incrementsublevels | Requiere revisión en código fuente C++ |
-| `indexoff_big.svg` | `sfx2/res/indexoff_big.svg` | `N/A` | Recurso interno - indexoff_big | Requiere revisión en código fuente C++ |
-| `indexoff_small.svg` | `sfx2/res/indexoff_small.svg` | `N/A` | Recurso interno - indexoff_small | Requiere revisión en código fuente C++ |
-| `indexon_big.svg` | `sfx2/res/indexon_big.svg` | `N/A` | Recurso interno - indexon_big | Requiere revisión en código fuente C++ |
-| `indexon_small.svg` | `sfx2/res/indexon_small.svg` | `N/A` | Recurso interno - indexon_small | Requiere revisión en código fuente C++ |
-| `info.svg` | `res/helpimg/info.svg` | `N/A` | Recurso interno - info | Requiere revisión en código fuente C++ |
-| `info_large.svg` | `svtools/res/info_large.svg` | `N/A` | Recurso interno - info_large | Requiere revisión en código fuente C++ |
-| `info_small.svg` | `svtools/res/info_small.svg` | `N/A` | Recurso interno - info_small | Requiere revisión en código fuente C++ |
-| `infobox.svg` | `vcl/res/infobox.svg` | `N/A` | Recurso interno - infobox | Requiere revisión en código fuente C++ |
-| `information.svg` | `vcl/res/information.svg` | `N/A` | Recurso interno - information | Requiere revisión en código fuente C++ |
-| `inscellsctrl.svg` | `cmd/32/inscellsctrl.svg` | `N/A` | Recurso interno - inscellsctrl | Requiere revisión en código fuente C++ |
-| `insert.svg` | `cmd/32/insert.svg` | `N/A` | Recurso interno - insert | Requiere revisión en código fuente C++ |
-| `insertauthoritiesentry.svg` | `cmd/32/insertauthoritiesentry.svg` | `N/A` | Recurso interno - insertauthoritiesentry | Requiere revisión en código fuente C++ |
-| `insertbookmark.svg` | `cmd/32/insertbookmark.svg` | `N/A` | Recurso interno - insertbookmark | Requiere revisión en código fuente C++ |
-| `insertbreak.svg` | `cmd/32/insertbreak.svg` | `N/A` | Recurso interno - insertbreak | Requiere revisión en código fuente C++ |
-| `insertcaptiondialog.svg` | `cmd/32/insertcaptiondialog.svg` | `N/A` | Recurso interno - insertcaptiondialog | Requiere revisión en código fuente C++ |
-| `insertcellsdown.svg` | `cmd/32/insertcellsdown.svg` | `N/A` | Recurso interno - insertcellsdown | Requiere revisión en código fuente C++ |
-| `insertcellsright.svg` | `cmd/32/insertcellsright.svg` | `N/A` | Recurso interno - insertcellsright | Requiere revisión en código fuente C++ |
-| `insertcolumnbreak.svg` | `cmd/32/insertcolumnbreak.svg` | `N/A` | Recurso interno - insertcolumnbreak | Requiere revisión en código fuente C++ |
-| `insertcolumnsafter.svg` | `cmd/32/insertcolumnsafter.svg` | `N/A` | Recurso interno - insertcolumnsafter | Requiere revisión en código fuente C++ |
-| `insertcolumnsbefore.svg` | `cmd/32/insertcolumnsbefore.svg` | `N/A` | Recurso interno - insertcolumnsbefore | Requiere revisión en código fuente C++ |
-| `insertdoc.svg` | `cmd/32/insertdoc.svg` | `N/A` | Recurso interno - insertdoc | Requiere revisión en código fuente C++ |
-| `insertdraw.svg` | `cmd/32/insertdraw.svg` | `N/A` | Recurso interno - insertdraw | Requiere revisión en código fuente C++ |
-| `insertendnote.svg` | `cmd/32/insertendnote.svg` | `N/A` | Recurso interno - insertendnote | Requiere revisión en código fuente C++ |
-| `insertenvelope.svg` | `cmd/32/insertenvelope.svg` | `N/A` | Recurso interno - insertenvelope | Requiere revisión en código fuente C++ |
-| `insertexternaldatasource.svg` | `cmd/32/insertexternaldatasource.svg` | `N/A` | Recurso interno - insertexternaldatasource | Requiere revisión en código fuente C++ |
-| `insertfieldctrl.svg` | `cmd/32/insertfieldctrl.svg` | `N/A` | Recurso interno - insertfieldctrl | Requiere revisión en código fuente C++ |
-| `insertfixedtext.svg` | `cmd/32/insertfixedtext.svg` | `N/A` | Recurso interno - insertfixedtext | Requiere revisión en código fuente C++ |
-| `insertfooter.svg` | `cmd/32/insertfooter.svg` | `N/A` | Recurso interno - insertfooter | Requiere revisión en código fuente C++ |
-| `insertfootnote.svg` | `cmd/32/insertfootnote.svg` | `N/A` | Recurso interno - insertfootnote | Requiere revisión en código fuente C++ |
-| `insertframe.svg` | `cmd/32/insertframe.svg` | `N/A` | Recurso interno - insertframe | Requiere revisión en código fuente C++ |
-| `insertgraphic.svg` | `cmd/32/insertgraphic.svg` | `N/A` | Recurso interno - insertgraphic | Requiere revisión en código fuente C++ |
-| `insertheader.svg` | `cmd/32/insertheader.svg` | `N/A` | Recurso interno - insertheader | Requiere revisión en código fuente C++ |
-| `inserthyperlink.svg` | `cmd/32/inserthyperlink.svg` | `N/A` | Recurso interno - inserthyperlink | Requiere revisión en código fuente C++ |
-| `inserthyperlinkcontrol.svg` | `cmd/32/inserthyperlinkcontrol.svg` | `N/A` | Recurso interno - inserthyperlinkcontrol | Requiere revisión en código fuente C++ |
-| `insertindexesentry.svg` | `cmd/32/insertindexesentry.svg` | `N/A` | Recurso interno - insertindexesentry | Requiere revisión en código fuente C++ |
-| `insertmasterpage.svg` | `cmd/32/insertmasterpage.svg` | `N/A` | Recurso interno - insertmasterpage | Requiere revisión en código fuente C++ |
-| `insertmath.svg` | `cmd/32/insertmath.svg` | `N/A` | Recurso interno - insertmath | Requiere revisión en código fuente C++ |
-| `insertmenutitles.svg` | `cmd/32/insertmenutitles.svg` | `N/A` | Recurso interno - insertmenutitles | Requiere revisión en código fuente C++ |
-| `insertmultiindex.svg` | `cmd/32/insertmultiindex.svg` | `N/A` | Recurso interno - insertmultiindex | Requiere revisión en código fuente C++ |
-| `insertneutralparagraph.svg` | `cmd/32/insertneutralparagraph.svg` | `N/A` | Recurso interno - insertneutralparagraph | Requiere revisión en código fuente C++ |
-| `insertneutralparagraph.svg` | `cmd/rltb/32/insertneutralparagraph.svg` | `N/A` | Recurso interno - insertneutralparagraph | Requiere revisión en código fuente C++ |
-| `insertobject.svg` | `cmd/32/insertobject.svg` | `N/A` | Recurso interno - insertobject | Requiere revisión en código fuente C++ |
-| `insertobjectfloatingframe.svg` | `cmd/32/insertobjectfloatingframe.svg` | `N/A` | Recurso interno - insertobjectfloatingframe | Requiere revisión en código fuente C++ |
-| `insertpage.svg` | `cmd/32/insertpage.svg` | `N/A` | Recurso interno - insertpage | Requiere revisión en código fuente C++ |
-| `insertpagebreak.svg` | `cmd/32/insertpagebreak.svg` | `N/A` | Recurso interno - insertpagebreak | Requiere revisión en código fuente C++ |
-| `insertpagecountfield.svg` | `cmd/32/insertpagecountfield.svg` | `N/A` | Recurso interno - insertpagecountfield | Requiere revisión en código fuente C++ |
-| `insertpagenumberfield.svg` | `cmd/32/insertpagenumberfield.svg` | `N/A` | Recurso interno - insertpagenumberfield | Requiere revisión en código fuente C++ |
-| `insertplugin.svg` | `cmd/32/insertplugin.svg` | `N/A` | Recurso interno - insertplugin | Requiere revisión en código fuente C++ |
-| `insertreferencefield.svg` | `cmd/32/insertreferencefield.svg` | `N/A` | Recurso interno - insertreferencefield | Requiere revisión en código fuente C++ |
-| `insertrowbreak.svg` | `cmd/32/insertrowbreak.svg` | `N/A` | Recurso interno - insertrowbreak | Requiere revisión en código fuente C++ |
-| `insertrowsafter.svg` | `cmd/32/insertrowsafter.svg` | `N/A` | Recurso interno - insertrowsafter | Requiere revisión en código fuente C++ |
-| `insertrowsbefore.svg` | `cmd/32/insertrowsbefore.svg` | `N/A` | Recurso interno - insertrowsbefore | Requiere revisión en código fuente C++ |
-| `insertsection.svg` | `cmd/32/insertsection.svg` | `N/A` | Recurso interno - insertsection | Requiere revisión en código fuente C++ |
-| `insertslide.svg` | `cmd/32/insertslide.svg` | `N/A` | Recurso interno - insertslide | Requiere revisión en código fuente C++ |
-| `insertslidecountfield.svg` | `cmd/32/insertslidecountfield.svg` | `N/A` | Recurso interno - insertslidecountfield | Requiere revisión en código fuente C++ |
-| `insertslidenumberfield.svg` | `cmd/32/insertslidenumberfield.svg` | `N/A` | Recurso interno - insertslidenumberfield | Requiere revisión en código fuente C++ |
-| `insertslidetitlefield.svg` | `cmd/32/insertslidetitlefield.svg` | `N/A` | Recurso interno - insertslidetitlefield | Requiere revisión en código fuente C++ |
-| `insertsound.svg` | `cmd/32/insertsound.svg` | `N/A` | Recurso interno - insertsound | Requiere revisión en código fuente C++ |
-| `insertspreadsheet.svg` | `cmd/32/insertspreadsheet.svg` | `N/A` | Recurso interno - insertspreadsheet | Requiere revisión en código fuente C++ |
-| `insertsymbol.svg` | `cmd/32/insertsymbol.svg` | `N/A` | Recurso interno - insertsymbol | Requiere revisión en código fuente C++ |
-| `inserttable.svg` | `cmd/32/inserttable.svg` | `N/A` | Recurso interno - inserttable | Requiere revisión en código fuente C++ |
-| `inserttitlefield.svg` | `cmd/32/inserttitlefield.svg` | `N/A` | Recurso interno - inserttitlefield | Requiere revisión en código fuente C++ |
-| `inserttopicfield.svg` | `cmd/32/inserttopicfield.svg` | `N/A` | Recurso interno - inserttopicfield | Requiere revisión en código fuente C++ |
-| `inserttreecontrol.svg` | `cmd/32/inserttreecontrol.svg` | `N/A` | Recurso interno - inserttreecontrol | Requiere revisión en código fuente C++ |
-| `insertvideo.svg` | `cmd/32/insertvideo.svg` | `N/A` | Recurso interno - insertvideo | Requiere revisión en código fuente C++ |
-| `inspectordeck.svg` | `cmd/32/inspectordeck.svg` | `N/A` | Recurso interno - inspectordeck | Requiere revisión en código fuente C++ |
-| `interactivegradient.svg` | `cmd/32/interactivegradient.svg` | `N/A` | Recurso interno - interactivegradient | Requiere revisión en código fuente C++ |
-| `interactivetransparence.svg` | `cmd/32/interactivetransparence.svg` | `N/A` | Recurso interno - interactivetransparence | Requiere revisión en código fuente C++ |
-| `intersect.svg` | `cmd/32/intersect.svg` | `N/A` | Recurso interno - intersect | Requiere revisión en código fuente C++ |
-| `invert3d.svg` | `svx/res/invert3d.svg` | `N/A` | Recurso interno - invert3d | Requiere revisión en código fuente C++ |
-| `invertbackground.svg` | `cmd/32/invertbackground.svg` | `N/A` | Recurso interno - invertbackground | Requiere revisión en código fuente C++ |
-| `italic.svg` | `cmd/32/de/italic.svg` | `N/A` | Recurso interno - italic | Requiere revisión en código fuente C++ |
-| `italic.svg` | `cmd/32/hu/italic.svg` | `N/A` | Recurso interno - italic | Requiere revisión en código fuente C++ |
-| `italic.svg` | `cmd/32/it/italic.svg` | `N/A` | Recurso interno - italic | Requiere revisión en código fuente C++ |
-| `italic.svg` | `cmd/32/italic.svg` | `N/A` | Recurso interno - italic | Requiere revisión en código fuente C++ |
-| `italic.svg` | `cmd/32/km/italic.svg` | `N/A` | Recurso interno - italic | Requiere revisión en código fuente C++ |
-| `italic.svg` | `cmd/32/ko/italic.svg` | `N/A` | Recurso interno - italic | Requiere revisión en código fuente C++ |
-| `italic.svg` | `cmd/32/sl/italic.svg` | `N/A` | Recurso interno - italic | Requiere revisión en código fuente C++ |
-| `italic.svg` | `cmd/32/tr/italic.svg` | `N/A` | Recurso interno - italic | Requiere revisión en código fuente C++ |
-| `javacomponent_16.svg` | `res/javacomponent_16.svg` | `N/A` | Recurso interno - javacomponent_16 | Requiere revisión en código fuente C++ |
-| `javalibrary_16.svg` | `res/javalibrary_16.svg` | `N/A` | Recurso interno - javalibrary_16 | Requiere revisión en código fuente C++ |
-| `jo02.svg` | `dbaccess/res/jo02.svg` | `N/A` | Recurso interno - jo02 | Requiere revisión en código fuente C++ |
-| `jumpdownthislevel.svg` | `cmd/32/jumpdownthislevel.svg` | `N/A` | Recurso interno - jumpdownthislevel | Requiere revisión en código fuente C++ |
-| `jumpdownthislevel.svg` | `cmd/rltb/32/jumpdownthislevel.svg` | `N/A` | Recurso interno - jumpdownthislevel | Requiere revisión en código fuente C++ |
-| `jumpupthislevel.svg` | `cmd/32/jumpupthislevel.svg` | `N/A` | Recurso interno - jumpupthislevel | Requiere revisión en código fuente C++ |
-| `jumpupthislevel.svg` | `cmd/rltb/32/jumpupthislevel.svg` | `N/A` | Recurso interno - jumpupthislevel | Requiere revisión en código fuente C++ |
-| `label.svg` | `cmd/32/label.svg` | `N/A` | Recurso interno - label | Requiere revisión en código fuente C++ |
-| `landscape_32.svg` | `wizards/res/landscape_32.svg` | `N/A` | Recurso interno - landscape_32 | Requiere revisión en código fuente C++ |
-| `last_custom_common.svg` | `svx/res/symphony/last_custom_common.svg` | `N/A` | Recurso interno - last_custom_common | Requiere revisión en código fuente C++ |
-| `last_custom_common_grey.svg` | `svx/res/symphony/last_custom_common_grey.svg` | `N/A` | Recurso interno - last_custom_common_grey | Requiere revisión en código fuente C++ |
-| `lastrecord.svg` | `cmd/32/lastrecord.svg` | `N/A` | Recurso interno - lastrecord | Requiere revisión en código fuente C++ |
-| `layout_empty.svg` | `sd/res/layout_empty.svg` | `N/A` | Recurso interno - layout_empty | Requiere revisión en código fuente C++ |
-| `layout_head01.svg` | `sd/res/layout_head01.svg` | `N/A` | Recurso interno - layout_head01 | Requiere revisión en código fuente C++ |
-| `layout_head02.svg` | `sd/res/layout_head02.svg` | `N/A` | Recurso interno - layout_head02 | Requiere revisión en código fuente C++ |
-| `layout_head02a.svg` | `sd/res/layout_head02a.svg` | `N/A` | Recurso interno - layout_head02a | Requiere revisión en código fuente C++ |
-| `layout_head02b.svg` | `sd/res/layout_head02b.svg` | `N/A` | Recurso interno - layout_head02b | Requiere revisión en código fuente C++ |
-| `layout_head03.svg` | `sd/res/layout_head03.svg` | `N/A` | Recurso interno - layout_head03 | Requiere revisión en código fuente C++ |
-| `layout_head03a.svg` | `sd/res/layout_head03a.svg` | `N/A` | Recurso interno - layout_head03a | Requiere revisión en código fuente C++ |
-| `layout_head03b.svg` | `sd/res/layout_head03b.svg` | `N/A` | Recurso interno - layout_head03b | Requiere revisión en código fuente C++ |
-| `layout_head03c.svg` | `sd/res/layout_head03c.svg` | `N/A` | Recurso interno - layout_head03c | Requiere revisión en código fuente C++ |
-| `layout_head04.svg` | `sd/res/layout_head04.svg` | `N/A` | Recurso interno - layout_head04 | Requiere revisión en código fuente C++ |
-| `layout_head06.svg` | `sd/res/layout_head06.svg` | `N/A` | Recurso interno - layout_head06 | Requiere revisión en código fuente C++ |
-| `layout_textonly.svg` | `sd/res/layout_textonly.svg` | `N/A` | Recurso interno - layout_textonly | Requiere revisión en código fuente C++ |
-| `layout_vertical01.svg` | `sd/res/layout_vertical01.svg` | `N/A` | Recurso interno - layout_vertical01 | Requiere revisión en código fuente C++ |
-| `layout_vertical02.svg` | `sd/res/layout_vertical02.svg` | `N/A` | Recurso interno - layout_vertical02 | Requiere revisión en código fuente C++ |
-| `lc039.svg` | `dbaccess/res/lc039.svg` | `N/A` | Recurso interno - lc039 | Requiere revisión en código fuente C++ |
-| `lc040.svg` | `dbaccess/res/lc040.svg` | `N/A` | Recurso interno - lc040 | Requiere revisión en código fuente C++ |
-| `lc06303.svg` | `res/lc06303.svg` | `N/A` | Recurso interno - lc06303 | Requiere revisión en código fuente C++ |
-| `lc10854.svg` | `res/lc10854.svg` | `N/A` | Recurso interno - lc10854 | Requiere revisión en código fuente C++ |
-| `lc26049.svg` | `sc/res/lc26049.svg` | `N/A` | Recurso interno - lc26049 | Requiere revisión en código fuente C++ |
+| `128x128_calc_doc-p.svg` | `sfx2/res/128x128_calc_doc-p.svg` | `N/A` | Recurso interno - 128x128_calc_doc-p | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `128x128_draw_doc-p.svg` | `sfx2/res/128x128_draw_doc-p.svg` | `N/A` | Recurso interno - 128x128_draw_doc-p | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `128x128_impress_doc-p.svg` | `sfx2/res/128x128_impress_doc-p.svg` | `N/A` | Recurso interno - 128x128_impress_doc-p | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `128x128_math_doc-p.svg` | `sfx2/res/128x128_math_doc-p.svg` | `N/A` | Recurso interno - 128x128_math_doc-p | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `128x128_writer_doc-p.svg` | `sfx2/res/128x128_writer_doc-p.svg` | `N/A` | Recurso interno - 128x128_writer_doc-p | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `3dgeo.svg` | `svx/res/3dgeo.svg` | `N/A` | Recurso interno - 3dgeo | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `CellBorder.svg` | `sc/res/sidebar/CellBorder.svg` | `N/A` | Recurso interno - CellBorder | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `CellBorderLineStyle_005.svg` | `sc/res/sidebar/CellBorderLineStyle_005.svg` | `N/A` | Recurso interno - CellBorderLineStyle_005 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `CellBorderLineStyle_110.svg` | `sc/res/sidebar/CellBorderLineStyle_110.svg` | `N/A` | Recurso interno - CellBorderLineStyle_110 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `CellBorderLineStyle_250.svg` | `sc/res/sidebar/CellBorderLineStyle_250.svg` | `N/A` | Recurso interno - CellBorderLineStyle_250 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `CellBorderLineStyle_260.svg` | `sc/res/sidebar/CellBorderLineStyle_260.svg` | `N/A` | Recurso interno - CellBorderLineStyle_260 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `CellBorderLineStyle_400.svg` | `sc/res/sidebar/CellBorderLineStyle_400.svg` | `N/A` | Recurso interno - CellBorderLineStyle_400 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `CellBorderLineStyle_450.svg` | `sc/res/sidebar/CellBorderLineStyle_450.svg` | `N/A` | Recurso interno - CellBorderLineStyle_450 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `CellBorderLineStyle_500.svg` | `sc/res/sidebar/CellBorderLineStyle_500.svg` | `N/A` | Recurso interno - CellBorderLineStyle_500 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `CellBorderLineStyle_505.svg` | `sc/res/sidebar/CellBorderLineStyle_505.svg` | `N/A` | Recurso interno - CellBorderLineStyle_505 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `CellBorderLineStyle_750.svg` | `sc/res/sidebar/CellBorderLineStyle_750.svg` | `N/A` | Recurso interno - CellBorderLineStyle_750 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `CellBorder_All_18x18.svg` | `sc/res/sidebar/CellBorder_All_18x18.svg` | `N/A` | Recurso interno - CellBorder_All_18x18 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `CellBorder_Bottom_18x18.svg` | `sc/res/sidebar/CellBorder_Bottom_18x18.svg` | `N/A` | Recurso interno - CellBorder_Bottom_18x18 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `CellBorder_Bottom_Double_18x18.svg` | `sc/res/sidebar/CellBorder_Bottom_Double_18x18.svg` | `N/A` | Recurso interno - CellBorder_Bottom_Double_18x18 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `CellBorder_Bottom_Thick_18x18.svg` | `sc/res/sidebar/CellBorder_Bottom_Thick_18x18.svg` | `N/A` | Recurso interno - CellBorder_Bottom_Thick_18x18 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `CellBorder_CrissCross_18x18.svg` | `sc/res/sidebar/CellBorder_CrissCross_18x18.svg` | `N/A` | Recurso interno - CellBorder_CrissCross_18x18 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `CellBorder_Empty_18x18.svg` | `sc/res/sidebar/CellBorder_Empty_18x18.svg` | `N/A` | Recurso interno - CellBorder_Empty_18x18 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `CellBorder_FourBorders_18x18.svg` | `sc/res/sidebar/CellBorder_FourBorders_18x18.svg` | `N/A` | Recurso interno - CellBorder_FourBorders_18x18 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `CellBorder_FourBorders_Thick_18x18.svg` | `sc/res/sidebar/CellBorder_FourBorders_Thick_18x18.svg` | `N/A` | Recurso interno - CellBorder_FourBorders_Thick_18x18 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `CellBorder_LeftAndRight_18x18.svg` | `sc/res/sidebar/CellBorder_LeftAndRight_18x18.svg` | `N/A` | Recurso interno - CellBorder_LeftAndRight_18x18 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `CellBorder_LeftDiagonal_18x18.svg` | `sc/res/sidebar/CellBorder_LeftDiagonal_18x18.svg` | `N/A` | Recurso interno - CellBorder_LeftDiagonal_18x18 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `CellBorder_Left_18x18.svg` | `sc/res/sidebar/CellBorder_Left_18x18.svg` | `N/A` | Recurso interno - CellBorder_Left_18x18 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `CellBorder_RightDiagonal_18x18.svg` | `sc/res/sidebar/CellBorder_RightDiagonal_18x18.svg` | `N/A` | Recurso interno - CellBorder_RightDiagonal_18x18 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `CellBorder_Right_18x18.svg` | `sc/res/sidebar/CellBorder_Right_18x18.svg` | `N/A` | Recurso interno - CellBorder_Right_18x18 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `CellBorder_TopAndBottom_18x18.svg` | `sc/res/sidebar/CellBorder_TopAndBottom_18x18.svg` | `N/A` | Recurso interno - CellBorder_TopAndBottom_18x18 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `CellBorder_TopSingle_BottomDouble_18x18.svg` | `sc/res/sidebar/CellBorder_TopSingle_BottomDouble_18x18.svg` | `N/A` | Recurso interno - CellBorder_TopSingle_BottomDouble_18x18 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `CellBorder_TopThin_BottomThick_18x18.svg` | `sc/res/sidebar/CellBorder_TopThin_BottomThick_18x18.svg` | `N/A` | Recurso interno - CellBorder_TopThin_BottomThick_18x18 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `CellBorder_Top_18x18.svg` | `sc/res/sidebar/CellBorder_Top_18x18.svg` | `N/A` | Recurso interno - CellBorder_Top_18x18 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ColorModeNormal_16x16.svg` | `svx/res/symphony/ColorModeNormal_16x16.svg` | `N/A` | Recurso interno - ColorModeNormal_16x16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ColorModeWaterMark_16x16.svg` | `svx/res/symphony/ColorModeWaterMark_16x16.svg` | `N/A` | Recurso interno - ColorModeWaterMark_16x16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `Highlight.svg` | `svx/res/symphony/Highlight.svg` | `N/A` | Recurso interno - Highlight | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `Indent2.svg` | `svx/res/symphony/Indent2.svg` | `N/A` | Recurso interno - Indent2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `Indent3.svg` | `svx/res/symphony/Indent3.svg` | `N/A` | Recurso interno - Indent3 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `Indent4.svg` | `svx/res/symphony/Indent4.svg` | `N/A` | Recurso interno - Indent4 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `Landscapecopy_24x24.svg` | `sw/res/sidebar/pageproppanel/Landscapecopy_24x24.svg` | `N/A` | Recurso interno - Landscapecopy_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `Line_color.svg` | `sc/res/sidebar/Line_color.svg` | `N/A` | Recurso interno - Line_color | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `Line_color.svg` | `svx/res/symphony/Line_color.svg` | `N/A` | Recurso interno - Line_color | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `MergeEmptyHidden.svg` | `vcl/res/MergeEmptyHidden.svg` | `N/A` | Recurso interno - MergeEmptyHidden | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `MergeFirstCell.svg` | `vcl/res/MergeFirstCell.svg` | `N/A` | Recurso interno - MergeFirstCell | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `MergeKeepHidden.svg` | `vcl/res/MergeKeepHidden.svg` | `N/A` | Recurso interno - MergeKeepHidden | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `Quadratic.svg` | `svx/res/symphony/Quadratic.svg` | `N/A` | Recurso interno - Quadratic | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `Square.svg` | `svx/res/symphony/Square.svg` | `N/A` | Recurso interno - Square | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `a11y_check_issues_found.svg` | `svx/res/a11y_check_issues_found.svg` | `N/A` | Recurso interno - a11y_check_issues_found | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `a11y_check_issues_not_found.svg` | `svx/res/a11y_check_issues_not_found.svg` | `N/A` | Recurso interno - a11y_check_issues_not_found | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `absoluterecord.svg` | `cmd/32/absoluterecord.svg` | `N/A` | Recurso interno - absoluterecord | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `absoluterecord.svg` | `cmd/32/ar/absoluterecord.svg` | `N/A` | Recurso interno - absoluterecord | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `acceptalltrackedchanges.svg` | `cmd/32/acceptalltrackedchanges.svg` | `N/A` | Recurso interno - acceptalltrackedchanges | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `accepttrackedchange.svg` | `cmd/32/accepttrackedchange.svg` | `N/A` | Recurso interno - accepttrackedchange | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `accepttrackedchanges.svg` | `cmd/32/accepttrackedchanges.svg` | `N/A` | Recurso interno - accepttrackedchanges | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `accepttrackedchangetonext.svg` | `cmd/32/accepttrackedchangetonext.svg` | `N/A` | Recurso interno - accepttrackedchangetonext | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `actionmode.svg` | `cmd/32/actionmode.svg` | `N/A` | Recurso interno - actionmode | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `actiontemplates017.svg` | `sfx2/res/actiontemplates017.svg` | `N/A` | Recurso interno - actiontemplates017 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `actionview029.svg` | `sfx2/res/actionview029.svg` | `N/A` | Recurso interno - actionview029 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `adddirect.svg` | `cmd/32/adddirect.svg` | `N/A` | Recurso interno - adddirect | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `addfield.svg` | `cmd/32/addfield.svg` | `N/A` | Recurso interno - addfield | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `adding-selection.svg` | `svx/res/adding-selection.svg` | `N/A` | Recurso interno - adding-selection | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `additionsdialog.svg` | `cmd/32/additionsdialog.svg` | `N/A` | Recurso interno - additionsdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `addprintarea.svg` | `cmd/32/addprintarea.svg` | `N/A` | Recurso interno - addprintarea | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `addressbooksource.svg` | `cmd/32/addressbooksource.svg` | `N/A` | Recurso interno - addressbooksource | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `addresspilot.svg` | `extensions/res/addresspilot.svg` | `N/A` | Recurso interno - addresspilot | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `addwatch.svg` | `cmd/32/addwatch.svg` | `N/A` | Recurso interno - addwatch | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `advancedmode.svg` | `cmd/32/advancedmode.svg` | `N/A` | Recurso interno - advancedmode | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `al21801.svg` | `starmath/res/al21801.svg` | `N/A` | Recurso interno - al21801 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `al21802.svg` | `starmath/res/al21802.svg` | `N/A` | Recurso interno - al21802 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `al21803.svg` | `starmath/res/al21803.svg` | `N/A` | Recurso interno - al21803 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `al21804.svg` | `starmath/res/al21804.svg` | `N/A` | Recurso interno - al21804 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `al21805.svg` | `starmath/res/al21805.svg` | `N/A` | Recurso interno - al21805 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `al21806.svg` | `starmath/res/al21806.svg` | `N/A` | Recurso interno - al21806 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `al21808.svg` | `starmath/res/al21808.svg` | `N/A` | Recurso interno - al21808 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `al21809.svg` | `starmath/res/al21809.svg` | `N/A` | Recurso interno - al21809 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `al21810.svg` | `starmath/res/al21810.svg` | `N/A` | Recurso interno - al21810 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `al21811.svg` | `starmath/res/al21811.svg` | `N/A` | Recurso interno - al21811 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `al21812.svg` | `starmath/res/al21812.svg` | `N/A` | Recurso interno - al21812 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `al21813.svg` | `starmath/res/al21813.svg` | `N/A` | Recurso interno - al21813 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `al21814.svg` | `starmath/res/al21814.svg` | `N/A` | Recurso interno - al21814 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `al21821.svg` | `starmath/res/al21821.svg` | `N/A` | Recurso interno - al21821 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `al21822.svg` | `starmath/res/al21822.svg` | `N/A` | Recurso interno - al21822 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `al21823.svg` | `starmath/res/al21823.svg` | `N/A` | Recurso interno - al21823 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `al21824.svg` | `starmath/res/al21824.svg` | `N/A` | Recurso interno - al21824 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `al21825.svg` | `starmath/res/al21825.svg` | `N/A` | Recurso interno - al21825 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `al21826.svg` | `starmath/res/al21826.svg` | `N/A` | Recurso interno - al21826 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `alignblock.svg` | `cmd/32/alignblock.svg` | `N/A` | Recurso interno - alignblock | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `alignbottom.svg` | `cmd/32/alignbottom.svg` | `N/A` | Recurso interno - alignbottom | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `aligncenter.svg` | `cmd/32/aligncenter.svg` | `N/A` | Recurso interno - aligncenter | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `aligndown.svg` | `cmd/32/aligndown.svg` | `N/A` | Recurso interno - aligndown | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `alignhorizontalcenter.svg` | `cmd/32/alignhorizontalcenter.svg` | `N/A` | Recurso interno - alignhorizontalcenter | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `alignleft.svg` | `cmd/32/alignleft.svg` | `N/A` | Recurso interno - alignleft | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `alignmiddle.svg` | `cmd/32/alignmiddle.svg` | `N/A` | Recurso interno - alignmiddle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `alignright.svg` | `cmd/32/alignright.svg` | `N/A` | Recurso interno - alignright | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `aligntop.svg` | `cmd/32/aligntop.svg` | `N/A` | Recurso interno - aligntop | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `alignup.svg` | `cmd/32/alignup.svg` | `N/A` | Recurso interno - alignup | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `alignverticalcenter.svg` | `cmd/32/alignverticalcenter.svg` | `N/A` | Recurso interno - alignverticalcenter | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `alphaliststyle.svg` | `cmd/32/alphaliststyle.svg` | `N/A` | Recurso interno - alphaliststyle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `alphaliststyle.svg` | `cmd/32/ar/alphaliststyle.svg` | `N/A` | Recurso interno - alphaliststyle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `alphalowliststyle.svg` | `cmd/32/alphalowliststyle.svg` | `N/A` | Recurso interno - alphalowliststyle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `alphalowliststyle.svg` | `cmd/32/ar/alphalowliststyle.svg` | `N/A` | Recurso interno - alphalowliststyle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `animationeffects.svg` | `cmd/32/animationeffects.svg` | `N/A` | Recurso interno - animationeffects | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `animationmode.svg` | `cmd/32/animationmode.svg` | `N/A` | Recurso interno - animationmode | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `animationobjects.svg` | `cmd/32/animationobjects.svg` | `N/A` | Recurso interno - animationobjects | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ar_right.svg` | `starmath/res/ar_right.svg` | `N/A` | Recurso interno - ar_right | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `arc.svg` | `cmd/32/arc.svg` | `N/A` | Recurso interno - arc | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `areas3d_52x60.svg` | `chart2/res/areas3d_52x60.svg` | `N/A` | Recurso interno - areas3d_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `areas_52x60.svg` | `chart2/res/areas_52x60.svg` | `N/A` | Recurso interno - areas_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `areasfull3d_52x60.svg` | `chart2/res/areasfull3d_52x60.svg` | `N/A` | Recurso interno - areasfull3d_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `areasfull_52x60.svg` | `chart2/res/areasfull_52x60.svg` | `N/A` | Recurso interno - areasfull_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `areaspiled3d_52x60.svg` | `chart2/res/areaspiled3d_52x60.svg` | `N/A` | Recurso interno - areaspiled3d_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `areaspiled_52x60.svg` | `chart2/res/areaspiled_52x60.svg` | `N/A` | Recurso interno - areaspiled_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `arrowshapes.chevron.svg` | `cmd/32/arrowshapes.chevron.svg` | `N/A` | Recurso interno - arrowshapes.chevron | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `arrowshapes.circular-arrow.svg` | `cmd/32/arrowshapes.circular-arrow.svg` | `N/A` | Recurso interno - arrowshapes.circular-arrow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `arrowshapes.corner-right-arrow.svg` | `cmd/32/arrowshapes.corner-right-arrow.svg` | `N/A` | Recurso interno - arrowshapes.corner-right-arrow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `arrowshapes.down-arrow-callout.svg` | `cmd/32/arrowshapes.down-arrow-callout.svg` | `N/A` | Recurso interno - arrowshapes.down-arrow-callout | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `arrowshapes.down-arrow.svg` | `cmd/32/arrowshapes.down-arrow.svg` | `N/A` | Recurso interno - arrowshapes.down-arrow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `arrowshapes.left-arrow-callout.svg` | `cmd/32/arrowshapes.left-arrow-callout.svg` | `N/A` | Recurso interno - arrowshapes.left-arrow-callout | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `arrowshapes.left-arrow.svg` | `cmd/32/arrowshapes.left-arrow.svg` | `N/A` | Recurso interno - arrowshapes.left-arrow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `arrowshapes.left-right-arrow-callout.svg` | `cmd/32/arrowshapes.left-right-arrow-callout.svg` | `N/A` | Recurso interno - arrowshapes.left-right-arrow-callout | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `arrowshapes.notched-right-arrow.svg` | `cmd/32/arrowshapes.notched-right-arrow.svg` | `N/A` | Recurso interno - arrowshapes.notched-right-arrow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `arrowshapes.pentagon-right.svg` | `cmd/32/arrowshapes.pentagon-right.svg` | `N/A` | Recurso interno - arrowshapes.pentagon-right | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `arrowshapes.quad-arrow-callout.svg` | `cmd/32/arrowshapes.quad-arrow-callout.svg` | `N/A` | Recurso interno - arrowshapes.quad-arrow-callout | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `arrowshapes.quad-arrow.svg` | `cmd/32/arrowshapes.quad-arrow.svg` | `N/A` | Recurso interno - arrowshapes.quad-arrow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `arrowshapes.right-arrow-callout.svg` | `cmd/32/arrowshapes.right-arrow-callout.svg` | `N/A` | Recurso interno - arrowshapes.right-arrow-callout | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `arrowshapes.right-arrow.svg` | `cmd/32/arrowshapes.right-arrow.svg` | `N/A` | Recurso interno - arrowshapes.right-arrow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `arrowshapes.s-sharped-arrow.svg` | `cmd/32/arrowshapes.s-sharped-arrow.svg` | `N/A` | Recurso interno - arrowshapes.s-sharped-arrow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `arrowshapes.split-arrow.svg` | `cmd/32/arrowshapes.split-arrow.svg` | `N/A` | Recurso interno - arrowshapes.split-arrow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `arrowshapes.split-round-arrow.svg` | `cmd/32/arrowshapes.split-round-arrow.svg` | `N/A` | Recurso interno - arrowshapes.split-round-arrow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `arrowshapes.striped-right-arrow.svg` | `cmd/32/arrowshapes.striped-right-arrow.svg` | `N/A` | Recurso interno - arrowshapes.striped-right-arrow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `arrowshapes.svg` | `cmd/32/arrowshapes.svg` | `N/A` | Recurso interno - arrowshapes | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `arrowshapes.up-arrow-callout.svg` | `cmd/32/arrowshapes.up-arrow-callout.svg` | `N/A` | Recurso interno - arrowshapes.up-arrow-callout | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `arrowshapes.up-arrow.svg` | `cmd/32/arrowshapes.up-arrow.svg` | `N/A` | Recurso interno - arrowshapes.up-arrow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `arrowshapes.up-down-arrow-callout.svg` | `cmd/32/arrowshapes.up-down-arrow-callout.svg` | `N/A` | Recurso interno - arrowshapes.up-down-arrow-callout | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `arrowshapes.up-down-arrow.svg` | `cmd/32/arrowshapes.up-down-arrow.svg` | `N/A` | Recurso interno - arrowshapes.up-down-arrow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `arrowshapes.up-right-arrow-callout.svg` | `cmd/32/arrowshapes.up-right-arrow-callout.svg` | `N/A` | Recurso interno - arrowshapes.up-right-arrow-callout | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `arrowshapes.up-right-arrow.svg` | `cmd/32/arrowshapes.up-right-arrow.svg` | `N/A` | Recurso interno - arrowshapes.up-right-arrow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `arrowshapes.up-right-down-arrow.svg` | `cmd/32/arrowshapes.up-right-down-arrow.svg` | `N/A` | Recurso interno - arrowshapes.up-right-down-arrow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `assignlayout.svg` | `cmd/32/assignlayout.svg` | `N/A` | Recurso interno - assignlayout | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `assignmacro.svg` | `cmd/32/assignmacro.svg` | `N/A` | Recurso interno - assignmacro | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `at21701.svg` | `starmath/res/at21701.svg` | `N/A` | Recurso interno - at21701 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `at21702.svg` | `starmath/res/at21702.svg` | `N/A` | Recurso interno - at21702 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `at21703.svg` | `starmath/res/at21703.svg` | `N/A` | Recurso interno - at21703 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `at21704.svg` | `starmath/res/at21704.svg` | `N/A` | Recurso interno - at21704 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `at21705.svg` | `starmath/res/at21705.svg` | `N/A` | Recurso interno - at21705 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `at21706.svg` | `starmath/res/at21706.svg` | `N/A` | Recurso interno - at21706 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `at21707.svg` | `starmath/res/at21707.svg` | `N/A` | Recurso interno - at21707 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `at21708.svg` | `starmath/res/at21708.svg` | `N/A` | Recurso interno - at21708 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `at21709.svg` | `starmath/res/at21709.svg` | `N/A` | Recurso interno - at21709 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `at21710.svg` | `starmath/res/at21710.svg` | `N/A` | Recurso interno - at21710 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `at21711.svg` | `starmath/res/at21711.svg` | `N/A` | Recurso interno - at21711 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `at21712.svg` | `starmath/res/at21712.svg` | `N/A` | Recurso interno - at21712 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `at21714.svg` | `starmath/res/at21714.svg` | `N/A` | Recurso interno - at21714 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `at21715.svg` | `starmath/res/at21715.svg` | `N/A` | Recurso interno - at21715 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `at21716.svg` | `starmath/res/at21716.svg` | `N/A` | Recurso interno - at21716 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `at21722.svg` | `starmath/res/at21722.svg` | `N/A` | Recurso interno - at21722 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `at21723.svg` | `starmath/res/at21723.svg` | `N/A` | Recurso interno - at21723 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `at21724.svg` | `starmath/res/at21724.svg` | `N/A` | Recurso interno - at21724 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `attributepagesize.svg` | `cmd/32/attributepagesize.svg` | `N/A` | Recurso interno - attributepagesize | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `auditingfillmode.svg` | `cmd/32/auditingfillmode.svg` | `N/A` | Recurso interno - auditingfillmode | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `auditmenu.svg` | `cmd/32/auditmenu.svg` | `N/A` | Recurso interno - auditmenu | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `autocontrolfocus.svg` | `cmd/32/autocontrolfocus.svg` | `N/A` | Recurso interno - autocontrolfocus | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `autocorrectdlg.svg` | `cmd/32/autocorrectdlg.svg` | `N/A` | Recurso interno - autocorrectdlg | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `autoformat.svg` | `cmd/32/autoformat.svg` | `N/A` | Recurso interno - autoformat | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `autooutline.svg` | `cmd/32/autooutline.svg` | `N/A` | Recurso interno - autooutline | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `autopilotmenu.svg` | `cmd/32/autopilotmenu.svg` | `N/A` | Recurso interno - autopilotmenu | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `autoredactdoc.svg` | `cmd/32/autoredactdoc.svg` | `N/A` | Recurso interno - autoredactdoc | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `autoscroll_e.svg` | `vcl/res/autoscroll_e.svg` | `N/A` | Recurso interno - autoscroll_e | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `autoscroll_n.svg` | `vcl/res/autoscroll_n.svg` | `N/A` | Recurso interno - autoscroll_n | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `autoscroll_ne.svg` | `vcl/res/autoscroll_ne.svg` | `N/A` | Recurso interno - autoscroll_ne | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `autoscroll_ns.svg` | `vcl/res/autoscroll_ns.svg` | `N/A` | Recurso interno - autoscroll_ns | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `autoscroll_nswe.svg` | `vcl/res/autoscroll_nswe.svg` | `N/A` | Recurso interno - autoscroll_nswe | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `autoscroll_nw.svg` | `vcl/res/autoscroll_nw.svg` | `N/A` | Recurso interno - autoscroll_nw | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `autoscroll_s.svg` | `vcl/res/autoscroll_s.svg` | `N/A` | Recurso interno - autoscroll_s | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `autoscroll_se.svg` | `vcl/res/autoscroll_se.svg` | `N/A` | Recurso interno - autoscroll_se | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `autoscroll_sw.svg` | `vcl/res/autoscroll_sw.svg` | `N/A` | Recurso interno - autoscroll_sw | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `autoscroll_w.svg` | `vcl/res/autoscroll_w.svg` | `N/A` | Recurso interno - autoscroll_w | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `autoscroll_we.svg` | `vcl/res/autoscroll_we.svg` | `N/A` | Recurso interno - autoscroll_we | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `autosum.svg` | `cmd/32/autosum.svg` | `N/A` | Recurso interno - autosum | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `av02048.svg` | `avmedia/res/av02048.svg` | `N/A` | Recurso interno - av02048 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `av02053.svg` | `avmedia/res/av02053.svg` | `N/A` | Recurso interno - av02053 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `avaudiologo.svg` | `avmedia/res/avaudiologo.svg` | `N/A` | Recurso interno - avaudiologo | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `avemptylogo.svg` | `avmedia/res/avemptylogo.svg` | `N/A` | Recurso interno - avemptylogo | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `avmediaplayer.svg` | `cmd/32/avmediaplayer.svg` | `N/A` | Recurso interno - avmediaplayer | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `axial.svg` | `svx/res/symphony/axial.svg` | `N/A` | Recurso interno - axial | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `backcolor.svg` | `cmd/32/backcolor.svg` | `N/A` | Recurso interno - backcolor | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `backgroundcolor.svg` | `cmd/32/backgroundcolor.svg` | `N/A` | Recurso interno - backgroundcolor | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `backward.svg` | `cmd/32/backward.svg` | `N/A` | Recurso interno - backward | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `badcellstyles.svg` | `cmd/32/badcellstyles.svg` | `N/A` | Recurso interno - badcellstyles | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ballgreen_7.svg` | `res/ballgreen_7.svg` | `N/A` | Recurso interno - ballgreen_7 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ballred_7.svg` | `res/ballred_7.svg` | `N/A` | Recurso interno - ballred_7 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bar3d_52x60.svg` | `chart2/res/bar3d_52x60.svg` | `N/A` | Recurso interno - bar3d_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bar3ddeep_52x60.svg` | `chart2/res/bar3ddeep_52x60.svg` | `N/A` | Recurso interno - bar3ddeep_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bar_52x60.svg` | `chart2/res/bar_52x60.svg` | `N/A` | Recurso interno - bar_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `barofpie_52x60.svg` | `chart2/res/barofpie_52x60.svg` | `N/A` | Recurso interno - barofpie_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `barpercent3d_52x60.svg` | `chart2/res/barpercent3d_52x60.svg` | `N/A` | Recurso interno - barpercent3d_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `barpercent_52x60.svg` | `chart2/res/barpercent_52x60.svg` | `N/A` | Recurso interno - barpercent_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `barstack3d_52x60.svg` | `chart2/res/barstack3d_52x60.svg` | `N/A` | Recurso interno - barstack3d_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `barstack_52x60.svg` | `chart2/res/barstack_52x60.svg` | `N/A` | Recurso interno - barstack_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `basbrk.svg` | `res/basbrk.svg` | `N/A` | Recurso interno - basbrk | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `base128.svg` | `res/base128.svg` | `N/A` | Recurso interno - base128 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `base_thumbnail_256.svg` | `res/base_thumbnail_256.svg` | `N/A` | Recurso interno - base_thumbnail_256 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `basicideappear.svg` | `cmd/32/basicideappear.svg` | `N/A` | Recurso interno - basicideappear | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `basicshapes.block-arc.svg` | `cmd/32/basicshapes.block-arc.svg` | `N/A` | Recurso interno - basicshapes.block-arc | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `basicshapes.can.svg` | `cmd/32/basicshapes.can.svg` | `N/A` | Recurso interno - basicshapes.can | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `basicshapes.cross.svg` | `cmd/32/basicshapes.cross.svg` | `N/A` | Recurso interno - basicshapes.cross | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `basicshapes.cube.svg` | `cmd/32/basicshapes.cube.svg` | `N/A` | Recurso interno - basicshapes.cube | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `basicshapes.diamond.svg` | `cmd/32/basicshapes.diamond.svg` | `N/A` | Recurso interno - basicshapes.diamond | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `basicshapes.frame.svg` | `cmd/32/basicshapes.frame.svg` | `N/A` | Recurso interno - basicshapes.frame | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `basicshapes.hexagon.svg` | `cmd/32/basicshapes.hexagon.svg` | `N/A` | Recurso interno - basicshapes.hexagon | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `basicshapes.isosceles-triangle.svg` | `cmd/32/basicshapes.isosceles-triangle.svg` | `N/A` | Recurso interno - basicshapes.isosceles-triangle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `basicshapes.octagon.svg` | `cmd/32/basicshapes.octagon.svg` | `N/A` | Recurso interno - basicshapes.octagon | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `basicshapes.paper.svg` | `cmd/32/basicshapes.paper.svg` | `N/A` | Recurso interno - basicshapes.paper | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `basicshapes.pentagon.svg` | `cmd/32/basicshapes.pentagon.svg` | `N/A` | Recurso interno - basicshapes.pentagon | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `basicshapes.right-triangle.svg` | `cmd/32/basicshapes.right-triangle.svg` | `N/A` | Recurso interno - basicshapes.right-triangle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `basicshapes.ring.svg` | `cmd/32/basicshapes.ring.svg` | `N/A` | Recurso interno - basicshapes.ring | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `basicshapes.round-quadrat.svg` | `cmd/32/basicshapes.round-quadrat.svg` | `N/A` | Recurso interno - basicshapes.round-quadrat | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `basicshapes.sinusoid.svg` | `cmd/32/basicshapes.sinusoid.svg` | `N/A` | Recurso interno - basicshapes.sinusoid | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `basicshapes.trapezoid.svg` | `cmd/32/basicshapes.trapezoid.svg` | `N/A` | Recurso interno - basicshapes.trapezoid | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `basicstepinto.svg` | `cmd/32/basicstepinto.svg` | `N/A` | Recurso interno - basicstepinto | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `basicstepout.svg` | `cmd/32/basicstepout.svg` | `N/A` | Recurso interno - basicstepout | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `basicstepover.svg` | `cmd/32/basicstepover.svg` | `N/A` | Recurso interno - basicstepover | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `basicstop.svg` | `cmd/32/basicstop.svg` | `N/A` | Recurso interno - basicstop | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `basobj2.svg` | `res/basobj2.svg` | `N/A` | Recurso interno - basobj2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `baswatr.svg` | `res/baswatr.svg` | `N/A` | Recurso interno - baswatr | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `beforeobject.svg` | `cmd/32/beforeobject.svg` | `N/A` | Recurso interno - beforeobject | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `behindobject.svg` | `cmd/32/behindobject.svg` | `N/A` | Recurso interno - behindobject | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bezier_unfilled.svg` | `cmd/32/bezier_unfilled.svg` | `N/A` | Recurso interno - bezier_unfilled | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bezierappend.svg` | `cmd/32/bezierappend.svg` | `N/A` | Recurso interno - bezierappend | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bezierclose.svg` | `cmd/32/bezierclose.svg` | `N/A` | Recurso interno - bezierclose | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bezierconvert.svg` | `cmd/32/bezierconvert.svg` | `N/A` | Recurso interno - bezierconvert | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `beziercutline.svg` | `cmd/32/beziercutline.svg` | `N/A` | Recurso interno - beziercutline | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bezierdelete.svg` | `cmd/32/bezierdelete.svg` | `N/A` | Recurso interno - bezierdelete | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bezieredge.svg` | `cmd/32/bezieredge.svg` | `N/A` | Recurso interno - bezieredge | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `beziereliminatepoints.svg` | `cmd/32/beziereliminatepoints.svg` | `N/A` | Recurso interno - beziereliminatepoints | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bezierfill.svg` | `cmd/32/bezierfill.svg` | `N/A` | Recurso interno - bezierfill | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bezierinsert.svg` | `cmd/32/bezierinsert.svg` | `N/A` | Recurso interno - bezierinsert | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `beziermove.svg` | `cmd/32/beziermove.svg` | `N/A` | Recurso interno - beziermove | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `beziersmooth.svg` | `cmd/32/beziersmooth.svg` | `N/A` | Recurso interno - beziersmooth | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `beziersymmetric.svg` | `cmd/32/beziersymmetric.svg` | `N/A` | Recurso interno - beziersymmetric | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bi21301.svg` | `starmath/res/bi21301.svg` | `N/A` | Recurso interno - bi21301 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bi21302.svg` | `starmath/res/bi21302.svg` | `N/A` | Recurso interno - bi21302 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bi21303.svg` | `starmath/res/bi21303.svg` | `N/A` | Recurso interno - bi21303 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bi21304.svg` | `starmath/res/bi21304.svg` | `N/A` | Recurso interno - bi21304 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bi21305.svg` | `starmath/res/bi21305.svg` | `N/A` | Recurso interno - bi21305 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bi21306.svg` | `starmath/res/bi21306.svg` | `N/A` | Recurso interno - bi21306 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bi21307.svg` | `starmath/res/bi21307.svg` | `N/A` | Recurso interno - bi21307 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bi21308.svg` | `starmath/res/bi21308.svg` | `N/A` | Recurso interno - bi21308 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bi21309.svg` | `starmath/res/bi21309.svg` | `N/A` | Recurso interno - bi21309 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bi21310.svg` | `starmath/res/bi21310.svg` | `N/A` | Recurso interno - bi21310 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bi21311.svg` | `starmath/res/bi21311.svg` | `N/A` | Recurso interno - bi21311 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bi21312.svg` | `starmath/res/bi21312.svg` | `N/A` | Recurso interno - bi21312 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bi21313.svg` | `starmath/res/bi21313.svg` | `N/A` | Recurso interno - bi21313 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bi21314.svg` | `starmath/res/bi21314.svg` | `N/A` | Recurso interno - bi21314 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bi21315.svg` | `starmath/res/bi21315.svg` | `N/A` | Recurso interno - bi21315 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bi21316.svg` | `starmath/res/bi21316.svg` | `N/A` | Recurso interno - bi21316 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bi21322.svg` | `starmath/res/bi21322.svg` | `N/A` | Recurso interno - bi21322 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bi21323.svg` | `starmath/res/bi21323.svg` | `N/A` | Recurso interno - bi21323 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bi21324.svg` | `starmath/res/bi21324.svg` | `N/A` | Recurso interno - bi21324 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bi21325.svg` | `starmath/res/bi21325.svg` | `N/A` | Recurso interno - bi21325 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bi21326.svg` | `starmath/res/bi21326.svg` | `N/A` | Recurso interno - bi21326 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bi21327.svg` | `starmath/res/bi21327.svg` | `N/A` | Recurso interno - bi21327 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bi21328.svg` | `starmath/res/bi21328.svg` | `N/A` | Recurso interno - bi21328 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bi21329.svg` | `starmath/res/bi21329.svg` | `N/A` | Recurso interno - bi21329 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bi21330.svg` | `starmath/res/bi21330.svg` | `N/A` | Recurso interno - bi21330 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bi21331.svg` | `starmath/res/bi21331.svg` | `N/A` | Recurso interno - bi21331 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bi21332.svg` | `starmath/res/bi21332.svg` | `N/A` | Recurso interno - bi21332 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bi21333.svg` | `starmath/res/bi21333.svg` | `N/A` | Recurso interno - bi21333 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bi21334.svg` | `starmath/res/bi21334.svg` | `N/A` | Recurso interno - bi21334 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bibliographycomponent.svg` | `cmd/32/bibliographycomponent.svg` | `N/A` | Recurso interno - bibliographycomponent | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `blank.svg` | `svx/res/symphony/blank.svg` | `N/A` | Recurso interno - blank | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `blend3d.svg` | `svx/res/blend3d.svg` | `N/A` | Recurso interno - blend3d | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `block-selection.svg` | `svx/res/block-selection.svg` | `N/A` | Recurso interno - block-selection | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bmpmask.svg` | `cmd/32/bmpmask.svg` | `N/A` | Recurso interno - bmpmask | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bold.svg` | `cmd/32/bold.svg` | `N/A` | Recurso interno - bold | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bold.svg` | `cmd/32/de/bold.svg` | `N/A` | Recurso interno - bold | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bold.svg` | `cmd/32/es/bold.svg` | `N/A` | Recurso interno - bold | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bold.svg` | `cmd/32/fr/bold.svg` | `N/A` | Recurso interno - bold | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bold.svg` | `cmd/32/km/bold.svg` | `N/A` | Recurso interno - bold | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bold.svg` | `cmd/32/ko/bold.svg` | `N/A` | Recurso interno - bold | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bold.svg` | `cmd/32/nl/bold.svg` | `N/A` | Recurso interno - bold | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bold.svg` | `cmd/32/ru/bold.svg` | `N/A` | Recurso interno - bold | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bold.svg` | `cmd/32/sl/bold.svg` | `N/A` | Recurso interno - bold | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `border_cell_all_32.svg` | `svx/res/border_cell_all_32.svg` | `N/A` | Recurso interno - border_cell_all_32 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `border_cell_diag_32.svg` | `svx/res/border_cell_diag_32.svg` | `N/A` | Recurso interno - border_cell_diag_32 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `border_cell_l_32.svg` | `svx/res/border_cell_l_32.svg` | `N/A` | Recurso interno - border_cell_l_32 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `border_cell_lr_32.svg` | `svx/res/border_cell_lr_32.svg` | `N/A` | Recurso interno - border_cell_lr_32 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `border_cell_none_32.svg` | `svx/res/border_cell_none_32.svg` | `N/A` | Recurso interno - border_cell_none_32 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `border_cell_tb_32.svg` | `svx/res/border_cell_tb_32.svg` | `N/A` | Recurso interno - border_cell_tb_32 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `borderdialog.svg` | `cmd/32/borderdialog.svg` | `N/A` | Recurso interno - borderdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `break.svg` | `cmd/32/break.svg` | `N/A` | Recurso interno - break | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `brightlit_16.svg` | `svx/res/brightlit_16.svg` | `N/A` | Recurso interno - brightlit_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bringtofront.svg` | `cmd/32/bringtofront.svg` | `N/A` | Recurso interno - bringtofront | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `browseview.svg` | `cmd/32/browseview.svg` | `N/A` | Recurso interno - browseview | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bubble_52x60.svg` | `chart2/res/bubble_52x60.svg` | `N/A` | Recurso interno - bubble_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bullet.svg` | `cmd/32/bullet.svg` | `N/A` | Recurso interno - bullet | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bulletsandnumberingdialog.svg` | `cmd/32/bulletsandnumberingdialog.svg` | `N/A` | Recurso interno - bulletsandnumberingdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `bulletsandnumberingdialog.svg` | `cmd/rltb/32/bulletsandnumberingdialog.svg` | `N/A` | Recurso interno - bulletsandnumberingdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `calc128.svg` | `res/calc128.svg` | `N/A` | Recurso interno - calc128 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `calculate.svg` | `cmd/32/calculate.svg` | `N/A` | Recurso interno - calculate | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `calculator_red.svg` | `sc/res/calculator_red.svg` | `N/A` | Recurso interno - calculator_red | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `calloutshapes.cloud-callout.svg` | `cmd/32/calloutshapes.cloud-callout.svg` | `N/A` | Recurso interno - calloutshapes.cloud-callout | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `calloutshapes.line-callout-1.svg` | `cmd/32/calloutshapes.line-callout-1.svg` | `N/A` | Recurso interno - calloutshapes.line-callout-1 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `calloutshapes.line-callout-2.svg` | `cmd/32/calloutshapes.line-callout-2.svg` | `N/A` | Recurso interno - calloutshapes.line-callout-2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `calloutshapes.line-callout-3.svg` | `cmd/32/calloutshapes.line-callout-3.svg` | `N/A` | Recurso interno - calloutshapes.line-callout-3 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `calloutshapes.rectangular-callout.svg` | `cmd/32/calloutshapes.rectangular-callout.svg` | `N/A` | Recurso interno - calloutshapes.rectangular-callout | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `calloutshapes.round-callout.svg` | `cmd/32/calloutshapes.round-callout.svg` | `N/A` | Recurso interno - calloutshapes.round-callout | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `calloutshapes.svg` | `cmd/32/calloutshapes.svg` | `N/A` | Recurso interno - calloutshapes | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `cancel.svg` | `cmd/32/cancel.svg` | `N/A` | Recurso interno - cancel | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `capturepoint.svg` | `cmd/32/capturepoint.svg` | `N/A` | Recurso interno - capturepoint | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `caution_12.svg` | `desktop/res/caution_12.svg` | `N/A` | Recurso interno - caution_12 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `cd02.svg` | `svx/res/cd02.svg` | `N/A` | Recurso interno - cd02 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `certificate_16.svg` | `xmlsecurity/res/certificate_16.svg` | `N/A` | Recurso interno - certificate_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `certificate_40x56.svg` | `xmlsecurity/res/certificate_40x56.svg` | `N/A` | Recurso interno - certificate_40x56 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `chain.svg` | `vcl/res/chain.svg` | `N/A` | Recurso interno - chain | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `chain_not_allowed.svg` | `vcl/res/chain_not_allowed.svg` | `N/A` | Recurso interno - chain_not_allowed | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `chainframes.svg` | `cmd/32/chainframes.svg` | `N/A` | Recurso interno - chainframes | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `changebezier.svg` | `cmd/32/changebezier.svg` | `N/A` | Recurso interno - changebezier | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `changecasetolower.svg` | `cmd/32/changecasetolower.svg` | `N/A` | Recurso interno - changecasetolower | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `changecasetoupper.svg` | `cmd/32/changecasetoupper.svg` | `N/A` | Recurso interno - changecasetoupper | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `changedatabasefield.svg` | `cmd/32/changedatabasefield.svg` | `N/A` | Recurso interno - changedatabasefield | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `changepicture.svg` | `cmd/32/changepicture.svg` | `N/A` | Recurso interno - changepicture | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `changepolygon.svg` | `cmd/32/changepolygon.svg` | `N/A` | Recurso interno - changepolygon | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `chapternumberingdialog.svg` | `cmd/32/ar/chapternumberingdialog.svg` | `N/A` | Recurso interno - chapternumberingdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `chapternumberingdialog.svg` | `cmd/32/chapternumberingdialog.svg` | `N/A` | Recurso interno - chapternumberingdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `charfontname.svg` | `cmd/32/charfontname.svg` | `N/A` | Recurso interno - charfontname | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `charfontname.svg` | `cmd/32/ko/charfontname.svg` | `N/A` | Recurso interno - charfontname | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `charmapcontrol.svg` | `cmd/32/charmapcontrol.svg` | `N/A` | Recurso interno - charmapcontrol | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `chart.svg` | `sd/res/chart.svg` | `N/A` | Recurso interno - chart | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `chart.svg` | `vcl/res/chart.svg` | `N/A` | Recurso interno - chart | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `check1.svg` | `vcl/res/check1.svg` | `N/A` | Recurso interno - check1 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `check2.svg` | `vcl/res/check2.svg` | `N/A` | Recurso interno - check2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `check3.svg` | `vcl/res/check3.svg` | `N/A` | Recurso interno - check3 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `check4.svg` | `vcl/res/check4.svg` | `N/A` | Recurso interno - check4 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `check5.svg` | `vcl/res/check5.svg` | `N/A` | Recurso interno - check5 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `check6.svg` | `vcl/res/check6.svg` | `N/A` | Recurso interno - check6 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `check7.svg` | `vcl/res/check7.svg` | `N/A` | Recurso interno - check7 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `check8.svg` | `vcl/res/check8.svg` | `N/A` | Recurso interno - check8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `check9.svg` | `vcl/res/check9.svg` | `N/A` | Recurso interno - check9 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `checkbox.svg` | `cmd/32/checkbox.svg` | `N/A` | Recurso interno - checkbox | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `checkmono1.svg` | `vcl/res/checkmono1.svg` | `N/A` | Recurso interno - checkmono1 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `checkmono2.svg` | `vcl/res/checkmono2.svg` | `N/A` | Recurso interno - checkmono2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `checkmono3.svg` | `vcl/res/checkmono3.svg` | `N/A` | Recurso interno - checkmono3 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `checkmono4.svg` | `vcl/res/checkmono4.svg` | `N/A` | Recurso interno - checkmono4 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `checkmono5.svg` | `vcl/res/checkmono5.svg` | `N/A` | Recurso interno - checkmono5 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `checkmono6.svg` | `vcl/res/checkmono6.svg` | `N/A` | Recurso interno - checkmono6 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `checkmono7.svg` | `vcl/res/checkmono7.svg` | `N/A` | Recurso interno - checkmono7 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `checkmono8.svg` | `vcl/res/checkmono8.svg` | `N/A` | Recurso interno - checkmono8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `checkmono9.svg` | `vcl/res/checkmono9.svg` | `N/A` | Recurso interno - checkmono9 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `chevron.svg` | `sfx2/res/chevron.svg` | `N/A` | Recurso interno - chevron | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `choosecontrols.svg` | `cmd/32/choosecontrols.svg` | `N/A` | Recurso interno - choosecontrols | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `choosedesign.svg` | `cmd/32/choosedesign.svg` | `N/A` | Recurso interno - choosedesign | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `choosemacro.svg` | `cmd/32/choosemacro.svg` | `N/A` | Recurso interno - choosemacro | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `choosepolygon.svg` | `cmd/32/choosepolygon.svg` | `N/A` | Recurso interno - choosepolygon | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `circle.svg` | `cmd/32/circle.svg` | `N/A` | Recurso interno - circle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `circle_unfilled.svg` | `cmd/32/circle_unfilled.svg` | `N/A` | Recurso interno - circle_unfilled | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `circlearc.svg` | `cmd/32/circlearc.svg` | `N/A` | Recurso interno - circlearc | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `circlecut.svg` | `cmd/32/circlecut.svg` | `N/A` | Recurso interno - circlecut | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `circlecut_unfilled.svg` | `cmd/32/circlecut_unfilled.svg` | `N/A` | Recurso interno - circlecut_unfilled | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `circlepie.svg` | `cmd/32/circlepie.svg` | `N/A` | Recurso interno - circlepie | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `circlepie_unfilled.svg` | `cmd/32/circlepie_unfilled.svg` | `N/A` | Recurso interno - circlepie_unfilled | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `cleararrowdependents.svg` | `cmd/32/cleararrowdependents.svg` | `N/A` | Recurso interno - cleararrowdependents | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `cleararrowprecedents.svg` | `cmd/32/cleararrowprecedents.svg` | `N/A` | Recurso interno - cleararrowprecedents | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `cleararrows.svg` | `cmd/32/cleararrows.svg` | `N/A` | Recurso interno - cleararrows | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `click_16.svg` | `sd/res/click_16.svg` | `N/A` | Recurso interno - click_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `closedoc.svg` | `cmd/32/closedoc.svg` | `N/A` | Recurso interno - closedoc | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `closedoc.svg` | `vcl/res/closedoc.svg` | `N/A` | Recurso interno - closedoc | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `closemasterview.svg` | `cmd/32/closemasterview.svg` | `N/A` | Recurso interno - closemasterview | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `closepreview.svg` | `cmd/32/closepreview.svg` | `N/A` | Recurso interno - closepreview | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `closer.svg` | `svtools/res/closer.svg` | `N/A` | Recurso interno - closer | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `co21901.svg` | `starmath/res/co21901.svg` | `N/A` | Recurso interno - co21901 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `co21902.svg` | `starmath/res/co21902.svg` | `N/A` | Recurso interno - co21902 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `co21903.svg` | `starmath/res/co21903.svg` | `N/A` | Recurso interno - co21903 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `co21904.svg` | `starmath/res/co21904.svg` | `N/A` | Recurso interno - co21904 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `co21905.svg` | `starmath/res/co21905.svg` | `N/A` | Recurso interno - co21905 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `co21906.svg` | `starmath/res/co21906.svg` | `N/A` | Recurso interno - co21906 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `co21907.svg` | `starmath/res/co21907.svg` | `N/A` | Recurso interno - co21907 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `co21908.svg` | `starmath/res/co21908.svg` | `N/A` | Recurso interno - co21908 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `co21909.svg` | `starmath/res/co21909.svg` | `N/A` | Recurso interno - co21909 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `co21910.svg` | `starmath/res/co21910.svg` | `N/A` | Recurso interno - co21910 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `co21911.svg` | `starmath/res/co21911.svg` | `N/A` | Recurso interno - co21911 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `co21912.svg` | `starmath/res/co21912.svg` | `N/A` | Recurso interno - co21912 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `co21916.svg` | `starmath/res/co21916.svg` | `N/A` | Recurso interno - co21916 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `co21917.svg` | `starmath/res/co21917.svg` | `N/A` | Recurso interno - co21917 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `co21918.svg` | `starmath/res/co21918.svg` | `N/A` | Recurso interno - co21918 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `collate.svg` | `vcl/res/collate.svg` | `N/A` | Recurso interno - collate | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `color.svg` | `cmd/32/color.svg` | `N/A` | Recurso interno - color | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `color.svg` | `cmd/32/ko/color.svg` | `N/A` | Recurso interno - color | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `colorscaleformatdialog.svg` | `cmd/32/colorscaleformatdialog.svg` | `N/A` | Recurso interno - colorscaleformatdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `colorsettings.svg` | `cmd/32/colorsettings.svg` | `N/A` | Recurso interno - colorsettings | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `colorsliderleft.svg` | `res/colorsliderleft.svg` | `N/A` | Recurso interno - colorsliderleft | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `colorsliderright.svg` | `res/colorsliderright.svg` | `N/A` | Recurso interno - colorsliderright | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `column1_24x24.svg` | `sw/res/sidebar/pageproppanel/column1_24x24.svg` | `N/A` | Recurso interno - column1_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `column2_24x24.svg` | `sw/res/sidebar/pageproppanel/column2_24x24.svg` | `N/A` | Recurso interno - column2_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `column3_24x24.svg` | `sw/res/sidebar/pageproppanel/column3_24x24.svg` | `N/A` | Recurso interno - column3_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `column_L_1_24x24.svg` | `sw/res/sidebar/pageproppanel/column_L_1_24x24.svg` | `N/A` | Recurso interno - column_L_1_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `column_L_2_24x24.svg` | `sw/res/sidebar/pageproppanel/column_L_2_24x24.svg` | `N/A` | Recurso interno - column_L_2_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `column_L_3_24x24.svg` | `sw/res/sidebar/pageproppanel/column_L_3_24x24.svg` | `N/A` | Recurso interno - column_L_3_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `column_L_copy_24x24.svg` | `sw/res/sidebar/pageproppanel/column_L_copy_24x24.svg` | `N/A` | Recurso interno - column_L_copy_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `column_L_left_24x24.svg` | `sw/res/sidebar/pageproppanel/column_L_left_24x24.svg` | `N/A` | Recurso interno - column_L_left_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `column_L_right_24x24.svg` | `sw/res/sidebar/pageproppanel/column_L_right_24x24.svg` | `N/A` | Recurso interno - column_L_right_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `columncopy_24x24.svg` | `sw/res/sidebar/pageproppanel/columncopy_24x24.svg` | `N/A` | Recurso interno - columncopy_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `columnleft_24x24.svg` | `sw/res/sidebar/pageproppanel/columnleft_24x24.svg` | `N/A` | Recurso interno - columnleft_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `columnline_52x60.svg` | `chart2/res/columnline_52x60.svg` | `N/A` | Recurso interno - columnline_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `columnpercent3d_52x60.svg` | `chart2/res/columnpercent3d_52x60.svg` | `N/A` | Recurso interno - columnpercent3d_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `columnpercent_52x60.svg` | `chart2/res/columnpercent_52x60.svg` | `N/A` | Recurso interno - columnpercent_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `columnright_24x24.svg` | `sw/res/sidebar/pageproppanel/columnright_24x24.svg` | `N/A` | Recurso interno - columnright_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `columns3d_52x60.svg` | `chart2/res/columns3d_52x60.svg` | `N/A` | Recurso interno - columns3d_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `columns3ddeep_52x60.svg` | `chart2/res/columns3ddeep_52x60.svg` | `N/A` | Recurso interno - columns3ddeep_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `columns_52x60.svg` | `chart2/res/columns_52x60.svg` | `N/A` | Recurso interno - columns_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `columnstack3d_52x60.svg` | `chart2/res/columnstack3d_52x60.svg` | `N/A` | Recurso interno - columnstack3d_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `columnstack_52x60.svg` | `chart2/res/columnstack_52x60.svg` | `N/A` | Recurso interno - columnstack_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `columnstackline_52x60.svg` | `chart2/res/columnstackline_52x60.svg` | `N/A` | Recurso interno - columnstackline_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `combine.svg` | `cmd/32/combine.svg` | `N/A` | Recurso interno - combine | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `combobox.svg` | `cmd/32/combobox.svg` | `N/A` | Recurso interno - combobox | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `commentchangetracking.svg` | `cmd/32/commentchangetracking.svg` | `N/A` | Recurso interno - commentchangetracking | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `comparedocuments.svg` | `cmd/32/comparedocuments.svg` | `N/A` | Recurso interno - comparedocuments | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `compilebasic.svg` | `cmd/32/compilebasic.svg` | `N/A` | Recurso interno - compilebasic | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `component_16.svg` | `res/component_16.svg` | `N/A` | Recurso interno - component_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `compressgraphic.svg` | `cmd/32/compressgraphic.svg` | `N/A` | Recurso interno - compressgraphic | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `conddateformatdialog.svg` | `cmd/32/conddateformatdialog.svg` | `N/A` | Recurso interno - conddateformatdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `conditionalformatdialog.svg` | `cmd/32/conditionalformatdialog.svg` | `N/A` | Recurso interno - conditionalformatdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `cone.svg` | `cmd/32/cone.svg` | `N/A` | Recurso interno - cone | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `cone_52x60.svg` | `chart2/res/cone_52x60.svg` | `N/A` | Recurso interno - cone_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `conedeep_52x60.svg` | `chart2/res/conedeep_52x60.svg` | `N/A` | Recurso interno - conedeep_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `conehori_52x60.svg` | `chart2/res/conehori_52x60.svg` | `N/A` | Recurso interno - conehori_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `conehorideep_52x60.svg` | `chart2/res/conehorideep_52x60.svg` | `N/A` | Recurso interno - conehorideep_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `conehoripercent_52x60.svg` | `chart2/res/conehoripercent_52x60.svg` | `N/A` | Recurso interno - conehoripercent_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `conehoristack_52x60.svg` | `chart2/res/conehoristack_52x60.svg` | `N/A` | Recurso interno - conehoristack_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `conepercent_52x60.svg` | `chart2/res/conepercent_52x60.svg` | `N/A` | Recurso interno - conepercent_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `conestack_52x60.svg` | `chart2/res/conestack_52x60.svg` | `N/A` | Recurso interno - conestack_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `configuredialog.svg` | `cmd/32/configuredialog.svg` | `N/A` | Recurso interno - configuredialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `connect.svg` | `cmd/32/connect.svg` | `N/A` | Recurso interno - connect | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `connector.svg` | `cmd/32/connector.svg` | `N/A` | Recurso interno - connector | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `connectorarrowend.svg` | `cmd/32/connectorarrowend.svg` | `N/A` | Recurso interno - connectorarrowend | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `connectorarrows.svg` | `cmd/32/connectorarrows.svg` | `N/A` | Recurso interno - connectorarrows | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `connectorarrowstart.svg` | `cmd/32/connectorarrowstart.svg` | `N/A` | Recurso interno - connectorarrowstart | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `connectorcircleend.svg` | `cmd/32/connectorcircleend.svg` | `N/A` | Recurso interno - connectorcircleend | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `connectorcircles.svg` | `cmd/32/connectorcircles.svg` | `N/A` | Recurso interno - connectorcircles | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `connectorcirclestart.svg` | `cmd/32/connectorcirclestart.svg` | `N/A` | Recurso interno - connectorcirclestart | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `connectorcurve.svg` | `cmd/32/connectorcurve.svg` | `N/A` | Recurso interno - connectorcurve | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `connectorcurvearrowend.svg` | `cmd/32/connectorcurvearrowend.svg` | `N/A` | Recurso interno - connectorcurvearrowend | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `connectorcurvearrows.svg` | `cmd/32/connectorcurvearrows.svg` | `N/A` | Recurso interno - connectorcurvearrows | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `connectorcurvearrowstart.svg` | `cmd/32/connectorcurvearrowstart.svg` | `N/A` | Recurso interno - connectorcurvearrowstart | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `connectorcurvecircleend.svg` | `cmd/32/connectorcurvecircleend.svg` | `N/A` | Recurso interno - connectorcurvecircleend | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `connectorcurvecircles.svg` | `cmd/32/connectorcurvecircles.svg` | `N/A` | Recurso interno - connectorcurvecircles | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `connectorcurvecirclestart.svg` | `cmd/32/connectorcurvecirclestart.svg` | `N/A` | Recurso interno - connectorcurvecirclestart | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `connectorline.svg` | `cmd/32/connectorline.svg` | `N/A` | Recurso interno - connectorline | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `connectorlinearrowend.svg` | `cmd/32/connectorlinearrowend.svg` | `N/A` | Recurso interno - connectorlinearrowend | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `connectorlinearrows.svg` | `cmd/32/connectorlinearrows.svg` | `N/A` | Recurso interno - connectorlinearrows | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `connectorlinearrowstart.svg` | `cmd/32/connectorlinearrowstart.svg` | `N/A` | Recurso interno - connectorlinearrowstart | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `connectorlinecircleend.svg` | `cmd/32/connectorlinecircleend.svg` | `N/A` | Recurso interno - connectorlinecircleend | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `connectorlinecirclestart.svg` | `cmd/32/connectorlinecirclestart.svg` | `N/A` | Recurso interno - connectorlinecirclestart | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `connectorlines.svg` | `cmd/32/connectorlines.svg` | `N/A` | Recurso interno - connectorlines | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `connectorlinesarrowend.svg` | `cmd/32/connectorlinesarrowend.svg` | `N/A` | Recurso interno - connectorlinesarrowend | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `connectorlinesarrows.svg` | `cmd/32/connectorlinesarrows.svg` | `N/A` | Recurso interno - connectorlinesarrows | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `connectorlinesarrowstart.svg` | `cmd/32/connectorlinesarrowstart.svg` | `N/A` | Recurso interno - connectorlinesarrowstart | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `connectorlinescircleend.svg` | `cmd/32/connectorlinescircleend.svg` | `N/A` | Recurso interno - connectorlinescircleend | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `connectorlinescirclestart.svg` | `cmd/32/connectorlinescirclestart.svg` | `N/A` | Recurso interno - connectorlinescirclestart | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `continuenumbering.svg` | `cmd/32/ar/continuenumbering.svg` | `N/A` | Recurso interno - continuenumbering | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `continuenumbering.svg` | `cmd/32/continuenumbering.svg` | `N/A` | Recurso interno - continuenumbering | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `contourdialog.svg` | `cmd/32/contourdialog.svg` | `N/A` | Recurso interno - contourdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `controlcodes.svg` | `cmd/32/controlcodes.svg` | `N/A` | Recurso interno - controlcodes | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `controlproperties.svg` | `cmd/32/controlproperties.svg` | `N/A` | Recurso interno - controlproperties | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `convertinto3d.svg` | `cmd/32/convertinto3d.svg` | `N/A` | Recurso interno - convertinto3d | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `convertinto3dlathe.svg` | `cmd/32/convertinto3dlathe.svg` | `N/A` | Recurso interno - convertinto3dlathe | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `copy.svg` | `cmd/32/copy.svg` | `N/A` | Recurso interno - copy | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `copy_data.svg` | `vcl/res/copy_data.svg` | `N/A` | Recurso interno - copy_data | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `copy_data_link.svg` | `vcl/res/copy_data_link.svg` | `N/A` | Recurso interno - copy_data_link | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `copy_file.svg` | `vcl/res/copy_file.svg` | `N/A` | Recurso interno - copy_file | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `copy_file_link.svg` | `vcl/res/copy_file_link.svg` | `N/A` | Recurso interno - copy_file_link | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `copy_files.svg` | `vcl/res/copy_files.svg` | `N/A` | Recurso interno - copy_files | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `copyobjects.svg` | `cmd/32/copyobjects.svg` | `N/A` | Recurso interno - copyobjects | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `correlationcircle_52x60.svg` | `chart2/res/correlationcircle_52x60.svg` | `N/A` | Recurso interno - correlationcircle_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `crook.svg` | `vcl/res/crook.svg` | `N/A` | Recurso interno - crook | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `crookrotate.svg` | `cmd/32/crookrotate.svg` | `N/A` | Recurso interno - crookrotate | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `crookslant.svg` | `cmd/32/crookslant.svg` | `N/A` | Recurso interno - crookslant | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `crop.svg` | `cmd/32/crop.svg` | `N/A` | Recurso interno - crop | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `crop.svg` | `vcl/res/crop.svg` | `N/A` | Recurso interno - crop | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `cropmarkers.svg` | `svx/res/cropmarkers.svg` | `N/A` | Recurso interno - cropmarkers | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `cube.svg` | `cmd/32/cube.svg` | `N/A` | Recurso interno - cube | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `currencyfield.svg` | `cmd/32/currencyfield.svg` | `N/A` | Recurso interno - currencyfield | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `customshowdialog.svg` | `cmd/32/customshowdialog.svg` | `N/A` | Recurso interno - customshowdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `cut.svg` | `cmd/32/cut.svg` | `N/A` | Recurso interno - cut | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `cylinder.svg` | `cmd/32/cylinder.svg` | `N/A` | Recurso interno - cylinder | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `cylinder_52x60.svg` | `chart2/res/cylinder_52x60.svg` | `N/A` | Recurso interno - cylinder_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `cylinderdeep_52x60.svg` | `chart2/res/cylinderdeep_52x60.svg` | `N/A` | Recurso interno - cylinderdeep_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `cylinderhori_52x60.svg` | `chart2/res/cylinderhori_52x60.svg` | `N/A` | Recurso interno - cylinderhori_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `cylinderhorideep_52x60.svg` | `chart2/res/cylinderhorideep_52x60.svg` | `N/A` | Recurso interno - cylinderhorideep_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `cylinderhoriprocent_52x60.svg` | `chart2/res/cylinderhoriprocent_52x60.svg` | `N/A` | Recurso interno - cylinderhoriprocent_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `cylinderhoristack_52x60.svg` | `chart2/res/cylinderhoristack_52x60.svg` | `N/A` | Recurso interno - cylinderhoristack_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `cylinderpercent_52x60.svg` | `chart2/res/cylinderpercent_52x60.svg` | `N/A` | Recurso interno - cylinderpercent_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `cylinderstack_52x60.svg` | `chart2/res/cylinderstack_52x60.svg` | `N/A` | Recurso interno - cylinderstack_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `cyramid.svg` | `cmd/32/cyramid.svg` | `N/A` | Recurso interno - cyramid | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `da01.svg` | `res/da01.svg` | `N/A` | Recurso interno - da01 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `da02.svg` | `res/da02.svg` | `N/A` | Recurso interno - da02 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `da03.svg` | `res/da03.svg` | `N/A` | Recurso interno - da03 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `da04.svg` | `res/da04.svg` | `N/A` | Recurso interno - da04 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `da05.svg` | `res/da05.svg` | `N/A` | Recurso interno - da05 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `da06.svg` | `res/da06.svg` | `N/A` | Recurso interno - da06 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dataarearefresh.svg` | `cmd/32/dataarearefresh.svg` | `N/A` | Recurso interno - dataarearefresh | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `databarformatdialog.svg` | `cmd/32/databarformatdialog.svg` | `N/A` | Recurso interno - databarformatdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dataconsolidate.svg` | `cmd/32/dataconsolidate.svg` | `N/A` | Recurso interno - dataconsolidate | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `datadatapilotrun.svg` | `cmd/32/datadatapilotrun.svg` | `N/A` | Recurso interno - datadatapilotrun | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dataeditor_icon05.svg` | `chart2/res/dataeditor_icon05.svg` | `N/A` | Recurso interno - dataeditor_icon05 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dataeditor_icon06.svg` | `chart2/res/dataeditor_icon06.svg` | `N/A` | Recurso interno - dataeditor_icon06 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dataeditor_icon07.svg` | `chart2/res/dataeditor_icon07.svg` | `N/A` | Recurso interno - dataeditor_icon07 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dataeditor_icon08.svg` | `chart2/res/dataeditor_icon08.svg` | `N/A` | Recurso interno - dataeditor_icon08 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dataeditor_icon09.svg` | `chart2/res/dataeditor_icon09.svg` | `N/A` | Recurso interno - dataeditor_icon09 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `datafilterautofilter.svg` | `cmd/32/datafilterautofilter.svg` | `N/A` | Recurso interno - datafilterautofilter | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `datafilterspecialfilter.svg` | `cmd/32/datafilterspecialfilter.svg` | `N/A` | Recurso interno - datafilterspecialfilter | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `datafilterstandardfilter.svg` | `cmd/32/datafilterstandardfilter.svg` | `N/A` | Recurso interno - datafilterstandardfilter | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dataimport.svg` | `cmd/32/dataimport.svg` | `N/A` | Recurso interno - dataimport | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dataincolumns.svg` | `cmd/32/dataincolumns.svg` | `N/A` | Recurso interno - dataincolumns | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `datainrows.svg` | `cmd/32/datainrows.svg` | `N/A` | Recurso interno - datainrows | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dataprovider.svg` | `cmd/32/dataprovider.svg` | `N/A` | Recurso interno - dataprovider | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dataproviderrefresh.svg` | `cmd/32/dataproviderrefresh.svg` | `N/A` | Recurso interno - dataproviderrefresh | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dataranges.svg` | `cmd/32/dataranges.svg` | `N/A` | Recurso interno - dataranges | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `datasort.svg` | `cmd/32/datasort.svg` | `N/A` | Recurso interno - datasort | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `datasort.svg` | `cmd/32/ko/datasort.svg` | `N/A` | Recurso interno - datasort | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `datastreams.svg` | `cmd/32/datastreams.svg` | `N/A` | Recurso interno - datastreams | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `datasubtotals.svg` | `cmd/32/datasubtotals.svg` | `N/A` | Recurso interno - datasubtotals | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `datefield.svg` | `cmd/32/datefield.svg` | `N/A` | Recurso interno - datefield | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbaddrelation.svg` | `cmd/32/dbaddrelation.svg` | `N/A` | Recurso interno - dbaddrelation | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbchangedesignmode.svg` | `cmd/32/dbchangedesignmode.svg` | `N/A` | Recurso interno - dbchangedesignmode | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbclearquery.svg` | `cmd/32/dbclearquery.svg` | `N/A` | Recurso interno - dbclearquery | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbdistinctvalues.svg` | `cmd/32/dbdistinctvalues.svg` | `N/A` | Recurso interno - dbdistinctvalues | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbformdelete.svg` | `cmd/32/dbformdelete.svg` | `N/A` | Recurso interno - dbformdelete | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbformedit.svg` | `cmd/32/dbformedit.svg` | `N/A` | Recurso interno - dbformedit | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbformopen.svg` | `cmd/32/dbformopen.svg` | `N/A` | Recurso interno - dbformopen | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbformrename.svg` | `cmd/32/dbformrename.svg` | `N/A` | Recurso interno - dbformrename | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbindexdesign.svg` | `cmd/32/dbindexdesign.svg` | `N/A` | Recurso interno - dbindexdesign | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbnewform.svg` | `cmd/32/dbnewform.svg` | `N/A` | Recurso interno - dbnewform | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbnewformautopilot.svg` | `cmd/32/dbnewformautopilot.svg` | `N/A` | Recurso interno - dbnewformautopilot | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbnewquery.svg` | `cmd/32/dbnewquery.svg` | `N/A` | Recurso interno - dbnewquery | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbnewqueryautopilot.svg` | `cmd/32/dbnewqueryautopilot.svg` | `N/A` | Recurso interno - dbnewqueryautopilot | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbnewquerysql.svg` | `cmd/32/dbnewquerysql.svg` | `N/A` | Recurso interno - dbnewquerysql | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbnewreport.svg` | `cmd/32/dbnewreport.svg` | `N/A` | Recurso interno - dbnewreport | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbnewreportautopilot.svg` | `cmd/32/dbnewreportautopilot.svg` | `N/A` | Recurso interno - dbnewreportautopilot | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbnewtable.svg` | `cmd/32/dbnewtable.svg` | `N/A` | Recurso interno - dbnewtable | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbnewtableautopilot.svg` | `cmd/32/dbnewtableautopilot.svg` | `N/A` | Recurso interno - dbnewtableautopilot | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbnewview.svg` | `cmd/32/dbnewview.svg` | `N/A` | Recurso interno - dbnewview | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbnewviewsql.svg` | `cmd/32/dbnewviewsql.svg` | `N/A` | Recurso interno - dbnewviewsql | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbquerydelete.svg` | `cmd/32/dbquerydelete.svg` | `N/A` | Recurso interno - dbquerydelete | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbqueryedit.svg` | `cmd/32/dbqueryedit.svg` | `N/A` | Recurso interno - dbqueryedit | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbqueryopen.svg` | `cmd/32/dbqueryopen.svg` | `N/A` | Recurso interno - dbqueryopen | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbquerypropertiesdialog.svg` | `cmd/32/dbquerypropertiesdialog.svg` | `N/A` | Recurso interno - dbquerypropertiesdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbqueryrename.svg` | `cmd/32/dbqueryrename.svg` | `N/A` | Recurso interno - dbqueryrename | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbrelationdesign.svg` | `cmd/32/dbrelationdesign.svg` | `N/A` | Recurso interno - dbrelationdesign | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbreportdelete.svg` | `cmd/32/dbreportdelete.svg` | `N/A` | Recurso interno - dbreportdelete | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbreportedit.svg` | `cmd/32/dbreportedit.svg` | `N/A` | Recurso interno - dbreportedit | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbreportopen.svg` | `cmd/32/dbreportopen.svg` | `N/A` | Recurso interno - dbreportopen | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbreportrename.svg` | `cmd/32/dbreportrename.svg` | `N/A` | Recurso interno - dbreportrename | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbsortingandgrouping.svg` | `cmd/32/dbsortingandgrouping.svg` | `N/A` | Recurso interno - dbsortingandgrouping | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbtabledelete.svg` | `cmd/32/dbtabledelete.svg` | `N/A` | Recurso interno - dbtabledelete | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbtableedit.svg` | `cmd/32/dbtableedit.svg` | `N/A` | Recurso interno - dbtableedit | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbtableopen.svg` | `cmd/32/dbtableopen.svg` | `N/A` | Recurso interno - dbtableopen | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbtablerename.svg` | `cmd/32/dbtablerename.svg` | `N/A` | Recurso interno - dbtablerename | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbviewaliases.svg` | `cmd/32/dbviewaliases.svg` | `N/A` | Recurso interno - dbviewaliases | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbviewforms.svg` | `cmd/32/dbviewforms.svg` | `N/A` | Recurso interno - dbviewforms | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbviewfunctions.svg` | `cmd/32/dbviewfunctions.svg` | `N/A` | Recurso interno - dbviewfunctions | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbviewqueries.svg` | `cmd/32/dbviewqueries.svg` | `N/A` | Recurso interno - dbviewqueries | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbviewreports.svg` | `cmd/32/dbviewreports.svg` | `N/A` | Recurso interno - dbviewreports | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbviewtablenames.svg` | `cmd/32/dbviewtablenames.svg` | `N/A` | Recurso interno - dbviewtablenames | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dbviewtables.svg` | `cmd/32/dbviewtables.svg` | `N/A` | Recurso interno - dbviewtables | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `decrementindent.svg` | `cmd/32/decrementindent.svg` | `N/A` | Recurso interno - decrementindent | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `decrementlevel.svg` | `cmd/32/decrementlevel.svg` | `N/A` | Recurso interno - decrementlevel | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `decrementsublevels.svg` | `cmd/32/decrementsublevels.svg` | `N/A` | Recurso interno - decrementsublevels | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `defaultbullet.svg` | `cmd/32/defaultbullet.svg` | `N/A` | Recurso interno - defaultbullet | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `defaultbullet.svg` | `cmd/rltb/32/defaultbullet.svg` | `N/A` | Recurso interno - defaultbullet | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `defaultcharstyle.svg` | `cmd/32/defaultcharstyle.svg` | `N/A` | Recurso interno - defaultcharstyle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `defaultnumbering.svg` | `cmd/32/defaultnumbering.svg` | `N/A` | Recurso interno - defaultnumbering | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `defaultnumbering.svg` | `cmd/rltb/32/defaultnumbering.svg` | `N/A` | Recurso interno - defaultnumbering | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `definedbname.svg` | `cmd/32/definedbname.svg` | `N/A` | Recurso interno - definedbname | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `definename.svg` | `cmd/32/definename.svg` | `N/A` | Recurso interno - definename | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `defineprintarea.svg` | `cmd/32/defineprintarea.svg` | `N/A` | Recurso interno - defineprintarea | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `del1bmp.svg` | `sd/res/del1bmp.svg` | `N/A` | Recurso interno - del1bmp | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `delall.svg` | `sd/res/delall.svg` | `N/A` | Recurso interno - delall | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `delete.svg` | `cmd/32/delete.svg` | `N/A` | Recurso interno - delete | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `deleteallannotation.svg` | `cmd/32/deleteallannotation.svg` | `N/A` | Recurso interno - deleteallannotation | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `deleteallbreaks.svg` | `cmd/32/deleteallbreaks.svg` | `N/A` | Recurso interno - deleteallbreaks | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `deleteannotation.svg` | `cmd/32/deleteannotation.svg` | `N/A` | Recurso interno - deleteannotation | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `deletecell.svg` | `cmd/32/deletecell.svg` | `N/A` | Recurso interno - deletecell | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `deletecolumns.svg` | `cmd/32/deletecolumns.svg` | `N/A` | Recurso interno - deletecolumns | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `deletemasterpage.svg` | `cmd/32/deletemasterpage.svg` | `N/A` | Recurso interno - deletemasterpage | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `deletepage.svg` | `cmd/32/deletepage.svg` | `N/A` | Recurso interno - deletepage | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `deletepivottable.svg` | `cmd/32/deletepivottable.svg` | `N/A` | Recurso interno - deletepivottable | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `deleteprintarea.svg` | `cmd/32/deleteprintarea.svg` | `N/A` | Recurso interno - deleteprintarea | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `deleterecord.svg` | `cmd/32/ar/deleterecord.svg` | `N/A` | Recurso interno - deleterecord | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `deleterecord.svg` | `cmd/32/deleterecord.svg` | `N/A` | Recurso interno - deleterecord | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `deleterows.svg` | `cmd/32/deleterows.svg` | `N/A` | Recurso interno - deleterows | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `deleteslide.svg` | `cmd/32/deleteslide.svg` | `N/A` | Recurso interno - deleteslide | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `deletetable.svg` | `cmd/32/deletetable.svg` | `N/A` | Recurso interno - deletetable | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `designerdialog.svg` | `cmd/32/designerdialog.svg` | `N/A` | Recurso interno - designerdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `designerdialog.svg` | `cmd/32/ko/designerdialog.svg` | `N/A` | Recurso interno - designerdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `detective.svg` | `vcl/res/detective.svg` | `N/A` | Recurso interno - detective | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `developmenttoolsdockingwindow.svg` | `cmd/32/developmenttoolsdockingwindow.svg` | `N/A` | Recurso interno - developmenttoolsdockingwindow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dia.svg` | `cmd/32/dia.svg` | `N/A` | Recurso interno - dia | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `diaeffect.svg` | `cmd/32/diaeffect.svg` | `N/A` | Recurso interno - diaeffect | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `diagramarea.svg` | `cmd/32/diagramarea.svg` | `N/A` | Recurso interno - diagramarea | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `diagramaxis.svg` | `cmd/32/diagramaxis.svg` | `N/A` | Recurso interno - diagramaxis | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `diagramaxisx.svg` | `cmd/32/diagramaxisx.svg` | `N/A` | Recurso interno - diagramaxisx | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `diagramaxisxyz.svg` | `cmd/32/diagramaxisxyz.svg` | `N/A` | Recurso interno - diagramaxisxyz | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `diagramaxisy.svg` | `cmd/32/diagramaxisy.svg` | `N/A` | Recurso interno - diagramaxisy | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `diagramaxisz.svg` | `cmd/32/diagramaxisz.svg` | `N/A` | Recurso interno - diagramaxisz | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `diagramdata.svg` | `cmd/32/diagramdata.svg` | `N/A` | Recurso interno - diagramdata | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `diagramtype.svg` | `cmd/32/diagramtype.svg` | `N/A` | Recurso interno - diagramtype | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `diagramwall.svg` | `cmd/32/diagramwall.svg` | `N/A` | Recurso interno - diagramwall | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dialogfolder_16.svg` | `res/dialogfolder_16.svg` | `N/A` | Recurso interno - dialogfolder_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dialogfoldernot_16.svg` | `res/dialogfoldernot_16.svg` | `N/A` | Recurso interno - dialogfoldernot_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `diamode.svg` | `cmd/32/diamode.svg` | `N/A` | Recurso interno - diamode | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `diaspeed.svg` | `cmd/32/diaspeed.svg` | `N/A` | Recurso interno - diaspeed | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `diatime.svg` | `cmd/32/diatime.svg` | `N/A` | Recurso interno - diatime | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dimlit_16.svg` | `svx/res/dimlit_16.svg` | `N/A` | Recurso interno - dimlit_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `directioneast_22.svg` | `svx/res/directioneast_22.svg` | `N/A` | Recurso interno - directioneast_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `directionnorth_22.svg` | `svx/res/directionnorth_22.svg` | `N/A` | Recurso interno - directionnorth_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `directionnortheast_22.svg` | `svx/res/directionnortheast_22.svg` | `N/A` | Recurso interno - directionnortheast_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `directionnorthwest_22.svg` | `svx/res/directionnorthwest_22.svg` | `N/A` | Recurso interno - directionnorthwest_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `directionsouth_22.svg` | `svx/res/directionsouth_22.svg` | `N/A` | Recurso interno - directionsouth_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `directionsoutheast_22.svg` | `svx/res/directionsoutheast_22.svg` | `N/A` | Recurso interno - directionsoutheast_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `directionsouthwest_22.svg` | `svx/res/directionsouthwest_22.svg` | `N/A` | Recurso interno - directionsouthwest_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `directionstraight_22.svg` | `svx/res/directionstraight_22.svg` | `N/A` | Recurso interno - directionstraight_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `directionwest_22.svg` | `svx/res/directionwest_22.svg` | `N/A` | Recurso interno - directionwest_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dismantle.svg` | `cmd/32/dismantle.svg` | `N/A` | Recurso interno - dismantle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `displaymasterbackground.svg` | `cmd/32/displaymasterbackground.svg` | `N/A` | Recurso interno - displaymasterbackground | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `displaymasterobjects.svg` | `cmd/32/displaymasterobjects.svg` | `N/A` | Recurso interno - displaymasterobjects | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `displaymode.svg` | `cmd/32/displaymode.svg` | `N/A` | Recurso interno - displaymode | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dist101.svg` | `starmath/res/dist101.svg` | `N/A` | Recurso interno - dist101 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dist102.svg` | `starmath/res/dist102.svg` | `N/A` | Recurso interno - dist102 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dist103.svg` | `starmath/res/dist103.svg` | `N/A` | Recurso interno - dist103 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dist104.svg` | `starmath/res/dist104.svg` | `N/A` | Recurso interno - dist104 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dist11.svg` | `starmath/res/dist11.svg` | `N/A` | Recurso interno - dist11 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dist12.svg` | `starmath/res/dist12.svg` | `N/A` | Recurso interno - dist12 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dist13.svg` | `starmath/res/dist13.svg` | `N/A` | Recurso interno - dist13 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dist21.svg` | `starmath/res/dist21.svg` | `N/A` | Recurso interno - dist21 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dist22.svg` | `starmath/res/dist22.svg` | `N/A` | Recurso interno - dist22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dist31.svg` | `starmath/res/dist31.svg` | `N/A` | Recurso interno - dist31 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dist32.svg` | `starmath/res/dist32.svg` | `N/A` | Recurso interno - dist32 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dist41.svg` | `starmath/res/dist41.svg` | `N/A` | Recurso interno - dist41 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dist42.svg` | `starmath/res/dist42.svg` | `N/A` | Recurso interno - dist42 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dist51.svg` | `starmath/res/dist51.svg` | `N/A` | Recurso interno - dist51 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dist52.svg` | `starmath/res/dist52.svg` | `N/A` | Recurso interno - dist52 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dist61.svg` | `starmath/res/dist61.svg` | `N/A` | Recurso interno - dist61 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dist62.svg` | `starmath/res/dist62.svg` | `N/A` | Recurso interno - dist62 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dist71.svg` | `starmath/res/dist71.svg` | `N/A` | Recurso interno - dist71 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dist72.svg` | `starmath/res/dist72.svg` | `N/A` | Recurso interno - dist72 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dist81.svg` | `starmath/res/dist81.svg` | `N/A` | Recurso interno - dist81 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dist82.svg` | `starmath/res/dist82.svg` | `N/A` | Recurso interno - dist82 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dist91.svg` | `starmath/res/dist91.svg` | `N/A` | Recurso interno - dist91 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dist92.svg` | `starmath/res/dist92.svg` | `N/A` | Recurso interno - dist92 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `distributecolumns.svg` | `cmd/32/distributecolumns.svg` | `N/A` | Recurso interno - distributecolumns | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `distributehorzcenter.svg` | `cmd/32/distributehorzcenter.svg` | `N/A` | Recurso interno - distributehorzcenter | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `distributehorzdistance.svg` | `cmd/32/distributehorzdistance.svg` | `N/A` | Recurso interno - distributehorzdistance | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `distributehorzleft.svg` | `cmd/32/distributehorzleft.svg` | `N/A` | Recurso interno - distributehorzleft | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `distributehorzright.svg` | `cmd/32/distributehorzright.svg` | `N/A` | Recurso interno - distributehorzright | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `distributerows.svg` | `cmd/32/distributerows.svg` | `N/A` | Recurso interno - distributerows | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `distributeselection.svg` | `cmd/32/distributeselection.svg` | `N/A` | Recurso interno - distributeselection | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `distributevertbottom.svg` | `cmd/32/distributevertbottom.svg` | `N/A` | Recurso interno - distributevertbottom | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `distributevertcenter.svg` | `cmd/32/distributevertcenter.svg` | `N/A` | Recurso interno - distributevertcenter | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `distributevertdistance.svg` | `cmd/32/distributevertdistance.svg` | `N/A` | Recurso interno - distributevertdistance | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `distributeverttop.svg` | `cmd/32/distributeverttop.svg` | `N/A` | Recurso interno - distributeverttop | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `doc_modified_feedback.svg` | `svx/res/doc_modified_feedback.svg` | `N/A` | Recurso interno - doc_modified_feedback | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `doc_modified_no.svg` | `svx/res/doc_modified_no.svg` | `N/A` | Recurso interno - doc_modified_no | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `doc_modified_yes.svg` | `svx/res/doc_modified_yes.svg` | `N/A` | Recurso interno - doc_modified_yes | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `docclose.svg` | `sd/res/docclose.svg` | `N/A` | Recurso interno - docclose | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `docopen.svg` | `sd/res/docopen.svg` | `N/A` | Recurso interno - docopen | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `doctext.svg` | `sd/res/doctext.svg` | `N/A` | Recurso interno - doctext | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `documentsizeA3_24x24.svg` | `sw/res/sidebar/pageproppanel/documentsizeA3_24x24.svg` | `N/A` | Recurso interno - documentsizeA3_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `documentsizeA4_24x24.svg` | `sw/res/sidebar/pageproppanel/documentsizeA4_24x24.svg` | `N/A` | Recurso interno - documentsizeA4_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `documentsizeA5_24x24.svg` | `sw/res/sidebar/pageproppanel/documentsizeA5_24x24.svg` | `N/A` | Recurso interno - documentsizeA5_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `documentsizeB4_24x24.svg` | `sw/res/sidebar/pageproppanel/documentsizeB4_24x24.svg` | `N/A` | Recurso interno - documentsizeB4_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `documentsizeB5_24x24.svg` | `sw/res/sidebar/pageproppanel/documentsizeB5_24x24.svg` | `N/A` | Recurso interno - documentsizeB5_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `documentsizeC5_24x24.svg` | `sw/res/sidebar/pageproppanel/documentsizeC5_24x24.svg` | `N/A` | Recurso interno - documentsizeC5_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `documentsize_L_A3_24x24.svg` | `sw/res/sidebar/pageproppanel/documentsize_L_A3_24x24.svg` | `N/A` | Recurso interno - documentsize_L_A3_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `documentsize_L_A4_24x24.svg` | `sw/res/sidebar/pageproppanel/documentsize_L_A4_24x24.svg` | `N/A` | Recurso interno - documentsize_L_A4_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `documentsize_L_A5_24x24.svg` | `sw/res/sidebar/pageproppanel/documentsize_L_A5_24x24.svg` | `N/A` | Recurso interno - documentsize_L_A5_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `documentsize_L_B4_24x24.svg` | `sw/res/sidebar/pageproppanel/documentsize_L_B4_24x24.svg` | `N/A` | Recurso interno - documentsize_L_B4_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `documentsize_L_B5_24x24.svg` | `sw/res/sidebar/pageproppanel/documentsize_L_B5_24x24.svg` | `N/A` | Recurso interno - documentsize_L_B5_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `documentsize_L_C5_24x24.svg` | `sw/res/sidebar/pageproppanel/documentsize_L_C5_24x24.svg` | `N/A` | Recurso interno - documentsize_L_C5_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `documentsize_L_copy_24x24.svg` | `sw/res/sidebar/pageproppanel/documentsize_L_copy_24x24.svg` | `N/A` | Recurso interno - documentsize_L_copy_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `documentsizecopy_24x24.svg` | `sw/res/sidebar/pageproppanel/documentsizecopy_24x24.svg` | `N/A` | Recurso interno - documentsizecopy_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `donut3d_52x60.svg` | `chart2/res/donut3d_52x60.svg` | `N/A` | Recurso interno - donut3d_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `donut3dexploded_52x60.svg` | `chart2/res/donut3dexploded_52x60.svg` | `N/A` | Recurso interno - donut3dexploded_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `donut_52x60.svg` | `chart2/res/donut_52x60.svg` | `N/A` | Recurso interno - donut_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `donutexploded_52x60.svg` | `chart2/res/donutexploded_52x60.svg` | `N/A` | Recurso interno - donutexploded_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `doubleclicktextedit.svg` | `cmd/32/doubleclicktextedit.svg` | `N/A` | Recurso interno - doubleclicktextedit | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `doublepage.svg` | `sw/res/doublepage.svg` | `N/A` | Recurso interno - doublepage | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `doublepage_a.svg` | `sw/res/doublepage_a.svg` | `N/A` | Recurso interno - doublepage_a | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `doublesi.svg` | `svx/res/doublesi.svg` | `N/A` | Recurso interno - doublesi | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `downsearch.svg` | `cmd/32/downsearch.svg` | `N/A` | Recurso interno - downsearch | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `draw128.svg` | `res/draw128.svg` | `N/A` | Recurso interno - draw128 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `draw_arc.svg` | `vcl/res/draw_arc.svg` | `N/A` | Recurso interno - draw_arc | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `draw_bezier.svg` | `vcl/res/draw_bezier.svg` | `N/A` | Recurso interno - draw_bezier | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `draw_caption.svg` | `vcl/res/draw_caption.svg` | `N/A` | Recurso interno - draw_caption | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `draw_circle_cut.svg` | `vcl/res/draw_circle_cut.svg` | `N/A` | Recurso interno - draw_circle_cut | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `draw_connect.svg` | `vcl/res/draw_connect.svg` | `N/A` | Recurso interno - draw_connect | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `draw_ellipse.svg` | `vcl/res/draw_ellipse.svg` | `N/A` | Recurso interno - draw_ellipse | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `draw_freehand.svg` | `vcl/res/draw_freehand.svg` | `N/A` | Recurso interno - draw_freehand | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `draw_line.svg` | `vcl/res/draw_line.svg` | `N/A` | Recurso interno - draw_line | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `draw_pie.svg` | `vcl/res/draw_pie.svg` | `N/A` | Recurso interno - draw_pie | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `draw_polygon.svg` | `vcl/res/draw_polygon.svg` | `N/A` | Recurso interno - draw_polygon | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `draw_rect.svg` | `vcl/res/draw_rect.svg` | `N/A` | Recurso interno - draw_rect | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `draw_text.svg` | `vcl/res/draw_text.svg` | `N/A` | Recurso interno - draw_text | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `drawcaption.svg` | `cmd/32/drawcaption.svg` | `N/A` | Recurso interno - drawcaption | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `drawchart.svg` | `cmd/32/drawchart.svg` | `N/A` | Recurso interno - drawchart | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dsbformletter.svg` | `cmd/32/dsbformletter.svg` | `N/A` | Recurso interno - dsbformletter | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dsbinsertcontent.svg` | `cmd/32/dsbinsertcontent.svg` | `N/A` | Recurso interno - dsbinsertcontent | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `dsbrowserexplorer.svg` | `cmd/32/dsbrowserexplorer.svg` | `N/A` | Recurso interno - dsbrowserexplorer | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `duplicatepage.svg` | `cmd/32/duplicatepage.svg` | `N/A` | Recurso interno - duplicatepage | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `duplicatesheet.svg` | `cmd/32/duplicatesheet.svg` | `N/A` | Recurso interno - duplicatesheet | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `duplicateslide.svg` | `cmd/32/duplicateslide.svg` | `N/A` | Recurso interno - duplicateslide | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ed01.svg` | `svtools/res/ed01.svg` | `N/A` | Recurso interno - ed01 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ed02.svg` | `svtools/res/ed02.svg` | `N/A` | Recurso interno - ed02 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ed03.svg` | `svtools/res/ed03.svg` | `N/A` | Recurso interno - ed03 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ed04.svg` | `svtools/res/ed04.svg` | `N/A` | Recurso interno - ed04 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ed05.svg` | `svtools/res/ed05.svg` | `N/A` | Recurso interno - ed05 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ed07.svg` | `svtools/res/ed07.svg` | `N/A` | Recurso interno - ed07 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ed08.svg` | `svtools/res/ed08.svg` | `N/A` | Recurso interno - ed08 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ed09.svg` | `svtools/res/ed09.svg` | `N/A` | Recurso interno - ed09 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `edit.svg` | `cmd/32/edit.svg` | `N/A` | Recurso interno - edit | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `editannotation.svg` | `cmd/32/editannotation.svg` | `N/A` | Recurso interno - editannotation | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `editcurindex.svg` | `cmd/32/editcurindex.svg` | `N/A` | Recurso interno - editcurindex | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `editdoc.svg` | `cmd/32/editdoc.svg` | `N/A` | Recurso interno - editdoc | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `editframeset.svg` | `cmd/32/editframeset.svg` | `N/A` | Recurso interno - editframeset | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `editglossary.svg` | `cmd/32/editglossary.svg` | `N/A` | Recurso interno - editglossary | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `editheaderandfooter.svg` | `cmd/32/editheaderandfooter.svg` | `N/A` | Recurso interno - editheaderandfooter | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `editprintarea.svg` | `cmd/32/editprintarea.svg` | `N/A` | Recurso interno - editprintarea | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `editstyle.svg` | `cmd/32/editstyle.svg` | `N/A` | Recurso interno - editstyle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `editstyle.svg` | `cmd/32/ko/editstyle.svg` | `N/A` | Recurso interno - editstyle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `effect_16.svg` | `sd/res/effect_16.svg` | `N/A` | Recurso interno - effect_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `effectfade_16.svg` | `sd/res/effectfade_16.svg` | `N/A` | Recurso interno - effectfade_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `effectole_16.svg` | `sd/res/effectole_16.svg` | `N/A` | Recurso interno - effectole_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `effectpath_16.svg` | `sd/res/effectpath_16.svg` | `N/A` | Recurso interno - effectpath_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `effectshape_16.svg` | `sd/res/effectshape_16.svg` | `N/A` | Recurso interno - effectshape_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ellipse.svg` | `cmd/32/ellipse.svg` | `N/A` | Recurso interno - ellipse | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ellipse_unfilled.svg` | `cmd/32/ellipse_unfilled.svg` | `N/A` | Recurso interno - ellipse_unfilled | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ellipsecut.svg` | `cmd/32/ellipsecut.svg` | `N/A` | Recurso interno - ellipsecut | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ellipsecut_unfilled.svg` | `cmd/32/ellipsecut_unfilled.svg` | `N/A` | Recurso interno - ellipsecut_unfilled | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ellipsoid.svg` | `svx/res/symphony/ellipsoid.svg` | `N/A` | Recurso interno - ellipsoid | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `emphasischarstyle.svg` | `cmd/32/emphasischarstyle.svg` | `N/A` | Recurso interno - emphasischarstyle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `emptypage.svg` | `sw/res/emptypage.svg` | `N/A` | Recurso interno - emptypage | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `emptypage_a.svg` | `sw/res/emptypage_a.svg` | `N/A` | Recurso interno - emptypage_a | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `entergroup.svg` | `cmd/32/entergroup.svg` | `N/A` | Recurso interno - entergroup | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `entirecell.svg` | `cmd/32/entirecell.svg` | `N/A` | Recurso interno - entirecell | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `entirecolumn.svg` | `cmd/32/entirecolumn.svg` | `N/A` | Recurso interno - entirecolumn | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `entirerow.svg` | `cmd/32/entirerow.svg` | `N/A` | Recurso interno - entirerow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `envhc_l.svg` | `sw/res/envhc_l.svg` | `N/A` | Recurso interno - envhc_l | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `envhc_u.svg` | `sw/res/envhc_u.svg` | `N/A` | Recurso interno - envhc_u | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `envhl_l.svg` | `sw/res/envhl_l.svg` | `N/A` | Recurso interno - envhl_l | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `envhl_u.svg` | `sw/res/envhl_u.svg` | `N/A` | Recurso interno - envhl_u | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `envhr_l.svg` | `sw/res/envhr_l.svg` | `N/A` | Recurso interno - envhr_l | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `envhr_u.svg` | `sw/res/envhr_u.svg` | `N/A` | Recurso interno - envhr_u | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `envvc_l.svg` | `sw/res/envvc_l.svg` | `N/A` | Recurso interno - envvc_l | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `envvc_u.svg` | `sw/res/envvc_u.svg` | `N/A` | Recurso interno - envvc_u | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `envvl_l.svg` | `sw/res/envvl_l.svg` | `N/A` | Recurso interno - envvl_l | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `envvl_u.svg` | `sw/res/envvl_u.svg` | `N/A` | Recurso interno - envvl_u | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `envvr_l.svg` | `sw/res/envvr_l.svg` | `N/A` | Recurso interno - envvr_l | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `envvr_u.svg` | `sw/res/envvr_u.svg` | `N/A` | Recurso interno - envvr_u | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `equalizeheight.svg` | `cmd/32/equalizeheight.svg` | `N/A` | Recurso interno - equalizeheight | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `equalizewidth.svg` | `cmd/32/equalizewidth.svg` | `N/A` | Recurso interno - equalizewidth | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `error.svg` | `vcl/res/error.svg` | `N/A` | Recurso interno - error | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `errorbothhori_30.svg` | `chart2/res/errorbothhori_30.svg` | `N/A` | Recurso interno - errorbothhori_30 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `errorbothverti_30.svg` | `chart2/res/errorbothverti_30.svg` | `N/A` | Recurso interno - errorbothverti_30 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `errorbox.svg` | `vcl/res/errorbox.svg` | `N/A` | Recurso interno - errorbox | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `errordown_30.svg` | `chart2/res/errordown_30.svg` | `N/A` | Recurso interno - errordown_30 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `errorleft_30.svg` | `chart2/res/errorleft_30.svg` | `N/A` | Recurso interno - errorleft_30 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `errorright_30.svg` | `chart2/res/errorright_30.svg` | `N/A` | Recurso interno - errorright_30 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `errorup_30.svg` | `chart2/res/errorup_30.svg` | `N/A` | Recurso interno - errorup_30 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `euroconverter.svg` | `cmd/32/euroconverter.svg` | `N/A` | Recurso interno - euroconverter | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `executereport.svg` | `cmd/32/executereport.svg` | `N/A` | Recurso interno - executereport | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `expandpage.svg` | `cmd/32/expandpage.svg` | `N/A` | Recurso interno - expandpage | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `exportdialog.svg` | `cmd/32/exportdialog.svg` | `N/A` | Recurso interno - exportdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `exportdirecttoepub.svg` | `cmd/32/exportdirecttoepub.svg` | `N/A` | Recurso interno - exportdirecttoepub | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `exportdirecttopdf.svg` | `cmd/32/exportdirecttopdf.svg` | `N/A` | Recurso interno - exportdirecttopdf | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `exportto.svg` | `cmd/32/exportto.svg` | `N/A` | Recurso interno - exportto | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `extendedhelp.svg` | `cmd/32/extendedhelp.svg` | `N/A` | Recurso interno - extendedhelp | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `extending-selection.svg` | `svx/res/extending-selection.svg` | `N/A` | Recurso interno - extending-selection | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `extrusion05inch_16.svg` | `svx/res/extrusion05inch_16.svg` | `N/A` | Recurso interno - extrusion05inch_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `extrusion0inch_16.svg` | `svx/res/extrusion0inch_16.svg` | `N/A` | Recurso interno - extrusion0inch_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `extrusion1inch_16.svg` | `svx/res/extrusion1inch_16.svg` | `N/A` | Recurso interno - extrusion1inch_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `extrusion2inch_16.svg` | `svx/res/extrusion2inch_16.svg` | `N/A` | Recurso interno - extrusion2inch_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `extrusion3dcolor.svg` | `cmd/32/extrusion3dcolor.svg` | `N/A` | Recurso interno - extrusion3dcolor | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `extrusion4inch_16.svg` | `svx/res/extrusion4inch_16.svg` | `N/A` | Recurso interno - extrusion4inch_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `extrusiondepthfloater.svg` | `cmd/32/extrusiondepthfloater.svg` | `N/A` | Recurso interno - extrusiondepthfloater | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `extrusiondirectionfloater.svg` | `cmd/32/extrusiondirectionfloater.svg` | `N/A` | Recurso interno - extrusiondirectionfloater | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `extrusioninfinity_16.svg` | `svx/res/extrusioninfinity_16.svg` | `N/A` | Recurso interno - extrusioninfinity_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `extrusionlightingfloater.svg` | `cmd/32/extrusionlightingfloater.svg` | `N/A` | Recurso interno - extrusionlightingfloater | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `extrusionsurfacefloater.svg` | `cmd/32/extrusionsurfacefloater.svg` | `N/A` | Recurso interno - extrusionsurfacefloater | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `extrusiontiltdown.svg` | `cmd/32/extrusiontiltdown.svg` | `N/A` | Recurso interno - extrusiontiltdown | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `extrusiontiltleft.svg` | `cmd/32/extrusiontiltleft.svg` | `N/A` | Recurso interno - extrusiontiltleft | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `extrusiontiltright.svg` | `cmd/32/extrusiontiltright.svg` | `N/A` | Recurso interno - extrusiontiltright | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `extrusiontiltup.svg` | `cmd/32/extrusiontiltup.svg` | `N/A` | Recurso interno - extrusiontiltup | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `exwarning.svg` | `dbaccess/res/exwarning.svg` | `N/A` | Recurso interno - exwarning | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fade_effect_indicator.svg` | `sd/res/fade_effect_indicator.svg` | `N/A` | Recurso interno - fade_effect_indicator | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fatcross.svg` | `vcl/res/fatcross.svg` | `N/A` | Recurso interno - fatcross | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fields.svg` | `cmd/32/fields.svg` | `N/A` | Recurso interno - fields | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `filecontrol.svg` | `cmd/32/filecontrol.svg` | `N/A` | Recurso interno - filecontrol | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `filefield.svg` | `cmd/32/filefield.svg` | `N/A` | Recurso interno - filefield | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fill.svg` | `vcl/res/fill.svg` | `N/A` | Recurso interno - fill | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fill_color.svg` | `sc/res/sidebar/fill_color.svg` | `N/A` | Recurso interno - fill_color | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `filldown.svg` | `cmd/32/filldown.svg` | `N/A` | Recurso interno - filldown | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fillleft.svg` | `cmd/32/fillleft.svg` | `N/A` | Recurso interno - fillleft | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fillright.svg` | `cmd/32/fillright.svg` | `N/A` | Recurso interno - fillright | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fillshadow.svg` | `cmd/32/fillshadow.svg` | `N/A` | Recurso interno - fillshadow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fillup.svg` | `cmd/32/fillup.svg` | `N/A` | Recurso interno - fillup | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `firstrecord.svg` | `cmd/32/firstrecord.svg` | `N/A` | Recurso interno - firstrecord | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `flowchartshapes.flowchart-card.svg` | `cmd/32/flowchartshapes.flowchart-card.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-card | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `flowchartshapes.flowchart-collate.svg` | `cmd/32/flowchartshapes.flowchart-collate.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-collate | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `flowchartshapes.flowchart-data.svg` | `cmd/32/flowchartshapes.flowchart-data.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-data | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `flowchartshapes.flowchart-decision.svg` | `cmd/32/flowchartshapes.flowchart-decision.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-decision | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `flowchartshapes.flowchart-delay.svg` | `cmd/32/flowchartshapes.flowchart-delay.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-delay | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `flowchartshapes.flowchart-direct-access-storage.svg` | `cmd/32/flowchartshapes.flowchart-direct-access-storage.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-direct-access-storage | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `flowchartshapes.flowchart-display.svg` | `cmd/32/flowchartshapes.flowchart-display.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-display | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `flowchartshapes.flowchart-document.svg` | `cmd/32/flowchartshapes.flowchart-document.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-document | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `flowchartshapes.flowchart-internal-storage.svg` | `cmd/32/flowchartshapes.flowchart-internal-storage.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-internal-storage | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `flowchartshapes.flowchart-manual-input.svg` | `cmd/32/flowchartshapes.flowchart-manual-input.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-manual-input | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `flowchartshapes.flowchart-multidocument.svg` | `cmd/32/flowchartshapes.flowchart-multidocument.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-multidocument | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `flowchartshapes.flowchart-off-page-connector.svg` | `cmd/32/flowchartshapes.flowchart-off-page-connector.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-off-page-connector | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `flowchartshapes.flowchart-or.svg` | `cmd/32/flowchartshapes.flowchart-or.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-or | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `flowchartshapes.flowchart-predefined-process.svg` | `cmd/32/flowchartshapes.flowchart-predefined-process.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-predefined-process | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `flowchartshapes.flowchart-preparation.svg` | `cmd/32/flowchartshapes.flowchart-preparation.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-preparation | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `flowchartshapes.flowchart-punched-tape.svg` | `cmd/32/flowchartshapes.flowchart-punched-tape.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-punched-tape | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `flowchartshapes.flowchart-sequential-access.svg` | `cmd/32/flowchartshapes.flowchart-sequential-access.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-sequential-access | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `flowchartshapes.flowchart-sort.svg` | `cmd/32/flowchartshapes.flowchart-sort.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-sort | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `flowchartshapes.flowchart-stored-data.svg` | `cmd/32/flowchartshapes.flowchart-stored-data.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-stored-data | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `flowchartshapes.flowchart-summing-junction.svg` | `cmd/32/flowchartshapes.flowchart-summing-junction.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-summing-junction | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `flowchartshapes.flowchart-terminator.svg` | `cmd/32/flowchartshapes.flowchart-terminator.svg` | `N/A` | Recurso interno - flowchartshapes.flowchart-terminator | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `flowchartshapes.svg` | `cmd/32/flowchartshapes.svg` | `N/A` | Recurso interno - flowchartshapes | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fo21601.svg` | `starmath/res/fo21601.svg` | `N/A` | Recurso interno - fo21601 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fo21602.svg` | `starmath/res/fo21602.svg` | `N/A` | Recurso interno - fo21602 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fo21603.svg` | `starmath/res/fo21603.svg` | `N/A` | Recurso interno - fo21603 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fo21604.svg` | `starmath/res/fo21604.svg` | `N/A` | Recurso interno - fo21604 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fo21605.svg` | `starmath/res/fo21605.svg` | `N/A` | Recurso interno - fo21605 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fo21606.svg` | `starmath/res/fo21606.svg` | `N/A` | Recurso interno - fo21606 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fo21607.svg` | `starmath/res/fo21607.svg` | `N/A` | Recurso interno - fo21607 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fo21609.svg` | `starmath/res/fo21609.svg` | `N/A` | Recurso interno - fo21609 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fo21610.svg` | `starmath/res/fo21610.svg` | `N/A` | Recurso interno - fo21610 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fo21611.svg` | `starmath/res/fo21611.svg` | `N/A` | Recurso interno - fo21611 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fo21613.svg` | `starmath/res/fo21613.svg` | `N/A` | Recurso interno - fo21613 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fo21614.svg` | `starmath/res/fo21614.svg` | `N/A` | Recurso interno - fo21614 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fo21615.svg` | `starmath/res/fo21615.svg` | `N/A` | Recurso interno - fo21615 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `foilh01.svg` | `sd/res/foilh01.svg` | `N/A` | Recurso interno - foilh01 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `foilh02.svg` | `sd/res/foilh02.svg` | `N/A` | Recurso interno - foilh02 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `foilh03.svg` | `sd/res/foilh03.svg` | `N/A` | Recurso interno - foilh03 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `foilh04.svg` | `sd/res/foilh04.svg` | `N/A` | Recurso interno - foilh04 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `foilh06.svg` | `sd/res/foilh06.svg` | `N/A` | Recurso interno - foilh06 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `foilh09.svg` | `sd/res/foilh09.svg` | `N/A` | Recurso interno - foilh09 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `foiln01.svg` | `sd/res/foiln01.svg` | `N/A` | Recurso interno - foiln01 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `foilnone.svg` | `sd/res/foilnone.svg` | `N/A` | Recurso interno - foilnone | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `folder.svg` | `svtools/res/folder.svg` | `N/A` | Recurso interno - folder | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `folder_32.svg` | `framework/res/folder_32.svg` | `N/A` | Recurso interno - folder_32 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontdialog.svg` | `cmd/32/fontdialog.svg` | `N/A` | Recurso interno - fontdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontdialog.svg` | `cmd/32/ko/fontdialog.svg` | `N/A` | Recurso interno - fontdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontwork.svg` | `cmd/32/fontwork.svg` | `N/A` | Recurso interno - fontwork | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontworkgalleryfloater.svg` | `cmd/32/fontworkgalleryfloater.svg` | `N/A` | Recurso interno - fontworkgalleryfloater | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontworksameletterheights.svg` | `cmd/32/fontworksameletterheights.svg` | `N/A` | Recurso interno - fontworksameletterheights | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontworkshapetype.fontwork-arch-down-curve.svg` | `cmd/32/fontworkshapetype.fontwork-arch-down-curve.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-arch-down-curve | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontworkshapetype.fontwork-arch-down-pour.svg` | `cmd/32/fontworkshapetype.fontwork-arch-down-pour.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-arch-down-pour | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontworkshapetype.fontwork-arch-left-curve.svg` | `cmd/32/fontworkshapetype.fontwork-arch-left-curve.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-arch-left-curve | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontworkshapetype.fontwork-arch-left-pour.svg` | `cmd/32/fontworkshapetype.fontwork-arch-left-pour.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-arch-left-pour | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontworkshapetype.fontwork-arch-right-curve.svg` | `cmd/32/fontworkshapetype.fontwork-arch-right-curve.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-arch-right-curve | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontworkshapetype.fontwork-arch-right-pour.svg` | `cmd/32/fontworkshapetype.fontwork-arch-right-pour.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-arch-right-pour | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontworkshapetype.fontwork-arch-up-curve.svg` | `cmd/32/fontworkshapetype.fontwork-arch-up-curve.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-arch-up-curve | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontworkshapetype.fontwork-arch-up-pour.svg` | `cmd/32/fontworkshapetype.fontwork-arch-up-pour.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-arch-up-pour | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontworkshapetype.fontwork-chevron-down.svg` | `cmd/32/fontworkshapetype.fontwork-chevron-down.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-chevron-down | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontworkshapetype.fontwork-chevron-up.svg` | `cmd/32/fontworkshapetype.fontwork-chevron-up.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-chevron-up | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontworkshapetype.fontwork-circle-curve.svg` | `cmd/32/fontworkshapetype.fontwork-circle-curve.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-circle-curve | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontworkshapetype.fontwork-curve-down.svg` | `cmd/32/fontworkshapetype.fontwork-curve-down.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-curve-down | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontworkshapetype.fontwork-curve-up.svg` | `cmd/32/fontworkshapetype.fontwork-curve-up.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-curve-up | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontworkshapetype.fontwork-fade-left.svg` | `cmd/32/fontworkshapetype.fontwork-fade-left.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-fade-left | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontworkshapetype.fontwork-fade-right.svg` | `cmd/32/fontworkshapetype.fontwork-fade-right.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-fade-right | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontworkshapetype.fontwork-fade-up-and-left.svg` | `cmd/32/fontworkshapetype.fontwork-fade-up-and-left.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-fade-up-and-left | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontworkshapetype.fontwork-fade-up-and-right.svg` | `cmd/32/fontworkshapetype.fontwork-fade-up-and-right.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-fade-up-and-right | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontworkshapetype.fontwork-fade-up.svg` | `cmd/32/fontworkshapetype.fontwork-fade-up.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-fade-up | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontworkshapetype.fontwork-inflate.svg` | `cmd/32/fontworkshapetype.fontwork-inflate.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-inflate | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontworkshapetype.fontwork-open-circle-curve.svg` | `cmd/32/fontworkshapetype.fontwork-open-circle-curve.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-open-circle-curve | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontworkshapetype.fontwork-open-circle-pour.svg` | `cmd/32/fontworkshapetype.fontwork-open-circle-pour.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-open-circle-pour | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontworkshapetype.fontwork-plain-text.svg` | `cmd/32/fontworkshapetype.fontwork-plain-text.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-plain-text | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontworkshapetype.fontwork-slant-down.svg` | `cmd/32/fontworkshapetype.fontwork-slant-down.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-slant-down | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontworkshapetype.fontwork-slant-up.svg` | `cmd/32/fontworkshapetype.fontwork-slant-up.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-slant-up | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontworkshapetype.fontwork-stop.svg` | `cmd/32/fontworkshapetype.fontwork-stop.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-stop | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontworkshapetype.fontwork-triangle-down.svg` | `cmd/32/fontworkshapetype.fontwork-triangle-down.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-triangle-down | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fontworkshapetype.fontwork-wave.svg` | `cmd/32/fontworkshapetype.fontwork-wave.svg` | `N/A` | Recurso interno - fontworkshapetype.fontwork-wave | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `footnotedialog.svg` | `cmd/32/footnotedialog.svg` | `N/A` | Recurso interno - footnotedialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `formarrangefree_42.svg` | `wizards/res/formarrangefree_42.svg` | `N/A` | Recurso interno - formarrangefree_42 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `formarrangelistside_42.svg` | `wizards/res/formarrangelistside_42.svg` | `N/A` | Recurso interno - formarrangelistside_42 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `formarrangelisttop_42.svg` | `wizards/res/formarrangelisttop_42.svg` | `N/A` | Recurso interno - formarrangelisttop_42 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `formarrangetable_42.svg` | `wizards/res/formarrangetable_42.svg` | `N/A` | Recurso interno - formarrangetable_42 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `format_L_copy_24x24.svg` | `sw/res/sidebar/pageproppanel/format_L_copy_24x24.svg` | `N/A` | Recurso interno - format_L_copy_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `format_L_mirror_24x24.svg` | `sw/res/sidebar/pageproppanel/format_L_mirror_24x24.svg` | `N/A` | Recurso interno - format_L_mirror_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `format_L_narrow_24x24.svg` | `sw/res/sidebar/pageproppanel/format_L_narrow_24x24.svg` | `N/A` | Recurso interno - format_L_narrow_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `format_L_nomal_24x24.svg` | `sw/res/sidebar/pageproppanel/format_L_nomal_24x24.svg` | `N/A` | Recurso interno - format_L_nomal_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `format_L_wide_24x24.svg` | `sw/res/sidebar/pageproppanel/format_L_wide_24x24.svg` | `N/A` | Recurso interno - format_L_wide_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `formatcelldialog.svg` | `cmd/32/formatcelldialog.svg` | `N/A` | Recurso interno - formatcelldialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `formatcolumns.svg` | `cmd/32/formatcolumns.svg` | `N/A` | Recurso interno - formatcolumns | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `formatcopy_24x24.svg` | `sw/res/sidebar/pageproppanel/formatcopy_24x24.svg` | `N/A` | Recurso interno - formatcopy_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `formatgroup.svg` | `cmd/32/formatgroup.svg` | `N/A` | Recurso interno - formatgroup | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `formatline.svg` | `cmd/32/formatline.svg` | `N/A` | Recurso interno - formatline | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `formatmirror_24x24.svg` | `sw/res/sidebar/pageproppanel/formatmirror_24x24.svg` | `N/A` | Recurso interno - formatmirror_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `formatnarrow_24x24.svg` | `sw/res/sidebar/pageproppanel/formatnarrow_24x24.svg` | `N/A` | Recurso interno - formatnarrow_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `formatnormal_24x24.svg` | `sw/res/sidebar/pageproppanel/formatnormal_24x24.svg` | `N/A` | Recurso interno - formatnormal_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `formatobjectmenu.svg` | `cmd/32/formatobjectmenu.svg` | `N/A` | Recurso interno - formatobjectmenu | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `formatpaintbrush.svg` | `cmd/32/formatpaintbrush.svg` | `N/A` | Recurso interno - formatpaintbrush | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `formattedfield.svg` | `cmd/32/formattedfield.svg` | `N/A` | Recurso interno - formattedfield | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `formatungroup.svg` | `cmd/32/formatungroup.svg` | `N/A` | Recurso interno - formatungroup | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `formatwide_24x24.svg` | `sw/res/sidebar/pageproppanel/formatwide_24x24.svg` | `N/A` | Recurso interno - formatwide_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `formdesigntools.svg` | `cmd/32/formdesigntools.svg` | `N/A` | Recurso interno - formdesigntools | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `formelcursor.svg` | `cmd/32/formelcursor.svg` | `N/A` | Recurso interno - formelcursor | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `formfiltered.svg` | `cmd/32/formfiltered.svg` | `N/A` | Recurso interno - formfiltered | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `formfilternavigator.svg` | `cmd/32/formfilternavigator.svg` | `N/A` | Recurso interno - formfilternavigator | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `formproperties.svg` | `cmd/32/formproperties.svg` | `N/A` | Recurso interno - formproperties | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `forward.svg` | `cmd/32/forward.svg` | `N/A` | Recurso interno - forward | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fp015.svg` | `fpicker/res/fp015.svg` | `N/A` | Recurso interno - fp015 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fp015.svg` | `res/fp015.svg` | `N/A` | Recurso interno - fp015 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fr01.svg` | `svx/res/fr01.svg` | `N/A` | Recurso interno - fr01 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fr010.svg` | `svx/res/fr010.svg` | `N/A` | Recurso interno - fr010 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fr011.svg` | `svx/res/fr011.svg` | `N/A` | Recurso interno - fr011 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fr012.svg` | `svx/res/fr012.svg` | `N/A` | Recurso interno - fr012 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fr013.svg` | `svx/res/fr013.svg` | `N/A` | Recurso interno - fr013 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fr014.svg` | `svx/res/fr014.svg` | `N/A` | Recurso interno - fr014 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fr015.svg` | `svx/res/fr015.svg` | `N/A` | Recurso interno - fr015 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fr02.svg` | `svx/res/fr02.svg` | `N/A` | Recurso interno - fr02 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fr03.svg` | `svx/res/fr03.svg` | `N/A` | Recurso interno - fr03 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fr04.svg` | `svx/res/fr04.svg` | `N/A` | Recurso interno - fr04 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fr05.svg` | `svx/res/fr05.svg` | `N/A` | Recurso interno - fr05 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fr06.svg` | `svx/res/fr06.svg` | `N/A` | Recurso interno - fr06 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fr07.svg` | `svx/res/fr07.svg` | `N/A` | Recurso interno - fr07 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fr08.svg` | `svx/res/fr08.svg` | `N/A` | Recurso interno - fr08 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fr09.svg` | `svx/res/fr09.svg` | `N/A` | Recurso interno - fr09 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `framedialog.svg` | `cmd/32/framedialog.svg` | `N/A` | Recurso interno - framedialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `framelinecolor.svg` | `cmd/32/framelinecolor.svg` | `N/A` | Recurso interno - framelinecolor | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `freeline.svg` | `cmd/32/freeline.svg` | `N/A` | Recurso interno - freeline | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `freeline_unfilled.svg` | `cmd/32/freeline_unfilled.svg` | `N/A` | Recurso interno - freeline_unfilled | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `freezepanes.svg` | `cmd/32/freezepanes.svg` | `N/A` | Recurso interno - freezepanes | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `freezepanesfirstcolumn.svg` | `cmd/32/freezepanesfirstcolumn.svg` | `N/A` | Recurso interno - freezepanesfirstcolumn | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `freezepanesfirstrow.svg` | `cmd/32/freezepanesfirstrow.svg` | `N/A` | Recurso interno - freezepanesfirstrow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `frmsel1.svg` | `svx/res/frmsel1.svg` | `N/A` | Recurso interno - frmsel1 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `frmsel10.svg` | `svx/res/frmsel10.svg` | `N/A` | Recurso interno - frmsel10 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `frmsel11.svg` | `svx/res/frmsel11.svg` | `N/A` | Recurso interno - frmsel11 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `frmsel12.svg` | `svx/res/frmsel12.svg` | `N/A` | Recurso interno - frmsel12 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `frmsel13.svg` | `svx/res/frmsel13.svg` | `N/A` | Recurso interno - frmsel13 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `frmsel14.svg` | `svx/res/frmsel14.svg` | `N/A` | Recurso interno - frmsel14 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `frmsel15.svg` | `svx/res/frmsel15.svg` | `N/A` | Recurso interno - frmsel15 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `frmsel16.svg` | `svx/res/frmsel16.svg` | `N/A` | Recurso interno - frmsel16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `frmsel2.svg` | `svx/res/frmsel2.svg` | `N/A` | Recurso interno - frmsel2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `frmsel3.svg` | `svx/res/frmsel3.svg` | `N/A` | Recurso interno - frmsel3 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `frmsel4.svg` | `svx/res/frmsel4.svg` | `N/A` | Recurso interno - frmsel4 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `frmsel5.svg` | `svx/res/frmsel5.svg` | `N/A` | Recurso interno - frmsel5 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `frmsel6.svg` | `svx/res/frmsel6.svg` | `N/A` | Recurso interno - frmsel6 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `frmsel7.svg` | `svx/res/frmsel7.svg` | `N/A` | Recurso interno - frmsel7 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `frmsel8.svg` | `svx/res/frmsel8.svg` | `N/A` | Recurso interno - frmsel8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `frmsel9.svg` | `svx/res/frmsel9.svg` | `N/A` | Recurso interno - frmsel9 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fu21501.svg` | `starmath/res/fu21501.svg` | `N/A` | Recurso interno - fu21501 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fu21502.svg` | `starmath/res/fu21502.svg` | `N/A` | Recurso interno - fu21502 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fu21503.svg` | `starmath/res/fu21503.svg` | `N/A` | Recurso interno - fu21503 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fu21504.svg` | `starmath/res/fu21504.svg` | `N/A` | Recurso interno - fu21504 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fu21505.svg` | `starmath/res/fu21505.svg` | `N/A` | Recurso interno - fu21505 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fu21506.svg` | `starmath/res/fu21506.svg` | `N/A` | Recurso interno - fu21506 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fu21507.svg` | `starmath/res/fu21507.svg` | `N/A` | Recurso interno - fu21507 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fu21508.svg` | `starmath/res/fu21508.svg` | `N/A` | Recurso interno - fu21508 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fu21509.svg` | `starmath/res/fu21509.svg` | `N/A` | Recurso interno - fu21509 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fu21510.svg` | `starmath/res/fu21510.svg` | `N/A` | Recurso interno - fu21510 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fu21511.svg` | `starmath/res/fu21511.svg` | `N/A` | Recurso interno - fu21511 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fu21512.svg` | `starmath/res/fu21512.svg` | `N/A` | Recurso interno - fu21512 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fu21513.svg` | `starmath/res/fu21513.svg` | `N/A` | Recurso interno - fu21513 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fu21514.svg` | `starmath/res/fu21514.svg` | `N/A` | Recurso interno - fu21514 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fu21515.svg` | `starmath/res/fu21515.svg` | `N/A` | Recurso interno - fu21515 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fu21516.svg` | `starmath/res/fu21516.svg` | `N/A` | Recurso interno - fu21516 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fu21517.svg` | `starmath/res/fu21517.svg` | `N/A` | Recurso interno - fu21517 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fu21518.svg` | `starmath/res/fu21518.svg` | `N/A` | Recurso interno - fu21518 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fu21519.svg` | `starmath/res/fu21519.svg` | `N/A` | Recurso interno - fu21519 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fu21520.svg` | `starmath/res/fu21520.svg` | `N/A` | Recurso interno - fu21520 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fu21521.svg` | `starmath/res/fu21521.svg` | `N/A` | Recurso interno - fu21521 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fu21522.svg` | `starmath/res/fu21522.svg` | `N/A` | Recurso interno - fu21522 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fu21523.svg` | `starmath/res/fu21523.svg` | `N/A` | Recurso interno - fu21523 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fu21524.svg` | `starmath/res/fu21524.svg` | `N/A` | Recurso interno - fu21524 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fu21908.svg` | `starmath/res/fu21908.svg` | `N/A` | Recurso interno - fu21908 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fullscreen.svg` | `cmd/32/fullscreen.svg` | `N/A` | Recurso interno - fullscreen | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `funnel_52x60.svg` | `chart2/res/funnel_52x60.svg` | `N/A` | Recurso interno - funnel_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fw01.svg` | `svx/res/fw01.svg` | `N/A` | Recurso interno - fw01 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fw010.svg` | `svx/res/fw010.svg` | `N/A` | Recurso interno - fw010 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fw011.svg` | `svx/res/fw011.svg` | `N/A` | Recurso interno - fw011 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fw012.svg` | `svx/res/fw012.svg` | `N/A` | Recurso interno - fw012 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fw013.svg` | `svx/res/fw013.svg` | `N/A` | Recurso interno - fw013 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fw014.svg` | `svx/res/fw014.svg` | `N/A` | Recurso interno - fw014 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fw015.svg` | `svx/res/fw015.svg` | `N/A` | Recurso interno - fw015 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fw016.svg` | `svx/res/fw016.svg` | `N/A` | Recurso interno - fw016 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fw017.svg` | `svx/res/fw017.svg` | `N/A` | Recurso interno - fw017 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fw018.svg` | `svx/res/fw018.svg` | `N/A` | Recurso interno - fw018 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fw019.svg` | `svx/res/fw019.svg` | `N/A` | Recurso interno - fw019 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fw02.svg` | `svx/res/fw02.svg` | `N/A` | Recurso interno - fw02 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fw020.svg` | `svx/res/fw020.svg` | `N/A` | Recurso interno - fw020 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fw021.svg` | `svx/res/fw021.svg` | `N/A` | Recurso interno - fw021 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fw03.svg` | `svx/res/fw03.svg` | `N/A` | Recurso interno - fw03 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fw04.svg` | `svx/res/fw04.svg` | `N/A` | Recurso interno - fw04 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fw05.svg` | `svx/res/fw05.svg` | `N/A` | Recurso interno - fw05 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fw06.svg` | `svx/res/fw06.svg` | `N/A` | Recurso interno - fw06 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fwbhcirc.svg` | `svx/res/fwbhcirc.svg` | `N/A` | Recurso interno - fwbhcirc | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fwbotarc.svg` | `svx/res/fwbotarc.svg` | `N/A` | Recurso interno - fwbotarc | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fwbuttn1.svg` | `svx/res/fwbuttn1.svg` | `N/A` | Recurso interno - fwbuttn1 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fwbuttn2.svg` | `svx/res/fwbuttn2.svg` | `N/A` | Recurso interno - fwbuttn2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fwbuttn3.svg` | `svx/res/fwbuttn3.svg` | `N/A` | Recurso interno - fwbuttn3 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fwbuttn4.svg` | `svx/res/fwbuttn4.svg` | `N/A` | Recurso interno - fwbuttn4 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fwlftarc.svg` | `svx/res/fwlftarc.svg` | `N/A` | Recurso interno - fwlftarc | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fwlhcirc.svg` | `svx/res/fwlhcirc.svg` | `N/A` | Recurso interno - fwlhcirc | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fwrgtarc.svg` | `svx/res/fwrgtarc.svg` | `N/A` | Recurso interno - fwrgtarc | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fwrhcirc.svg` | `svx/res/fwrhcirc.svg` | `N/A` | Recurso interno - fwrhcirc | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fwthcirc.svg` | `res/fwthcirc.svg` | `N/A` | Recurso interno - fwthcirc | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `fwtoparc.svg` | `svx/res/fwtoparc.svg` | `N/A` | Recurso interno - fwtoparc | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `galdefl.svg` | `svx/res/galdefl.svg` | `N/A` | Recurso interno - galdefl | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `galdefs.svg` | `svx/res/galdefs.svg` | `N/A` | Recurso interno - galdefs | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `galdetail.svg` | `svx/res/galdetail.svg` | `N/A` | Recurso interno - galdetail | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `galicon.svg` | `svx/res/galicon.svg` | `N/A` | Recurso interno - galicon | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `gallery.svg` | `cmd/32/gallery.svg` | `N/A` | Recurso interno - gallery | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `gallist.svg` | `svx/res/gallist.svg` | `N/A` | Recurso interno - gallist | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `galmedia.svg` | `svx/res/galmedia.svg` | `N/A` | Recurso interno - galmedia | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `galnorl.svg` | `svx/res/galnorl.svg` | `N/A` | Recurso interno - galnorl | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `galnors.svg` | `svx/res/galnors.svg` | `N/A` | Recurso interno - galnors | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `galrdol.svg` | `svx/res/galrdol.svg` | `N/A` | Recurso interno - galrdol | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `galrdos.svg` | `svx/res/galrdos.svg` | `N/A` | Recurso interno - galrdos | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `get1obj.svg` | `sd/res/get1obj.svg` | `N/A` | Recurso interno - get1obj | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `getallob.svg` | `sd/res/getallob.svg` | `N/A` | Recurso interno - getallob | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `glueeditmode.svg` | `cmd/32/glueeditmode.svg` | `N/A` | Recurso interno - glueeditmode | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `glueescapedirectionbottom.svg` | `cmd/32/glueescapedirectionbottom.svg` | `N/A` | Recurso interno - glueescapedirectionbottom | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `glueescapedirectionleft.svg` | `cmd/32/glueescapedirectionleft.svg` | `N/A` | Recurso interno - glueescapedirectionleft | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `glueescapedirectionright.svg` | `cmd/32/glueescapedirectionright.svg` | `N/A` | Recurso interno - glueescapedirectionright | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `glueescapedirectiontop.svg` | `cmd/32/glueescapedirectiontop.svg` | `N/A` | Recurso interno - glueescapedirectiontop | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `gluehorzaligncenter.svg` | `cmd/32/gluehorzaligncenter.svg` | `N/A` | Recurso interno - gluehorzaligncenter | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `gluehorzalignleft.svg` | `cmd/32/gluehorzalignleft.svg` | `N/A` | Recurso interno - gluehorzalignleft | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `gluehorzalignright.svg` | `cmd/32/gluehorzalignright.svg` | `N/A` | Recurso interno - gluehorzalignright | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `glueinsertpoint.svg` | `cmd/32/glueinsertpoint.svg` | `N/A` | Recurso interno - glueinsertpoint | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `gluepercent.svg` | `cmd/32/gluepercent.svg` | `N/A` | Recurso interno - gluepercent | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `gluevertalignbottom.svg` | `cmd/32/gluevertalignbottom.svg` | `N/A` | Recurso interno - gluevertalignbottom | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `gluevertaligncenter.svg` | `cmd/32/gluevertaligncenter.svg` | `N/A` | Recurso interno - gluevertaligncenter | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `gluevertaligntop.svg` | `cmd/32/gluevertaligntop.svg` | `N/A` | Recurso interno - gluevertaligntop | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `goalseekdialog.svg` | `cmd/32/goalseekdialog.svg` | `N/A` | Recurso interno - goalseekdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `goodcellstyles.svg` | `cmd/32/goodcellstyles.svg` | `N/A` | Recurso interno - goodcellstyles | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `gotoend.svg` | `cmd/32/gotoend.svg` | `N/A` | Recurso interno - gotoend | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `gotopage.svg` | `cmd/32/gotopage.svg` | `N/A` | Recurso interno - gotopage | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `gotostartoftable.svg` | `cmd/32/gotostartoftable.svg` | `N/A` | Recurso interno - gotostartoftable | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `grafblue.svg` | `cmd/32/grafblue.svg` | `N/A` | Recurso interno - grafblue | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `grafcontrast.svg` | `cmd/32/grafcontrast.svg` | `N/A` | Recurso interno - grafcontrast | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `grafgamma.svg` | `cmd/32/grafgamma.svg` | `N/A` | Recurso interno - grafgamma | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `grafgreen.svg` | `cmd/32/grafgreen.svg` | `N/A` | Recurso interno - grafgreen | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `grafikde.svg` | `res/grafikde.svg` | `N/A` | Recurso interno - grafikde | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `grafikei.svg` | `res/grafikei.svg` | `N/A` | Recurso interno - grafikei | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `grafluminance.svg` | `cmd/32/grafluminance.svg` | `N/A` | Recurso interno - grafluminance | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `grafred.svg` | `cmd/32/grafred.svg` | `N/A` | Recurso interno - grafred | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `graftransparence.svg` | `cmd/32/graftransparence.svg` | `N/A` | Recurso interno - graftransparence | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `graphic.svg` | `cmd/32/graphic.svg` | `N/A` | Recurso interno - graphic | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `graphic.svg` | `sd/res/graphic.svg` | `N/A` | Recurso interno - graphic | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `graphicdialog.svg` | `cmd/32/graphicdialog.svg` | `N/A` | Recurso interno - graphicdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `graphicfilterinvert.svg` | `cmd/32/graphicfilterinvert.svg` | `N/A` | Recurso interno - graphicfilterinvert | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `graphicfiltermosaic.svg` | `cmd/32/graphicfiltermosaic.svg` | `N/A` | Recurso interno - graphicfiltermosaic | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `graphicfilterpopart.svg` | `cmd/32/graphicfilterpopart.svg` | `N/A` | Recurso interno - graphicfilterpopart | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `graphicfilterrelief.svg` | `cmd/32/graphicfilterrelief.svg` | `N/A` | Recurso interno - graphicfilterrelief | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `graphicfilterremovenoise.svg` | `cmd/32/graphicfilterremovenoise.svg` | `N/A` | Recurso interno - graphicfilterremovenoise | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `graphicfiltersepia.svg` | `cmd/32/graphicfiltersepia.svg` | `N/A` | Recurso interno - graphicfiltersepia | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `graphicfiltersharpen.svg` | `cmd/32/graphicfiltersharpen.svg` | `N/A` | Recurso interno - graphicfiltersharpen | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `graphicfiltersmooth.svg` | `cmd/32/graphicfiltersmooth.svg` | `N/A` | Recurso interno - graphicfiltersmooth | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `graphicfiltersobel.svg` | `cmd/32/graphicfiltersobel.svg` | `N/A` | Recurso interno - graphicfiltersobel | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `graphicfiltersolarize.svg` | `cmd/32/graphicfiltersolarize.svg` | `N/A` | Recurso interno - graphicfiltersolarize | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `greatestheight.svg` | `cmd/32/greatestheight.svg` | `N/A` | Recurso interno - greatestheight | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `greatestwidth.svg` | `cmd/32/greatestwidth.svg` | `N/A` | Recurso interno - greatestwidth | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `griduse.svg` | `cmd/32/griduse.svg` | `N/A` | Recurso interno - griduse | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `gridvisible.svg` | `cmd/32/gridvisible.svg` | `N/A` | Recurso interno - gridvisible | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `grip.svg` | `sfx2/res/grip.svg` | `N/A` | Recurso interno - grip | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `group.svg` | `cmd/32/group.svg` | `N/A` | Recurso interno - group | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `groupbox.svg` | `cmd/32/groupbox.svg` | `N/A` | Recurso interno - groupbox | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `grow.svg` | `cmd/32/grow.svg` | `N/A` | Recurso interno - grow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `grow.svg` | `cmd/32/ko/grow.svg` | `N/A` | Recurso interno - grow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `h_shear.svg` | `vcl/res/h_shear.svg` | `N/A` | Recurso interno - h_shear | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `halfsphere.svg` | `cmd/32/halfsphere.svg` | `N/A` | Recurso interno - halfsphere | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `handle.svg` | `extensions/res/scanner/handle.svg` | `N/A` | Recurso interno - handle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `handoutmode.svg` | `cmd/32/handoutmode.svg` | `N/A` | Recurso interno - handoutmode | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `hangingindent.svg` | `cmd/32/hangingindent.svg` | `N/A` | Recurso interno - hangingindent | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `harddisk_16.svg` | `res/harddisk_16.svg` | `N/A` | Recurso interno - harddisk_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `heading1parastyle.svg` | `cmd/32/heading1parastyle.svg` | `N/A` | Recurso interno - heading1parastyle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `heading2parastyle.svg` | `cmd/32/heading2parastyle.svg` | `N/A` | Recurso interno - heading2parastyle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `heading3parastyle.svg` | `cmd/32/heading3parastyle.svg` | `N/A` | Recurso interno - heading3parastyle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `heading4parastyle.svg` | `cmd/32/heading4parastyle.svg` | `N/A` | Recurso interno - heading4parastyle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `heading5parastyle.svg` | `cmd/32/heading5parastyle.svg` | `N/A` | Recurso interno - heading5parastyle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `heading6parastyle.svg` | `cmd/32/heading6parastyle.svg` | `N/A` | Recurso interno - heading6parastyle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `help.svg` | `vcl/res/help.svg` | `N/A` | Recurso interno - help | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `helpindex.svg` | `cmd/32/helpindex.svg` | `N/A` | Recurso interno - helpindex | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `helplinesmove.svg` | `cmd/32/helplinesmove.svg` | `N/A` | Recurso interno - helplinesmove | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `helplinesuse.svg` | `cmd/32/helplinesuse.svg` | `N/A` | Recurso interno - helplinesuse | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `helplinesvisible.svg` | `cmd/32/helplinesvisible.svg` | `N/A` | Recurso interno - helplinesvisible | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `hfixedline.svg` | `cmd/32/hfixedline.svg` | `N/A` | Recurso interno - hfixedline | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `hide.svg` | `cmd/32/hide.svg` | `N/A` | Recurso interno - hide | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `hide_whitespace.svg` | `vcl/res/hide_whitespace.svg` | `N/A` | Recurso interno - hide_whitespace | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `hideallnotes.svg` | `cmd/32/hideallnotes.svg` | `N/A` | Recurso interno - hideallnotes | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `hidecolumn.svg` | `cmd/32/hidecolumn.svg` | `N/A` | Recurso interno - hidecolumn | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `hidedetail.svg` | `cmd/32/hidedetail.svg` | `N/A` | Recurso interno - hidedetail | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `hidenote.svg` | `cmd/32/hidenote.svg` | `N/A` | Recurso interno - hidenote | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `hiderow.svg` | `cmd/32/hiderow.svg` | `N/A` | Recurso interno - hiderow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `hideslide.svg` | `cmd/32/hideslide.svg` | `N/A` | Recurso interno - hideslide | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `hidewhitespace.svg` | `cmd/32/hidewhitespace.svg` | `N/A` | Recurso interno - hidewhitespace | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `hldocntp.svg` | `res/hldocntp.svg` | `N/A` | Recurso interno - hldocntp | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `hldoctp.svg` | `res/hldoctp.svg` | `N/A` | Recurso interno - hldoctp | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `hlmailtp.svg` | `res/hlmailtp.svg` | `N/A` | Recurso interno - hlmailtp | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `hlpbookclosed.svg` | `sfx2/res/hlpbookclosed.svg` | `N/A` | Recurso interno - hlpbookclosed | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `hlpbookopen.svg` | `sfx2/res/hlpbookopen.svg` | `N/A` | Recurso interno - hlpbookopen | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `hlplhorz.svg` | `sd/res/hlplhorz.svg` | `N/A` | Recurso interno - hlplhorz | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `hlplvert.svg` | `sd/res/hlplvert.svg` | `N/A` | Recurso interno - hlplvert | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `hlppoint.svg` | `sd/res/hlppoint.svg` | `N/A` | Recurso interno - hlppoint | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `hscrollbar.svg` | `cmd/32/hscrollbar.svg` | `N/A` | Recurso interno - hscrollbar | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `hyphenate.svg` | `cmd/32/hyphenate.svg` | `N/A` | Recurso interno - hyphenate | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-bars-empty.svg` | `sc/res/icon-set-bars-empty.svg` | `N/A` | Recurso interno - icon-set-bars-empty | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-bars-full.svg` | `sc/res/icon-set-bars-full.svg` | `N/A` | Recurso interno - icon-set-bars-full | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-bars-half.svg` | `sc/res/icon-set-bars-half.svg` | `N/A` | Recurso interno - icon-set-bars-half | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-bars-one-quarter.svg` | `sc/res/icon-set-bars-one-quarter.svg` | `N/A` | Recurso interno - icon-set-bars-one-quarter | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-bars-three-quarters.svg` | `sc/res/icon-set-bars-three-quarters.svg` | `N/A` | Recurso interno - icon-set-bars-three-quarters | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-circles1-gray.svg` | `sc/res/icon-set-circles1-gray.svg` | `N/A` | Recurso interno - icon-set-circles1-gray | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-circles1-green.svg` | `sc/res/icon-set-circles1-green.svg` | `N/A` | Recurso interno - icon-set-circles1-green | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-circles1-red.svg` | `sc/res/icon-set-circles1-red.svg` | `N/A` | Recurso interno - icon-set-circles1-red | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-circles1-yellow.svg` | `sc/res/icon-set-circles1-yellow.svg` | `N/A` | Recurso interno - icon-set-circles1-yellow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-circles2-dark-gray.svg` | `sc/res/icon-set-circles2-dark-gray.svg` | `N/A` | Recurso interno - icon-set-circles2-dark-gray | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-circles2-dark-red.svg` | `sc/res/icon-set-circles2-dark-red.svg` | `N/A` | Recurso interno - icon-set-circles2-dark-red | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-circles2-light-gray.svg` | `sc/res/icon-set-circles2-light-gray.svg` | `N/A` | Recurso interno - icon-set-circles2-light-gray | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-circles2-light-red.svg` | `sc/res/icon-set-circles2-light-red.svg` | `N/A` | Recurso interno - icon-set-circles2-light-red | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-colorarrows-down.svg` | `sc/res/icon-set-colorarrows-down.svg` | `N/A` | Recurso interno - icon-set-colorarrows-down | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-colorarrows-same.svg` | `sc/res/icon-set-colorarrows-same.svg` | `N/A` | Recurso interno - icon-set-colorarrows-same | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-colorarrows-slightly-down.svg` | `sc/res/icon-set-colorarrows-slightly-down.svg` | `N/A` | Recurso interno - icon-set-colorarrows-slightly-down | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-colorarrows-slightly-up.svg` | `sc/res/icon-set-colorarrows-slightly-up.svg` | `N/A` | Recurso interno - icon-set-colorarrows-slightly-up | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-colorarrows-up.svg` | `sc/res/icon-set-colorarrows-up.svg` | `N/A` | Recurso interno - icon-set-colorarrows-up | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-flags-green.svg` | `sc/res/icon-set-flags-green.svg` | `N/A` | Recurso interno - icon-set-flags-green | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-flags-red.svg` | `sc/res/icon-set-flags-red.svg` | `N/A` | Recurso interno - icon-set-flags-red | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-flags-yellow.svg` | `sc/res/icon-set-flags-yellow.svg` | `N/A` | Recurso interno - icon-set-flags-yellow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-grayarrows-down.svg` | `sc/res/icon-set-grayarrows-down.svg` | `N/A` | Recurso interno - icon-set-grayarrows-down | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-grayarrows-same.svg` | `sc/res/icon-set-grayarrows-same.svg` | `N/A` | Recurso interno - icon-set-grayarrows-same | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-grayarrows-slightly-down.svg` | `sc/res/icon-set-grayarrows-slightly-down.svg` | `N/A` | Recurso interno - icon-set-grayarrows-slightly-down | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-grayarrows-slightly-up.svg` | `sc/res/icon-set-grayarrows-slightly-up.svg` | `N/A` | Recurso interno - icon-set-grayarrows-slightly-up | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-grayarrows-up.svg` | `sc/res/icon-set-grayarrows-up.svg` | `N/A` | Recurso interno - icon-set-grayarrows-up | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-negative-red-smilie.svg` | `sc/res/icon-set-negative-red-smilie.svg` | `N/A` | Recurso interno - icon-set-negative-red-smilie | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-negative-yellow-smilie.svg` | `sc/res/icon-set-negative-yellow-smilie.svg` | `N/A` | Recurso interno - icon-set-negative-yellow-smilie | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-neutral-yellow-smilie.svg` | `sc/res/icon-set-neutral-yellow-smilie.svg` | `N/A` | Recurso interno - icon-set-neutral-yellow-smilie | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-pies-empty.svg` | `sc/res/icon-set-pies-empty.svg` | `N/A` | Recurso interno - icon-set-pies-empty | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-pies-full.svg` | `sc/res/icon-set-pies-full.svg` | `N/A` | Recurso interno - icon-set-pies-full | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-pies-half.svg` | `sc/res/icon-set-pies-half.svg` | `N/A` | Recurso interno - icon-set-pies-half | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-pies-one-quarter.svg` | `sc/res/icon-set-pies-one-quarter.svg` | `N/A` | Recurso interno - icon-set-pies-one-quarter | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-pies-three-quarters.svg` | `sc/res/icon-set-pies-three-quarters.svg` | `N/A` | Recurso interno - icon-set-pies-three-quarters | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-positive-green-smilie.svg` | `sc/res/icon-set-positive-green-smilie.svg` | `N/A` | Recurso interno - icon-set-positive-green-smilie | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-positive-yellow-smilie.svg` | `sc/res/icon-set-positive-yellow-smilie.svg` | `N/A` | Recurso interno - icon-set-positive-yellow-smilie | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-shapes-circle.svg` | `sc/res/icon-set-shapes-circle.svg` | `N/A` | Recurso interno - icon-set-shapes-circle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-shapes-diamond.svg` | `sc/res/icon-set-shapes-diamond.svg` | `N/A` | Recurso interno - icon-set-shapes-diamond | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-shapes-triangle.svg` | `sc/res/icon-set-shapes-triangle.svg` | `N/A` | Recurso interno - icon-set-shapes-triangle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-squares-empty.svg` | `sc/res/icon-set-squares-empty.svg` | `N/A` | Recurso interno - icon-set-squares-empty | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-squares-full.svg` | `sc/res/icon-set-squares-full.svg` | `N/A` | Recurso interno - icon-set-squares-full | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-squares-half.svg` | `sc/res/icon-set-squares-half.svg` | `N/A` | Recurso interno - icon-set-squares-half | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-squares-one-quarter.svg` | `sc/res/icon-set-squares-one-quarter.svg` | `N/A` | Recurso interno - icon-set-squares-one-quarter | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-squares-three-quarters.svg` | `sc/res/icon-set-squares-three-quarters.svg` | `N/A` | Recurso interno - icon-set-squares-three-quarters | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-stars-empty.svg` | `sc/res/icon-set-stars-empty.svg` | `N/A` | Recurso interno - icon-set-stars-empty | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-stars-full.svg` | `sc/res/icon-set-stars-full.svg` | `N/A` | Recurso interno - icon-set-stars-full | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-stars-half.svg` | `sc/res/icon-set-stars-half.svg` | `N/A` | Recurso interno - icon-set-stars-half | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-symbols1-check.svg` | `sc/res/icon-set-symbols1-check.svg` | `N/A` | Recurso interno - icon-set-symbols1-check | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-symbols1-cross.svg` | `sc/res/icon-set-symbols1-cross.svg` | `N/A` | Recurso interno - icon-set-symbols1-cross | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-symbols1-exclamation-mark.svg` | `sc/res/icon-set-symbols1-exclamation-mark.svg` | `N/A` | Recurso interno - icon-set-symbols1-exclamation-mark | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-trafficlights-green.svg` | `sc/res/icon-set-trafficlights-green.svg` | `N/A` | Recurso interno - icon-set-trafficlights-green | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-trafficlights-red.svg` | `sc/res/icon-set-trafficlights-red.svg` | `N/A` | Recurso interno - icon-set-trafficlights-red | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-trafficlights-yellow.svg` | `sc/res/icon-set-trafficlights-yellow.svg` | `N/A` | Recurso interno - icon-set-trafficlights-yellow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-triangles-down.svg` | `sc/res/icon-set-triangles-down.svg` | `N/A` | Recurso interno - icon-set-triangles-down | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-triangles-same.svg` | `sc/res/icon-set-triangles-same.svg` | `N/A` | Recurso interno - icon-set-triangles-same | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon-set-triangles-up.svg` | `sc/res/icon-set-triangles-up.svg` | `N/A` | Recurso interno - icon-set-triangles-up | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `icon_normal.svg` | `svx/res/symphony/icon_normal.svg` | `N/A` | Recurso interno - icon_normal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `iconsetformatdialog.svg` | `cmd/32/iconsetformatdialog.svg` | `N/A` | Recurso interno - iconsetformatdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `id016.svg` | `svx/res/id016.svg` | `N/A` | Recurso interno - id016 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `im21106.svg` | `starmath/res/im21106.svg` | `N/A` | Recurso interno - im21106 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `im30822.svg` | `res/im30822.svg` | `N/A` | Recurso interno - im30822 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `im30823.svg` | `res/im30823.svg` | `N/A` | Recurso interno - im30823 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `im30826.svg` | `res/im30826.svg` | `N/A` | Recurso interno - im30826 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `im30827.svg` | `res/im30827.svg` | `N/A` | Recurso interno - im30827 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `im30838.svg` | `res/im30838.svg` | `N/A` | Recurso interno - im30838 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `im30839.svg` | `res/im30839.svg` | `N/A` | Recurso interno - im30839 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `im30840.svg` | `res/im30840.svg` | `N/A` | Recurso interno - im30840 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `im30841.svg` | `res/im30841.svg` | `N/A` | Recurso interno - im30841 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `image-example.svg` | `sw/res/image-example.svg` | `N/A` | Recurso interno - image-example | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `image.svg` | `sd/res/image.svg` | `N/A` | Recurso interno - image | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `imagebutton.svg` | `cmd/32/imagebutton.svg` | `N/A` | Recurso interno - imagebutton | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `imagecontrol.svg` | `cmd/32/imagecontrol.svg` | `N/A` | Recurso interno - imagecontrol | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `imagemapdialog.svg` | `cmd/32/imagemapdialog.svg` | `N/A` | Recurso interno - imagemapdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `importdialog.svg` | `cmd/32/importdialog.svg` | `N/A` | Recurso interno - importdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `importfromfile.svg` | `cmd/32/importfromfile.svg` | `N/A` | Recurso interno - importfromfile | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `impress128.svg` | `res/impress128.svg` | `N/A` | Recurso interno - impress128 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `incrementindent.svg` | `cmd/32/incrementindent.svg` | `N/A` | Recurso interno - incrementindent | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `incrementlevel.svg` | `cmd/32/incrementlevel.svg` | `N/A` | Recurso interno - incrementlevel | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `incrementsublevels.svg` | `cmd/32/incrementsublevels.svg` | `N/A` | Recurso interno - incrementsublevels | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `indexoff_big.svg` | `sfx2/res/indexoff_big.svg` | `N/A` | Recurso interno - indexoff_big | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `indexoff_small.svg` | `sfx2/res/indexoff_small.svg` | `N/A` | Recurso interno - indexoff_small | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `indexon_big.svg` | `sfx2/res/indexon_big.svg` | `N/A` | Recurso interno - indexon_big | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `indexon_small.svg` | `sfx2/res/indexon_small.svg` | `N/A` | Recurso interno - indexon_small | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `info.svg` | `res/helpimg/info.svg` | `N/A` | Recurso interno - info | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `info_large.svg` | `svtools/res/info_large.svg` | `N/A` | Recurso interno - info_large | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `info_small.svg` | `svtools/res/info_small.svg` | `N/A` | Recurso interno - info_small | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `infobox.svg` | `vcl/res/infobox.svg` | `N/A` | Recurso interno - infobox | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `information.svg` | `vcl/res/information.svg` | `N/A` | Recurso interno - information | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `inscellsctrl.svg` | `cmd/32/inscellsctrl.svg` | `N/A` | Recurso interno - inscellsctrl | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insert.svg` | `cmd/32/insert.svg` | `N/A` | Recurso interno - insert | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertauthoritiesentry.svg` | `cmd/32/insertauthoritiesentry.svg` | `N/A` | Recurso interno - insertauthoritiesentry | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertbookmark.svg` | `cmd/32/insertbookmark.svg` | `N/A` | Recurso interno - insertbookmark | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertbreak.svg` | `cmd/32/insertbreak.svg` | `N/A` | Recurso interno - insertbreak | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertcaptiondialog.svg` | `cmd/32/insertcaptiondialog.svg` | `N/A` | Recurso interno - insertcaptiondialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertcellsdown.svg` | `cmd/32/insertcellsdown.svg` | `N/A` | Recurso interno - insertcellsdown | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertcellsright.svg` | `cmd/32/insertcellsright.svg` | `N/A` | Recurso interno - insertcellsright | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertcolumnbreak.svg` | `cmd/32/insertcolumnbreak.svg` | `N/A` | Recurso interno - insertcolumnbreak | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertcolumnsafter.svg` | `cmd/32/insertcolumnsafter.svg` | `N/A` | Recurso interno - insertcolumnsafter | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertcolumnsbefore.svg` | `cmd/32/insertcolumnsbefore.svg` | `N/A` | Recurso interno - insertcolumnsbefore | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertdoc.svg` | `cmd/32/insertdoc.svg` | `N/A` | Recurso interno - insertdoc | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertdraw.svg` | `cmd/32/insertdraw.svg` | `N/A` | Recurso interno - insertdraw | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertendnote.svg` | `cmd/32/insertendnote.svg` | `N/A` | Recurso interno - insertendnote | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertenvelope.svg` | `cmd/32/insertenvelope.svg` | `N/A` | Recurso interno - insertenvelope | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertexternaldatasource.svg` | `cmd/32/insertexternaldatasource.svg` | `N/A` | Recurso interno - insertexternaldatasource | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertfieldctrl.svg` | `cmd/32/insertfieldctrl.svg` | `N/A` | Recurso interno - insertfieldctrl | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertfixedtext.svg` | `cmd/32/insertfixedtext.svg` | `N/A` | Recurso interno - insertfixedtext | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertfooter.svg` | `cmd/32/insertfooter.svg` | `N/A` | Recurso interno - insertfooter | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertfootnote.svg` | `cmd/32/insertfootnote.svg` | `N/A` | Recurso interno - insertfootnote | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertframe.svg` | `cmd/32/insertframe.svg` | `N/A` | Recurso interno - insertframe | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertgraphic.svg` | `cmd/32/insertgraphic.svg` | `N/A` | Recurso interno - insertgraphic | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertheader.svg` | `cmd/32/insertheader.svg` | `N/A` | Recurso interno - insertheader | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `inserthyperlink.svg` | `cmd/32/inserthyperlink.svg` | `N/A` | Recurso interno - inserthyperlink | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `inserthyperlinkcontrol.svg` | `cmd/32/inserthyperlinkcontrol.svg` | `N/A` | Recurso interno - inserthyperlinkcontrol | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertindexesentry.svg` | `cmd/32/insertindexesentry.svg` | `N/A` | Recurso interno - insertindexesentry | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertmasterpage.svg` | `cmd/32/insertmasterpage.svg` | `N/A` | Recurso interno - insertmasterpage | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertmath.svg` | `cmd/32/insertmath.svg` | `N/A` | Recurso interno - insertmath | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertmenutitles.svg` | `cmd/32/insertmenutitles.svg` | `N/A` | Recurso interno - insertmenutitles | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertmultiindex.svg` | `cmd/32/insertmultiindex.svg` | `N/A` | Recurso interno - insertmultiindex | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertneutralparagraph.svg` | `cmd/32/insertneutralparagraph.svg` | `N/A` | Recurso interno - insertneutralparagraph | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertneutralparagraph.svg` | `cmd/rltb/32/insertneutralparagraph.svg` | `N/A` | Recurso interno - insertneutralparagraph | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertobject.svg` | `cmd/32/insertobject.svg` | `N/A` | Recurso interno - insertobject | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertobjectfloatingframe.svg` | `cmd/32/insertobjectfloatingframe.svg` | `N/A` | Recurso interno - insertobjectfloatingframe | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertpage.svg` | `cmd/32/insertpage.svg` | `N/A` | Recurso interno - insertpage | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertpagebreak.svg` | `cmd/32/insertpagebreak.svg` | `N/A` | Recurso interno - insertpagebreak | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertpagecountfield.svg` | `cmd/32/insertpagecountfield.svg` | `N/A` | Recurso interno - insertpagecountfield | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertpagenumberfield.svg` | `cmd/32/insertpagenumberfield.svg` | `N/A` | Recurso interno - insertpagenumberfield | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertplugin.svg` | `cmd/32/insertplugin.svg` | `N/A` | Recurso interno - insertplugin | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertreferencefield.svg` | `cmd/32/insertreferencefield.svg` | `N/A` | Recurso interno - insertreferencefield | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertrowbreak.svg` | `cmd/32/insertrowbreak.svg` | `N/A` | Recurso interno - insertrowbreak | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertrowsafter.svg` | `cmd/32/insertrowsafter.svg` | `N/A` | Recurso interno - insertrowsafter | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertrowsbefore.svg` | `cmd/32/insertrowsbefore.svg` | `N/A` | Recurso interno - insertrowsbefore | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertsection.svg` | `cmd/32/insertsection.svg` | `N/A` | Recurso interno - insertsection | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertslide.svg` | `cmd/32/insertslide.svg` | `N/A` | Recurso interno - insertslide | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertslidecountfield.svg` | `cmd/32/insertslidecountfield.svg` | `N/A` | Recurso interno - insertslidecountfield | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertslidenumberfield.svg` | `cmd/32/insertslidenumberfield.svg` | `N/A` | Recurso interno - insertslidenumberfield | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertslidetitlefield.svg` | `cmd/32/insertslidetitlefield.svg` | `N/A` | Recurso interno - insertslidetitlefield | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertsound.svg` | `cmd/32/insertsound.svg` | `N/A` | Recurso interno - insertsound | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertspreadsheet.svg` | `cmd/32/insertspreadsheet.svg` | `N/A` | Recurso interno - insertspreadsheet | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertsymbol.svg` | `cmd/32/insertsymbol.svg` | `N/A` | Recurso interno - insertsymbol | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `inserttable.svg` | `cmd/32/inserttable.svg` | `N/A` | Recurso interno - inserttable | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `inserttitlefield.svg` | `cmd/32/inserttitlefield.svg` | `N/A` | Recurso interno - inserttitlefield | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `inserttopicfield.svg` | `cmd/32/inserttopicfield.svg` | `N/A` | Recurso interno - inserttopicfield | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `inserttreecontrol.svg` | `cmd/32/inserttreecontrol.svg` | `N/A` | Recurso interno - inserttreecontrol | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `insertvideo.svg` | `cmd/32/insertvideo.svg` | `N/A` | Recurso interno - insertvideo | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `inspectordeck.svg` | `cmd/32/inspectordeck.svg` | `N/A` | Recurso interno - inspectordeck | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `interactivegradient.svg` | `cmd/32/interactivegradient.svg` | `N/A` | Recurso interno - interactivegradient | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `interactivetransparence.svg` | `cmd/32/interactivetransparence.svg` | `N/A` | Recurso interno - interactivetransparence | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `intersect.svg` | `cmd/32/intersect.svg` | `N/A` | Recurso interno - intersect | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `invert3d.svg` | `svx/res/invert3d.svg` | `N/A` | Recurso interno - invert3d | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `invertbackground.svg` | `cmd/32/invertbackground.svg` | `N/A` | Recurso interno - invertbackground | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `italic.svg` | `cmd/32/de/italic.svg` | `N/A` | Recurso interno - italic | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `italic.svg` | `cmd/32/hu/italic.svg` | `N/A` | Recurso interno - italic | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `italic.svg` | `cmd/32/it/italic.svg` | `N/A` | Recurso interno - italic | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `italic.svg` | `cmd/32/italic.svg` | `N/A` | Recurso interno - italic | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `italic.svg` | `cmd/32/km/italic.svg` | `N/A` | Recurso interno - italic | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `italic.svg` | `cmd/32/ko/italic.svg` | `N/A` | Recurso interno - italic | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `italic.svg` | `cmd/32/sl/italic.svg` | `N/A` | Recurso interno - italic | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `italic.svg` | `cmd/32/tr/italic.svg` | `N/A` | Recurso interno - italic | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `javacomponent_16.svg` | `res/javacomponent_16.svg` | `N/A` | Recurso interno - javacomponent_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `javalibrary_16.svg` | `res/javalibrary_16.svg` | `N/A` | Recurso interno - javalibrary_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `jo02.svg` | `dbaccess/res/jo02.svg` | `N/A` | Recurso interno - jo02 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `jumpdownthislevel.svg` | `cmd/32/jumpdownthislevel.svg` | `N/A` | Recurso interno - jumpdownthislevel | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `jumpdownthislevel.svg` | `cmd/rltb/32/jumpdownthislevel.svg` | `N/A` | Recurso interno - jumpdownthislevel | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `jumpupthislevel.svg` | `cmd/32/jumpupthislevel.svg` | `N/A` | Recurso interno - jumpupthislevel | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `jumpupthislevel.svg` | `cmd/rltb/32/jumpupthislevel.svg` | `N/A` | Recurso interno - jumpupthislevel | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `label.svg` | `cmd/32/label.svg` | `N/A` | Recurso interno - label | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `landscape_32.svg` | `wizards/res/landscape_32.svg` | `N/A` | Recurso interno - landscape_32 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `last_custom_common.svg` | `svx/res/symphony/last_custom_common.svg` | `N/A` | Recurso interno - last_custom_common | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `last_custom_common_grey.svg` | `svx/res/symphony/last_custom_common_grey.svg` | `N/A` | Recurso interno - last_custom_common_grey | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lastrecord.svg` | `cmd/32/lastrecord.svg` | `N/A` | Recurso interno - lastrecord | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `layout_empty.svg` | `sd/res/layout_empty.svg` | `N/A` | Recurso interno - layout_empty | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `layout_head01.svg` | `sd/res/layout_head01.svg` | `N/A` | Recurso interno - layout_head01 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `layout_head02.svg` | `sd/res/layout_head02.svg` | `N/A` | Recurso interno - layout_head02 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `layout_head02a.svg` | `sd/res/layout_head02a.svg` | `N/A` | Recurso interno - layout_head02a | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `layout_head02b.svg` | `sd/res/layout_head02b.svg` | `N/A` | Recurso interno - layout_head02b | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `layout_head03.svg` | `sd/res/layout_head03.svg` | `N/A` | Recurso interno - layout_head03 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `layout_head03a.svg` | `sd/res/layout_head03a.svg` | `N/A` | Recurso interno - layout_head03a | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `layout_head03b.svg` | `sd/res/layout_head03b.svg` | `N/A` | Recurso interno - layout_head03b | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `layout_head03c.svg` | `sd/res/layout_head03c.svg` | `N/A` | Recurso interno - layout_head03c | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `layout_head04.svg` | `sd/res/layout_head04.svg` | `N/A` | Recurso interno - layout_head04 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `layout_head06.svg` | `sd/res/layout_head06.svg` | `N/A` | Recurso interno - layout_head06 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `layout_textonly.svg` | `sd/res/layout_textonly.svg` | `N/A` | Recurso interno - layout_textonly | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `layout_vertical01.svg` | `sd/res/layout_vertical01.svg` | `N/A` | Recurso interno - layout_vertical01 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `layout_vertical02.svg` | `sd/res/layout_vertical02.svg` | `N/A` | Recurso interno - layout_vertical02 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lc039.svg` | `dbaccess/res/lc039.svg` | `N/A` | Recurso interno - lc039 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lc040.svg` | `dbaccess/res/lc040.svg` | `N/A` | Recurso interno - lc040 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lc06303.svg` | `res/lc06303.svg` | `N/A` | Recurso interno - lc06303 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lc10854.svg` | `res/lc10854.svg` | `N/A` | Recurso interno - lc10854 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lc26049.svg` | `sc/res/lc26049.svg` | `N/A` | Recurso interno - lc26049 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
 | `lc_absoluterecord.svg` | `cmd/ar/lc_absoluterecord.svg` | `.uno:absoluterecord` | absoluterecord | Comando .uno:absoluterecord (ver código fuente) |
 | `lc_absoluterecord.svg` | `cmd/lc_absoluterecord.svg` | `.uno:absoluterecord` | absoluterecord | Comando .uno:absoluterecord (ver código fuente) |
 | `lc_acceptalltrackedchanges.svg` | `cmd/lc_acceptalltrackedchanges.svg` | `.uno:acceptalltrackedchanges` | acceptalltrackedchanges | Comando .uno:acceptalltrackedchanges (ver código fuente) |
@@ -2431,823 +2431,823 @@ These icons are distributed under the Mozilla Public License 2.0 (MPL-2.0), the 
 | `lc_zoompagewidth.svg` | `cmd/lc_zoompagewidth.svg` | `.uno:zoompagewidth` | zoompagewidth | Comando .uno:zoompagewidth (ver código fuente) |
 | `lc_zoompanning.svg` | `cmd/lc_zoompanning.svg` | `.uno:zoompanning` | zoompanning | Comando .uno:zoompanning (ver código fuente) |
 | `lc_zoomprevious.svg` | `cmd/lc_zoomprevious.svg` | `.uno:zoomprevious` | zoomprevious | Comando .uno:zoomprevious (ver código fuente) |
-| `leaveallgroups.svg` | `cmd/32/leaveallgroups.svg` | `N/A` | Recurso interno - leaveallgroups | Requiere revisión en código fuente C++ |
-| `leavegroup.svg` | `cmd/32/leavegroup.svg` | `N/A` | Recurso interno - leavegroup | Requiere revisión en código fuente C++ |
-| `legend.svg` | `cmd/32/legend.svg` | `N/A` | Recurso interno - legend | Requiere revisión en código fuente C++ |
-| `legtyp4.svg` | `svx/res/legtyp4.svg` | `N/A` | Recurso interno - legtyp4 | Requiere revisión en código fuente C++ |
-| `lftrgt.svg` | `sc/res/lftrgt.svg` | `N/A` | Recurso interno - lftrgt | Requiere revisión en código fuente C++ |
-| `lght2sid.svg` | `svx/res/lght2sid.svg` | `N/A` | Recurso interno - lght2sid | Requiere revisión en código fuente C++ |
-| `librelogo-clearscreen.svg` | `cmd/32/librelogo-clearscreen.svg` | `N/A` | Recurso interno - librelogo-clearscreen | Requiere revisión en código fuente C++ |
-| `librelogo-home.svg` | `cmd/32/librelogo-home.svg` | `N/A` | Recurso interno - librelogo-home | Requiere revisión en código fuente C++ |
-| `librelogo-left.svg` | `cmd/32/librelogo-left.svg` | `N/A` | Recurso interno - librelogo-left | Requiere revisión en código fuente C++ |
-| `librelogo-right.svg` | `cmd/32/librelogo-right.svg` | `N/A` | Recurso interno - librelogo-right | Requiere revisión en código fuente C++ |
-| `light.svg` | `svx/res/light.svg` | `N/A` | Recurso interno - light | Requiere revisión en código fuente C++ |
-| `lightfrombottom_22.svg` | `svx/res/lightfrombottom_22.svg` | `N/A` | Recurso interno - lightfrombottom_22 | Requiere revisión en código fuente C++ |
-| `lightfrombottomleft_22.svg` | `svx/res/lightfrombottomleft_22.svg` | `N/A` | Recurso interno - lightfrombottomleft_22 | Requiere revisión en código fuente C++ |
-| `lightfrombottomright_22.svg` | `svx/res/lightfrombottomright_22.svg` | `N/A` | Recurso interno - lightfrombottomright_22 | Requiere revisión en código fuente C++ |
-| `lightfromfront_22.svg` | `svx/res/lightfromfront_22.svg` | `N/A` | Recurso interno - lightfromfront_22 | Requiere revisión en código fuente C++ |
-| `lightfromleft_22.svg` | `svx/res/lightfromleft_22.svg` | `N/A` | Recurso interno - lightfromleft_22 | Requiere revisión en código fuente C++ |
-| `lightfromright_22.svg` | `svx/res/lightfromright_22.svg` | `N/A` | Recurso interno - lightfromright_22 | Requiere revisión en código fuente C++ |
-| `lightfromtop_22.svg` | `svx/res/lightfromtop_22.svg` | `N/A` | Recurso interno - lightfromtop_22 | Requiere revisión en código fuente C++ |
-| `lightfromtopleft_22.svg` | `svx/res/lightfromtopleft_22.svg` | `N/A` | Recurso interno - lightfromtopleft_22 | Requiere revisión en código fuente C++ |
-| `lightfromtopright_22.svg` | `svx/res/lightfromtopright_22.svg` | `N/A` | Recurso interno - lightfromtopright_22 | Requiere revisión en código fuente C++ |
-| `lightofffrombottom_22.svg` | `svx/res/lightofffrombottom_22.svg` | `N/A` | Recurso interno - lightofffrombottom_22 | Requiere revisión en código fuente C++ |
-| `lightofffrombottomleft_22.svg` | `svx/res/lightofffrombottomleft_22.svg` | `N/A` | Recurso interno - lightofffrombottomleft_22 | Requiere revisión en código fuente C++ |
-| `lightofffrombottomright_22.svg` | `svx/res/lightofffrombottomright_22.svg` | `N/A` | Recurso interno - lightofffrombottomright_22 | Requiere revisión en código fuente C++ |
-| `lightofffromleft_22.svg` | `svx/res/lightofffromleft_22.svg` | `N/A` | Recurso interno - lightofffromleft_22 | Requiere revisión en código fuente C++ |
-| `lightofffromright_22.svg` | `svx/res/lightofffromright_22.svg` | `N/A` | Recurso interno - lightofffromright_22 | Requiere revisión en código fuente C++ |
-| `lightofffromtop_22.svg` | `svx/res/lightofffromtop_22.svg` | `N/A` | Recurso interno - lightofffromtop_22 | Requiere revisión en código fuente C++ |
-| `lightofffromtopleft_22.svg` | `svx/res/lightofffromtopleft_22.svg` | `N/A` | Recurso interno - lightofffromtopleft_22 | Requiere revisión en código fuente C++ |
-| `lightofffromtopright_22.svg` | `svx/res/lightofffromtopright_22.svg` | `N/A` | Recurso interno - lightofffromtopright_22 | Requiere revisión en código fuente C++ |
-| `lighton.svg` | `svx/res/lighton.svg` | `N/A` | Recurso interno - lighton | Requiere revisión en código fuente C++ |
-| `lightonfrombottom_22.svg` | `svx/res/lightonfrombottom_22.svg` | `N/A` | Recurso interno - lightonfrombottom_22 | Requiere revisión en código fuente C++ |
-| `lightonfrombottomleft_22.svg` | `svx/res/lightonfrombottomleft_22.svg` | `N/A` | Recurso interno - lightonfrombottomleft_22 | Requiere revisión en código fuente C++ |
-| `lightonfrombottomright_22.svg` | `svx/res/lightonfrombottomright_22.svg` | `N/A` | Recurso interno - lightonfrombottomright_22 | Requiere revisión en código fuente C++ |
-| `lightonfromleft_22.svg` | `svx/res/lightonfromleft_22.svg` | `N/A` | Recurso interno - lightonfromleft_22 | Requiere revisión en código fuente C++ |
-| `lightonfromright_22.svg` | `svx/res/lightonfromright_22.svg` | `N/A` | Recurso interno - lightonfromright_22 | Requiere revisión en código fuente C++ |
-| `lightonfromtop_22.svg` | `svx/res/lightonfromtop_22.svg` | `N/A` | Recurso interno - lightonfromtop_22 | Requiere revisión en código fuente C++ |
-| `lightonfromtopleft_22.svg` | `svx/res/lightonfromtopleft_22.svg` | `N/A` | Recurso interno - lightonfromtopleft_22 | Requiere revisión en código fuente C++ |
-| `lightonfromtopright_22.svg` | `svx/res/lightonfromtopright_22.svg` | `N/A` | Recurso interno - lightonfromtopright_22 | Requiere revisión en código fuente C++ |
-| `line.svg` | `cmd/32/line.svg` | `N/A` | Recurso interno - line | Requiere revisión en código fuente C++ |
-| `line1.svg` | `svx/res/symphony/line1.svg` | `N/A` | Recurso interno - line1 | Requiere revisión en código fuente C++ |
-| `line10.svg` | `svx/res/symphony/line10.svg` | `N/A` | Recurso interno - line10 | Requiere revisión en código fuente C++ |
-| `line2.svg` | `svx/res/symphony/line2.svg` | `N/A` | Recurso interno - line2 | Requiere revisión en código fuente C++ |
-| `line3.svg` | `svx/res/symphony/line3.svg` | `N/A` | Recurso interno - line3 | Requiere revisión en código fuente C++ |
-| `line4.svg` | `svx/res/symphony/line4.svg` | `N/A` | Recurso interno - line4 | Requiere revisión en código fuente C++ |
-| `line5.svg` | `svx/res/symphony/line5.svg` | `N/A` | Recurso interno - line5 | Requiere revisión en código fuente C++ |
-| `line6.svg` | `svx/res/symphony/line6.svg` | `N/A` | Recurso interno - line6 | Requiere revisión en código fuente C++ |
-| `line7.svg` | `svx/res/symphony/line7.svg` | `N/A` | Recurso interno - line7 | Requiere revisión en código fuente C++ |
-| `line8.svg` | `svx/res/symphony/line8.svg` | `N/A` | Recurso interno - line8 | Requiere revisión en código fuente C++ |
-| `line9.svg` | `svx/res/symphony/line9.svg` | `N/A` | Recurso interno - line9 | Requiere revisión en código fuente C++ |
-| `line_diagonal.svg` | `cmd/32/line_diagonal.svg` | `N/A` | Recurso interno - line_diagonal | Requiere revisión en código fuente C++ |
-| `linear.svg` | `svx/res/symphony/linear.svg` | `N/A` | Recurso interno - linear | Requiere revisión en código fuente C++ |
-| `linearrowcircle.svg` | `cmd/32/linearrowcircle.svg` | `N/A` | Recurso interno - linearrowcircle | Requiere revisión en código fuente C++ |
-| `linearrowend.svg` | `cmd/32/linearrowend.svg` | `N/A` | Recurso interno - linearrowend | Requiere revisión en código fuente C++ |
-| `linearrows.svg` | `cmd/32/linearrows.svg` | `N/A` | Recurso interno - linearrows | Requiere revisión en código fuente C++ |
-| `linearrowsquare.svg` | `cmd/32/linearrowsquare.svg` | `N/A` | Recurso interno - linearrowsquare | Requiere revisión en código fuente C++ |
-| `linearrowstart.svg` | `cmd/32/linearrowstart.svg` | `N/A` | Recurso interno - linearrowstart | Requiere revisión en código fuente C++ |
-| `linecirclearrow.svg` | `cmd/32/linecirclearrow.svg` | `N/A` | Recurso interno - linecirclearrow | Requiere revisión en código fuente C++ |
-| `lineendstyle.svg` | `cmd/32/lineendstyle.svg` | `N/A` | Recurso interno - lineendstyle | Requiere revisión en código fuente C++ |
-| `linenumberingdialog.svg` | `cmd/32/ar/linenumberingdialog.svg` | `N/A` | Recurso interno - linenumberingdialog | Requiere revisión en código fuente C++ |
-| `linenumberingdialog.svg` | `cmd/32/linenumberingdialog.svg` | `N/A` | Recurso interno - linenumberingdialog | Requiere revisión en código fuente C++ |
-| `linesquarearrow.svg` | `cmd/32/linesquarearrow.svg` | `N/A` | Recurso interno - linesquarearrow | Requiere revisión en código fuente C++ |
-| `linestyle.svg` | `cmd/32/linestyle.svg` | `N/A` | Recurso interno - linestyle | Requiere revisión en código fuente C++ |
-| `linewidth.svg` | `cmd/32/linewidth.svg` | `N/A` | Recurso interno - linewidth | Requiere revisión en código fuente C++ |
-| `link_data.svg` | `vcl/res/link_data.svg` | `N/A` | Recurso interno - link_data | Requiere revisión en código fuente C++ |
-| `link_file.svg` | `vcl/res/link_file.svg` | `N/A` | Recurso interno - link_file | Requiere revisión en código fuente C++ |
-| `linked_text_table.svg` | `dbaccess/res/linked_text_table.svg` | `N/A` | Recurso interno - linked_text_table | Requiere revisión en código fuente C++ |
-| `list_add.svg` | `svtools/res/list_add.svg` | `N/A` | Recurso interno - list_add | Requiere revisión en código fuente C++ |
-| `listbox.svg` | `cmd/32/listbox.svg` | `N/A` | Recurso interno - listbox | Requiere revisión en código fuente C++ |
-| `listview.svg` | `svx/res/listview.svg` | `N/A` | Recurso interno - listview | Requiere revisión en código fuente C++ |
-| `lo01.svg` | `svx/res/lo01.svg` | `N/A` | Recurso interno - lo01 | Requiere revisión en código fuente C++ |
-| `lo02.svg` | `svx/res/lo02.svg` | `N/A` | Recurso interno - lo02 | Requiere revisión en código fuente C++ |
-| `lo03.svg` | `svx/res/lo03.svg` | `N/A` | Recurso interno - lo03 | Requiere revisión en código fuente C++ |
-| `loadbasic.svg` | `cmd/32/loadbasic.svg` | `N/A` | Recurso interno - loadbasic | Requiere revisión en código fuente C++ |
-| `lock.svg` | `res/lock.svg` | `N/A` | Recurso interno - lock | Requiere revisión en código fuente C++ |
-| `locked.svg` | `res/locked.svg` | `N/A` | Recurso interno - locked | Requiere revisión en código fuente C++ |
-| `lx03123.svg` | `res/lx03123.svg` | `N/A` | Recurso interno - lx03123 | Requiere revisión en código fuente C++ |
-| `lx03125.svg` | `res/lx03125.svg` | `N/A` | Recurso interno - lx03125 | Requiere revisión en código fuente C++ |
-| `lx03126.svg` | `res/lx03126.svg` | `N/A` | Recurso interno - lx03126 | Requiere revisión en código fuente C++ |
-| `lx03127.svg` | `res/lx03127.svg` | `N/A` | Recurso interno - lx03127 | Requiere revisión en código fuente C++ |
-| `lx03129.svg` | `res/lx03129.svg` | `N/A` | Recurso interno - lx03129 | Requiere revisión en código fuente C++ |
-| `lx03130.svg` | `res/lx03130.svg` | `N/A` | Recurso interno - lx03130 | Requiere revisión en código fuente C++ |
-| `lx03162.svg` | `res/lx03162.svg` | `N/A` | Recurso interno - lx03162 | Requiere revisión en código fuente C++ |
-| `lx03163.svg` | `res/lx03163.svg` | `N/A` | Recurso interno - lx03163 | Requiere revisión en código fuente C++ |
-| `lx03164.svg` | `res/lx03164.svg` | `N/A` | Recurso interno - lx03164 | Requiere revisión en código fuente C++ |
-| `lx03166.svg` | `res/lx03166.svg` | `N/A` | Recurso interno - lx03166 | Requiere revisión en código fuente C++ |
-| `lx03226.svg` | `res/lx03226.svg` | `N/A` | Recurso interno - lx03226 | Requiere revisión en código fuente C++ |
-| `lx03245.svg` | `res/lx03245.svg` | `N/A` | Recurso interno - lx03245 | Requiere revisión en código fuente C++ |
-| `lx03246.svg` | `res/lx03246.svg` | `N/A` | Recurso interno - lx03246 | Requiere revisión en código fuente C++ |
-| `lx03247.svg` | `res/lx03247.svg` | `N/A` | Recurso interno - lx03247 | Requiere revisión en código fuente C++ |
-| `lx03248.svg` | `res/lx03248.svg` | `N/A` | Recurso interno - lx03248 | Requiere revisión en código fuente C++ |
-| `lx03249.svg` | `res/lx03249.svg` | `N/A` | Recurso interno - lx03249 | Requiere revisión en código fuente C++ |
-| `lx03250.svg` | `res/lx03250.svg` | `N/A` | Recurso interno - lx03250 | Requiere revisión en código fuente C++ |
-| `lx03251.svg` | `res/lx03251.svg` | `N/A` | Recurso interno - lx03251 | Requiere revisión en código fuente C++ |
-| `lx03255.svg` | `res/lx03255.svg` | `N/A` | Recurso interno - lx03255 | Requiere revisión en código fuente C++ |
-| `macrorecorder.svg` | `cmd/32/macrorecorder.svg` | `N/A` | Recurso interno - macrorecorder | Requiere revisión en código fuente C++ |
-| `magnify.svg` | `vcl/res/magnify.svg` | `N/A` | Recurso interno - magnify | Requiere revisión en código fuente C++ |
-| `mailmergecreatedocuments.svg` | `cmd/32/mailmergecreatedocuments.svg` | `N/A` | Recurso interno - mailmergecreatedocuments | Requiere revisión en código fuente C++ |
-| `mailmergeemaildocuments.svg` | `cmd/32/mailmergeemaildocuments.svg` | `N/A` | Recurso interno - mailmergeemaildocuments | Requiere revisión en código fuente C++ |
-| `mailmergeexcludeentry.svg` | `cmd/32/mailmergeexcludeentry.svg` | `N/A` | Recurso interno - mailmergeexcludeentry | Requiere revisión en código fuente C++ |
-| `mailmergeprintdocuments.svg` | `cmd/32/mailmergeprintdocuments.svg` | `N/A` | Recurso interno - mailmergeprintdocuments | Requiere revisión en código fuente C++ |
-| `mailmergesavedocuments.svg` | `cmd/32/mailmergesavedocuments.svg` | `N/A` | Recurso interno - mailmergesavedocuments | Requiere revisión en código fuente C++ |
-| `mailmergewizard.svg` | `cmd/32/mailmergewizard.svg` | `N/A` | Recurso interno - mailmergewizard | Requiere revisión en código fuente C++ |
-| `main128.svg` | `res/main128.svg` | `N/A` | Recurso interno - main128 | Requiere revisión en código fuente C++ |
-| `mainapp_16.svg` | `res/mainapp_16.svg` | `N/A` | Recurso interno - mainapp_16 | Requiere revisión en código fuente C++ |
-| `mainapp_16_8.svg` | `res/mainapp_16_8.svg` | `N/A` | Recurso interno - mainapp_16_8 | Requiere revisión en código fuente C++ |
-| `mainapp_32.svg` | `res/mainapp_32.svg` | `N/A` | Recurso interno - mainapp_32 | Requiere revisión en código fuente C++ |
-| `mainapp_32_8.svg` | `res/mainapp_32_8.svg` | `N/A` | Recurso interno - mainapp_32_8 | Requiere revisión en código fuente C++ |
-| `mainapp_48_8.svg` | `res/mainapp_48_8.svg` | `N/A` | Recurso interno - mainapp_48_8 | Requiere revisión en código fuente C++ |
-| `managebreakpoints.svg` | `cmd/32/managebreakpoints.svg` | `N/A` | Recurso interno - managebreakpoints | Requiere revisión en código fuente C++ |
-| `managelanguage.svg` | `cmd/32/managelanguage.svg` | `N/A` | Recurso interno - managelanguage | Requiere revisión en código fuente C++ |
-| `managexmlsource.svg` | `cmd/32/managexmlsource.svg` | `N/A` | Recurso interno - managexmlsource | Requiere revisión en código fuente C++ |
-| `marker-anchor-pressed.svg` | `svx/res/marker-anchor-pressed.svg` | `N/A` | Recurso interno - marker-anchor-pressed | Requiere revisión en código fuente C++ |
-| `marker-anchor.svg` | `svx/res/marker-anchor.svg` | `N/A` | Recurso interno - marker-anchor | Requiere revisión en código fuente C++ |
-| `marker-circ11-1.svg` | `svx/res/marker-circ11-1.svg` | `N/A` | Recurso interno - marker-circ11-1 | Requiere revisión en código fuente C++ |
-| `marker-circ11-2.svg` | `svx/res/marker-circ11-2.svg` | `N/A` | Recurso interno - marker-circ11-2 | Requiere revisión en código fuente C++ |
-| `marker-circ11-3.svg` | `svx/res/marker-circ11-3.svg` | `N/A` | Recurso interno - marker-circ11-3 | Requiere revisión en código fuente C++ |
-| `marker-circ11-4.svg` | `svx/res/marker-circ11-4.svg` | `N/A` | Recurso interno - marker-circ11-4 | Requiere revisión en código fuente C++ |
-| `marker-circ11-5.svg` | `svx/res/marker-circ11-5.svg` | `N/A` | Recurso interno - marker-circ11-5 | Requiere revisión en código fuente C++ |
-| `marker-circ11-6.svg` | `svx/res/marker-circ11-6.svg` | `N/A` | Recurso interno - marker-circ11-6 | Requiere revisión en código fuente C++ |
-| `marker-circ7-1.svg` | `svx/res/marker-circ7-1.svg` | `N/A` | Recurso interno - marker-circ7-1 | Requiere revisión en código fuente C++ |
-| `marker-circ7-2.svg` | `svx/res/marker-circ7-2.svg` | `N/A` | Recurso interno - marker-circ7-2 | Requiere revisión en código fuente C++ |
-| `marker-circ7-3.svg` | `svx/res/marker-circ7-3.svg` | `N/A` | Recurso interno - marker-circ7-3 | Requiere revisión en código fuente C++ |
-| `marker-circ7-4.svg` | `svx/res/marker-circ7-4.svg` | `N/A` | Recurso interno - marker-circ7-4 | Requiere revisión en código fuente C++ |
-| `marker-circ7-5.svg` | `svx/res/marker-circ7-5.svg` | `N/A` | Recurso interno - marker-circ7-5 | Requiere revisión en código fuente C++ |
-| `marker-circ7-6.svg` | `svx/res/marker-circ7-6.svg` | `N/A` | Recurso interno - marker-circ7-6 | Requiere revisión en código fuente C++ |
-| `marker-circ9-1.svg` | `svx/res/marker-circ9-1.svg` | `N/A` | Recurso interno - marker-circ9-1 | Requiere revisión en código fuente C++ |
-| `marker-circ9-2.svg` | `svx/res/marker-circ9-2.svg` | `N/A` | Recurso interno - marker-circ9-2 | Requiere revisión en código fuente C++ |
-| `marker-circ9-3.svg` | `svx/res/marker-circ9-3.svg` | `N/A` | Recurso interno - marker-circ9-3 | Requiere revisión en código fuente C++ |
-| `marker-circ9-4.svg` | `svx/res/marker-circ9-4.svg` | `N/A` | Recurso interno - marker-circ9-4 | Requiere revisión en código fuente C++ |
-| `marker-circ9-5.svg` | `svx/res/marker-circ9-5.svg` | `N/A` | Recurso interno - marker-circ9-5 | Requiere revisión en código fuente C++ |
-| `marker-circ9-6.svg` | `svx/res/marker-circ9-6.svg` | `N/A` | Recurso interno - marker-circ9-6 | Requiere revisión en código fuente C++ |
-| `marker-cross.svg` | `svx/res/marker-cross.svg` | `N/A` | Recurso interno - marker-cross | Requiere revisión en código fuente C++ |
-| `marker-elli11x9-1.svg` | `svx/res/marker-elli11x9-1.svg` | `N/A` | Recurso interno - marker-elli11x9-1 | Requiere revisión en código fuente C++ |
-| `marker-elli11x9-2.svg` | `svx/res/marker-elli11x9-2.svg` | `N/A` | Recurso interno - marker-elli11x9-2 | Requiere revisión en código fuente C++ |
-| `marker-elli11x9-3.svg` | `svx/res/marker-elli11x9-3.svg` | `N/A` | Recurso interno - marker-elli11x9-3 | Requiere revisión en código fuente C++ |
-| `marker-elli11x9-4.svg` | `svx/res/marker-elli11x9-4.svg` | `N/A` | Recurso interno - marker-elli11x9-4 | Requiere revisión en código fuente C++ |
-| `marker-elli11x9-5.svg` | `svx/res/marker-elli11x9-5.svg` | `N/A` | Recurso interno - marker-elli11x9-5 | Requiere revisión en código fuente C++ |
-| `marker-elli11x9-6.svg` | `svx/res/marker-elli11x9-6.svg` | `N/A` | Recurso interno - marker-elli11x9-6 | Requiere revisión en código fuente C++ |
-| `marker-elli7x9-1.svg` | `svx/res/marker-elli7x9-1.svg` | `N/A` | Recurso interno - marker-elli7x9-1 | Requiere revisión en código fuente C++ |
-| `marker-elli7x9-2.svg` | `svx/res/marker-elli7x9-2.svg` | `N/A` | Recurso interno - marker-elli7x9-2 | Requiere revisión en código fuente C++ |
-| `marker-elli7x9-3.svg` | `svx/res/marker-elli7x9-3.svg` | `N/A` | Recurso interno - marker-elli7x9-3 | Requiere revisión en código fuente C++ |
-| `marker-elli7x9-4.svg` | `svx/res/marker-elli7x9-4.svg` | `N/A` | Recurso interno - marker-elli7x9-4 | Requiere revisión en código fuente C++ |
-| `marker-elli7x9-5.svg` | `svx/res/marker-elli7x9-5.svg` | `N/A` | Recurso interno - marker-elli7x9-5 | Requiere revisión en código fuente C++ |
-| `marker-elli7x9-6.svg` | `svx/res/marker-elli7x9-6.svg` | `N/A` | Recurso interno - marker-elli7x9-6 | Requiere revisión en código fuente C++ |
-| `marker-elli9x11-1.svg` | `svx/res/marker-elli9x11-1.svg` | `N/A` | Recurso interno - marker-elli9x11-1 | Requiere revisión en código fuente C++ |
-| `marker-elli9x11-2.svg` | `svx/res/marker-elli9x11-2.svg` | `N/A` | Recurso interno - marker-elli9x11-2 | Requiere revisión en código fuente C++ |
-| `marker-elli9x11-3.svg` | `svx/res/marker-elli9x11-3.svg` | `N/A` | Recurso interno - marker-elli9x11-3 | Requiere revisión en código fuente C++ |
-| `marker-elli9x11-4.svg` | `svx/res/marker-elli9x11-4.svg` | `N/A` | Recurso interno - marker-elli9x11-4 | Requiere revisión en código fuente C++ |
-| `marker-elli9x11-5.svg` | `svx/res/marker-elli9x11-5.svg` | `N/A` | Recurso interno - marker-elli9x11-5 | Requiere revisión en código fuente C++ |
-| `marker-elli9x11-6.svg` | `svx/res/marker-elli9x11-6.svg` | `N/A` | Recurso interno - marker-elli9x11-6 | Requiere revisión en código fuente C++ |
-| `marker-elli9x7-1.svg` | `svx/res/marker-elli9x7-1.svg` | `N/A` | Recurso interno - marker-elli9x7-1 | Requiere revisión en código fuente C++ |
-| `marker-elli9x7-2.svg` | `svx/res/marker-elli9x7-2.svg` | `N/A` | Recurso interno - marker-elli9x7-2 | Requiere revisión en código fuente C++ |
-| `marker-elli9x7-3.svg` | `svx/res/marker-elli9x7-3.svg` | `N/A` | Recurso interno - marker-elli9x7-3 | Requiere revisión en código fuente C++ |
-| `marker-elli9x7-4.svg` | `svx/res/marker-elli9x7-4.svg` | `N/A` | Recurso interno - marker-elli9x7-4 | Requiere revisión en código fuente C++ |
-| `marker-elli9x7-5.svg` | `svx/res/marker-elli9x7-5.svg` | `N/A` | Recurso interno - marker-elli9x7-5 | Requiere revisión en código fuente C++ |
-| `marker-elli9x7-6.svg` | `svx/res/marker-elli9x7-6.svg` | `N/A` | Recurso interno - marker-elli9x7-6 | Requiere revisión en código fuente C++ |
-| `marker-glue-selected.svg` | `svx/res/marker-glue-selected.svg` | `N/A` | Recurso interno - marker-glue-selected | Requiere revisión en código fuente C++ |
-| `marker-glue-unselected.svg` | `svx/res/marker-glue-unselected.svg` | `N/A` | Recurso interno - marker-glue-unselected | Requiere revisión en código fuente C++ |
-| `marker-rect11-1.svg` | `svx/res/marker-rect11-1.svg` | `N/A` | Recurso interno - marker-rect11-1 | Requiere revisión en código fuente C++ |
-| `marker-rect11-2.svg` | `svx/res/marker-rect11-2.svg` | `N/A` | Recurso interno - marker-rect11-2 | Requiere revisión en código fuente C++ |
-| `marker-rect11-3.svg` | `svx/res/marker-rect11-3.svg` | `N/A` | Recurso interno - marker-rect11-3 | Requiere revisión en código fuente C++ |
-| `marker-rect11-4.svg` | `svx/res/marker-rect11-4.svg` | `N/A` | Recurso interno - marker-rect11-4 | Requiere revisión en código fuente C++ |
-| `marker-rect11-5.svg` | `svx/res/marker-rect11-5.svg` | `N/A` | Recurso interno - marker-rect11-5 | Requiere revisión en código fuente C++ |
-| `marker-rect11-6.svg` | `svx/res/marker-rect11-6.svg` | `N/A` | Recurso interno - marker-rect11-6 | Requiere revisión en código fuente C++ |
-| `marker-rect13-1.svg` | `svx/res/marker-rect13-1.svg` | `N/A` | Recurso interno - marker-rect13-1 | Requiere revisión en código fuente C++ |
-| `marker-rect13-2.svg` | `svx/res/marker-rect13-2.svg` | `N/A` | Recurso interno - marker-rect13-2 | Requiere revisión en código fuente C++ |
-| `marker-rect13-3.svg` | `svx/res/marker-rect13-3.svg` | `N/A` | Recurso interno - marker-rect13-3 | Requiere revisión en código fuente C++ |
-| `marker-rect13-4.svg` | `svx/res/marker-rect13-4.svg` | `N/A` | Recurso interno - marker-rect13-4 | Requiere revisión en código fuente C++ |
-| `marker-rect13-5.svg` | `svx/res/marker-rect13-5.svg` | `N/A` | Recurso interno - marker-rect13-5 | Requiere revisión en código fuente C++ |
-| `marker-rect13-6.svg` | `svx/res/marker-rect13-6.svg` | `N/A` | Recurso interno - marker-rect13-6 | Requiere revisión en código fuente C++ |
-| `marker-rect7-1.svg` | `svx/res/marker-rect7-1.svg` | `N/A` | Recurso interno - marker-rect7-1 | Requiere revisión en código fuente C++ |
-| `marker-rect7-2.svg` | `svx/res/marker-rect7-2.svg` | `N/A` | Recurso interno - marker-rect7-2 | Requiere revisión en código fuente C++ |
-| `marker-rect7-3.svg` | `svx/res/marker-rect7-3.svg` | `N/A` | Recurso interno - marker-rect7-3 | Requiere revisión en código fuente C++ |
-| `marker-rect7-4.svg` | `svx/res/marker-rect7-4.svg` | `N/A` | Recurso interno - marker-rect7-4 | Requiere revisión en código fuente C++ |
-| `marker-rect7-5.svg` | `svx/res/marker-rect7-5.svg` | `N/A` | Recurso interno - marker-rect7-5 | Requiere revisión en código fuente C++ |
-| `marker-rect7-6.svg` | `svx/res/marker-rect7-6.svg` | `N/A` | Recurso interno - marker-rect7-6 | Requiere revisión en código fuente C++ |
-| `marker-rect9-1.svg` | `svx/res/marker-rect9-1.svg` | `N/A` | Recurso interno - marker-rect9-1 | Requiere revisión en código fuente C++ |
-| `marker-rect9-2.svg` | `svx/res/marker-rect9-2.svg` | `N/A` | Recurso interno - marker-rect9-2 | Requiere revisión en código fuente C++ |
-| `marker-rect9-3.svg` | `svx/res/marker-rect9-3.svg` | `N/A` | Recurso interno - marker-rect9-3 | Requiere revisión en código fuente C++ |
-| `marker-rect9-4.svg` | `svx/res/marker-rect9-4.svg` | `N/A` | Recurso interno - marker-rect9-4 | Requiere revisión en código fuente C++ |
-| `marker-rect9-5.svg` | `svx/res/marker-rect9-5.svg` | `N/A` | Recurso interno - marker-rect9-5 | Requiere revisión en código fuente C++ |
-| `marker-rect9-6.svg` | `svx/res/marker-rect9-6.svg` | `N/A` | Recurso interno - marker-rect9-6 | Requiere revisión en código fuente C++ |
-| `marker-rectplus11-1.svg` | `svx/res/marker-rectplus11-1.svg` | `N/A` | Recurso interno - marker-rectplus11-1 | Requiere revisión en código fuente C++ |
-| `marker-rectplus11-2.svg` | `svx/res/marker-rectplus11-2.svg` | `N/A` | Recurso interno - marker-rectplus11-2 | Requiere revisión en código fuente C++ |
-| `marker-rectplus11-3.svg` | `svx/res/marker-rectplus11-3.svg` | `N/A` | Recurso interno - marker-rectplus11-3 | Requiere revisión en código fuente C++ |
-| `marker-rectplus11-4.svg` | `svx/res/marker-rectplus11-4.svg` | `N/A` | Recurso interno - marker-rectplus11-4 | Requiere revisión en código fuente C++ |
-| `marker-rectplus11-5.svg` | `svx/res/marker-rectplus11-5.svg` | `N/A` | Recurso interno - marker-rectplus11-5 | Requiere revisión en código fuente C++ |
-| `marker-rectplus11-6.svg` | `svx/res/marker-rectplus11-6.svg` | `N/A` | Recurso interno - marker-rectplus11-6 | Requiere revisión en código fuente C++ |
-| `marker-rectplus7-1.svg` | `svx/res/marker-rectplus7-1.svg` | `N/A` | Recurso interno - marker-rectplus7-1 | Requiere revisión en código fuente C++ |
-| `marker-rectplus7-2.svg` | `svx/res/marker-rectplus7-2.svg` | `N/A` | Recurso interno - marker-rectplus7-2 | Requiere revisión en código fuente C++ |
-| `marker-rectplus7-3.svg` | `svx/res/marker-rectplus7-3.svg` | `N/A` | Recurso interno - marker-rectplus7-3 | Requiere revisión en código fuente C++ |
-| `marker-rectplus7-4.svg` | `svx/res/marker-rectplus7-4.svg` | `N/A` | Recurso interno - marker-rectplus7-4 | Requiere revisión en código fuente C++ |
-| `marker-rectplus7-5.svg` | `svx/res/marker-rectplus7-5.svg` | `N/A` | Recurso interno - marker-rectplus7-5 | Requiere revisión en código fuente C++ |
-| `marker-rectplus7-6.svg` | `svx/res/marker-rectplus7-6.svg` | `N/A` | Recurso interno - marker-rectplus7-6 | Requiere revisión en código fuente C++ |
-| `marker-rectplus9-1.svg` | `svx/res/marker-rectplus9-1.svg` | `N/A` | Recurso interno - marker-rectplus9-1 | Requiere revisión en código fuente C++ |
-| `marker-rectplus9-2.svg` | `svx/res/marker-rectplus9-2.svg` | `N/A` | Recurso interno - marker-rectplus9-2 | Requiere revisión en código fuente C++ |
-| `marker-rectplus9-3.svg` | `svx/res/marker-rectplus9-3.svg` | `N/A` | Recurso interno - marker-rectplus9-3 | Requiere revisión en código fuente C++ |
-| `marker-rectplus9-4.svg` | `svx/res/marker-rectplus9-4.svg` | `N/A` | Recurso interno - marker-rectplus9-4 | Requiere revisión en código fuente C++ |
-| `marker-rectplus9-5.svg` | `svx/res/marker-rectplus9-5.svg` | `N/A` | Recurso interno - marker-rectplus9-5 | Requiere revisión en código fuente C++ |
-| `marker-rectplus9-6.svg` | `svx/res/marker-rectplus9-6.svg` | `N/A` | Recurso interno - marker-rectplus9-6 | Requiere revisión en código fuente C++ |
-| `markers.svg` | `svx/res/markers.svg` | `N/A` | Recurso interno - markers | Requiere revisión en código fuente C++ |
-| `marks.svg` | `cmd/32/marks.svg` | `N/A` | Recurso interno - marks | Requiere revisión en código fuente C++ |
-| `masterlayouts.svg` | `cmd/32/masterlayouts.svg` | `N/A` | Recurso interno - masterlayouts | Requiere revisión en código fuente C++ |
-| `masterpage.svg` | `cmd/32/masterpage.svg` | `N/A` | Recurso interno - masterpage | Requiere revisión en código fuente C++ |
-| `matchgroup.svg` | `cmd/32/matchgroup.svg` | `N/A` | Recurso interno - matchgroup | Requiere revisión en código fuente C++ |
-| `material.svg` | `svx/res/material.svg` | `N/A` | Recurso interno - material | Requiere revisión en código fuente C++ |
-| `math128.svg` | `res/math128.svg` | `N/A` | Recurso interno - math128 | Requiere revisión en código fuente C++ |
-| `matte_16.svg` | `svx/res/matte_16.svg` | `N/A` | Recurso interno - matte_16 | Requiere revisión en código fuente C++ |
-| `measureline.svg` | `cmd/32/measureline.svg` | `N/A` | Recurso interno - measureline | Requiere revisión en código fuente C++ |
-| `mediamute.svg` | `cmd/32/mediamute.svg` | `N/A` | Recurso interno - mediamute | Requiere revisión en código fuente C++ |
-| `mediapause.svg` | `cmd/32/mediapause.svg` | `N/A` | Recurso interno - mediapause | Requiere revisión en código fuente C++ |
-| `mediarepeat.svg` | `cmd/32/mediarepeat.svg` | `N/A` | Recurso interno - mediarepeat | Requiere revisión en código fuente C++ |
-| `menu.svg` | `sfx2/res/menu.svg` | `N/A` | Recurso interno - menu | Requiere revisión en código fuente C++ |
-| `menubar.svg` | `cmd/32/menubar.svg` | `N/A` | Recurso interno - menubar | Requiere revisión en código fuente C++ |
-| `merge.svg` | `cmd/32/merge.svg` | `N/A` | Recurso interno - merge | Requiere revisión en código fuente C++ |
-| `mergecells.svg` | `cmd/32/mergecells.svg` | `N/A` | Recurso interno - mergecells | Requiere revisión en código fuente C++ |
-| `mergedialog.svg` | `cmd/32/mergedialog.svg` | `N/A` | Recurso interno - mergedialog | Requiere revisión en código fuente C++ |
-| `mergedocuments.svg` | `cmd/32/mergedocuments.svg` | `N/A` | Recurso interno - mergedocuments | Requiere revisión en código fuente C++ |
-| `mergetable.svg` | `cmd/32/mergetable.svg` | `N/A` | Recurso interno - mergetable | Requiere revisión en código fuente C++ |
-| `metal_16.svg` | `svx/res/metal_16.svg` | `N/A` | Recurso interno - metal_16 | Requiere revisión en código fuente C++ |
-| `mi21608.svg` | `starmath/res/mi21608.svg` | `N/A` | Recurso interno - mi21608 | Requiere revisión en código fuente C++ |
-| `mi21612.svg` | `starmath/res/mi21612.svg` | `N/A` | Recurso interno - mi21612 | Requiere revisión en código fuente C++ |
-| `mi21618.svg` | `starmath/res/mi21618.svg` | `N/A` | Recurso interno - mi21618 | Requiere revisión en código fuente C++ |
-| `mi22003.svg` | `starmath/res/mi22003.svg` | `N/A` | Recurso interno - mi22003 | Requiere revisión en código fuente C++ |
-| `mi22004.svg` | `starmath/res/mi22004.svg` | `N/A` | Recurso interno - mi22004 | Requiere revisión en código fuente C++ |
-| `mi22005.svg` | `starmath/res/mi22005.svg` | `N/A` | Recurso interno - mi22005 | Requiere revisión en código fuente C++ |
-| `mi22006.svg` | `starmath/res/mi22006.svg` | `N/A` | Recurso interno - mi22006 | Requiere revisión en código fuente C++ |
-| `mi22007.svg` | `starmath/res/mi22007.svg` | `N/A` | Recurso interno - mi22007 | Requiere revisión en código fuente C++ |
-| `mi22008.svg` | `starmath/res/mi22008.svg` | `N/A` | Recurso interno - mi22008 | Requiere revisión en código fuente C++ |
-| `mi22009.svg` | `starmath/res/mi22009.svg` | `N/A` | Recurso interno - mi22009 | Requiere revisión en código fuente C++ |
-| `mi22010.svg` | `starmath/res/mi22010.svg` | `N/A` | Recurso interno - mi22010 | Requiere revisión en código fuente C++ |
-| `mi22011.svg` | `starmath/res/mi22011.svg` | `N/A` | Recurso interno - mi22011 | Requiere revisión en código fuente C++ |
-| `mi22012.svg` | `starmath/res/mi22012.svg` | `N/A` | Recurso interno - mi22012 | Requiere revisión en código fuente C++ |
-| `mi22013.svg` | `starmath/res/mi22013.svg` | `N/A` | Recurso interno - mi22013 | Requiere revisión en código fuente C++ |
-| `mi22014.svg` | `starmath/res/mi22014.svg` | `N/A` | Recurso interno - mi22014 | Requiere revisión en código fuente C++ |
-| `mi22015.svg` | `starmath/res/mi22015.svg` | `N/A` | Recurso interno - mi22015 | Requiere revisión en código fuente C++ |
-| `mi22016.svg` | `starmath/res/mi22016.svg` | `N/A` | Recurso interno - mi22016 | Requiere revisión en código fuente C++ |
-| `mi22017.svg` | `starmath/res/mi22017.svg` | `N/A` | Recurso interno - mi22017 | Requiere revisión en código fuente C++ |
-| `mi22018.svg` | `starmath/res/mi22018.svg` | `N/A` | Recurso interno - mi22018 | Requiere revisión en código fuente C++ |
-| `mi22019.svg` | `starmath/res/mi22019.svg` | `N/A` | Recurso interno - mi22019 | Requiere revisión en código fuente C++ |
-| `minimize_presi_80.svg` | `sd/res/minimize_presi_80.svg` | `N/A` | Recurso interno - minimize_presi_80 | Requiere revisión en código fuente C++ |
-| `minus.svg` | `extensions/res/scanner/minus.svg` | `N/A` | Recurso interno - minus | Requiere revisión en código fuente C++ |
-| `minus.svg` | `res/minus.svg` | `N/A` | Recurso interno - minus | Requiere revisión en código fuente C++ |
-| `mirror.svg` | `cmd/32/mirror.svg` | `N/A` | Recurso interno - mirror | Requiere revisión en código fuente C++ |
-| `mirror.svg` | `vcl/res/mirror.svg` | `N/A` | Recurso interno - mirror | Requiere revisión en código fuente C++ |
-| `mirrorvert.svg` | `cmd/32/mirrorvert.svg` | `N/A` | Recurso interno - mirrorvert | Requiere revisión en código fuente C++ |
-| `modifyframe.svg` | `cmd/32/modifyframe.svg` | `N/A` | Recurso interno - modifyframe | Requiere revisión en código fuente C++ |
-| `modula3d.svg` | `svx/res/modula3d.svg` | `N/A` | Recurso interno - modula3d | Requiere revisión en código fuente C++ |
-| `moduledialog.svg` | `cmd/32/moduledialog.svg` | `N/A` | Recurso interno - moduledialog | Requiere revisión en código fuente C++ |
-| `morebutton.svg` | `sfx2/res/symphony/morebutton.svg` | `N/A` | Recurso interno - morebutton | Requiere revisión en código fuente C++ |
-| `morecontrols.svg` | `cmd/32/morecontrols.svg` | `N/A` | Recurso interno - morecontrols | Requiere revisión en código fuente C++ |
-| `move.svg` | `cmd/32/move.svg` | `N/A` | Recurso interno - move | Requiere revisión en código fuente C++ |
-| `move_bezier_weight.svg` | `vcl/res/move_bezier_weight.svg` | `N/A` | Recurso interno - move_bezier_weight | Requiere revisión en código fuente C++ |
-| `move_data.svg` | `vcl/res/move_data.svg` | `N/A` | Recurso interno - move_data | Requiere revisión en código fuente C++ |
-| `move_data_link.svg` | `vcl/res/move_data_link.svg` | `N/A` | Recurso interno - move_data_link | Requiere revisión en código fuente C++ |
-| `move_file.svg` | `vcl/res/move_file.svg` | `N/A` | Recurso interno - move_file | Requiere revisión en código fuente C++ |
-| `move_file_link.svg` | `vcl/res/move_file_link.svg` | `N/A` | Recurso interno - move_file_link | Requiere revisión en código fuente C++ |
-| `move_files.svg` | `vcl/res/move_files.svg` | `N/A` | Recurso interno - move_files | Requiere revisión en código fuente C++ |
-| `move_point.svg` | `vcl/res/move_point.svg` | `N/A` | Recurso interno - move_point | Requiere revisión en código fuente C++ |
-| `movedown.svg` | `cmd/32/movedown.svg` | `N/A` | Recurso interno - movedown | Requiere revisión en código fuente C++ |
-| `movedownsubitems.svg` | `cmd/32/movedownsubitems.svg` | `N/A` | Recurso interno - movedownsubitems | Requiere revisión en código fuente C++ |
-| `movepagefirst.svg` | `cmd/32/movepagefirst.svg` | `N/A` | Recurso interno - movepagefirst | Requiere revisión en código fuente C++ |
-| `movepagelast.svg` | `cmd/32/movepagelast.svg` | `N/A` | Recurso interno - movepagelast | Requiere revisión en código fuente C++ |
-| `moveup.svg` | `cmd/32/moveup.svg` | `N/A` | Recurso interno - moveup | Requiere revisión en código fuente C++ |
-| `moveupsubitems.svg` | `cmd/32/moveupsubitems.svg` | `N/A` | Recurso interno - moveupsubitems | Requiere revisión en código fuente C++ |
-| `name.svg` | `cmd/32/name.svg` | `N/A` | Recurso interno - name | Requiere revisión en código fuente C++ |
-| `navigationbar.svg` | `cmd/32/navigationbar.svg` | `N/A` | Recurso interno - navigationbar | Requiere revisión en código fuente C++ |
-| `navigator.svg` | `cmd/32/navigator.svg` | `N/A` | Recurso interno - navigator | Requiere revisión en código fuente C++ |
-| `nc20000.svg` | `sw/res/nc20000.svg` | `N/A` | Recurso interno - nc20000 | Requiere revisión en código fuente C++ |
-| `ncollate.svg` | `vcl/res/ncollate.svg` | `N/A` | Recurso interno - ncollate | Requiere revisión en código fuente C++ |
-| `nesize.svg` | `vcl/res/nesize.svg` | `N/A` | Recurso interno - nesize | Requiere revisión en código fuente C++ |
-| `neswsize.svg` | `vcl/res/neswsize.svg` | `N/A` | Recurso interno - neswsize | Requiere revisión en código fuente C++ |
-| `net_52x60.svg` | `chart2/res/net_52x60.svg` | `N/A` | Recurso interno - net_52x60 | Requiere revisión en código fuente C++ |
-| `netfill_52x60.svg` | `chart2/res/netfill_52x60.svg` | `N/A` | Recurso interno - netfill_52x60 | Requiere revisión en código fuente C++ |
-| `netlinepoint_52x60.svg` | `chart2/res/netlinepoint_52x60.svg` | `N/A` | Recurso interno - netlinepoint_52x60 | Requiere revisión en código fuente C++ |
-| `netlinepointstack_52x60.svg` | `chart2/res/netlinepointstack_52x60.svg` | `N/A` | Recurso interno - netlinepointstack_52x60 | Requiere revisión en código fuente C++ |
-| `netpoint_52x60.svg` | `chart2/res/netpoint_52x60.svg` | `N/A` | Recurso interno - netpoint_52x60 | Requiere revisión en código fuente C++ |
-| `netpointstack_52x60.svg` | `chart2/res/netpointstack_52x60.svg` | `N/A` | Recurso interno - netpointstack_52x60 | Requiere revisión en código fuente C++ |
-| `netstack_52x60.svg` | `chart2/res/netstack_52x60.svg` | `N/A` | Recurso interno - netstack_52x60 | Requiere revisión en código fuente C++ |
-| `netstackfill_52x60.svg` | `chart2/res/netstackfill_52x60.svg` | `N/A` | Recurso interno - netstackfill_52x60 | Requiere revisión en código fuente C++ |
-| `neutralcellstyles.svg` | `cmd/32/neutralcellstyles.svg` | `N/A` | Recurso interno - neutralcellstyles | Requiere revisión en código fuente C++ |
-| `newarrangement.svg` | `cmd/32/newarrangement.svg` | `N/A` | Recurso interno - newarrangement | Requiere revisión en código fuente C++ |
-| `newdoc.svg` | `cmd/32/newdoc.svg` | `N/A` | Recurso interno - newdoc | Requiere revisión en código fuente C++ |
-| `newhtmldoc.svg` | `cmd/32/newhtmldoc.svg` | `N/A` | Recurso interno - newhtmldoc | Requiere revisión en código fuente C++ |
-| `newrecord.svg` | `cmd/32/ar/newrecord.svg` | `N/A` | Recurso interno - newrecord | Requiere revisión en código fuente C++ |
-| `newrecord.svg` | `cmd/32/newrecord.svg` | `N/A` | Recurso interno - newrecord | Requiere revisión en código fuente C++ |
-| `newwindow.svg` | `cmd/32/newwindow.svg` | `N/A` | Recurso interno - newwindow | Requiere revisión en código fuente C++ |
-| `nextannotation.svg` | `cmd/32/nextannotation.svg` | `N/A` | Recurso interno - nextannotation | Requiere revisión en código fuente C++ |
-| `nextrecord.svg` | `cmd/32/nextrecord.svg` | `N/A` | Recurso interno - nextrecord | Requiere revisión en código fuente C++ |
-| `nextslide_extralarge.svg` | `sd/res/nextslide_extralarge.svg` | `N/A` | Recurso interno - nextslide_extralarge | Requiere revisión en código fuente C++ |
-| `nextslide_large.svg` | `sd/res/nextslide_large.svg` | `N/A` | Recurso interno - nextslide_large | Requiere revisión en código fuente C++ |
-| `nextslide_small.svg` | `sd/res/nextslide_small.svg` | `N/A` | Recurso interno - nextslide_small | Requiere revisión en código fuente C++ |
-| `nexttrackedchange.svg` | `cmd/32/nexttrackedchange.svg` | `N/A` | Recurso interno - nexttrackedchange | Requiere revisión en código fuente C++ |
-| `no_color.svg` | `svx/res/no_color.svg` | `N/A` | Recurso interno - no_color | Requiere revisión en código fuente C++ |
-| `normallit_16.svg` | `svx/res/normallit_16.svg` | `N/A` | Recurso interno - normallit_16 | Requiere revisión en código fuente C++ |
-| `normalmultipanegui.svg` | `cmd/32/normalmultipanegui.svg` | `N/A` | Recurso interno - normalmultipanegui | Requiere revisión en código fuente C++ |
-| `normalviewmode.svg` | `cmd/32/normalviewmode.svg` | `N/A` | Recurso interno - normalviewmode | Requiere revisión en código fuente C++ |
-| `normflat.svg` | `svx/res/normflat.svg` | `N/A` | Recurso interno - normflat | Requiere revisión en código fuente C++ |
-| `normobjs.svg` | `svx/res/normobjs.svg` | `N/A` | Recurso interno - normobjs | Requiere revisión en código fuente C++ |
-| `normsphe.svg` | `svx/res/normsphe.svg` | `N/A` | Recurso interno - normsphe | Requiere revisión en código fuente C++ |
-| `nostackdirect3d_52x60.svg` | `chart2/res/nostackdirect3d_52x60.svg` | `N/A` | Recurso interno - nostackdirect3d_52x60 | Requiere revisión en código fuente C++ |
-| `nostackdirectboth_52x60.svg` | `chart2/res/nostackdirectboth_52x60.svg` | `N/A` | Recurso interno - nostackdirectboth_52x60 | Requiere revisión en código fuente C++ |
-| `nostackdirectlines_52x60.svg` | `chart2/res/nostackdirectlines_52x60.svg` | `N/A` | Recurso interno - nostackdirectlines_52x60 | Requiere revisión en código fuente C++ |
-| `nostackdirectpoints_52x60.svg` | `chart2/res/nostackdirectpoints_52x60.svg` | `N/A` | Recurso interno - nostackdirectpoints_52x60 | Requiere revisión en código fuente C++ |
-| `nostacksmooth3d_52x60.svg` | `chart2/res/nostacksmooth3d_52x60.svg` | `N/A` | Recurso interno - nostacksmooth3d_52x60 | Requiere revisión en código fuente C++ |
-| `nostacksmoothboth_52x60.svg` | `chart2/res/nostacksmoothboth_52x60.svg` | `N/A` | Recurso interno - nostacksmoothboth_52x60 | Requiere revisión en código fuente C++ |
-| `nostacksmoothlines_52x60.svg` | `chart2/res/nostacksmoothlines_52x60.svg` | `N/A` | Recurso interno - nostacksmoothlines_52x60 | Requiere revisión en código fuente C++ |
-| `nostackstepped3d_52x60.svg` | `chart2/res/nostackstepped3d_52x60.svg` | `N/A` | Recurso interno - nostackstepped3d_52x60 | Requiere revisión en código fuente C++ |
-| `nostacksteppedboth_52x60.svg` | `chart2/res/nostacksteppedboth_52x60.svg` | `N/A` | Recurso interno - nostacksteppedboth_52x60 | Requiere revisión en código fuente C++ |
-| `nostacksteppedlines_52x60.svg` | `chart2/res/nostacksteppedlines_52x60.svg` | `N/A` | Recurso interno - nostacksteppedlines_52x60 | Requiere revisión en código fuente C++ |
-| `nostacksteppedpoints_52x60.svg` | `chart2/res/nostacksteppedpoints_52x60.svg` | `N/A` | Recurso interno - nostacksteppedpoints_52x60 | Requiere revisión en código fuente C++ |
-| `not_allowed.svg` | `vcl/res/not_allowed.svg` | `N/A` | Recurso interno - not_allowed | Requiere revisión en código fuente C++ |
-| `notcertificate_16.svg` | `xmlsecurity/res/notcertificate_16.svg` | `N/A` | Recurso interno - notcertificate_16 | Requiere revisión en código fuente C++ |
-| `notcertificate_40x56.svg` | `xmlsecurity/res/notcertificate_40x56.svg` | `N/A` | Recurso interno - notcertificate_40x56 | Requiere revisión en código fuente C++ |
-| `notcheck.svg` | `svx/res/notcheck.svg` | `N/A` | Recurso interno - notcheck | Requiere revisión en código fuente C++ |
-| `note.svg` | `help/note.svg` | `N/A` | Recurso interno - note | Requiere revisión en código fuente C++ |
-| `note.svg` | `res/helpimg/note.svg` | `N/A` | Recurso interno - note | Requiere revisión en código fuente C++ |
-| `note_small.svg` | `help/note_small.svg` | `N/A` | Recurso interno - note_small | Requiere revisión en código fuente C++ |
-| `notebookbar.svg` | `res/notebookbar.svg` | `N/A` | Recurso interno - notebookbar | Requiere revisión en código fuente C++ |
-| `notesmasterpage.svg` | `cmd/32/notesmasterpage.svg` | `N/A` | Recurso interno - notesmasterpage | Requiere revisión en código fuente C++ |
-| `notesmode.svg` | `cmd/32/notesmode.svg` | `N/A` | Recurso interno - notesmode | Requiere revisión en código fuente C++ |
-| `nu04.svg` | `svx/res/nu04.svg` | `N/A` | Recurso interno - nu04 | Requiere revisión en código fuente C++ |
-| `null.svg` | `vcl/res/null.svg` | `N/A` | Recurso interno - null | Requiere revisión en código fuente C++ |
-| `numberformatcurrency.svg` | `cmd/32/numberformatcurrency.svg` | `N/A` | Recurso interno - numberformatcurrency | Requiere revisión en código fuente C++ |
-| `numberformatdate.svg` | `cmd/32/numberformatdate.svg` | `N/A` | Recurso interno - numberformatdate | Requiere revisión en código fuente C++ |
-| `numberformatdecdecimals.svg` | `cmd/32/de/numberformatdecdecimals.svg` | `N/A` | Recurso interno - numberformatdecdecimals | Requiere revisión en código fuente C++ |
-| `numberformatdecdecimals.svg` | `cmd/32/numberformatdecdecimals.svg` | `N/A` | Recurso interno - numberformatdecdecimals | Requiere revisión en código fuente C++ |
-| `numberformatdecimal.svg` | `cmd/32/de/numberformatdecimal.svg` | `N/A` | Recurso interno - numberformatdecimal | Requiere revisión en código fuente C++ |
-| `numberformatdecimal.svg` | `cmd/32/numberformatdecimal.svg` | `N/A` | Recurso interno - numberformatdecimal | Requiere revisión en código fuente C++ |
-| `numberformatincdecimals.svg` | `cmd/32/de/numberformatincdecimals.svg` | `N/A` | Recurso interno - numberformatincdecimals | Requiere revisión en código fuente C++ |
-| `numberformatincdecimals.svg` | `cmd/32/numberformatincdecimals.svg` | `N/A` | Recurso interno - numberformatincdecimals | Requiere revisión en código fuente C++ |
-| `numberformatpercent.svg` | `cmd/32/numberformatpercent.svg` | `N/A` | Recurso interno - numberformatpercent | Requiere revisión en código fuente C++ |
-| `numberformatscientific.svg` | `cmd/32/numberformatscientific.svg` | `N/A` | Recurso interno - numberformatscientific | Requiere revisión en código fuente C++ |
-| `numberformatstandard.svg` | `cmd/32/numberformatstandard.svg` | `N/A` | Recurso interno - numberformatstandard | Requiere revisión en código fuente C++ |
-| `numberformatthousands.svg` | `cmd/32/de/numberformatthousands.svg` | `N/A` | Recurso interno - numberformatthousands | Requiere revisión en código fuente C++ |
-| `numberformatthousands.svg` | `cmd/32/numberformatthousands.svg` | `N/A` | Recurso interno - numberformatthousands | Requiere revisión en código fuente C++ |
-| `numberformattime.svg` | `cmd/32/numberformattime.svg` | `N/A` | Recurso interno - numberformattime | Requiere revisión en código fuente C++ |
-| `numberingstart.svg` | `cmd/32/numberingstart.svg` | `N/A` | Recurso interno - numberingstart | Requiere revisión en código fuente C++ |
-| `numberingstart.svg` | `cmd/rltb/32/numberingstart.svg` | `N/A` | Recurso interno - numberingstart | Requiere revisión en código fuente C++ |
-| `nv08.svg` | `sd/res/nv08.svg` | `N/A` | Recurso interno - nv08 | Requiere revisión en código fuente C++ |
-| `nwsesize.svg` | `vcl/res/nwsesize.svg` | `N/A` | Recurso interno - nwsesize | Requiere revisión en código fuente C++ |
-| `nwsize.svg` | `vcl/res/nwsize.svg` | `N/A` | Recurso interno - nwsize | Requiere revisión en código fuente C++ |
-| `object.svg` | `sd/res/object.svg` | `N/A` | Recurso interno - object | Requiere revisión en código fuente C++ |
-| `objectalignleft.svg` | `cmd/32/objectalignleft.svg` | `N/A` | Recurso interno - objectalignleft | Requiere revisión en código fuente C++ |
-| `objectalignright.svg` | `cmd/32/objectalignright.svg` | `N/A` | Recurso interno - objectalignright | Requiere revisión en código fuente C++ |
-| `objectbackone.svg` | `cmd/32/objectbackone.svg` | `N/A` | Recurso interno - objectbackone | Requiere revisión en código fuente C++ |
-| `objectcatalog.svg` | `cmd/32/objectcatalog.svg` | `N/A` | Recurso interno - objectcatalog | Requiere revisión en código fuente C++ |
-| `objectforwardone.svg` | `cmd/32/objectforwardone.svg` | `N/A` | Recurso interno - objectforwardone | Requiere revisión en código fuente C++ |
-| `objectposition.svg` | `cmd/32/objectposition.svg` | `N/A` | Recurso interno - objectposition | Requiere revisión en código fuente C++ |
-| `objects.svg` | `sd/res/objects.svg` | `N/A` | Recurso interno - objects | Requiere revisión en código fuente C++ |
-| `objecttitledescription.svg` | `cmd/32/objecttitledescription.svg` | `N/A` | Recurso interno - objecttitledescription | Requiere revisión en código fuente C++ |
-| `objspc3d.svg` | `svx/res/objspc3d.svg` | `N/A` | Recurso interno - objspc3d | Requiere revisión en código fuente C++ |
-| `odb_16_8.svg` | `res/odb_16_8.svg` | `N/A` | Recurso interno - odb_16_8 | Requiere revisión en código fuente C++ |
-| `odb_32_8.svg` | `res/odb_32_8.svg` | `N/A` | Recurso interno - odb_32_8 | Requiere revisión en código fuente C++ |
-| `odb_48_8.svg` | `res/odb_48_8.svg` | `N/A` | Recurso interno - odb_48_8 | Requiere revisión en código fuente C++ |
-| `odf_16_8.svg` | `res/odf_16_8.svg` | `N/A` | Recurso interno - odf_16_8 | Requiere revisión en código fuente C++ |
-| `odf_32_8.svg` | `res/odf_32_8.svg` | `N/A` | Recurso interno - odf_32_8 | Requiere revisión en código fuente C++ |
-| `odf_48_8.svg` | `res/odf_48_8.svg` | `N/A` | Recurso interno - odf_48_8 | Requiere revisión en código fuente C++ |
-| `odf_96_8.svg` | `res/odf_96_8.svg` | `N/A` | Recurso interno - odf_96_8 | Requiere revisión en código fuente C++ |
-| `odg_16_8.svg` | `res/odg_16_8.svg` | `N/A` | Recurso interno - odg_16_8 | Requiere revisión en código fuente C++ |
-| `odg_32_8.svg` | `res/odg_32_8.svg` | `N/A` | Recurso interno - odg_32_8 | Requiere revisión en código fuente C++ |
-| `odg_48_8.svg` | `res/odg_48_8.svg` | `N/A` | Recurso interno - odg_48_8 | Requiere revisión en código fuente C++ |
-| `odg_96_8.svg` | `res/odg_96_8.svg` | `N/A` | Recurso interno - odg_96_8 | Requiere revisión en código fuente C++ |
-| `odm_16_8.svg` | `res/odm_16_8.svg` | `N/A` | Recurso interno - odm_16_8 | Requiere revisión en código fuente C++ |
-| `odm_32_8.svg` | `res/odm_32_8.svg` | `N/A` | Recurso interno - odm_32_8 | Requiere revisión en código fuente C++ |
-| `odm_48_8.svg` | `res/odm_48_8.svg` | `N/A` | Recurso interno - odm_48_8 | Requiere revisión en código fuente C++ |
-| `odp_16_8.svg` | `res/odp_16_8.svg` | `N/A` | Recurso interno - odp_16_8 | Requiere revisión en código fuente C++ |
-| `odp_32_8.svg` | `res/odp_32_8.svg` | `N/A` | Recurso interno - odp_32_8 | Requiere revisión en código fuente C++ |
-| `odp_48_8.svg` | `res/odp_48_8.svg` | `N/A` | Recurso interno - odp_48_8 | Requiere revisión en código fuente C++ |
-| `odp_96_8.svg` | `res/odp_96_8.svg` | `N/A` | Recurso interno - odp_96_8 | Requiere revisión en código fuente C++ |
-| `ods_16_8.svg` | `res/ods_16_8.svg` | `N/A` | Recurso interno - ods_16_8 | Requiere revisión en código fuente C++ |
-| `ods_32_8.svg` | `res/ods_32_8.svg` | `N/A` | Recurso interno - ods_32_8 | Requiere revisión en código fuente C++ |
-| `ods_48_8.svg` | `res/ods_48_8.svg` | `N/A` | Recurso interno - ods_48_8 | Requiere revisión en código fuente C++ |
-| `ods_96_8.svg` | `res/ods_96_8.svg` | `N/A` | Recurso interno - ods_96_8 | Requiere revisión en código fuente C++ |
-| `odt_16_8.svg` | `res/odt_16_8.svg` | `N/A` | Recurso interno - odt_16_8 | Requiere revisión en código fuente C++ |
-| `odt_32_8.svg` | `res/odt_32_8.svg` | `N/A` | Recurso interno - odt_32_8 | Requiere revisión en código fuente C++ |
-| `odt_48_8.svg` | `res/odt_48_8.svg` | `N/A` | Recurso interno - odt_48_8 | Requiere revisión en código fuente C++ |
-| `odt_96_8.svg` | `res/odt_96_8.svg` | `N/A` | Recurso interno - odt_96_8 | Requiere revisión en código fuente C++ |
-| `ok.svg` | `cmd/32/ok.svg` | `N/A` | Recurso interno - ok | Requiere revisión en código fuente C++ |
-| `onlineupdate_16.svg` | `extensions/res/update/ui/onlineupdate_16.svg` | `N/A` | Recurso interno - onlineupdate_16 | Requiere revisión en código fuente C++ |
-| `onlineupdate_26.svg` | `extensions/res/update/ui/onlineupdate_26.svg` | `N/A` | Recurso interno - onlineupdate_26 | Requiere revisión en código fuente C++ |
-| `op21401.svg` | `starmath/res/op21401.svg` | `N/A` | Recurso interno - op21401 | Requiere revisión en código fuente C++ |
-| `op21402.svg` | `starmath/res/op21402.svg` | `N/A` | Recurso interno - op21402 | Requiere revisión en código fuente C++ |
-| `op21403.svg` | `starmath/res/op21403.svg` | `N/A` | Recurso interno - op21403 | Requiere revisión en código fuente C++ |
-| `op21405.svg` | `starmath/res/op21405.svg` | `N/A` | Recurso interno - op21405 | Requiere revisión en código fuente C++ |
-| `op21406.svg` | `starmath/res/op21406.svg` | `N/A` | Recurso interno - op21406 | Requiere revisión en código fuente C++ |
-| `op21407.svg` | `starmath/res/op21407.svg` | `N/A` | Recurso interno - op21407 | Requiere revisión en código fuente C++ |
-| `op21408.svg` | `starmath/res/op21408.svg` | `N/A` | Recurso interno - op21408 | Requiere revisión en código fuente C++ |
-| `op21409.svg` | `starmath/res/op21409.svg` | `N/A` | Recurso interno - op21409 | Requiere revisión en código fuente C++ |
-| `op21410.svg` | `starmath/res/op21410.svg` | `N/A` | Recurso interno - op21410 | Requiere revisión en código fuente C++ |
-| `op21411.svg` | `starmath/res/op21411.svg` | `N/A` | Recurso interno - op21411 | Requiere revisión en código fuente C++ |
-| `op21412.svg` | `starmath/res/op21412.svg` | `N/A` | Recurso interno - op21412 | Requiere revisión en código fuente C++ |
-| `op21413.svg` | `starmath/res/op21413.svg` | `N/A` | Recurso interno - op21413 | Requiere revisión en código fuente C++ |
-| `op21414.svg` | `starmath/res/op21414.svg` | `N/A` | Recurso interno - op21414 | Requiere revisión en código fuente C++ |
-| `op21415.svg` | `starmath/res/op21415.svg` | `N/A` | Recurso interno - op21415 | Requiere revisión en código fuente C++ |
-| `op21416.svg` | `starmath/res/op21416.svg` | `N/A` | Recurso interno - op21416 | Requiere revisión en código fuente C++ |
-| `op21417.svg` | `starmath/res/op21417.svg` | `N/A` | Recurso interno - op21417 | Requiere revisión en código fuente C++ |
-| `op21418.svg` | `starmath/res/op21418.svg` | `N/A` | Recurso interno - op21418 | Requiere revisión en código fuente C++ |
-| `op21419.svg` | `starmath/res/op21419.svg` | `N/A` | Recurso interno - op21419 | Requiere revisión en código fuente C++ |
-| `op21420.svg` | `starmath/res/op21420.svg` | `N/A` | Recurso interno - op21420 | Requiere revisión en código fuente C++ |
-| `op21421.svg` | `starmath/res/op21421.svg` | `N/A` | Recurso interno - op21421 | Requiere revisión en código fuente C++ |
-| `op22001.svg` | `starmath/res/op22001.svg` | `N/A` | Recurso interno - op22001 | Requiere revisión en código fuente C++ |
-| `op22002.svg` | `starmath/res/op22002.svg` | `N/A` | Recurso interno - op22002 | Requiere revisión en código fuente C++ |
-| `open.svg` | `cmd/32/open.svg` | `N/A` | Recurso interno - open | Requiere revisión en código fuente C++ |
-| `open_more.svg` | `sfx2/res/symphony/open_more.svg` | `N/A` | Recurso interno - open_more | Requiere revisión en código fuente C++ |
-| `openreadonly.svg` | `cmd/32/openreadonly.svg` | `N/A` | Recurso interno - openreadonly | Requiere revisión en código fuente C++ |
-| `openremote.svg` | `cmd/32/openremote.svg` | `N/A` | Recurso interno - openremote | Requiere revisión en código fuente C++ |
-| `opentemplate.svg` | `cmd/32/opentemplate.svg` | `N/A` | Recurso interno - opentemplate | Requiere revisión en código fuente C++ |
-| `optimizetable.svg` | `cmd/32/optimizetable.svg` | `N/A` | Recurso interno - optimizetable | Requiere revisión en código fuente C++ |
-| `optionstreedialog.svg` | `cmd/32/optionstreedialog.svg` | `N/A` | Recurso interno - optionstreedialog | Requiere revisión en código fuente C++ |
-| `orgchart.svg` | `sd/res/orgchart.svg` | `N/A` | Recurso interno - orgchart | Requiere revisión en código fuente C++ |
-| `orientation.svg` | `cmd/32/orientation.svg` | `N/A` | Recurso interno - orientation | Requiere revisión en código fuente C++ |
-| `otf_16_8.svg` | `res/otf_16_8.svg` | `N/A` | Recurso interno - otf_16_8 | Requiere revisión en código fuente C++ |
-| `otf_32_8.svg` | `res/otf_32_8.svg` | `N/A` | Recurso interno - otf_32_8 | Requiere revisión en código fuente C++ |
-| `otf_48_8.svg` | `res/otf_48_8.svg` | `N/A` | Recurso interno - otf_48_8 | Requiere revisión en código fuente C++ |
-| `otf_96_8.svg` | `res/otf_96_8.svg` | `N/A` | Recurso interno - otf_96_8 | Requiere revisión en código fuente C++ |
-| `otg_16_8.svg` | `res/otg_16_8.svg` | `N/A` | Recurso interno - otg_16_8 | Requiere revisión en código fuente C++ |
-| `otg_32_8.svg` | `res/otg_32_8.svg` | `N/A` | Recurso interno - otg_32_8 | Requiere revisión en código fuente C++ |
-| `otg_48_8.svg` | `res/otg_48_8.svg` | `N/A` | Recurso interno - otg_48_8 | Requiere revisión en código fuente C++ |
-| `otg_96_8.svg` | `res/otg_96_8.svg` | `N/A` | Recurso interno - otg_96_8 | Requiere revisión en código fuente C++ |
-| `otp_16_8.svg` | `res/otp_16_8.svg` | `N/A` | Recurso interno - otp_16_8 | Requiere revisión en código fuente C++ |
-| `otp_32_8.svg` | `res/otp_32_8.svg` | `N/A` | Recurso interno - otp_32_8 | Requiere revisión en código fuente C++ |
-| `otp_48_8.svg` | `res/otp_48_8.svg` | `N/A` | Recurso interno - otp_48_8 | Requiere revisión en código fuente C++ |
-| `otp_96_8.svg` | `res/otp_96_8.svg` | `N/A` | Recurso interno - otp_96_8 | Requiere revisión en código fuente C++ |
-| `ots_16_8.svg` | `res/ots_16_8.svg` | `N/A` | Recurso interno - ots_16_8 | Requiere revisión en código fuente C++ |
-| `ots_32_8.svg` | `res/ots_32_8.svg` | `N/A` | Recurso interno - ots_32_8 | Requiere revisión en código fuente C++ |
-| `ots_48_8.svg` | `res/ots_48_8.svg` | `N/A` | Recurso interno - ots_48_8 | Requiere revisión en código fuente C++ |
-| `ots_96_8.svg` | `res/ots_96_8.svg` | `N/A` | Recurso interno - ots_96_8 | Requiere revisión en código fuente C++ |
-| `ott_16_8.svg` | `res/ott_16_8.svg` | `N/A` | Recurso interno - ott_16_8 | Requiere revisión en código fuente C++ |
-| `ott_32_8.svg` | `res/ott_32_8.svg` | `N/A` | Recurso interno - ott_32_8 | Requiere revisión en código fuente C++ |
-| `ott_48_8.svg` | `res/ott_48_8.svg` | `N/A` | Recurso interno - ott_48_8 | Requiere revisión en código fuente C++ |
-| `ott_96_8.svg` | `res/ott_96_8.svg` | `N/A` | Recurso interno - ott_96_8 | Requiere revisión en código fuente C++ |
-| `ou01.svg` | `sc/res/ou01.svg` | `N/A` | Recurso interno - ou01 | Requiere revisión en código fuente C++ |
-| `ou010.svg` | `sc/res/ou010.svg` | `N/A` | Recurso interno - ou010 | Requiere revisión en código fuente C++ |
-| `ou011.svg` | `sc/res/ou011.svg` | `N/A` | Recurso interno - ou011 | Requiere revisión en código fuente C++ |
-| `ou012.svg` | `sc/res/ou012.svg` | `N/A` | Recurso interno - ou012 | Requiere revisión en código fuente C++ |
-| `ou02.svg` | `sc/res/ou02.svg` | `N/A` | Recurso interno - ou02 | Requiere revisión en código fuente C++ |
-| `ou03.svg` | `sc/res/ou03.svg` | `N/A` | Recurso interno - ou03 | Requiere revisión en código fuente C++ |
-| `ou04.svg` | `sc/res/ou04.svg` | `N/A` | Recurso interno - ou04 | Requiere revisión en código fuente C++ |
-| `ou05.svg` | `sc/res/ou05.svg` | `N/A` | Recurso interno - ou05 | Requiere revisión en código fuente C++ |
-| `ou06.svg` | `sc/res/ou06.svg` | `N/A` | Recurso interno - ou06 | Requiere revisión en código fuente C++ |
-| `ou07.svg` | `sc/res/ou07.svg` | `N/A` | Recurso interno - ou07 | Requiere revisión en código fuente C++ |
-| `ou08.svg` | `sc/res/ou08.svg` | `N/A` | Recurso interno - ou08 | Requiere revisión en código fuente C++ |
-| `ou09.svg` | `sc/res/ou09.svg` | `N/A` | Recurso interno - ou09 | Requiere revisión en código fuente C++ |
-| `outlinebullet.svg` | `cmd/32/outlinebullet.svg` | `N/A` | Recurso interno - outlinebullet | Requiere revisión en código fuente C++ |
-| `outlinebullet.svg` | `cmd/rltb/32/outlinebullet.svg` | `N/A` | Recurso interno - outlinebullet | Requiere revisión en código fuente C++ |
-| `outlinecollapse.svg` | `cmd/32/outlinecollapse.svg` | `N/A` | Recurso interno - outlinecollapse | Requiere revisión en código fuente C++ |
-| `outlinecollapseall.svg` | `cmd/32/outlinecollapseall.svg` | `N/A` | Recurso interno - outlinecollapseall | Requiere revisión en código fuente C++ |
-| `outlineexpand.svg` | `cmd/32/outlineexpand.svg` | `N/A` | Recurso interno - outlineexpand | Requiere revisión en código fuente C++ |
-| `outlineexpandall.svg` | `cmd/32/outlineexpandall.svg` | `N/A` | Recurso interno - outlineexpandall | Requiere revisión en código fuente C++ |
-| `outlinefont.svg` | `cmd/32/ko/outlinefont.svg` | `N/A` | Recurso interno - outlinefont | Requiere revisión en código fuente C++ |
-| `outlinefont.svg` | `cmd/32/outlinefont.svg` | `N/A` | Recurso interno - outlinefont | Requiere revisión en código fuente C++ |
-| `outlineformat.svg` | `cmd/32/outlineformat.svg` | `N/A` | Recurso interno - outlineformat | Requiere revisión en código fuente C++ |
-| `outlinemode.svg` | `cmd/32/outlinemode.svg` | `N/A` | Recurso interno - outlinemode | Requiere revisión en código fuente C++ |
-| `outputqualityblackwhite.svg` | `cmd/32/outputqualityblackwhite.svg` | `N/A` | Recurso interno - outputqualityblackwhite | Requiere revisión en código fuente C++ |
-| `outputqualitygrayscale.svg` | `cmd/32/outputqualitygrayscale.svg` | `N/A` | Recurso interno - outputqualitygrayscale | Requiere revisión en código fuente C++ |
-| `overline.svg` | `cmd/32/ko/overline.svg` | `N/A` | Recurso interno - overline | Requiere revisión en código fuente C++ |
-| `overline.svg` | `cmd/32/overline.svg` | `N/A` | Recurso interno - overline | Requiere revisión en código fuente C++ |
-| `page-shadow-mask.svg` | `sw/res/page-shadow-mask.svg` | `N/A` | Recurso interno - page-shadow-mask | Requiere revisión en código fuente C++ |
-| `pagebreakmode.svg` | `cmd/32/pagebreakmode.svg` | `N/A` | Recurso interno - pagebreakmode | Requiere revisión en código fuente C++ |
-| `pagecolumntype.svg` | `cmd/32/pagecolumntype.svg` | `N/A` | Recurso interno - pagecolumntype | Requiere revisión en código fuente C++ |
-| `pagedialog.svg` | `cmd/32/pagedialog.svg` | `N/A` | Recurso interno - pagedialog | Requiere revisión en código fuente C++ |
-| `pageexcl.svg` | `sd/res/pageexcl.svg` | `N/A` | Recurso interno - pageexcl | Requiere revisión en código fuente C++ |
-| `pagemargin.svg` | `cmd/32/pagemargin.svg` | `N/A` | Recurso interno - pagemargin | Requiere revisión en código fuente C++ |
-| `pagemode.svg` | `cmd/32/pagemode.svg` | `N/A` | Recurso interno - pagemode | Requiere revisión en código fuente C++ |
-| `pageobjs.svg` | `sd/res/pageobjs.svg` | `N/A` | Recurso interno - pageobjs | Requiere revisión en código fuente C++ |
-| `pagesetup.svg` | `cmd/32/pagesetup.svg` | `N/A` | Recurso interno - pagesetup | Requiere revisión en código fuente C++ |
-| `pageshadow35x35.svg` | `svx/res/pageshadow35x35.svg` | `N/A` | Recurso interno - pageshadow35x35 | Requiere revisión en código fuente C++ |
-| `pagobjex.svg` | `sd/res/pagobjex.svg` | `N/A` | Recurso interno - pagobjex | Requiere revisión en código fuente C++ |
-| `paragraphdialog.svg` | `cmd/32/paragraphdialog.svg` | `N/A` | Recurso interno - paragraphdialog | Requiere revisión en código fuente C++ |
-| `paralefttoright.svg` | `cmd/32/paralefttoright.svg` | `N/A` | Recurso interno - paralefttoright | Requiere revisión en código fuente C++ |
-| `parallel.svg` | `svx/res/parallel.svg` | `N/A` | Recurso interno - parallel | Requiere revisión en código fuente C++ |
-| `pararighttoleft.svg` | `cmd/32/pararighttoleft.svg` | `N/A` | Recurso interno - pararighttoleft | Requiere revisión en código fuente C++ |
-| `paraspacedecrease.svg` | `cmd/32/paraspacedecrease.svg` | `N/A` | Recurso interno - paraspacedecrease | Requiere revisión en código fuente C++ |
-| `paraspaceincrease.svg` | `cmd/32/paraspaceincrease.svg` | `N/A` | Recurso interno - paraspaceincrease | Requiere revisión en código fuente C++ |
-| `paste.svg` | `cmd/32/paste.svg` | `N/A` | Recurso interno - paste | Requiere revisión en código fuente C++ |
-| `paste_formats_only.svg` | `sc/res/paste_formats_only.svg` | `N/A` | Recurso interno - paste_formats_only | Requiere revisión en código fuente C++ |
-| `paste_transpose.svg` | `sc/res/paste_transpose.svg` | `N/A` | Recurso interno - paste_transpose | Requiere revisión en código fuente C++ |
-| `paste_values_formats.svg` | `sc/res/paste_values_formats.svg` | `N/A` | Recurso interno - paste_values_formats | Requiere revisión en código fuente C++ |
-| `paste_values_only.svg` | `sc/res/paste_values_only.svg` | `N/A` | Recurso interno - paste_values_only | Requiere revisión en código fuente C++ |
-| `pasteaslink.svg` | `cmd/32/pasteaslink.svg` | `N/A` | Recurso interno - pasteaslink | Requiere revisión en código fuente C++ |
-| `pasteonlyformula.svg` | `cmd/32/pasteonlyformula.svg` | `N/A` | Recurso interno - pasteonlyformula | Requiere revisión en código fuente C++ |
-| `pasteonlytext.svg` | `cmd/32/pasteonlytext.svg` | `N/A` | Recurso interno - pasteonlytext | Requiere revisión en código fuente C++ |
-| `pasteonlyvalue.svg` | `cmd/32/pasteonlyvalue.svg` | `N/A` | Recurso interno - pasteonlyvalue | Requiere revisión en código fuente C++ |
-| `pastespecial.svg` | `cmd/32/pastespecial.svg` | `N/A` | Recurso interno - pastespecial | Requiere revisión en código fuente C++ |
-| `pastetransposed.svg` | `cmd/32/pastetransposed.svg` | `N/A` | Recurso interno - pastetransposed | Requiere revisión en código fuente C++ |
-| `pasteunformatted.svg` | `cmd/32/pasteunformatted.svg` | `N/A` | Recurso interno - pasteunformatted | Requiere revisión en código fuente C++ |
-| `patternfield.svg` | `cmd/32/patternfield.svg` | `N/A` | Recurso interno - patternfield | Requiere revisión en código fuente C++ |
-| `pen.svg` | `vcl/res/pen.svg` | `N/A` | Recurso interno - pen | Requiere revisión en código fuente C++ |
-| `photoalbumdialog.svg` | `cmd/32/photoalbumdialog.svg` | `N/A` | Recurso interno - photoalbumdialog | Requiere revisión en código fuente C++ |
-| `pickthrough.svg` | `cmd/32/pickthrough.svg` | `N/A` | Recurso interno - pickthrough | Requiere revisión en código fuente C++ |
-| `pie.svg` | `cmd/32/pie.svg` | `N/A` | Recurso interno - pie | Requiere revisión en código fuente C++ |
-| `pie3d_52x60.svg` | `chart2/res/pie3d_52x60.svg` | `N/A` | Recurso interno - pie3d_52x60 | Requiere revisión en código fuente C++ |
-| `pie3dexploded_52x60.svg` | `chart2/res/pie3dexploded_52x60.svg` | `N/A` | Recurso interno - pie3dexploded_52x60 | Requiere revisión en código fuente C++ |
-| `pie_52x60.svg` | `chart2/res/pie_52x60.svg` | `N/A` | Recurso interno - pie_52x60 | Requiere revisión en código fuente C++ |
-| `pie_unfilled.svg` | `cmd/32/pie_unfilled.svg` | `N/A` | Recurso interno - pie_unfilled | Requiere revisión en código fuente C++ |
-| `pieexploded_52x60.svg` | `chart2/res/pieexploded_52x60.svg` | `N/A` | Recurso interno - pieexploded_52x60 | Requiere revisión en código fuente C++ |
-| `pieofpie_52x60.svg` | `chart2/res/pieofpie_52x60.svg` | `N/A` | Recurso interno - pieofpie_52x60 | Requiere revisión en código fuente C++ |
-| `pin.svg` | `vcl/res/pin.svg` | `N/A` | Recurso interno - pin | Requiere revisión en código fuente C++ |
-| `pivot_column.svg` | `vcl/res/pivot_column.svg` | `N/A` | Recurso interno - pivot_column | Requiere revisión en código fuente C++ |
-| `pivot_delete.svg` | `vcl/res/pivot_delete.svg` | `N/A` | Recurso interno - pivot_delete | Requiere revisión en código fuente C++ |
-| `pivot_field.svg` | `vcl/res/pivot_field.svg` | `N/A` | Recurso interno - pivot_field | Requiere revisión en código fuente C++ |
-| `pivot_row.svg` | `vcl/res/pivot_row.svg` | `N/A` | Recurso interno - pivot_row | Requiere revisión en código fuente C++ |
-| `pkey.svg` | `dbaccess/res/pkey.svg` | `N/A` | Recurso interno - pkey | Requiere revisión en código fuente C++ |
-| `placeholder.svg` | `sfx2/res/placeholder.svg` | `N/A` | Recurso interno - placeholder | Requiere revisión en código fuente C++ |
-| `placeholder_chart_large.svg` | `sd/res/placeholder_chart_large.svg` | `N/A` | Recurso interno - placeholder_chart_large | Requiere revisión en código fuente C++ |
-| `placeholder_chart_large_hover.svg` | `sd/res/placeholder_chart_large_hover.svg` | `N/A` | Recurso interno - placeholder_chart_large_hover | Requiere revisión en código fuente C++ |
-| `placeholder_chart_small.svg` | `sd/res/placeholder_chart_small.svg` | `N/A` | Recurso interno - placeholder_chart_small | Requiere revisión en código fuente C++ |
-| `placeholder_chart_small_hover.svg` | `sd/res/placeholder_chart_small_hover.svg` | `N/A` | Recurso interno - placeholder_chart_small_hover | Requiere revisión en código fuente C++ |
-| `placeholder_image_large.svg` | `sd/res/placeholder_image_large.svg` | `N/A` | Recurso interno - placeholder_image_large | Requiere revisión en código fuente C++ |
-| `placeholder_image_large_hover.svg` | `sd/res/placeholder_image_large_hover.svg` | `N/A` | Recurso interno - placeholder_image_large_hover | Requiere revisión en código fuente C++ |
-| `placeholder_image_small.svg` | `sd/res/placeholder_image_small.svg` | `N/A` | Recurso interno - placeholder_image_small | Requiere revisión en código fuente C++ |
-| `placeholder_image_small_hover.svg` | `sd/res/placeholder_image_small_hover.svg` | `N/A` | Recurso interno - placeholder_image_small_hover | Requiere revisión en código fuente C++ |
-| `placeholder_movie_large.svg` | `sd/res/placeholder_movie_large.svg` | `N/A` | Recurso interno - placeholder_movie_large | Requiere revisión en código fuente C++ |
-| `placeholder_movie_large_hover.svg` | `sd/res/placeholder_movie_large_hover.svg` | `N/A` | Recurso interno - placeholder_movie_large_hover | Requiere revisión en código fuente C++ |
-| `placeholder_movie_small.svg` | `sd/res/placeholder_movie_small.svg` | `N/A` | Recurso interno - placeholder_movie_small | Requiere revisión en código fuente C++ |
-| `placeholder_movie_small_hover.svg` | `sd/res/placeholder_movie_small_hover.svg` | `N/A` | Recurso interno - placeholder_movie_small_hover | Requiere revisión en código fuente C++ |
-| `placeholder_table_large.svg` | `sd/res/placeholder_table_large.svg` | `N/A` | Recurso interno - placeholder_table_large | Requiere revisión en código fuente C++ |
-| `placeholder_table_large_hover.svg` | `sd/res/placeholder_table_large_hover.svg` | `N/A` | Recurso interno - placeholder_table_large_hover | Requiere revisión en código fuente C++ |
-| `placeholder_table_small.svg` | `sd/res/placeholder_table_small.svg` | `N/A` | Recurso interno - placeholder_table_small | Requiere revisión en código fuente C++ |
-| `placeholder_table_small_hover.svg` | `sd/res/placeholder_table_small_hover.svg` | `N/A` | Recurso interno - placeholder_table_small_hover | Requiere revisión en código fuente C++ |
-| `plastic_16.svg` | `svx/res/plastic_16.svg` | `N/A` | Recurso interno - plastic_16 | Requiere revisión en código fuente C++ |
-| `plus.svg` | `extensions/res/scanner/plus.svg` | `N/A` | Recurso interno - plus | Requiere revisión en código fuente C++ |
-| `plus.svg` | `res/plus.svg` | `N/A` | Recurso interno - plus | Requiere revisión en código fuente C++ |
-| `pointericon.svg` | `sd/res/pointericon.svg` | `N/A` | Recurso interno - pointericon | Requiere revisión en código fuente C++ |
-| `polygon.svg` | `cmd/32/polygon.svg` | `N/A` | Recurso interno - polygon | Requiere revisión en código fuente C++ |
-| `polygon_diagonal.svg` | `cmd/32/polygon_diagonal.svg` | `N/A` | Recurso interno - polygon_diagonal | Requiere revisión en código fuente C++ |
-| `polygon_diagonal_unfilled.svg` | `cmd/32/polygon_diagonal_unfilled.svg` | `N/A` | Recurso interno - polygon_diagonal_unfilled | Requiere revisión en código fuente C++ |
-| `polygon_unfilled.svg` | `cmd/32/polygon_unfilled.svg` | `N/A` | Recurso interno - polygon_unfilled | Requiere revisión en código fuente C++ |
-| `popup_select_current.svg` | `sc/res/popup_select_current.svg` | `N/A` | Recurso interno - popup_select_current | Requiere revisión en código fuente C++ |
-| `popup_unselect_current.svg` | `sc/res/popup_unselect_current.svg` | `N/A` | Recurso interno - popup_unselect_current | Requiere revisión en código fuente C++ |
-| `portrait_32.svg` | `wizards/res/portrait_32.svg` | `N/A` | Recurso interno - portrait_32 | Requiere revisión en código fuente C++ |
-| `portraitcopy_24x24.svg` | `sw/res/sidebar/pageproppanel/portraitcopy_24x24.svg` | `N/A` | Recurso interno - portraitcopy_24x24 | Requiere revisión en código fuente C++ |
-| `pr01.svg` | `svx/res/pr01.svg` | `N/A` | Recurso interno - pr01 | Requiere revisión en código fuente C++ |
-| `pr010.svg` | `svx/res/pr010.svg` | `N/A` | Recurso interno - pr010 | Requiere revisión en código fuente C++ |
-| `pr011.svg` | `svx/res/pr011.svg` | `N/A` | Recurso interno - pr011 | Requiere revisión en código fuente C++ |
-| `pr012.svg` | `svx/res/pr012.svg` | `N/A` | Recurso interno - pr012 | Requiere revisión en código fuente C++ |
-| `pr013.svg` | `svx/res/pr013.svg` | `N/A` | Recurso interno - pr013 | Requiere revisión en código fuente C++ |
-| `pr014.svg` | `svx/res/pr014.svg` | `N/A` | Recurso interno - pr014 | Requiere revisión en código fuente C++ |
-| `pr015.svg` | `svx/res/pr015.svg` | `N/A` | Recurso interno - pr015 | Requiere revisión en código fuente C++ |
-| `pr016.svg` | `svx/res/pr016.svg` | `N/A` | Recurso interno - pr016 | Requiere revisión en código fuente C++ |
-| `pr017.svg` | `svx/res/pr017.svg` | `N/A` | Recurso interno - pr017 | Requiere revisión en código fuente C++ |
-| `pr018.svg` | `svx/res/pr018.svg` | `N/A` | Recurso interno - pr018 | Requiere revisión en código fuente C++ |
-| `pr019.svg` | `svx/res/pr019.svg` | `N/A` | Recurso interno - pr019 | Requiere revisión en código fuente C++ |
-| `pr02.svg` | `svx/res/pr02.svg` | `N/A` | Recurso interno - pr02 | Requiere revisión en código fuente C++ |
-| `pr020.svg` | `svx/res/pr020.svg` | `N/A` | Recurso interno - pr020 | Requiere revisión en código fuente C++ |
-| `pr021.svg` | `svx/res/pr021.svg` | `N/A` | Recurso interno - pr021 | Requiere revisión en código fuente C++ |
-| `pr03.svg` | `svx/res/pr03.svg` | `N/A` | Recurso interno - pr03 | Requiere revisión en código fuente C++ |
-| `pr04.svg` | `svx/res/pr04.svg` | `N/A` | Recurso interno - pr04 | Requiere revisión en código fuente C++ |
-| `pr05.svg` | `svx/res/pr05.svg` | `N/A` | Recurso interno - pr05 | Requiere revisión en código fuente C++ |
-| `pr06.svg` | `svx/res/pr06.svg` | `N/A` | Recurso interno - pr06 | Requiere revisión en código fuente C++ |
-| `pr07.svg` | `svx/res/pr07.svg` | `N/A` | Recurso interno - pr07 | Requiere revisión en código fuente C++ |
-| `pr08.svg` | `svx/res/pr08.svg` | `N/A` | Recurso interno - pr08 | Requiere revisión en código fuente C++ |
-| `pr09.svg` | `svx/res/pr09.svg` | `N/A` | Recurso interno - pr09 | Requiere revisión en código fuente C++ |
-| `preformattedparastyle.svg` | `cmd/32/preformattedparastyle.svg` | `N/A` | Recurso interno - preformattedparastyle | Requiere revisión en código fuente C++ |
-| `presentation.svg` | `cmd/32/presentation.svg` | `N/A` | Recurso interno - presentation | Requiere revisión en código fuente C++ |
-| `presentationcurrentslide.svg` | `cmd/32/presentationcurrentslide.svg` | `N/A` | Recurso interno - presentationcurrentslide | Requiere revisión en código fuente C++ |
-| `presentationdialog.svg` | `cmd/32/presentationdialog.svg` | `N/A` | Recurso interno - presentationdialog | Requiere revisión en código fuente C++ |
-| `presentationlayout.svg` | `cmd/32/presentationlayout.svg` | `N/A` | Recurso interno - presentationlayout | Requiere revisión en código fuente C++ |
-| `presentationminimizer.svg` | `cmd/32/presentationminimizer.svg` | `N/A` | Recurso interno - presentationminimizer | Requiere revisión en código fuente C++ |
-| `presenterscreen-Animation.svg` | `sd/res/presenterscreen-Animation.svg` | `N/A` | Recurso interno - presenterscreen-Animation | Requiere revisión en código fuente C++ |
-| `presenterscreen-Background.svg` | `sd/res/presenterscreen-Background.svg` | `N/A` | Recurso interno - presenterscreen-Background | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderActiveBottom.svg` | `sd/res/presenterscreen-BorderActiveBottom.svg` | `N/A` | Recurso interno - presenterscreen-BorderActiveBottom | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderActiveBottomCallout.svg` | `sd/res/presenterscreen-BorderActiveBottomCallout.svg` | `N/A` | Recurso interno - presenterscreen-BorderActiveBottomCallout | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderActiveBottomLeft.svg` | `sd/res/presenterscreen-BorderActiveBottomLeft.svg` | `N/A` | Recurso interno - presenterscreen-BorderActiveBottomLeft | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderActiveBottomRight.svg` | `sd/res/presenterscreen-BorderActiveBottomRight.svg` | `N/A` | Recurso interno - presenterscreen-BorderActiveBottomRight | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderActiveLeft.svg` | `sd/res/presenterscreen-BorderActiveLeft.svg` | `N/A` | Recurso interno - presenterscreen-BorderActiveLeft | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderActiveRight.svg` | `sd/res/presenterscreen-BorderActiveRight.svg` | `N/A` | Recurso interno - presenterscreen-BorderActiveRight | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderActiveTop.svg` | `sd/res/presenterscreen-BorderActiveTop.svg` | `N/A` | Recurso interno - presenterscreen-BorderActiveTop | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderActiveTopLeft.svg` | `sd/res/presenterscreen-BorderActiveTopLeft.svg` | `N/A` | Recurso interno - presenterscreen-BorderActiveTopLeft | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderActiveTopRight.svg` | `sd/res/presenterscreen-BorderActiveTopRight.svg` | `N/A` | Recurso interno - presenterscreen-BorderActiveTopRight | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderBottom.svg` | `sd/res/presenterscreen-BorderBottom.svg` | `N/A` | Recurso interno - presenterscreen-BorderBottom | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderBottomLeft.svg` | `sd/res/presenterscreen-BorderBottomLeft.svg` | `N/A` | Recurso interno - presenterscreen-BorderBottomLeft | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderBottomRight.svg` | `sd/res/presenterscreen-BorderBottomRight.svg` | `N/A` | Recurso interno - presenterscreen-BorderBottomRight | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderCurrentSlideBottom.svg` | `sd/res/presenterscreen-BorderCurrentSlideBottom.svg` | `N/A` | Recurso interno - presenterscreen-BorderCurrentSlideBottom | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderCurrentSlideBottomLeft.svg` | `sd/res/presenterscreen-BorderCurrentSlideBottomLeft.svg` | `N/A` | Recurso interno - presenterscreen-BorderCurrentSlideBottomLeft | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderCurrentSlideBottomRight.svg` | `sd/res/presenterscreen-BorderCurrentSlideBottomRight.svg` | `N/A` | Recurso interno - presenterscreen-BorderCurrentSlideBottomRight | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderCurrentSlideLeft.svg` | `sd/res/presenterscreen-BorderCurrentSlideLeft.svg` | `N/A` | Recurso interno - presenterscreen-BorderCurrentSlideLeft | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderCurrentSlideRight.svg` | `sd/res/presenterscreen-BorderCurrentSlideRight.svg` | `N/A` | Recurso interno - presenterscreen-BorderCurrentSlideRight | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderCurrentSlideTop.svg` | `sd/res/presenterscreen-BorderCurrentSlideTop.svg` | `N/A` | Recurso interno - presenterscreen-BorderCurrentSlideTop | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderCurrentSlideTopLeft.svg` | `sd/res/presenterscreen-BorderCurrentSlideTopLeft.svg` | `N/A` | Recurso interno - presenterscreen-BorderCurrentSlideTopLeft | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderCurrentSlideTopRight.svg` | `sd/res/presenterscreen-BorderCurrentSlideTopRight.svg` | `N/A` | Recurso interno - presenterscreen-BorderCurrentSlideTopRight | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderLeft.svg` | `sd/res/presenterscreen-BorderLeft.svg` | `N/A` | Recurso interno - presenterscreen-BorderLeft | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderRight.svg` | `sd/res/presenterscreen-BorderRight.svg` | `N/A` | Recurso interno - presenterscreen-BorderRight | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderToolbarBottom.svg` | `sd/res/presenterscreen-BorderToolbarBottom.svg` | `N/A` | Recurso interno - presenterscreen-BorderToolbarBottom | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderToolbarLeft.svg` | `sd/res/presenterscreen-BorderToolbarLeft.svg` | `N/A` | Recurso interno - presenterscreen-BorderToolbarLeft | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderToolbarRight.svg` | `sd/res/presenterscreen-BorderToolbarRight.svg` | `N/A` | Recurso interno - presenterscreen-BorderToolbarRight | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderToolbarTop.svg` | `sd/res/presenterscreen-BorderToolbarTop.svg` | `N/A` | Recurso interno - presenterscreen-BorderToolbarTop | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderToolbarTopLeft.svg` | `sd/res/presenterscreen-BorderToolbarTopLeft.svg` | `N/A` | Recurso interno - presenterscreen-BorderToolbarTopLeft | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderToolbarTopRight.svg` | `sd/res/presenterscreen-BorderToolbarTopRight.svg` | `N/A` | Recurso interno - presenterscreen-BorderToolbarTopRight | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderTop.svg` | `sd/res/presenterscreen-BorderTop.svg` | `N/A` | Recurso interno - presenterscreen-BorderTop | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderTopLeft.svg` | `sd/res/presenterscreen-BorderTopLeft.svg` | `N/A` | Recurso interno - presenterscreen-BorderTopLeft | Requiere revisión en código fuente C++ |
-| `presenterscreen-BorderTopRight.svg` | `sd/res/presenterscreen-BorderTopRight.svg` | `N/A` | Recurso interno - presenterscreen-BorderTopRight | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonEffectNextDisabled.svg` | `sd/res/presenterscreen-ButtonEffectNextDisabled.svg` | `N/A` | Recurso interno - presenterscreen-ButtonEffectNextDisabled | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonEffectNextMouseOver.svg` | `sd/res/presenterscreen-ButtonEffectNextMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonEffectNextMouseOver | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonEffectNextNormal.svg` | `sd/res/presenterscreen-ButtonEffectNextNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonEffectNextNormal | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonEffectNextSelected.svg` | `sd/res/presenterscreen-ButtonEffectNextSelected.svg` | `N/A` | Recurso interno - presenterscreen-ButtonEffectNextSelected | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonExitPresenterMouseOver.svg` | `sd/res/presenterscreen-ButtonExitPresenterMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonExitPresenterMouseOver | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonExitPresenterNormal.svg` | `sd/res/presenterscreen-ButtonExitPresenterNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonExitPresenterNormal | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonFrameCenterMouseOver.svg` | `sd/res/presenterscreen-ButtonFrameCenterMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonFrameCenterMouseOver | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonFrameCenterNormal.svg` | `sd/res/presenterscreen-ButtonFrameCenterNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonFrameCenterNormal | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonFrameLeftMouseOver.svg` | `sd/res/presenterscreen-ButtonFrameLeftMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonFrameLeftMouseOver | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonFrameLeftNormal.svg` | `sd/res/presenterscreen-ButtonFrameLeftNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonFrameLeftNormal | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonFrameRightMouseOver.svg` | `sd/res/presenterscreen-ButtonFrameRightMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonFrameRightMouseOver | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonFrameRightNormal.svg` | `sd/res/presenterscreen-ButtonFrameRightNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonFrameRightNormal | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonHelpDisabled.svg` | `sd/res/presenterscreen-ButtonHelpDisabled.svg` | `N/A` | Recurso interno - presenterscreen-ButtonHelpDisabled | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonHelpMouseOver.svg` | `sd/res/presenterscreen-ButtonHelpMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonHelpMouseOver | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonHelpNormal.svg` | `sd/res/presenterscreen-ButtonHelpNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonHelpNormal | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonHelpSelected.svg` | `sd/res/presenterscreen-ButtonHelpSelected.svg` | `N/A` | Recurso interno - presenterscreen-ButtonHelpSelected | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonMinusDisabled.svg` | `sd/res/presenterscreen-ButtonMinusDisabled.svg` | `N/A` | Recurso interno - presenterscreen-ButtonMinusDisabled | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonMinusMouseOver.svg` | `sd/res/presenterscreen-ButtonMinusMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonMinusMouseOver | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonMinusNormal.svg` | `sd/res/presenterscreen-ButtonMinusNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonMinusNormal | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonMinusSelected.svg` | `sd/res/presenterscreen-ButtonMinusSelected.svg` | `N/A` | Recurso interno - presenterscreen-ButtonMinusSelected | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonNotesDisabled.svg` | `sd/res/presenterscreen-ButtonNotesDisabled.svg` | `N/A` | Recurso interno - presenterscreen-ButtonNotesDisabled | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonNotesMouseOver.svg` | `sd/res/presenterscreen-ButtonNotesMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonNotesMouseOver | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonNotesNormal.svg` | `sd/res/presenterscreen-ButtonNotesNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonNotesNormal | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonNotesSelected.svg` | `sd/res/presenterscreen-ButtonNotesSelected.svg` | `N/A` | Recurso interno - presenterscreen-ButtonNotesSelected | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonPauseTimerMouseOver.svg` | `sd/res/presenterscreen-ButtonPauseTimerMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonPauseTimerMouseOver | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonPauseTimerNormal.svg` | `sd/res/presenterscreen-ButtonPauseTimerNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonPauseTimerNormal | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonPlusDisabled.svg` | `sd/res/presenterscreen-ButtonPlusDisabled.svg` | `N/A` | Recurso interno - presenterscreen-ButtonPlusDisabled | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonPlusMouseOver.svg` | `sd/res/presenterscreen-ButtonPlusMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonPlusMouseOver | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonPlusNormal.svg` | `sd/res/presenterscreen-ButtonPlusNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonPlusNormal | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonPlusSelected.svg` | `sd/res/presenterscreen-ButtonPlusSelected.svg` | `N/A` | Recurso interno - presenterscreen-ButtonPlusSelected | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonRestartTimerMouseOver.svg` | `sd/res/presenterscreen-ButtonRestartTimerMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonRestartTimerMouseOver | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonRestartTimerNormal.svg` | `sd/res/presenterscreen-ButtonRestartTimerNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonRestartTimerNormal | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonResumeTimerMouseOver.svg` | `sd/res/presenterscreen-ButtonResumeTimerMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonResumeTimerMouseOver | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonResumeTimerNormal.svg` | `sd/res/presenterscreen-ButtonResumeTimerNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonResumeTimerNormal | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonSlideNextDisabled.svg` | `sd/res/presenterscreen-ButtonSlideNextDisabled.svg` | `N/A` | Recurso interno - presenterscreen-ButtonSlideNextDisabled | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonSlideNextMouseOver.svg` | `sd/res/presenterscreen-ButtonSlideNextMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonSlideNextMouseOver | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonSlideNextNormal.svg` | `sd/res/presenterscreen-ButtonSlideNextNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonSlideNextNormal | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonSlidePreviousDisabled.svg` | `sd/res/presenterscreen-ButtonSlidePreviousDisabled.svg` | `N/A` | Recurso interno - presenterscreen-ButtonSlidePreviousDisabled | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonSlidePreviousMouseOver.svg` | `sd/res/presenterscreen-ButtonSlidePreviousMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonSlidePreviousMouseOver | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonSlidePreviousNormal.svg` | `sd/res/presenterscreen-ButtonSlidePreviousNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonSlidePreviousNormal | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonSlidePreviousSelected.svg` | `sd/res/presenterscreen-ButtonSlidePreviousSelected.svg` | `N/A` | Recurso interno - presenterscreen-ButtonSlidePreviousSelected | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonSlideSorterDisabled.svg` | `sd/res/presenterscreen-ButtonSlideSorterDisabled.svg` | `N/A` | Recurso interno - presenterscreen-ButtonSlideSorterDisabled | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonSlideSorterMouseOver.svg` | `sd/res/presenterscreen-ButtonSlideSorterMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonSlideSorterMouseOver | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonSlideSorterNormal.svg` | `sd/res/presenterscreen-ButtonSlideSorterNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonSlideSorterNormal | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonSlideSorterSelected.svg` | `sd/res/presenterscreen-ButtonSlideSorterSelected.svg` | `N/A` | Recurso interno - presenterscreen-ButtonSlideSorterSelected | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonSwitchMonitorMouseOver.svg` | `sd/res/presenterscreen-ButtonSwitchMonitorMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonSwitchMonitorMouseOver | Requiere revisión en código fuente C++ |
-| `presenterscreen-ButtonSwitchMonitorNormal.svg` | `sd/res/presenterscreen-ButtonSwitchMonitorNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonSwitchMonitorNormal | Requiere revisión en código fuente C++ |
-| `presenterscreen-LabelMouseOverCenter.svg` | `sd/res/presenterscreen-LabelMouseOverCenter.svg` | `N/A` | Recurso interno - presenterscreen-LabelMouseOverCenter | Requiere revisión en código fuente C++ |
-| `presenterscreen-LabelMouseOverLeft.svg` | `sd/res/presenterscreen-LabelMouseOverLeft.svg` | `N/A` | Recurso interno - presenterscreen-LabelMouseOverLeft | Requiere revisión en código fuente C++ |
-| `presenterscreen-LabelMouseOverRight.svg` | `sd/res/presenterscreen-LabelMouseOverRight.svg` | `N/A` | Recurso interno - presenterscreen-LabelMouseOverRight | Requiere revisión en código fuente C++ |
-| `presenterscreen-ScrollbarArrowDownDisabled.svg` | `sd/res/presenterscreen-ScrollbarArrowDownDisabled.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarArrowDownDisabled | Requiere revisión en código fuente C++ |
-| `presenterscreen-ScrollbarArrowDownMouseOver.svg` | `sd/res/presenterscreen-ScrollbarArrowDownMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarArrowDownMouseOver | Requiere revisión en código fuente C++ |
-| `presenterscreen-ScrollbarArrowDownNormal.svg` | `sd/res/presenterscreen-ScrollbarArrowDownNormal.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarArrowDownNormal | Requiere revisión en código fuente C++ |
-| `presenterscreen-ScrollbarArrowDownSelected.svg` | `sd/res/presenterscreen-ScrollbarArrowDownSelected.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarArrowDownSelected | Requiere revisión en código fuente C++ |
-| `presenterscreen-ScrollbarArrowUpDisabled.svg` | `sd/res/presenterscreen-ScrollbarArrowUpDisabled.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarArrowUpDisabled | Requiere revisión en código fuente C++ |
-| `presenterscreen-ScrollbarArrowUpMouseOver.svg` | `sd/res/presenterscreen-ScrollbarArrowUpMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarArrowUpMouseOver | Requiere revisión en código fuente C++ |
-| `presenterscreen-ScrollbarArrowUpNormal.svg` | `sd/res/presenterscreen-ScrollbarArrowUpNormal.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarArrowUpNormal | Requiere revisión en código fuente C++ |
-| `presenterscreen-ScrollbarArrowUpSelected.svg` | `sd/res/presenterscreen-ScrollbarArrowUpSelected.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarArrowUpSelected | Requiere revisión en código fuente C++ |
-| `presenterscreen-ScrollbarPagerMiddleMouseOver.svg` | `sd/res/presenterscreen-ScrollbarPagerMiddleMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarPagerMiddleMouseOver | Requiere revisión en código fuente C++ |
-| `presenterscreen-ScrollbarPagerMiddleNormal.svg` | `sd/res/presenterscreen-ScrollbarPagerMiddleNormal.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarPagerMiddleNormal | Requiere revisión en código fuente C++ |
-| `presenterscreen-ScrollbarThumbBottomDisabled.svg` | `sd/res/presenterscreen-ScrollbarThumbBottomDisabled.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarThumbBottomDisabled | Requiere revisión en código fuente C++ |
-| `presenterscreen-ScrollbarThumbBottomMouseOver.svg` | `sd/res/presenterscreen-ScrollbarThumbBottomMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarThumbBottomMouseOver | Requiere revisión en código fuente C++ |
-| `presenterscreen-ScrollbarThumbBottomNormal.svg` | `sd/res/presenterscreen-ScrollbarThumbBottomNormal.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarThumbBottomNormal | Requiere revisión en código fuente C++ |
-| `presenterscreen-ScrollbarThumbBottomSelected.svg` | `sd/res/presenterscreen-ScrollbarThumbBottomSelected.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarThumbBottomSelected | Requiere revisión en código fuente C++ |
-| `presenterscreen-ScrollbarThumbMiddleDisabled.svg` | `sd/res/presenterscreen-ScrollbarThumbMiddleDisabled.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarThumbMiddleDisabled | Requiere revisión en código fuente C++ |
-| `presenterscreen-ScrollbarThumbMiddleMouseOver.svg` | `sd/res/presenterscreen-ScrollbarThumbMiddleMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarThumbMiddleMouseOver | Requiere revisión en código fuente C++ |
-| `presenterscreen-ScrollbarThumbMiddleNormal.svg` | `sd/res/presenterscreen-ScrollbarThumbMiddleNormal.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarThumbMiddleNormal | Requiere revisión en código fuente C++ |
-| `presenterscreen-ScrollbarThumbMiddleSelected.svg` | `sd/res/presenterscreen-ScrollbarThumbMiddleSelected.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarThumbMiddleSelected | Requiere revisión en código fuente C++ |
-| `presenterscreen-ScrollbarThumbTopDisabled.svg` | `sd/res/presenterscreen-ScrollbarThumbTopDisabled.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarThumbTopDisabled | Requiere revisión en código fuente C++ |
-| `presenterscreen-ScrollbarThumbTopMouseOver.svg` | `sd/res/presenterscreen-ScrollbarThumbTopMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarThumbTopMouseOver | Requiere revisión en código fuente C++ |
-| `presenterscreen-ScrollbarThumbTopNormal.svg` | `sd/res/presenterscreen-ScrollbarThumbTopNormal.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarThumbTopNormal | Requiere revisión en código fuente C++ |
-| `presenterscreen-ScrollbarThumbTopSelected.svg` | `sd/res/presenterscreen-ScrollbarThumbTopSelected.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarThumbTopSelected | Requiere revisión en código fuente C++ |
-| `presenterscreen-Separator.svg` | `sd/res/presenterscreen-Separator.svg` | `N/A` | Recurso interno - presenterscreen-Separator | Requiere revisión en código fuente C++ |
-| `presenterscreen-Transition.svg` | `sd/res/presenterscreen-Transition.svg` | `N/A` | Recurso interno - presenterscreen-Transition | Requiere revisión en código fuente C++ |
-| `presenterscreen-ViewBackground.svg` | `sd/res/presenterscreen-ViewBackground.svg` | `N/A` | Recurso interno - presenterscreen-ViewBackground | Requiere revisión en código fuente C++ |
-| `preview_large.svg` | `svtools/res/preview_large.svg` | `N/A` | Recurso interno - preview_large | Requiere revisión en código fuente C++ |
-| `preview_small.svg` | `svtools/res/preview_small.svg` | `N/A` | Recurso interno - preview_small | Requiere revisión en código fuente C++ |
-| `previousannotation.svg` | `cmd/32/previousannotation.svg` | `N/A` | Recurso interno - previousannotation | Requiere revisión en código fuente C++ |
-| `previoustrackedchange.svg` | `cmd/32/previoustrackedchange.svg` | `N/A` | Recurso interno - previoustrackedchange | Requiere revisión en código fuente C++ |
-| `prevrecord.svg` | `cmd/32/prevrecord.svg` | `N/A` | Recurso interno - prevrecord | Requiere revisión en código fuente C++ |
-| `prevslide_extralarge.svg` | `sd/res/prevslide_extralarge.svg` | `N/A` | Recurso interno - prevslide_extralarge | Requiere revisión en código fuente C++ |
-| `prevslide_large.svg` | `sd/res/prevslide_large.svg` | `N/A` | Recurso interno - prevslide_large | Requiere revisión en código fuente C++ |
-| `prevslide_small.svg` | `sd/res/prevslide_small.svg` | `N/A` | Recurso interno - prevslide_small | Requiere revisión en código fuente C++ |
-| `print.svg` | `cmd/32/print.svg` | `N/A` | Recurso interno - print | Requiere revisión en código fuente C++ |
-| `printdefault.svg` | `cmd/32/printdefault.svg` | `N/A` | Recurso interno - printdefault | Requiere revisión en código fuente C++ |
-| `printeradmin_16.svg` | `res/printeradmin_16.svg` | `N/A` | Recurso interno - printeradmin_16 | Requiere revisión en código fuente C++ |
-| `printeradmin_32.svg` | `res/printeradmin_32.svg` | `N/A` | Recurso interno - printeradmin_32 | Requiere revisión en código fuente C++ |
-| `printersetup.svg` | `cmd/32/printersetup.svg` | `N/A` | Recurso interno - printersetup | Requiere revisión en código fuente C++ |
-| `printlayout.svg` | `cmd/32/printlayout.svg` | `N/A` | Recurso interno - printlayout | Requiere revisión en código fuente C++ |
-| `printpreview.svg` | `cmd/32/printpreview.svg` | `N/A` | Recurso interno - printpreview | Requiere revisión en código fuente C++ |
-| `prnfont.svg` | `svtools/res/prnfont.svg` | `N/A` | Recurso interno - prnfont | Requiere revisión en código fuente C++ |
-| `progressbar.svg` | `cmd/32/progressbar.svg` | `N/A` | Recurso interno - progressbar | Requiere revisión en código fuente C++ |
-| `protect.svg` | `cmd/32/protect.svg` | `N/A` | Recurso interno - protect | Requiere revisión en código fuente C++ |
-| `protectbookmarks.svg` | `cmd/32/protectbookmarks.svg` | `N/A` | Recurso interno - protectbookmarks | Requiere revisión en código fuente C++ |
-| `protectfields.svg` | `cmd/32/protectfields.svg` | `N/A` | Recurso interno - protectfields | Requiere revisión en código fuente C++ |
-| `protecttracechangemode.svg` | `cmd/32/protecttracechangemode.svg` | `N/A` | Recurso interno - protecttracechangemode | Requiere revisión en código fuente C++ |
-| `pushbutton.svg` | `cmd/32/pushbutton.svg` | `N/A` | Recurso interno - pushbutton | Requiere revisión en código fuente C++ |
-| `pyramind_52x60.svg` | `chart2/res/pyramind_52x60.svg` | `N/A` | Recurso interno - pyramind_52x60 | Requiere revisión en código fuente C++ |
-| `pyraminddeep_52x60.svg` | `chart2/res/pyraminddeep_52x60.svg` | `N/A` | Recurso interno - pyraminddeep_52x60 | Requiere revisión en código fuente C++ |
-| `pyramindhori_52x60.svg` | `chart2/res/pyramindhori_52x60.svg` | `N/A` | Recurso interno - pyramindhori_52x60 | Requiere revisión en código fuente C++ |
-| `pyramindhorideep_52x60.svg` | `chart2/res/pyramindhorideep_52x60.svg` | `N/A` | Recurso interno - pyramindhorideep_52x60 | Requiere revisión en código fuente C++ |
-| `pyramindhoripercent_52x60.svg` | `chart2/res/pyramindhoripercent_52x60.svg` | `N/A` | Recurso interno - pyramindhoripercent_52x60 | Requiere revisión en código fuente C++ |
-| `pyramindhoristack_52x60.svg` | `chart2/res/pyramindhoristack_52x60.svg` | `N/A` | Recurso interno - pyramindhoristack_52x60 | Requiere revisión en código fuente C++ |
-| `pyramindpercent_52x60.svg` | `chart2/res/pyramindpercent_52x60.svg` | `N/A` | Recurso interno - pyramindpercent_52x60 | Requiere revisión en código fuente C++ |
-| `pyramindstack_52x60.svg` | `chart2/res/pyramindstack_52x60.svg` | `N/A` | Recurso interno - pyramindstack_52x60 | Requiere revisión en código fuente C++ |
-| `querybox.svg` | `vcl/res/querybox.svg` | `N/A` | Recurso interno - querybox | Requiere revisión en código fuente C++ |
-| `quit.svg` | `cmd/32/quit.svg` | `N/A` | Recurso interno - quit | Requiere revisión en código fuente C++ |
-| `quotecharstyle.svg` | `cmd/32/quotecharstyle.svg` | `N/A` | Recurso interno - quotecharstyle | Requiere revisión en código fuente C++ |
-| `quoteparastyle.svg` | `cmd/32/quoteparastyle.svg` | `N/A` | Recurso interno - quoteparastyle | Requiere revisión en código fuente C++ |
-| `radial.svg` | `svx/res/symphony/radial.svg` | `N/A` | Recurso interno - radial | Requiere revisión en código fuente C++ |
-| `radio1.svg` | `vcl/res/radio1.svg` | `N/A` | Recurso interno - radio1 | Requiere revisión en código fuente C++ |
-| `radio2.svg` | `vcl/res/radio2.svg` | `N/A` | Recurso interno - radio2 | Requiere revisión en código fuente C++ |
-| `radio3.svg` | `vcl/res/radio3.svg` | `N/A` | Recurso interno - radio3 | Requiere revisión en código fuente C++ |
-| `radio4.svg` | `vcl/res/radio4.svg` | `N/A` | Recurso interno - radio4 | Requiere revisión en código fuente C++ |
-| `radio5.svg` | `vcl/res/radio5.svg` | `N/A` | Recurso interno - radio5 | Requiere revisión en código fuente C++ |
-| `radio6.svg` | `vcl/res/radio6.svg` | `N/A` | Recurso interno - radio6 | Requiere revisión en código fuente C++ |
-| `radiobutton.svg` | `cmd/32/radiobutton.svg` | `N/A` | Recurso interno - radiobutton | Requiere revisión en código fuente C++ |
-| `radiomono1.svg` | `vcl/res/radiomono1.svg` | `N/A` | Recurso interno - radiomono1 | Requiere revisión en código fuente C++ |
-| `radiomono2.svg` | `vcl/res/radiomono2.svg` | `N/A` | Recurso interno - radiomono2 | Requiere revisión en código fuente C++ |
-| `radiomono3.svg` | `vcl/res/radiomono3.svg` | `N/A` | Recurso interno - radiomono3 | Requiere revisión en código fuente C++ |
-| `radiomono4.svg` | `vcl/res/radiomono4.svg` | `N/A` | Recurso interno - radiomono4 | Requiere revisión en código fuente C++ |
-| `radiomono5.svg` | `vcl/res/radiomono5.svg` | `N/A` | Recurso interno - radiomono5 | Requiere revisión en código fuente C++ |
-| `radiomono6.svg` | `vcl/res/radiomono6.svg` | `N/A` | Recurso interno - radiomono6 | Requiere revisión en código fuente C++ |
-| `re01.svg` | `sw/res/re01.svg` | `N/A` | Recurso interno - re01 | Requiere revisión en código fuente C++ |
-| `re02.svg` | `sw/res/re02.svg` | `N/A` | Recurso interno - re02 | Requiere revisión en código fuente C++ |
-| `re03.svg` | `sw/res/re03.svg` | `N/A` | Recurso interno - re03 | Requiere revisión en código fuente C++ |
-| `re04.svg` | `sw/res/re04.svg` | `N/A` | Recurso interno - re04 | Requiere revisión en código fuente C++ |
-| `recalcpivottable.svg` | `cmd/32/recalcpivottable.svg` | `N/A` | Recurso interno - recalcpivottable | Requiere revisión en código fuente C++ |
-| `recent-documents.svg` | `framework/res/recent-documents.svg` | `N/A` | Recurso interno - recent-documents | Requiere revisión en código fuente C++ |
-| `recentdoc_pin.svg` | `res/recentdoc_pin.svg` | `N/A` | Recurso interno - recentdoc_pin | Requiere revisión en código fuente C++ |
-| `recentdoc_pin_highlighted.svg` | `res/recentdoc_pin_highlighted.svg` | `N/A` | Recurso interno - recentdoc_pin_highlighted | Requiere revisión en código fuente C++ |
-| `recentdoc_remove.svg` | `res/recentdoc_remove.svg` | `N/A` | Recurso interno - recentdoc_remove | Requiere revisión en código fuente C++ |
-| `recentdoc_remove_highlighted.svg` | `res/recentdoc_remove_highlighted.svg` | `N/A` | Recurso interno - recentdoc_remove_highlighted | Requiere revisión en código fuente C++ |
-| `recentfilelist.svg` | `cmd/32/recentfilelist.svg` | `N/A` | Recurso interno - recentfilelist | Requiere revisión en código fuente C++ |
-| `recsave.svg` | `cmd/32/ar/recsave.svg` | `N/A` | Recurso interno - recsave | Requiere revisión en código fuente C++ |
-| `recsave.svg` | `cmd/32/recsave.svg` | `N/A` | Recurso interno - recsave | Requiere revisión en código fuente C++ |
-| `recsearch.svg` | `cmd/32/recsearch.svg` | `N/A` | Recurso interno - recsearch | Requiere revisión en código fuente C++ |
-| `rect.svg` | `cmd/32/rect.svg` | `N/A` | Recurso interno - rect | Requiere revisión en código fuente C++ |
-| `rect_rounded.svg` | `cmd/32/rect_rounded.svg` | `N/A` | Recurso interno - rect_rounded | Requiere revisión en código fuente C++ |
-| `rect_rounded_unfilled.svg` | `cmd/32/rect_rounded_unfilled.svg` | `N/A` | Recurso interno - rect_rounded_unfilled | Requiere revisión en código fuente C++ |
-| `rect_unfilled.svg` | `cmd/32/rect_unfilled.svg` | `N/A` | Recurso interno - rect_unfilled | Requiere revisión en código fuente C++ |
-| `rectbtns.svg` | `svx/res/rectbtns.svg` | `N/A` | Recurso interno - rectbtns | Requiere revisión en código fuente C++ |
-| `redactdoc.svg` | `cmd/32/redactdoc.svg` | `N/A` | Recurso interno - redactdoc | Requiere revisión en código fuente C++ |
-| `redactedexportblack.svg` | `cmd/32/redactedexportblack.svg` | `N/A` | Recurso interno - redactedexportblack | Requiere revisión en código fuente C++ |
-| `redactedexportwhite.svg` | `cmd/32/redactedexportwhite.svg` | `N/A` | Recurso interno - redactedexportwhite | Requiere revisión en código fuente C++ |
-| `redline_deleted.svg` | `sw/res/redline_deleted.svg` | `N/A` | Recurso interno - redline_deleted | Requiere revisión en código fuente C++ |
-| `redline_fmtcollset.svg` | `sw/res/redline_fmtcollset.svg` | `N/A` | Recurso interno - redline_fmtcollset | Requiere revisión en código fuente C++ |
-| `redline_formatted.svg` | `sw/res/redline_formatted.svg` | `N/A` | Recurso interno - redline_formatted | Requiere revisión en código fuente C++ |
-| `redline_inserted.svg` | `sw/res/redline_inserted.svg` | `N/A` | Recurso interno - redline_inserted | Requiere revisión en código fuente C++ |
-| `redline_tablechg.svg` | `sw/res/redline_tablechg.svg` | `N/A` | Recurso interno - redline_tablechg | Requiere revisión en código fuente C++ |
-| `redo.svg` | `cmd/32/redo.svg` | `N/A` | Recurso interno - redo | Requiere revisión en código fuente C++ |
-| `refinp1.svg` | `formula/res/refinp1.svg` | `N/A` | Recurso interno - refinp1 | Requiere revisión en código fuente C++ |
-| `refinp2.svg` | `formula/res/refinp2.svg` | `N/A` | Recurso interno - refinp2 | Requiere revisión en código fuente C++ |
-| `refreshformcontrol.svg` | `cmd/32/refreshformcontrol.svg` | `N/A` | Recurso interno - refreshformcontrol | Requiere revisión en código fuente C++ |
-| `regavg.svg` | `chart2/res/regavg.svg` | `N/A` | Recurso interno - regavg | Requiere revisión en código fuente C++ |
-| `regexp.svg` | `chart2/res/regexp.svg` | `N/A` | Recurso interno - regexp | Requiere revisión en código fuente C++ |
-| `reglin.svg` | `chart2/res/reglin.svg` | `N/A` | Recurso interno - reglin | Requiere revisión en código fuente C++ |
-| `reglog.svg` | `chart2/res/reglog.svg` | `N/A` | Recurso interno - reglog | Requiere revisión en código fuente C++ |
-| `regno.svg` | `chart2/res/regno.svg` | `N/A` | Recurso interno - regno | Requiere revisión en código fuente C++ |
-| `regpoly.svg` | `chart2/res/regpoly.svg` | `N/A` | Recurso interno - regpoly | Requiere revisión en código fuente C++ |
-| `regpow.svg` | `chart2/res/regpow.svg` | `N/A` | Recurso interno - regpow | Requiere revisión en código fuente C++ |
-| `rehearsetimings.svg` | `cmd/32/rehearsetimings.svg` | `N/A` | Recurso interno - rehearsetimings | Requiere revisión en código fuente C++ |
-| `rejectalltrackedchanges.svg` | `cmd/32/rejectalltrackedchanges.svg` | `N/A` | Recurso interno - rejectalltrackedchanges | Requiere revisión en código fuente C++ |
-| `rejecttrackedchange.svg` | `cmd/32/rejecttrackedchange.svg` | `N/A` | Recurso interno - rejecttrackedchange | Requiere revisión en código fuente C++ |
-| `rejecttrackedchangetonext.svg` | `cmd/32/rejecttrackedchangetonext.svg` | `N/A` | Recurso interno - rejecttrackedchangetonext | Requiere revisión en código fuente C++ |
-| `reload.svg` | `cmd/32/reload.svg` | `N/A` | Recurso interno - reload | Requiere revisión en código fuente C++ |
-| `remote-documents.svg` | `framework/res/remote-documents.svg` | `N/A` | Recurso interno - remote-documents | Requiere revisión en código fuente C++ |
-| `remove.svg` | `cmd/32/remove.svg` | `N/A` | Recurso interno - remove | Requiere revisión en código fuente C++ |
-| `removebullets.svg` | `cmd/32/removebullets.svg` | `N/A` | Recurso interno - removebullets | Requiere revisión en código fuente C++ |
-| `removebullets.svg` | `cmd/rltb/32/removebullets.svg` | `N/A` | Recurso interno - removebullets | Requiere revisión en código fuente C++ |
-| `removefiltersort.svg` | `cmd/32/removefiltersort.svg` | `N/A` | Recurso interno - removefiltersort | Requiere revisión en código fuente C++ |
-| `removehyperlink.svg` | `cmd/32/removehyperlink.svg` | `N/A` | Recurso interno - removehyperlink | Requiere revisión en código fuente C++ |
-| `removetableof.svg` | `cmd/32/removetableof.svg` | `N/A` | Recurso interno - removetableof | Requiere revisión en código fuente C++ |
-| `renamemasterpage.svg` | `cmd/32/renamemasterpage.svg` | `N/A` | Recurso interno - renamemasterpage | Requiere revisión en código fuente C++ |
-| `renameobject.svg` | `cmd/32/renameobject.svg` | `N/A` | Recurso interno - renameobject | Requiere revisión en código fuente C++ |
-| `renamepage.svg` | `cmd/32/renamepage.svg` | `N/A` | Recurso interno - renamepage | Requiere revisión en código fuente C++ |
-| `renameslide.svg` | `cmd/32/renameslide.svg` | `N/A` | Recurso interno - renameslide | Requiere revisión en código fuente C++ |
-| `repeat.svg` | `cmd/32/repeat.svg` | `N/A` | Recurso interno - repeat | Requiere revisión en código fuente C++ |
-| `replac3d.svg` | `svx/res/replac3d.svg` | `N/A` | Recurso interno - replac3d | Requiere revisión en código fuente C++ |
-| `replycomment.svg` | `cmd/32/replycomment.svg` | `N/A` | Recurso interno - replycomment | Requiere revisión en código fuente C++ |
-| `reportnavigator.svg` | `cmd/32/reportnavigator.svg` | `N/A` | Recurso interno - reportnavigator | Requiere revisión en código fuente C++ |
-| `resetattributes.svg` | `cmd/32/ko/resetattributes.svg` | `N/A` | Recurso interno - resetattributes | Requiere revisión en código fuente C++ |
-| `resetattributes.svg` | `cmd/32/resetattributes.svg` | `N/A` | Recurso interno - resetattributes | Requiere revisión en código fuente C++ |
-| `reverseorder.svg` | `cmd/32/reverseorder.svg` | `N/A` | Recurso interno - reverseorder | Requiere revisión en código fuente C++ |
-| `romanliststyle.svg` | `cmd/32/ar/romanliststyle.svg` | `N/A` | Recurso interno - romanliststyle | Requiere revisión en código fuente C++ |
-| `romanliststyle.svg` | `cmd/32/romanliststyle.svg` | `N/A` | Recurso interno - romanliststyle | Requiere revisión en código fuente C++ |
-| `romanlowliststyle.svg` | `cmd/32/ar/romanlowliststyle.svg` | `N/A` | Recurso interno - romanlowliststyle | Requiere revisión en código fuente C++ |
-| `romanlowliststyle.svg` | `cmd/32/romanlowliststyle.svg` | `N/A` | Recurso interno - romanlowliststyle | Requiere revisión en código fuente C++ |
-| `rotate.svg` | `vcl/res/rotate.svg` | `N/A` | Recurso interno - rotate | Requiere revisión en código fuente C++ |
-| `rotate_left.svg` | `svx/res/symphony/rotate_left.svg` | `N/A` | Recurso interno - rotate_left | Requiere revisión en código fuente C++ |
-| `rotate_right.svg` | `svx/res/symphony/rotate_right.svg` | `N/A` | Recurso interno - rotate_right | Requiere revisión en código fuente C++ |
-| `rotateleft.svg` | `cmd/32/rotateleft.svg` | `N/A` | Recurso interno - rotateleft | Requiere revisión en código fuente C++ |
-| `rotateright.svg` | `cmd/32/rotateright.svg` | `N/A` | Recurso interno - rotateright | Requiere revisión en código fuente C++ |
-| `ruler.svg` | `cmd/32/ruler.svg` | `N/A` | Recurso interno - ruler | Requiere revisión en código fuente C++ |
-| `runbasic.svg` | `cmd/32/runbasic.svg` | `N/A` | Recurso interno - runbasic | Requiere revisión en código fuente C++ |
-| `runmacro.svg` | `cmd/32/runmacro.svg` | `N/A` | Recurso interno - runmacro | Requiere revisión en código fuente C++ |
-| `samples.svg` | `svtools/res/samples.svg` | `N/A` | Recurso interno - samples | Requiere revisión en código fuente C++ |
-| `save.svg` | `cmd/32/save.svg` | `N/A` | Recurso interno - save | Requiere revisión en código fuente C++ |
-| `saveacopy.svg` | `cmd/32/saveacopy.svg` | `N/A` | Recurso interno - saveacopy | Requiere revisión en código fuente C++ |
-| `saveall.svg` | `cmd/32/saveall.svg` | `N/A` | Recurso interno - saveall | Requiere revisión en código fuente C++ |
-| `saveas.svg` | `cmd/32/saveas.svg` | `N/A` | Recurso interno - saveas | Requiere revisión en código fuente C++ |
-| `saveasremote.svg` | `cmd/32/saveasremote.svg` | `N/A` | Recurso interno - saveasremote | Requiere revisión en código fuente C++ |
-| `saveastemplate.svg` | `cmd/32/saveastemplate.svg` | `N/A` | Recurso interno - saveastemplate | Requiere revisión en código fuente C++ |
-| `savebackground.svg` | `cmd/32/savebackground.svg` | `N/A` | Recurso interno - savebackground | Requiere revisión en código fuente C++ |
-| `savebasicas.svg` | `cmd/32/savebasicas.svg` | `N/A` | Recurso interno - savebasicas | Requiere revisión en código fuente C++ |
-| `savemodified_extralarge.svg` | `res/savemodified_extralarge.svg` | `N/A` | Recurso interno - savemodified_extralarge | Requiere revisión en código fuente C++ |
-| `savemodified_large.svg` | `res/savemodified_large.svg` | `N/A` | Recurso interno - savemodified_large | Requiere revisión en código fuente C++ |
-| `savemodified_small.svg` | `res/savemodified_small.svg` | `N/A` | Recurso interno - savemodified_small | Requiere revisión en código fuente C++ |
-| `sbaexecutesql.svg` | `cmd/32/sbaexecutesql.svg` | `N/A` | Recurso interno - sbaexecutesql | Requiere revisión en código fuente C++ |
-| `sbanativesql.svg` | `cmd/32/sbanativesql.svg` | `N/A` | Recurso interno - sbanativesql | Requiere revisión en código fuente C++ |
-| `sc039.svg` | `dbaccess/res/sc039.svg` | `N/A` | Recurso interno - sc039 | Requiere revisión en código fuente C++ |
-| `sc040.svg` | `dbaccess/res/sc040.svg` | `N/A` | Recurso interno - sc040 | Requiere revisión en código fuente C++ |
-| `sc06303.svg` | `res/sc06303.svg` | `N/A` | Recurso interno - sc06303 | Requiere revisión en código fuente C++ |
-| `sc10224.svg` | `res/sc10224.svg` | `N/A` | Recurso interno - sc10224 | Requiere revisión en código fuente C++ |
-| `sc20171.svg` | `sw/res/sc20171.svg` | `N/A` | Recurso interno - sc20171 | Requiere revisión en código fuente C++ |
-| `sc20172.svg` | `sw/res/sc20172.svg` | `N/A` | Recurso interno - sc20172 | Requiere revisión en código fuente C++ |
-| `sc20173.svg` | `sw/res/sc20173.svg` | `N/A` | Recurso interno - sc20173 | Requiere revisión en código fuente C++ |
-| `sc20174.svg` | `sw/res/sc20174.svg` | `N/A` | Recurso interno - sc20174 | Requiere revisión en código fuente C++ |
-| `sc20234.svg` | `sw/res/sc20234.svg` | `N/A` | Recurso interno - sc20234 | Requiere revisión en código fuente C++ |
-| `sc20236.svg` | `sw/res/sc20236.svg` | `N/A` | Recurso interno - sc20236 | Requiere revisión en código fuente C++ |
-| `sc20244.svg` | `sw/res/sc20244.svg` | `N/A` | Recurso interno - sc20244 | Requiere revisión en código fuente C++ |
-| `sc20245.svg` | `sw/res/sc20245.svg` | `N/A` | Recurso interno - sc20245 | Requiere revisión en código fuente C++ |
-| `sc20246.svg` | `sw/res/sc20246.svg` | `N/A` | Recurso interno - sc20246 | Requiere revisión en código fuente C++ |
-| `sc20248.svg` | `sw/res/sc20248.svg` | `N/A` | Recurso interno - sc20248 | Requiere revisión en código fuente C++ |
-| `sc26049.svg` | `sc/res/sc26049.svg` | `N/A` | Recurso interno - sc26049 | Requiere revisión en código fuente C++ |
+| `leaveallgroups.svg` | `cmd/32/leaveallgroups.svg` | `N/A` | Recurso interno - leaveallgroups | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `leavegroup.svg` | `cmd/32/leavegroup.svg` | `N/A` | Recurso interno - leavegroup | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `legend.svg` | `cmd/32/legend.svg` | `N/A` | Recurso interno - legend | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `legtyp4.svg` | `svx/res/legtyp4.svg` | `N/A` | Recurso interno - legtyp4 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lftrgt.svg` | `sc/res/lftrgt.svg` | `N/A` | Recurso interno - lftrgt | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lght2sid.svg` | `svx/res/lght2sid.svg` | `N/A` | Recurso interno - lght2sid | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `librelogo-clearscreen.svg` | `cmd/32/librelogo-clearscreen.svg` | `N/A` | Recurso interno - librelogo-clearscreen | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `librelogo-home.svg` | `cmd/32/librelogo-home.svg` | `N/A` | Recurso interno - librelogo-home | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `librelogo-left.svg` | `cmd/32/librelogo-left.svg` | `N/A` | Recurso interno - librelogo-left | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `librelogo-right.svg` | `cmd/32/librelogo-right.svg` | `N/A` | Recurso interno - librelogo-right | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `light.svg` | `svx/res/light.svg` | `N/A` | Recurso interno - light | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lightfrombottom_22.svg` | `svx/res/lightfrombottom_22.svg` | `N/A` | Recurso interno - lightfrombottom_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lightfrombottomleft_22.svg` | `svx/res/lightfrombottomleft_22.svg` | `N/A` | Recurso interno - lightfrombottomleft_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lightfrombottomright_22.svg` | `svx/res/lightfrombottomright_22.svg` | `N/A` | Recurso interno - lightfrombottomright_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lightfromfront_22.svg` | `svx/res/lightfromfront_22.svg` | `N/A` | Recurso interno - lightfromfront_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lightfromleft_22.svg` | `svx/res/lightfromleft_22.svg` | `N/A` | Recurso interno - lightfromleft_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lightfromright_22.svg` | `svx/res/lightfromright_22.svg` | `N/A` | Recurso interno - lightfromright_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lightfromtop_22.svg` | `svx/res/lightfromtop_22.svg` | `N/A` | Recurso interno - lightfromtop_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lightfromtopleft_22.svg` | `svx/res/lightfromtopleft_22.svg` | `N/A` | Recurso interno - lightfromtopleft_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lightfromtopright_22.svg` | `svx/res/lightfromtopright_22.svg` | `N/A` | Recurso interno - lightfromtopright_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lightofffrombottom_22.svg` | `svx/res/lightofffrombottom_22.svg` | `N/A` | Recurso interno - lightofffrombottom_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lightofffrombottomleft_22.svg` | `svx/res/lightofffrombottomleft_22.svg` | `N/A` | Recurso interno - lightofffrombottomleft_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lightofffrombottomright_22.svg` | `svx/res/lightofffrombottomright_22.svg` | `N/A` | Recurso interno - lightofffrombottomright_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lightofffromleft_22.svg` | `svx/res/lightofffromleft_22.svg` | `N/A` | Recurso interno - lightofffromleft_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lightofffromright_22.svg` | `svx/res/lightofffromright_22.svg` | `N/A` | Recurso interno - lightofffromright_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lightofffromtop_22.svg` | `svx/res/lightofffromtop_22.svg` | `N/A` | Recurso interno - lightofffromtop_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lightofffromtopleft_22.svg` | `svx/res/lightofffromtopleft_22.svg` | `N/A` | Recurso interno - lightofffromtopleft_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lightofffromtopright_22.svg` | `svx/res/lightofffromtopright_22.svg` | `N/A` | Recurso interno - lightofffromtopright_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lighton.svg` | `svx/res/lighton.svg` | `N/A` | Recurso interno - lighton | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lightonfrombottom_22.svg` | `svx/res/lightonfrombottom_22.svg` | `N/A` | Recurso interno - lightonfrombottom_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lightonfrombottomleft_22.svg` | `svx/res/lightonfrombottomleft_22.svg` | `N/A` | Recurso interno - lightonfrombottomleft_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lightonfrombottomright_22.svg` | `svx/res/lightonfrombottomright_22.svg` | `N/A` | Recurso interno - lightonfrombottomright_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lightonfromleft_22.svg` | `svx/res/lightonfromleft_22.svg` | `N/A` | Recurso interno - lightonfromleft_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lightonfromright_22.svg` | `svx/res/lightonfromright_22.svg` | `N/A` | Recurso interno - lightonfromright_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lightonfromtop_22.svg` | `svx/res/lightonfromtop_22.svg` | `N/A` | Recurso interno - lightonfromtop_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lightonfromtopleft_22.svg` | `svx/res/lightonfromtopleft_22.svg` | `N/A` | Recurso interno - lightonfromtopleft_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lightonfromtopright_22.svg` | `svx/res/lightonfromtopright_22.svg` | `N/A` | Recurso interno - lightonfromtopright_22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `line.svg` | `cmd/32/line.svg` | `N/A` | Recurso interno - line | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `line1.svg` | `svx/res/symphony/line1.svg` | `N/A` | Recurso interno - line1 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `line10.svg` | `svx/res/symphony/line10.svg` | `N/A` | Recurso interno - line10 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `line2.svg` | `svx/res/symphony/line2.svg` | `N/A` | Recurso interno - line2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `line3.svg` | `svx/res/symphony/line3.svg` | `N/A` | Recurso interno - line3 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `line4.svg` | `svx/res/symphony/line4.svg` | `N/A` | Recurso interno - line4 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `line5.svg` | `svx/res/symphony/line5.svg` | `N/A` | Recurso interno - line5 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `line6.svg` | `svx/res/symphony/line6.svg` | `N/A` | Recurso interno - line6 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `line7.svg` | `svx/res/symphony/line7.svg` | `N/A` | Recurso interno - line7 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `line8.svg` | `svx/res/symphony/line8.svg` | `N/A` | Recurso interno - line8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `line9.svg` | `svx/res/symphony/line9.svg` | `N/A` | Recurso interno - line9 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `line_diagonal.svg` | `cmd/32/line_diagonal.svg` | `N/A` | Recurso interno - line_diagonal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `linear.svg` | `svx/res/symphony/linear.svg` | `N/A` | Recurso interno - linear | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `linearrowcircle.svg` | `cmd/32/linearrowcircle.svg` | `N/A` | Recurso interno - linearrowcircle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `linearrowend.svg` | `cmd/32/linearrowend.svg` | `N/A` | Recurso interno - linearrowend | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `linearrows.svg` | `cmd/32/linearrows.svg` | `N/A` | Recurso interno - linearrows | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `linearrowsquare.svg` | `cmd/32/linearrowsquare.svg` | `N/A` | Recurso interno - linearrowsquare | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `linearrowstart.svg` | `cmd/32/linearrowstart.svg` | `N/A` | Recurso interno - linearrowstart | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `linecirclearrow.svg` | `cmd/32/linecirclearrow.svg` | `N/A` | Recurso interno - linecirclearrow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lineendstyle.svg` | `cmd/32/lineendstyle.svg` | `N/A` | Recurso interno - lineendstyle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `linenumberingdialog.svg` | `cmd/32/ar/linenumberingdialog.svg` | `N/A` | Recurso interno - linenumberingdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `linenumberingdialog.svg` | `cmd/32/linenumberingdialog.svg` | `N/A` | Recurso interno - linenumberingdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `linesquarearrow.svg` | `cmd/32/linesquarearrow.svg` | `N/A` | Recurso interno - linesquarearrow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `linestyle.svg` | `cmd/32/linestyle.svg` | `N/A` | Recurso interno - linestyle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `linewidth.svg` | `cmd/32/linewidth.svg` | `N/A` | Recurso interno - linewidth | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `link_data.svg` | `vcl/res/link_data.svg` | `N/A` | Recurso interno - link_data | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `link_file.svg` | `vcl/res/link_file.svg` | `N/A` | Recurso interno - link_file | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `linked_text_table.svg` | `dbaccess/res/linked_text_table.svg` | `N/A` | Recurso interno - linked_text_table | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `list_add.svg` | `svtools/res/list_add.svg` | `N/A` | Recurso interno - list_add | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `listbox.svg` | `cmd/32/listbox.svg` | `N/A` | Recurso interno - listbox | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `listview.svg` | `svx/res/listview.svg` | `N/A` | Recurso interno - listview | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lo01.svg` | `svx/res/lo01.svg` | `N/A` | Recurso interno - lo01 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lo02.svg` | `svx/res/lo02.svg` | `N/A` | Recurso interno - lo02 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lo03.svg` | `svx/res/lo03.svg` | `N/A` | Recurso interno - lo03 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `loadbasic.svg` | `cmd/32/loadbasic.svg` | `N/A` | Recurso interno - loadbasic | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lock.svg` | `res/lock.svg` | `N/A` | Recurso interno - lock | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `locked.svg` | `res/locked.svg` | `N/A` | Recurso interno - locked | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lx03123.svg` | `res/lx03123.svg` | `N/A` | Recurso interno - lx03123 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lx03125.svg` | `res/lx03125.svg` | `N/A` | Recurso interno - lx03125 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lx03126.svg` | `res/lx03126.svg` | `N/A` | Recurso interno - lx03126 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lx03127.svg` | `res/lx03127.svg` | `N/A` | Recurso interno - lx03127 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lx03129.svg` | `res/lx03129.svg` | `N/A` | Recurso interno - lx03129 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lx03130.svg` | `res/lx03130.svg` | `N/A` | Recurso interno - lx03130 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lx03162.svg` | `res/lx03162.svg` | `N/A` | Recurso interno - lx03162 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lx03163.svg` | `res/lx03163.svg` | `N/A` | Recurso interno - lx03163 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lx03164.svg` | `res/lx03164.svg` | `N/A` | Recurso interno - lx03164 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lx03166.svg` | `res/lx03166.svg` | `N/A` | Recurso interno - lx03166 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lx03226.svg` | `res/lx03226.svg` | `N/A` | Recurso interno - lx03226 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lx03245.svg` | `res/lx03245.svg` | `N/A` | Recurso interno - lx03245 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lx03246.svg` | `res/lx03246.svg` | `N/A` | Recurso interno - lx03246 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lx03247.svg` | `res/lx03247.svg` | `N/A` | Recurso interno - lx03247 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lx03248.svg` | `res/lx03248.svg` | `N/A` | Recurso interno - lx03248 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lx03249.svg` | `res/lx03249.svg` | `N/A` | Recurso interno - lx03249 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lx03250.svg` | `res/lx03250.svg` | `N/A` | Recurso interno - lx03250 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lx03251.svg` | `res/lx03251.svg` | `N/A` | Recurso interno - lx03251 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `lx03255.svg` | `res/lx03255.svg` | `N/A` | Recurso interno - lx03255 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `macrorecorder.svg` | `cmd/32/macrorecorder.svg` | `N/A` | Recurso interno - macrorecorder | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `magnify.svg` | `vcl/res/magnify.svg` | `N/A` | Recurso interno - magnify | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mailmergecreatedocuments.svg` | `cmd/32/mailmergecreatedocuments.svg` | `N/A` | Recurso interno - mailmergecreatedocuments | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mailmergeemaildocuments.svg` | `cmd/32/mailmergeemaildocuments.svg` | `N/A` | Recurso interno - mailmergeemaildocuments | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mailmergeexcludeentry.svg` | `cmd/32/mailmergeexcludeentry.svg` | `N/A` | Recurso interno - mailmergeexcludeentry | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mailmergeprintdocuments.svg` | `cmd/32/mailmergeprintdocuments.svg` | `N/A` | Recurso interno - mailmergeprintdocuments | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mailmergesavedocuments.svg` | `cmd/32/mailmergesavedocuments.svg` | `N/A` | Recurso interno - mailmergesavedocuments | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mailmergewizard.svg` | `cmd/32/mailmergewizard.svg` | `N/A` | Recurso interno - mailmergewizard | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `main128.svg` | `res/main128.svg` | `N/A` | Recurso interno - main128 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mainapp_16.svg` | `res/mainapp_16.svg` | `N/A` | Recurso interno - mainapp_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mainapp_16_8.svg` | `res/mainapp_16_8.svg` | `N/A` | Recurso interno - mainapp_16_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mainapp_32.svg` | `res/mainapp_32.svg` | `N/A` | Recurso interno - mainapp_32 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mainapp_32_8.svg` | `res/mainapp_32_8.svg` | `N/A` | Recurso interno - mainapp_32_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mainapp_48_8.svg` | `res/mainapp_48_8.svg` | `N/A` | Recurso interno - mainapp_48_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `managebreakpoints.svg` | `cmd/32/managebreakpoints.svg` | `N/A` | Recurso interno - managebreakpoints | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `managelanguage.svg` | `cmd/32/managelanguage.svg` | `N/A` | Recurso interno - managelanguage | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `managexmlsource.svg` | `cmd/32/managexmlsource.svg` | `N/A` | Recurso interno - managexmlsource | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-anchor-pressed.svg` | `svx/res/marker-anchor-pressed.svg` | `N/A` | Recurso interno - marker-anchor-pressed | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-anchor.svg` | `svx/res/marker-anchor.svg` | `N/A` | Recurso interno - marker-anchor | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-circ11-1.svg` | `svx/res/marker-circ11-1.svg` | `N/A` | Recurso interno - marker-circ11-1 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-circ11-2.svg` | `svx/res/marker-circ11-2.svg` | `N/A` | Recurso interno - marker-circ11-2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-circ11-3.svg` | `svx/res/marker-circ11-3.svg` | `N/A` | Recurso interno - marker-circ11-3 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-circ11-4.svg` | `svx/res/marker-circ11-4.svg` | `N/A` | Recurso interno - marker-circ11-4 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-circ11-5.svg` | `svx/res/marker-circ11-5.svg` | `N/A` | Recurso interno - marker-circ11-5 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-circ11-6.svg` | `svx/res/marker-circ11-6.svg` | `N/A` | Recurso interno - marker-circ11-6 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-circ7-1.svg` | `svx/res/marker-circ7-1.svg` | `N/A` | Recurso interno - marker-circ7-1 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-circ7-2.svg` | `svx/res/marker-circ7-2.svg` | `N/A` | Recurso interno - marker-circ7-2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-circ7-3.svg` | `svx/res/marker-circ7-3.svg` | `N/A` | Recurso interno - marker-circ7-3 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-circ7-4.svg` | `svx/res/marker-circ7-4.svg` | `N/A` | Recurso interno - marker-circ7-4 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-circ7-5.svg` | `svx/res/marker-circ7-5.svg` | `N/A` | Recurso interno - marker-circ7-5 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-circ7-6.svg` | `svx/res/marker-circ7-6.svg` | `N/A` | Recurso interno - marker-circ7-6 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-circ9-1.svg` | `svx/res/marker-circ9-1.svg` | `N/A` | Recurso interno - marker-circ9-1 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-circ9-2.svg` | `svx/res/marker-circ9-2.svg` | `N/A` | Recurso interno - marker-circ9-2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-circ9-3.svg` | `svx/res/marker-circ9-3.svg` | `N/A` | Recurso interno - marker-circ9-3 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-circ9-4.svg` | `svx/res/marker-circ9-4.svg` | `N/A` | Recurso interno - marker-circ9-4 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-circ9-5.svg` | `svx/res/marker-circ9-5.svg` | `N/A` | Recurso interno - marker-circ9-5 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-circ9-6.svg` | `svx/res/marker-circ9-6.svg` | `N/A` | Recurso interno - marker-circ9-6 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-cross.svg` | `svx/res/marker-cross.svg` | `N/A` | Recurso interno - marker-cross | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-elli11x9-1.svg` | `svx/res/marker-elli11x9-1.svg` | `N/A` | Recurso interno - marker-elli11x9-1 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-elli11x9-2.svg` | `svx/res/marker-elli11x9-2.svg` | `N/A` | Recurso interno - marker-elli11x9-2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-elli11x9-3.svg` | `svx/res/marker-elli11x9-3.svg` | `N/A` | Recurso interno - marker-elli11x9-3 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-elli11x9-4.svg` | `svx/res/marker-elli11x9-4.svg` | `N/A` | Recurso interno - marker-elli11x9-4 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-elli11x9-5.svg` | `svx/res/marker-elli11x9-5.svg` | `N/A` | Recurso interno - marker-elli11x9-5 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-elli11x9-6.svg` | `svx/res/marker-elli11x9-6.svg` | `N/A` | Recurso interno - marker-elli11x9-6 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-elli7x9-1.svg` | `svx/res/marker-elli7x9-1.svg` | `N/A` | Recurso interno - marker-elli7x9-1 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-elli7x9-2.svg` | `svx/res/marker-elli7x9-2.svg` | `N/A` | Recurso interno - marker-elli7x9-2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-elli7x9-3.svg` | `svx/res/marker-elli7x9-3.svg` | `N/A` | Recurso interno - marker-elli7x9-3 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-elli7x9-4.svg` | `svx/res/marker-elli7x9-4.svg` | `N/A` | Recurso interno - marker-elli7x9-4 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-elli7x9-5.svg` | `svx/res/marker-elli7x9-5.svg` | `N/A` | Recurso interno - marker-elli7x9-5 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-elli7x9-6.svg` | `svx/res/marker-elli7x9-6.svg` | `N/A` | Recurso interno - marker-elli7x9-6 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-elli9x11-1.svg` | `svx/res/marker-elli9x11-1.svg` | `N/A` | Recurso interno - marker-elli9x11-1 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-elli9x11-2.svg` | `svx/res/marker-elli9x11-2.svg` | `N/A` | Recurso interno - marker-elli9x11-2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-elli9x11-3.svg` | `svx/res/marker-elli9x11-3.svg` | `N/A` | Recurso interno - marker-elli9x11-3 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-elli9x11-4.svg` | `svx/res/marker-elli9x11-4.svg` | `N/A` | Recurso interno - marker-elli9x11-4 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-elli9x11-5.svg` | `svx/res/marker-elli9x11-5.svg` | `N/A` | Recurso interno - marker-elli9x11-5 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-elli9x11-6.svg` | `svx/res/marker-elli9x11-6.svg` | `N/A` | Recurso interno - marker-elli9x11-6 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-elli9x7-1.svg` | `svx/res/marker-elli9x7-1.svg` | `N/A` | Recurso interno - marker-elli9x7-1 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-elli9x7-2.svg` | `svx/res/marker-elli9x7-2.svg` | `N/A` | Recurso interno - marker-elli9x7-2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-elli9x7-3.svg` | `svx/res/marker-elli9x7-3.svg` | `N/A` | Recurso interno - marker-elli9x7-3 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-elli9x7-4.svg` | `svx/res/marker-elli9x7-4.svg` | `N/A` | Recurso interno - marker-elli9x7-4 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-elli9x7-5.svg` | `svx/res/marker-elli9x7-5.svg` | `N/A` | Recurso interno - marker-elli9x7-5 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-elli9x7-6.svg` | `svx/res/marker-elli9x7-6.svg` | `N/A` | Recurso interno - marker-elli9x7-6 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-glue-selected.svg` | `svx/res/marker-glue-selected.svg` | `N/A` | Recurso interno - marker-glue-selected | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-glue-unselected.svg` | `svx/res/marker-glue-unselected.svg` | `N/A` | Recurso interno - marker-glue-unselected | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rect11-1.svg` | `svx/res/marker-rect11-1.svg` | `N/A` | Recurso interno - marker-rect11-1 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rect11-2.svg` | `svx/res/marker-rect11-2.svg` | `N/A` | Recurso interno - marker-rect11-2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rect11-3.svg` | `svx/res/marker-rect11-3.svg` | `N/A` | Recurso interno - marker-rect11-3 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rect11-4.svg` | `svx/res/marker-rect11-4.svg` | `N/A` | Recurso interno - marker-rect11-4 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rect11-5.svg` | `svx/res/marker-rect11-5.svg` | `N/A` | Recurso interno - marker-rect11-5 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rect11-6.svg` | `svx/res/marker-rect11-6.svg` | `N/A` | Recurso interno - marker-rect11-6 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rect13-1.svg` | `svx/res/marker-rect13-1.svg` | `N/A` | Recurso interno - marker-rect13-1 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rect13-2.svg` | `svx/res/marker-rect13-2.svg` | `N/A` | Recurso interno - marker-rect13-2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rect13-3.svg` | `svx/res/marker-rect13-3.svg` | `N/A` | Recurso interno - marker-rect13-3 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rect13-4.svg` | `svx/res/marker-rect13-4.svg` | `N/A` | Recurso interno - marker-rect13-4 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rect13-5.svg` | `svx/res/marker-rect13-5.svg` | `N/A` | Recurso interno - marker-rect13-5 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rect13-6.svg` | `svx/res/marker-rect13-6.svg` | `N/A` | Recurso interno - marker-rect13-6 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rect7-1.svg` | `svx/res/marker-rect7-1.svg` | `N/A` | Recurso interno - marker-rect7-1 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rect7-2.svg` | `svx/res/marker-rect7-2.svg` | `N/A` | Recurso interno - marker-rect7-2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rect7-3.svg` | `svx/res/marker-rect7-3.svg` | `N/A` | Recurso interno - marker-rect7-3 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rect7-4.svg` | `svx/res/marker-rect7-4.svg` | `N/A` | Recurso interno - marker-rect7-4 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rect7-5.svg` | `svx/res/marker-rect7-5.svg` | `N/A` | Recurso interno - marker-rect7-5 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rect7-6.svg` | `svx/res/marker-rect7-6.svg` | `N/A` | Recurso interno - marker-rect7-6 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rect9-1.svg` | `svx/res/marker-rect9-1.svg` | `N/A` | Recurso interno - marker-rect9-1 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rect9-2.svg` | `svx/res/marker-rect9-2.svg` | `N/A` | Recurso interno - marker-rect9-2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rect9-3.svg` | `svx/res/marker-rect9-3.svg` | `N/A` | Recurso interno - marker-rect9-3 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rect9-4.svg` | `svx/res/marker-rect9-4.svg` | `N/A` | Recurso interno - marker-rect9-4 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rect9-5.svg` | `svx/res/marker-rect9-5.svg` | `N/A` | Recurso interno - marker-rect9-5 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rect9-6.svg` | `svx/res/marker-rect9-6.svg` | `N/A` | Recurso interno - marker-rect9-6 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rectplus11-1.svg` | `svx/res/marker-rectplus11-1.svg` | `N/A` | Recurso interno - marker-rectplus11-1 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rectplus11-2.svg` | `svx/res/marker-rectplus11-2.svg` | `N/A` | Recurso interno - marker-rectplus11-2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rectplus11-3.svg` | `svx/res/marker-rectplus11-3.svg` | `N/A` | Recurso interno - marker-rectplus11-3 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rectplus11-4.svg` | `svx/res/marker-rectplus11-4.svg` | `N/A` | Recurso interno - marker-rectplus11-4 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rectplus11-5.svg` | `svx/res/marker-rectplus11-5.svg` | `N/A` | Recurso interno - marker-rectplus11-5 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rectplus11-6.svg` | `svx/res/marker-rectplus11-6.svg` | `N/A` | Recurso interno - marker-rectplus11-6 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rectplus7-1.svg` | `svx/res/marker-rectplus7-1.svg` | `N/A` | Recurso interno - marker-rectplus7-1 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rectplus7-2.svg` | `svx/res/marker-rectplus7-2.svg` | `N/A` | Recurso interno - marker-rectplus7-2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rectplus7-3.svg` | `svx/res/marker-rectplus7-3.svg` | `N/A` | Recurso interno - marker-rectplus7-3 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rectplus7-4.svg` | `svx/res/marker-rectplus7-4.svg` | `N/A` | Recurso interno - marker-rectplus7-4 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rectplus7-5.svg` | `svx/res/marker-rectplus7-5.svg` | `N/A` | Recurso interno - marker-rectplus7-5 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rectplus7-6.svg` | `svx/res/marker-rectplus7-6.svg` | `N/A` | Recurso interno - marker-rectplus7-6 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rectplus9-1.svg` | `svx/res/marker-rectplus9-1.svg` | `N/A` | Recurso interno - marker-rectplus9-1 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rectplus9-2.svg` | `svx/res/marker-rectplus9-2.svg` | `N/A` | Recurso interno - marker-rectplus9-2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rectplus9-3.svg` | `svx/res/marker-rectplus9-3.svg` | `N/A` | Recurso interno - marker-rectplus9-3 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rectplus9-4.svg` | `svx/res/marker-rectplus9-4.svg` | `N/A` | Recurso interno - marker-rectplus9-4 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rectplus9-5.svg` | `svx/res/marker-rectplus9-5.svg` | `N/A` | Recurso interno - marker-rectplus9-5 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marker-rectplus9-6.svg` | `svx/res/marker-rectplus9-6.svg` | `N/A` | Recurso interno - marker-rectplus9-6 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `markers.svg` | `svx/res/markers.svg` | `N/A` | Recurso interno - markers | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `marks.svg` | `cmd/32/marks.svg` | `N/A` | Recurso interno - marks | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `masterlayouts.svg` | `cmd/32/masterlayouts.svg` | `N/A` | Recurso interno - masterlayouts | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `masterpage.svg` | `cmd/32/masterpage.svg` | `N/A` | Recurso interno - masterpage | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `matchgroup.svg` | `cmd/32/matchgroup.svg` | `N/A` | Recurso interno - matchgroup | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `material.svg` | `svx/res/material.svg` | `N/A` | Recurso interno - material | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `math128.svg` | `res/math128.svg` | `N/A` | Recurso interno - math128 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `matte_16.svg` | `svx/res/matte_16.svg` | `N/A` | Recurso interno - matte_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `measureline.svg` | `cmd/32/measureline.svg` | `N/A` | Recurso interno - measureline | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mediamute.svg` | `cmd/32/mediamute.svg` | `N/A` | Recurso interno - mediamute | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mediapause.svg` | `cmd/32/mediapause.svg` | `N/A` | Recurso interno - mediapause | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mediarepeat.svg` | `cmd/32/mediarepeat.svg` | `N/A` | Recurso interno - mediarepeat | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `menu.svg` | `sfx2/res/menu.svg` | `N/A` | Recurso interno - menu | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `menubar.svg` | `cmd/32/menubar.svg` | `N/A` | Recurso interno - menubar | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `merge.svg` | `cmd/32/merge.svg` | `N/A` | Recurso interno - merge | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mergecells.svg` | `cmd/32/mergecells.svg` | `N/A` | Recurso interno - mergecells | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mergedialog.svg` | `cmd/32/mergedialog.svg` | `N/A` | Recurso interno - mergedialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mergedocuments.svg` | `cmd/32/mergedocuments.svg` | `N/A` | Recurso interno - mergedocuments | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mergetable.svg` | `cmd/32/mergetable.svg` | `N/A` | Recurso interno - mergetable | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `metal_16.svg` | `svx/res/metal_16.svg` | `N/A` | Recurso interno - metal_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mi21608.svg` | `starmath/res/mi21608.svg` | `N/A` | Recurso interno - mi21608 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mi21612.svg` | `starmath/res/mi21612.svg` | `N/A` | Recurso interno - mi21612 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mi21618.svg` | `starmath/res/mi21618.svg` | `N/A` | Recurso interno - mi21618 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mi22003.svg` | `starmath/res/mi22003.svg` | `N/A` | Recurso interno - mi22003 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mi22004.svg` | `starmath/res/mi22004.svg` | `N/A` | Recurso interno - mi22004 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mi22005.svg` | `starmath/res/mi22005.svg` | `N/A` | Recurso interno - mi22005 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mi22006.svg` | `starmath/res/mi22006.svg` | `N/A` | Recurso interno - mi22006 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mi22007.svg` | `starmath/res/mi22007.svg` | `N/A` | Recurso interno - mi22007 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mi22008.svg` | `starmath/res/mi22008.svg` | `N/A` | Recurso interno - mi22008 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mi22009.svg` | `starmath/res/mi22009.svg` | `N/A` | Recurso interno - mi22009 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mi22010.svg` | `starmath/res/mi22010.svg` | `N/A` | Recurso interno - mi22010 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mi22011.svg` | `starmath/res/mi22011.svg` | `N/A` | Recurso interno - mi22011 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mi22012.svg` | `starmath/res/mi22012.svg` | `N/A` | Recurso interno - mi22012 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mi22013.svg` | `starmath/res/mi22013.svg` | `N/A` | Recurso interno - mi22013 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mi22014.svg` | `starmath/res/mi22014.svg` | `N/A` | Recurso interno - mi22014 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mi22015.svg` | `starmath/res/mi22015.svg` | `N/A` | Recurso interno - mi22015 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mi22016.svg` | `starmath/res/mi22016.svg` | `N/A` | Recurso interno - mi22016 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mi22017.svg` | `starmath/res/mi22017.svg` | `N/A` | Recurso interno - mi22017 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mi22018.svg` | `starmath/res/mi22018.svg` | `N/A` | Recurso interno - mi22018 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mi22019.svg` | `starmath/res/mi22019.svg` | `N/A` | Recurso interno - mi22019 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `minimize_presi_80.svg` | `sd/res/minimize_presi_80.svg` | `N/A` | Recurso interno - minimize_presi_80 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `minus.svg` | `extensions/res/scanner/minus.svg` | `N/A` | Recurso interno - minus | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `minus.svg` | `res/minus.svg` | `N/A` | Recurso interno - minus | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mirror.svg` | `cmd/32/mirror.svg` | `N/A` | Recurso interno - mirror | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mirror.svg` | `vcl/res/mirror.svg` | `N/A` | Recurso interno - mirror | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `mirrorvert.svg` | `cmd/32/mirrorvert.svg` | `N/A` | Recurso interno - mirrorvert | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `modifyframe.svg` | `cmd/32/modifyframe.svg` | `N/A` | Recurso interno - modifyframe | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `modula3d.svg` | `svx/res/modula3d.svg` | `N/A` | Recurso interno - modula3d | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `moduledialog.svg` | `cmd/32/moduledialog.svg` | `N/A` | Recurso interno - moduledialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `morebutton.svg` | `sfx2/res/symphony/morebutton.svg` | `N/A` | Recurso interno - morebutton | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `morecontrols.svg` | `cmd/32/morecontrols.svg` | `N/A` | Recurso interno - morecontrols | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `move.svg` | `cmd/32/move.svg` | `N/A` | Recurso interno - move | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `move_bezier_weight.svg` | `vcl/res/move_bezier_weight.svg` | `N/A` | Recurso interno - move_bezier_weight | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `move_data.svg` | `vcl/res/move_data.svg` | `N/A` | Recurso interno - move_data | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `move_data_link.svg` | `vcl/res/move_data_link.svg` | `N/A` | Recurso interno - move_data_link | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `move_file.svg` | `vcl/res/move_file.svg` | `N/A` | Recurso interno - move_file | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `move_file_link.svg` | `vcl/res/move_file_link.svg` | `N/A` | Recurso interno - move_file_link | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `move_files.svg` | `vcl/res/move_files.svg` | `N/A` | Recurso interno - move_files | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `move_point.svg` | `vcl/res/move_point.svg` | `N/A` | Recurso interno - move_point | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `movedown.svg` | `cmd/32/movedown.svg` | `N/A` | Recurso interno - movedown | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `movedownsubitems.svg` | `cmd/32/movedownsubitems.svg` | `N/A` | Recurso interno - movedownsubitems | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `movepagefirst.svg` | `cmd/32/movepagefirst.svg` | `N/A` | Recurso interno - movepagefirst | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `movepagelast.svg` | `cmd/32/movepagelast.svg` | `N/A` | Recurso interno - movepagelast | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `moveup.svg` | `cmd/32/moveup.svg` | `N/A` | Recurso interno - moveup | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `moveupsubitems.svg` | `cmd/32/moveupsubitems.svg` | `N/A` | Recurso interno - moveupsubitems | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `name.svg` | `cmd/32/name.svg` | `N/A` | Recurso interno - name | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `navigationbar.svg` | `cmd/32/navigationbar.svg` | `N/A` | Recurso interno - navigationbar | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `navigator.svg` | `cmd/32/navigator.svg` | `N/A` | Recurso interno - navigator | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `nc20000.svg` | `sw/res/nc20000.svg` | `N/A` | Recurso interno - nc20000 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ncollate.svg` | `vcl/res/ncollate.svg` | `N/A` | Recurso interno - ncollate | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `nesize.svg` | `vcl/res/nesize.svg` | `N/A` | Recurso interno - nesize | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `neswsize.svg` | `vcl/res/neswsize.svg` | `N/A` | Recurso interno - neswsize | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `net_52x60.svg` | `chart2/res/net_52x60.svg` | `N/A` | Recurso interno - net_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `netfill_52x60.svg` | `chart2/res/netfill_52x60.svg` | `N/A` | Recurso interno - netfill_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `netlinepoint_52x60.svg` | `chart2/res/netlinepoint_52x60.svg` | `N/A` | Recurso interno - netlinepoint_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `netlinepointstack_52x60.svg` | `chart2/res/netlinepointstack_52x60.svg` | `N/A` | Recurso interno - netlinepointstack_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `netpoint_52x60.svg` | `chart2/res/netpoint_52x60.svg` | `N/A` | Recurso interno - netpoint_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `netpointstack_52x60.svg` | `chart2/res/netpointstack_52x60.svg` | `N/A` | Recurso interno - netpointstack_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `netstack_52x60.svg` | `chart2/res/netstack_52x60.svg` | `N/A` | Recurso interno - netstack_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `netstackfill_52x60.svg` | `chart2/res/netstackfill_52x60.svg` | `N/A` | Recurso interno - netstackfill_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `neutralcellstyles.svg` | `cmd/32/neutralcellstyles.svg` | `N/A` | Recurso interno - neutralcellstyles | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `newarrangement.svg` | `cmd/32/newarrangement.svg` | `N/A` | Recurso interno - newarrangement | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `newdoc.svg` | `cmd/32/newdoc.svg` | `N/A` | Recurso interno - newdoc | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `newhtmldoc.svg` | `cmd/32/newhtmldoc.svg` | `N/A` | Recurso interno - newhtmldoc | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `newrecord.svg` | `cmd/32/ar/newrecord.svg` | `N/A` | Recurso interno - newrecord | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `newrecord.svg` | `cmd/32/newrecord.svg` | `N/A` | Recurso interno - newrecord | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `newwindow.svg` | `cmd/32/newwindow.svg` | `N/A` | Recurso interno - newwindow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `nextannotation.svg` | `cmd/32/nextannotation.svg` | `N/A` | Recurso interno - nextannotation | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `nextrecord.svg` | `cmd/32/nextrecord.svg` | `N/A` | Recurso interno - nextrecord | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `nextslide_extralarge.svg` | `sd/res/nextslide_extralarge.svg` | `N/A` | Recurso interno - nextslide_extralarge | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `nextslide_large.svg` | `sd/res/nextslide_large.svg` | `N/A` | Recurso interno - nextslide_large | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `nextslide_small.svg` | `sd/res/nextslide_small.svg` | `N/A` | Recurso interno - nextslide_small | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `nexttrackedchange.svg` | `cmd/32/nexttrackedchange.svg` | `N/A` | Recurso interno - nexttrackedchange | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `no_color.svg` | `svx/res/no_color.svg` | `N/A` | Recurso interno - no_color | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `normallit_16.svg` | `svx/res/normallit_16.svg` | `N/A` | Recurso interno - normallit_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `normalmultipanegui.svg` | `cmd/32/normalmultipanegui.svg` | `N/A` | Recurso interno - normalmultipanegui | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `normalviewmode.svg` | `cmd/32/normalviewmode.svg` | `N/A` | Recurso interno - normalviewmode | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `normflat.svg` | `svx/res/normflat.svg` | `N/A` | Recurso interno - normflat | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `normobjs.svg` | `svx/res/normobjs.svg` | `N/A` | Recurso interno - normobjs | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `normsphe.svg` | `svx/res/normsphe.svg` | `N/A` | Recurso interno - normsphe | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `nostackdirect3d_52x60.svg` | `chart2/res/nostackdirect3d_52x60.svg` | `N/A` | Recurso interno - nostackdirect3d_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `nostackdirectboth_52x60.svg` | `chart2/res/nostackdirectboth_52x60.svg` | `N/A` | Recurso interno - nostackdirectboth_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `nostackdirectlines_52x60.svg` | `chart2/res/nostackdirectlines_52x60.svg` | `N/A` | Recurso interno - nostackdirectlines_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `nostackdirectpoints_52x60.svg` | `chart2/res/nostackdirectpoints_52x60.svg` | `N/A` | Recurso interno - nostackdirectpoints_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `nostacksmooth3d_52x60.svg` | `chart2/res/nostacksmooth3d_52x60.svg` | `N/A` | Recurso interno - nostacksmooth3d_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `nostacksmoothboth_52x60.svg` | `chart2/res/nostacksmoothboth_52x60.svg` | `N/A` | Recurso interno - nostacksmoothboth_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `nostacksmoothlines_52x60.svg` | `chart2/res/nostacksmoothlines_52x60.svg` | `N/A` | Recurso interno - nostacksmoothlines_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `nostackstepped3d_52x60.svg` | `chart2/res/nostackstepped3d_52x60.svg` | `N/A` | Recurso interno - nostackstepped3d_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `nostacksteppedboth_52x60.svg` | `chart2/res/nostacksteppedboth_52x60.svg` | `N/A` | Recurso interno - nostacksteppedboth_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `nostacksteppedlines_52x60.svg` | `chart2/res/nostacksteppedlines_52x60.svg` | `N/A` | Recurso interno - nostacksteppedlines_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `nostacksteppedpoints_52x60.svg` | `chart2/res/nostacksteppedpoints_52x60.svg` | `N/A` | Recurso interno - nostacksteppedpoints_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `not_allowed.svg` | `vcl/res/not_allowed.svg` | `N/A` | Recurso interno - not_allowed | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `notcertificate_16.svg` | `xmlsecurity/res/notcertificate_16.svg` | `N/A` | Recurso interno - notcertificate_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `notcertificate_40x56.svg` | `xmlsecurity/res/notcertificate_40x56.svg` | `N/A` | Recurso interno - notcertificate_40x56 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `notcheck.svg` | `svx/res/notcheck.svg` | `N/A` | Recurso interno - notcheck | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `note.svg` | `help/note.svg` | `N/A` | Recurso interno - note | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `note.svg` | `res/helpimg/note.svg` | `N/A` | Recurso interno - note | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `note_small.svg` | `help/note_small.svg` | `N/A` | Recurso interno - note_small | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `notebookbar.svg` | `res/notebookbar.svg` | `N/A` | Recurso interno - notebookbar | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `notesmasterpage.svg` | `cmd/32/notesmasterpage.svg` | `N/A` | Recurso interno - notesmasterpage | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `notesmode.svg` | `cmd/32/notesmode.svg` | `N/A` | Recurso interno - notesmode | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `nu04.svg` | `svx/res/nu04.svg` | `N/A` | Recurso interno - nu04 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `null.svg` | `vcl/res/null.svg` | `N/A` | Recurso interno - null | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `numberformatcurrency.svg` | `cmd/32/numberformatcurrency.svg` | `N/A` | Recurso interno - numberformatcurrency | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `numberformatdate.svg` | `cmd/32/numberformatdate.svg` | `N/A` | Recurso interno - numberformatdate | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `numberformatdecdecimals.svg` | `cmd/32/de/numberformatdecdecimals.svg` | `N/A` | Recurso interno - numberformatdecdecimals | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `numberformatdecdecimals.svg` | `cmd/32/numberformatdecdecimals.svg` | `N/A` | Recurso interno - numberformatdecdecimals | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `numberformatdecimal.svg` | `cmd/32/de/numberformatdecimal.svg` | `N/A` | Recurso interno - numberformatdecimal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `numberformatdecimal.svg` | `cmd/32/numberformatdecimal.svg` | `N/A` | Recurso interno - numberformatdecimal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `numberformatincdecimals.svg` | `cmd/32/de/numberformatincdecimals.svg` | `N/A` | Recurso interno - numberformatincdecimals | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `numberformatincdecimals.svg` | `cmd/32/numberformatincdecimals.svg` | `N/A` | Recurso interno - numberformatincdecimals | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `numberformatpercent.svg` | `cmd/32/numberformatpercent.svg` | `N/A` | Recurso interno - numberformatpercent | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `numberformatscientific.svg` | `cmd/32/numberformatscientific.svg` | `N/A` | Recurso interno - numberformatscientific | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `numberformatstandard.svg` | `cmd/32/numberformatstandard.svg` | `N/A` | Recurso interno - numberformatstandard | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `numberformatthousands.svg` | `cmd/32/de/numberformatthousands.svg` | `N/A` | Recurso interno - numberformatthousands | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `numberformatthousands.svg` | `cmd/32/numberformatthousands.svg` | `N/A` | Recurso interno - numberformatthousands | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `numberformattime.svg` | `cmd/32/numberformattime.svg` | `N/A` | Recurso interno - numberformattime | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `numberingstart.svg` | `cmd/32/numberingstart.svg` | `N/A` | Recurso interno - numberingstart | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `numberingstart.svg` | `cmd/rltb/32/numberingstart.svg` | `N/A` | Recurso interno - numberingstart | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `nv08.svg` | `sd/res/nv08.svg` | `N/A` | Recurso interno - nv08 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `nwsesize.svg` | `vcl/res/nwsesize.svg` | `N/A` | Recurso interno - nwsesize | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `nwsize.svg` | `vcl/res/nwsize.svg` | `N/A` | Recurso interno - nwsize | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `object.svg` | `sd/res/object.svg` | `N/A` | Recurso interno - object | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `objectalignleft.svg` | `cmd/32/objectalignleft.svg` | `N/A` | Recurso interno - objectalignleft | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `objectalignright.svg` | `cmd/32/objectalignright.svg` | `N/A` | Recurso interno - objectalignright | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `objectbackone.svg` | `cmd/32/objectbackone.svg` | `N/A` | Recurso interno - objectbackone | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `objectcatalog.svg` | `cmd/32/objectcatalog.svg` | `N/A` | Recurso interno - objectcatalog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `objectforwardone.svg` | `cmd/32/objectforwardone.svg` | `N/A` | Recurso interno - objectforwardone | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `objectposition.svg` | `cmd/32/objectposition.svg` | `N/A` | Recurso interno - objectposition | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `objects.svg` | `sd/res/objects.svg` | `N/A` | Recurso interno - objects | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `objecttitledescription.svg` | `cmd/32/objecttitledescription.svg` | `N/A` | Recurso interno - objecttitledescription | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `objspc3d.svg` | `svx/res/objspc3d.svg` | `N/A` | Recurso interno - objspc3d | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `odb_16_8.svg` | `res/odb_16_8.svg` | `N/A` | Recurso interno - odb_16_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `odb_32_8.svg` | `res/odb_32_8.svg` | `N/A` | Recurso interno - odb_32_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `odb_48_8.svg` | `res/odb_48_8.svg` | `N/A` | Recurso interno - odb_48_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `odf_16_8.svg` | `res/odf_16_8.svg` | `N/A` | Recurso interno - odf_16_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `odf_32_8.svg` | `res/odf_32_8.svg` | `N/A` | Recurso interno - odf_32_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `odf_48_8.svg` | `res/odf_48_8.svg` | `N/A` | Recurso interno - odf_48_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `odf_96_8.svg` | `res/odf_96_8.svg` | `N/A` | Recurso interno - odf_96_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `odg_16_8.svg` | `res/odg_16_8.svg` | `N/A` | Recurso interno - odg_16_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `odg_32_8.svg` | `res/odg_32_8.svg` | `N/A` | Recurso interno - odg_32_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `odg_48_8.svg` | `res/odg_48_8.svg` | `N/A` | Recurso interno - odg_48_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `odg_96_8.svg` | `res/odg_96_8.svg` | `N/A` | Recurso interno - odg_96_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `odm_16_8.svg` | `res/odm_16_8.svg` | `N/A` | Recurso interno - odm_16_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `odm_32_8.svg` | `res/odm_32_8.svg` | `N/A` | Recurso interno - odm_32_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `odm_48_8.svg` | `res/odm_48_8.svg` | `N/A` | Recurso interno - odm_48_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `odp_16_8.svg` | `res/odp_16_8.svg` | `N/A` | Recurso interno - odp_16_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `odp_32_8.svg` | `res/odp_32_8.svg` | `N/A` | Recurso interno - odp_32_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `odp_48_8.svg` | `res/odp_48_8.svg` | `N/A` | Recurso interno - odp_48_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `odp_96_8.svg` | `res/odp_96_8.svg` | `N/A` | Recurso interno - odp_96_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ods_16_8.svg` | `res/ods_16_8.svg` | `N/A` | Recurso interno - ods_16_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ods_32_8.svg` | `res/ods_32_8.svg` | `N/A` | Recurso interno - ods_32_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ods_48_8.svg` | `res/ods_48_8.svg` | `N/A` | Recurso interno - ods_48_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ods_96_8.svg` | `res/ods_96_8.svg` | `N/A` | Recurso interno - ods_96_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `odt_16_8.svg` | `res/odt_16_8.svg` | `N/A` | Recurso interno - odt_16_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `odt_32_8.svg` | `res/odt_32_8.svg` | `N/A` | Recurso interno - odt_32_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `odt_48_8.svg` | `res/odt_48_8.svg` | `N/A` | Recurso interno - odt_48_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `odt_96_8.svg` | `res/odt_96_8.svg` | `N/A` | Recurso interno - odt_96_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ok.svg` | `cmd/32/ok.svg` | `N/A` | Recurso interno - ok | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `onlineupdate_16.svg` | `extensions/res/update/ui/onlineupdate_16.svg` | `N/A` | Recurso interno - onlineupdate_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `onlineupdate_26.svg` | `extensions/res/update/ui/onlineupdate_26.svg` | `N/A` | Recurso interno - onlineupdate_26 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `op21401.svg` | `starmath/res/op21401.svg` | `N/A` | Recurso interno - op21401 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `op21402.svg` | `starmath/res/op21402.svg` | `N/A` | Recurso interno - op21402 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `op21403.svg` | `starmath/res/op21403.svg` | `N/A` | Recurso interno - op21403 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `op21405.svg` | `starmath/res/op21405.svg` | `N/A` | Recurso interno - op21405 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `op21406.svg` | `starmath/res/op21406.svg` | `N/A` | Recurso interno - op21406 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `op21407.svg` | `starmath/res/op21407.svg` | `N/A` | Recurso interno - op21407 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `op21408.svg` | `starmath/res/op21408.svg` | `N/A` | Recurso interno - op21408 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `op21409.svg` | `starmath/res/op21409.svg` | `N/A` | Recurso interno - op21409 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `op21410.svg` | `starmath/res/op21410.svg` | `N/A` | Recurso interno - op21410 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `op21411.svg` | `starmath/res/op21411.svg` | `N/A` | Recurso interno - op21411 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `op21412.svg` | `starmath/res/op21412.svg` | `N/A` | Recurso interno - op21412 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `op21413.svg` | `starmath/res/op21413.svg` | `N/A` | Recurso interno - op21413 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `op21414.svg` | `starmath/res/op21414.svg` | `N/A` | Recurso interno - op21414 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `op21415.svg` | `starmath/res/op21415.svg` | `N/A` | Recurso interno - op21415 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `op21416.svg` | `starmath/res/op21416.svg` | `N/A` | Recurso interno - op21416 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `op21417.svg` | `starmath/res/op21417.svg` | `N/A` | Recurso interno - op21417 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `op21418.svg` | `starmath/res/op21418.svg` | `N/A` | Recurso interno - op21418 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `op21419.svg` | `starmath/res/op21419.svg` | `N/A` | Recurso interno - op21419 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `op21420.svg` | `starmath/res/op21420.svg` | `N/A` | Recurso interno - op21420 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `op21421.svg` | `starmath/res/op21421.svg` | `N/A` | Recurso interno - op21421 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `op22001.svg` | `starmath/res/op22001.svg` | `N/A` | Recurso interno - op22001 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `op22002.svg` | `starmath/res/op22002.svg` | `N/A` | Recurso interno - op22002 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `open.svg` | `cmd/32/open.svg` | `N/A` | Recurso interno - open | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `open_more.svg` | `sfx2/res/symphony/open_more.svg` | `N/A` | Recurso interno - open_more | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `openreadonly.svg` | `cmd/32/openreadonly.svg` | `N/A` | Recurso interno - openreadonly | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `openremote.svg` | `cmd/32/openremote.svg` | `N/A` | Recurso interno - openremote | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `opentemplate.svg` | `cmd/32/opentemplate.svg` | `N/A` | Recurso interno - opentemplate | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `optimizetable.svg` | `cmd/32/optimizetable.svg` | `N/A` | Recurso interno - optimizetable | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `optionstreedialog.svg` | `cmd/32/optionstreedialog.svg` | `N/A` | Recurso interno - optionstreedialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `orgchart.svg` | `sd/res/orgchart.svg` | `N/A` | Recurso interno - orgchart | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `orientation.svg` | `cmd/32/orientation.svg` | `N/A` | Recurso interno - orientation | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `otf_16_8.svg` | `res/otf_16_8.svg` | `N/A` | Recurso interno - otf_16_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `otf_32_8.svg` | `res/otf_32_8.svg` | `N/A` | Recurso interno - otf_32_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `otf_48_8.svg` | `res/otf_48_8.svg` | `N/A` | Recurso interno - otf_48_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `otf_96_8.svg` | `res/otf_96_8.svg` | `N/A` | Recurso interno - otf_96_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `otg_16_8.svg` | `res/otg_16_8.svg` | `N/A` | Recurso interno - otg_16_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `otg_32_8.svg` | `res/otg_32_8.svg` | `N/A` | Recurso interno - otg_32_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `otg_48_8.svg` | `res/otg_48_8.svg` | `N/A` | Recurso interno - otg_48_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `otg_96_8.svg` | `res/otg_96_8.svg` | `N/A` | Recurso interno - otg_96_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `otp_16_8.svg` | `res/otp_16_8.svg` | `N/A` | Recurso interno - otp_16_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `otp_32_8.svg` | `res/otp_32_8.svg` | `N/A` | Recurso interno - otp_32_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `otp_48_8.svg` | `res/otp_48_8.svg` | `N/A` | Recurso interno - otp_48_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `otp_96_8.svg` | `res/otp_96_8.svg` | `N/A` | Recurso interno - otp_96_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ots_16_8.svg` | `res/ots_16_8.svg` | `N/A` | Recurso interno - ots_16_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ots_32_8.svg` | `res/ots_32_8.svg` | `N/A` | Recurso interno - ots_32_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ots_48_8.svg` | `res/ots_48_8.svg` | `N/A` | Recurso interno - ots_48_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ots_96_8.svg` | `res/ots_96_8.svg` | `N/A` | Recurso interno - ots_96_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ott_16_8.svg` | `res/ott_16_8.svg` | `N/A` | Recurso interno - ott_16_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ott_32_8.svg` | `res/ott_32_8.svg` | `N/A` | Recurso interno - ott_32_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ott_48_8.svg` | `res/ott_48_8.svg` | `N/A` | Recurso interno - ott_48_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ott_96_8.svg` | `res/ott_96_8.svg` | `N/A` | Recurso interno - ott_96_8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ou01.svg` | `sc/res/ou01.svg` | `N/A` | Recurso interno - ou01 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ou010.svg` | `sc/res/ou010.svg` | `N/A` | Recurso interno - ou010 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ou011.svg` | `sc/res/ou011.svg` | `N/A` | Recurso interno - ou011 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ou012.svg` | `sc/res/ou012.svg` | `N/A` | Recurso interno - ou012 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ou02.svg` | `sc/res/ou02.svg` | `N/A` | Recurso interno - ou02 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ou03.svg` | `sc/res/ou03.svg` | `N/A` | Recurso interno - ou03 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ou04.svg` | `sc/res/ou04.svg` | `N/A` | Recurso interno - ou04 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ou05.svg` | `sc/res/ou05.svg` | `N/A` | Recurso interno - ou05 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ou06.svg` | `sc/res/ou06.svg` | `N/A` | Recurso interno - ou06 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ou07.svg` | `sc/res/ou07.svg` | `N/A` | Recurso interno - ou07 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ou08.svg` | `sc/res/ou08.svg` | `N/A` | Recurso interno - ou08 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ou09.svg` | `sc/res/ou09.svg` | `N/A` | Recurso interno - ou09 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `outlinebullet.svg` | `cmd/32/outlinebullet.svg` | `N/A` | Recurso interno - outlinebullet | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `outlinebullet.svg` | `cmd/rltb/32/outlinebullet.svg` | `N/A` | Recurso interno - outlinebullet | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `outlinecollapse.svg` | `cmd/32/outlinecollapse.svg` | `N/A` | Recurso interno - outlinecollapse | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `outlinecollapseall.svg` | `cmd/32/outlinecollapseall.svg` | `N/A` | Recurso interno - outlinecollapseall | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `outlineexpand.svg` | `cmd/32/outlineexpand.svg` | `N/A` | Recurso interno - outlineexpand | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `outlineexpandall.svg` | `cmd/32/outlineexpandall.svg` | `N/A` | Recurso interno - outlineexpandall | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `outlinefont.svg` | `cmd/32/ko/outlinefont.svg` | `N/A` | Recurso interno - outlinefont | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `outlinefont.svg` | `cmd/32/outlinefont.svg` | `N/A` | Recurso interno - outlinefont | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `outlineformat.svg` | `cmd/32/outlineformat.svg` | `N/A` | Recurso interno - outlineformat | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `outlinemode.svg` | `cmd/32/outlinemode.svg` | `N/A` | Recurso interno - outlinemode | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `outputqualityblackwhite.svg` | `cmd/32/outputqualityblackwhite.svg` | `N/A` | Recurso interno - outputqualityblackwhite | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `outputqualitygrayscale.svg` | `cmd/32/outputqualitygrayscale.svg` | `N/A` | Recurso interno - outputqualitygrayscale | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `overline.svg` | `cmd/32/ko/overline.svg` | `N/A` | Recurso interno - overline | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `overline.svg` | `cmd/32/overline.svg` | `N/A` | Recurso interno - overline | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `page-shadow-mask.svg` | `sw/res/page-shadow-mask.svg` | `N/A` | Recurso interno - page-shadow-mask | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pagebreakmode.svg` | `cmd/32/pagebreakmode.svg` | `N/A` | Recurso interno - pagebreakmode | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pagecolumntype.svg` | `cmd/32/pagecolumntype.svg` | `N/A` | Recurso interno - pagecolumntype | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pagedialog.svg` | `cmd/32/pagedialog.svg` | `N/A` | Recurso interno - pagedialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pageexcl.svg` | `sd/res/pageexcl.svg` | `N/A` | Recurso interno - pageexcl | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pagemargin.svg` | `cmd/32/pagemargin.svg` | `N/A` | Recurso interno - pagemargin | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pagemode.svg` | `cmd/32/pagemode.svg` | `N/A` | Recurso interno - pagemode | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pageobjs.svg` | `sd/res/pageobjs.svg` | `N/A` | Recurso interno - pageobjs | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pagesetup.svg` | `cmd/32/pagesetup.svg` | `N/A` | Recurso interno - pagesetup | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pageshadow35x35.svg` | `svx/res/pageshadow35x35.svg` | `N/A` | Recurso interno - pageshadow35x35 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pagobjex.svg` | `sd/res/pagobjex.svg` | `N/A` | Recurso interno - pagobjex | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `paragraphdialog.svg` | `cmd/32/paragraphdialog.svg` | `N/A` | Recurso interno - paragraphdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `paralefttoright.svg` | `cmd/32/paralefttoright.svg` | `N/A` | Recurso interno - paralefttoright | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `parallel.svg` | `svx/res/parallel.svg` | `N/A` | Recurso interno - parallel | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pararighttoleft.svg` | `cmd/32/pararighttoleft.svg` | `N/A` | Recurso interno - pararighttoleft | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `paraspacedecrease.svg` | `cmd/32/paraspacedecrease.svg` | `N/A` | Recurso interno - paraspacedecrease | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `paraspaceincrease.svg` | `cmd/32/paraspaceincrease.svg` | `N/A` | Recurso interno - paraspaceincrease | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `paste.svg` | `cmd/32/paste.svg` | `N/A` | Recurso interno - paste | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `paste_formats_only.svg` | `sc/res/paste_formats_only.svg` | `N/A` | Recurso interno - paste_formats_only | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `paste_transpose.svg` | `sc/res/paste_transpose.svg` | `N/A` | Recurso interno - paste_transpose | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `paste_values_formats.svg` | `sc/res/paste_values_formats.svg` | `N/A` | Recurso interno - paste_values_formats | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `paste_values_only.svg` | `sc/res/paste_values_only.svg` | `N/A` | Recurso interno - paste_values_only | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pasteaslink.svg` | `cmd/32/pasteaslink.svg` | `N/A` | Recurso interno - pasteaslink | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pasteonlyformula.svg` | `cmd/32/pasteonlyformula.svg` | `N/A` | Recurso interno - pasteonlyformula | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pasteonlytext.svg` | `cmd/32/pasteonlytext.svg` | `N/A` | Recurso interno - pasteonlytext | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pasteonlyvalue.svg` | `cmd/32/pasteonlyvalue.svg` | `N/A` | Recurso interno - pasteonlyvalue | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pastespecial.svg` | `cmd/32/pastespecial.svg` | `N/A` | Recurso interno - pastespecial | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pastetransposed.svg` | `cmd/32/pastetransposed.svg` | `N/A` | Recurso interno - pastetransposed | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pasteunformatted.svg` | `cmd/32/pasteunformatted.svg` | `N/A` | Recurso interno - pasteunformatted | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `patternfield.svg` | `cmd/32/patternfield.svg` | `N/A` | Recurso interno - patternfield | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pen.svg` | `vcl/res/pen.svg` | `N/A` | Recurso interno - pen | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `photoalbumdialog.svg` | `cmd/32/photoalbumdialog.svg` | `N/A` | Recurso interno - photoalbumdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pickthrough.svg` | `cmd/32/pickthrough.svg` | `N/A` | Recurso interno - pickthrough | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pie.svg` | `cmd/32/pie.svg` | `N/A` | Recurso interno - pie | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pie3d_52x60.svg` | `chart2/res/pie3d_52x60.svg` | `N/A` | Recurso interno - pie3d_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pie3dexploded_52x60.svg` | `chart2/res/pie3dexploded_52x60.svg` | `N/A` | Recurso interno - pie3dexploded_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pie_52x60.svg` | `chart2/res/pie_52x60.svg` | `N/A` | Recurso interno - pie_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pie_unfilled.svg` | `cmd/32/pie_unfilled.svg` | `N/A` | Recurso interno - pie_unfilled | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pieexploded_52x60.svg` | `chart2/res/pieexploded_52x60.svg` | `N/A` | Recurso interno - pieexploded_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pieofpie_52x60.svg` | `chart2/res/pieofpie_52x60.svg` | `N/A` | Recurso interno - pieofpie_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pin.svg` | `vcl/res/pin.svg` | `N/A` | Recurso interno - pin | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pivot_column.svg` | `vcl/res/pivot_column.svg` | `N/A` | Recurso interno - pivot_column | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pivot_delete.svg` | `vcl/res/pivot_delete.svg` | `N/A` | Recurso interno - pivot_delete | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pivot_field.svg` | `vcl/res/pivot_field.svg` | `N/A` | Recurso interno - pivot_field | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pivot_row.svg` | `vcl/res/pivot_row.svg` | `N/A` | Recurso interno - pivot_row | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pkey.svg` | `dbaccess/res/pkey.svg` | `N/A` | Recurso interno - pkey | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `placeholder.svg` | `sfx2/res/placeholder.svg` | `N/A` | Recurso interno - placeholder | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `placeholder_chart_large.svg` | `sd/res/placeholder_chart_large.svg` | `N/A` | Recurso interno - placeholder_chart_large | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `placeholder_chart_large_hover.svg` | `sd/res/placeholder_chart_large_hover.svg` | `N/A` | Recurso interno - placeholder_chart_large_hover | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `placeholder_chart_small.svg` | `sd/res/placeholder_chart_small.svg` | `N/A` | Recurso interno - placeholder_chart_small | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `placeholder_chart_small_hover.svg` | `sd/res/placeholder_chart_small_hover.svg` | `N/A` | Recurso interno - placeholder_chart_small_hover | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `placeholder_image_large.svg` | `sd/res/placeholder_image_large.svg` | `N/A` | Recurso interno - placeholder_image_large | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `placeholder_image_large_hover.svg` | `sd/res/placeholder_image_large_hover.svg` | `N/A` | Recurso interno - placeholder_image_large_hover | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `placeholder_image_small.svg` | `sd/res/placeholder_image_small.svg` | `N/A` | Recurso interno - placeholder_image_small | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `placeholder_image_small_hover.svg` | `sd/res/placeholder_image_small_hover.svg` | `N/A` | Recurso interno - placeholder_image_small_hover | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `placeholder_movie_large.svg` | `sd/res/placeholder_movie_large.svg` | `N/A` | Recurso interno - placeholder_movie_large | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `placeholder_movie_large_hover.svg` | `sd/res/placeholder_movie_large_hover.svg` | `N/A` | Recurso interno - placeholder_movie_large_hover | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `placeholder_movie_small.svg` | `sd/res/placeholder_movie_small.svg` | `N/A` | Recurso interno - placeholder_movie_small | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `placeholder_movie_small_hover.svg` | `sd/res/placeholder_movie_small_hover.svg` | `N/A` | Recurso interno - placeholder_movie_small_hover | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `placeholder_table_large.svg` | `sd/res/placeholder_table_large.svg` | `N/A` | Recurso interno - placeholder_table_large | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `placeholder_table_large_hover.svg` | `sd/res/placeholder_table_large_hover.svg` | `N/A` | Recurso interno - placeholder_table_large_hover | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `placeholder_table_small.svg` | `sd/res/placeholder_table_small.svg` | `N/A` | Recurso interno - placeholder_table_small | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `placeholder_table_small_hover.svg` | `sd/res/placeholder_table_small_hover.svg` | `N/A` | Recurso interno - placeholder_table_small_hover | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `plastic_16.svg` | `svx/res/plastic_16.svg` | `N/A` | Recurso interno - plastic_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `plus.svg` | `extensions/res/scanner/plus.svg` | `N/A` | Recurso interno - plus | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `plus.svg` | `res/plus.svg` | `N/A` | Recurso interno - plus | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pointericon.svg` | `sd/res/pointericon.svg` | `N/A` | Recurso interno - pointericon | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `polygon.svg` | `cmd/32/polygon.svg` | `N/A` | Recurso interno - polygon | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `polygon_diagonal.svg` | `cmd/32/polygon_diagonal.svg` | `N/A` | Recurso interno - polygon_diagonal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `polygon_diagonal_unfilled.svg` | `cmd/32/polygon_diagonal_unfilled.svg` | `N/A` | Recurso interno - polygon_diagonal_unfilled | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `polygon_unfilled.svg` | `cmd/32/polygon_unfilled.svg` | `N/A` | Recurso interno - polygon_unfilled | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `popup_select_current.svg` | `sc/res/popup_select_current.svg` | `N/A` | Recurso interno - popup_select_current | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `popup_unselect_current.svg` | `sc/res/popup_unselect_current.svg` | `N/A` | Recurso interno - popup_unselect_current | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `portrait_32.svg` | `wizards/res/portrait_32.svg` | `N/A` | Recurso interno - portrait_32 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `portraitcopy_24x24.svg` | `sw/res/sidebar/pageproppanel/portraitcopy_24x24.svg` | `N/A` | Recurso interno - portraitcopy_24x24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pr01.svg` | `svx/res/pr01.svg` | `N/A` | Recurso interno - pr01 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pr010.svg` | `svx/res/pr010.svg` | `N/A` | Recurso interno - pr010 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pr011.svg` | `svx/res/pr011.svg` | `N/A` | Recurso interno - pr011 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pr012.svg` | `svx/res/pr012.svg` | `N/A` | Recurso interno - pr012 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pr013.svg` | `svx/res/pr013.svg` | `N/A` | Recurso interno - pr013 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pr014.svg` | `svx/res/pr014.svg` | `N/A` | Recurso interno - pr014 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pr015.svg` | `svx/res/pr015.svg` | `N/A` | Recurso interno - pr015 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pr016.svg` | `svx/res/pr016.svg` | `N/A` | Recurso interno - pr016 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pr017.svg` | `svx/res/pr017.svg` | `N/A` | Recurso interno - pr017 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pr018.svg` | `svx/res/pr018.svg` | `N/A` | Recurso interno - pr018 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pr019.svg` | `svx/res/pr019.svg` | `N/A` | Recurso interno - pr019 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pr02.svg` | `svx/res/pr02.svg` | `N/A` | Recurso interno - pr02 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pr020.svg` | `svx/res/pr020.svg` | `N/A` | Recurso interno - pr020 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pr021.svg` | `svx/res/pr021.svg` | `N/A` | Recurso interno - pr021 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pr03.svg` | `svx/res/pr03.svg` | `N/A` | Recurso interno - pr03 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pr04.svg` | `svx/res/pr04.svg` | `N/A` | Recurso interno - pr04 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pr05.svg` | `svx/res/pr05.svg` | `N/A` | Recurso interno - pr05 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pr06.svg` | `svx/res/pr06.svg` | `N/A` | Recurso interno - pr06 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pr07.svg` | `svx/res/pr07.svg` | `N/A` | Recurso interno - pr07 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pr08.svg` | `svx/res/pr08.svg` | `N/A` | Recurso interno - pr08 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pr09.svg` | `svx/res/pr09.svg` | `N/A` | Recurso interno - pr09 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `preformattedparastyle.svg` | `cmd/32/preformattedparastyle.svg` | `N/A` | Recurso interno - preformattedparastyle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presentation.svg` | `cmd/32/presentation.svg` | `N/A` | Recurso interno - presentation | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presentationcurrentslide.svg` | `cmd/32/presentationcurrentslide.svg` | `N/A` | Recurso interno - presentationcurrentslide | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presentationdialog.svg` | `cmd/32/presentationdialog.svg` | `N/A` | Recurso interno - presentationdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presentationlayout.svg` | `cmd/32/presentationlayout.svg` | `N/A` | Recurso interno - presentationlayout | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presentationminimizer.svg` | `cmd/32/presentationminimizer.svg` | `N/A` | Recurso interno - presentationminimizer | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-Animation.svg` | `sd/res/presenterscreen-Animation.svg` | `N/A` | Recurso interno - presenterscreen-Animation | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-Background.svg` | `sd/res/presenterscreen-Background.svg` | `N/A` | Recurso interno - presenterscreen-Background | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderActiveBottom.svg` | `sd/res/presenterscreen-BorderActiveBottom.svg` | `N/A` | Recurso interno - presenterscreen-BorderActiveBottom | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderActiveBottomCallout.svg` | `sd/res/presenterscreen-BorderActiveBottomCallout.svg` | `N/A` | Recurso interno - presenterscreen-BorderActiveBottomCallout | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderActiveBottomLeft.svg` | `sd/res/presenterscreen-BorderActiveBottomLeft.svg` | `N/A` | Recurso interno - presenterscreen-BorderActiveBottomLeft | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderActiveBottomRight.svg` | `sd/res/presenterscreen-BorderActiveBottomRight.svg` | `N/A` | Recurso interno - presenterscreen-BorderActiveBottomRight | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderActiveLeft.svg` | `sd/res/presenterscreen-BorderActiveLeft.svg` | `N/A` | Recurso interno - presenterscreen-BorderActiveLeft | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderActiveRight.svg` | `sd/res/presenterscreen-BorderActiveRight.svg` | `N/A` | Recurso interno - presenterscreen-BorderActiveRight | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderActiveTop.svg` | `sd/res/presenterscreen-BorderActiveTop.svg` | `N/A` | Recurso interno - presenterscreen-BorderActiveTop | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderActiveTopLeft.svg` | `sd/res/presenterscreen-BorderActiveTopLeft.svg` | `N/A` | Recurso interno - presenterscreen-BorderActiveTopLeft | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderActiveTopRight.svg` | `sd/res/presenterscreen-BorderActiveTopRight.svg` | `N/A` | Recurso interno - presenterscreen-BorderActiveTopRight | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderBottom.svg` | `sd/res/presenterscreen-BorderBottom.svg` | `N/A` | Recurso interno - presenterscreen-BorderBottom | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderBottomLeft.svg` | `sd/res/presenterscreen-BorderBottomLeft.svg` | `N/A` | Recurso interno - presenterscreen-BorderBottomLeft | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderBottomRight.svg` | `sd/res/presenterscreen-BorderBottomRight.svg` | `N/A` | Recurso interno - presenterscreen-BorderBottomRight | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderCurrentSlideBottom.svg` | `sd/res/presenterscreen-BorderCurrentSlideBottom.svg` | `N/A` | Recurso interno - presenterscreen-BorderCurrentSlideBottom | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderCurrentSlideBottomLeft.svg` | `sd/res/presenterscreen-BorderCurrentSlideBottomLeft.svg` | `N/A` | Recurso interno - presenterscreen-BorderCurrentSlideBottomLeft | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderCurrentSlideBottomRight.svg` | `sd/res/presenterscreen-BorderCurrentSlideBottomRight.svg` | `N/A` | Recurso interno - presenterscreen-BorderCurrentSlideBottomRight | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderCurrentSlideLeft.svg` | `sd/res/presenterscreen-BorderCurrentSlideLeft.svg` | `N/A` | Recurso interno - presenterscreen-BorderCurrentSlideLeft | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderCurrentSlideRight.svg` | `sd/res/presenterscreen-BorderCurrentSlideRight.svg` | `N/A` | Recurso interno - presenterscreen-BorderCurrentSlideRight | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderCurrentSlideTop.svg` | `sd/res/presenterscreen-BorderCurrentSlideTop.svg` | `N/A` | Recurso interno - presenterscreen-BorderCurrentSlideTop | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderCurrentSlideTopLeft.svg` | `sd/res/presenterscreen-BorderCurrentSlideTopLeft.svg` | `N/A` | Recurso interno - presenterscreen-BorderCurrentSlideTopLeft | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderCurrentSlideTopRight.svg` | `sd/res/presenterscreen-BorderCurrentSlideTopRight.svg` | `N/A` | Recurso interno - presenterscreen-BorderCurrentSlideTopRight | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderLeft.svg` | `sd/res/presenterscreen-BorderLeft.svg` | `N/A` | Recurso interno - presenterscreen-BorderLeft | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderRight.svg` | `sd/res/presenterscreen-BorderRight.svg` | `N/A` | Recurso interno - presenterscreen-BorderRight | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderToolbarBottom.svg` | `sd/res/presenterscreen-BorderToolbarBottom.svg` | `N/A` | Recurso interno - presenterscreen-BorderToolbarBottom | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderToolbarLeft.svg` | `sd/res/presenterscreen-BorderToolbarLeft.svg` | `N/A` | Recurso interno - presenterscreen-BorderToolbarLeft | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderToolbarRight.svg` | `sd/res/presenterscreen-BorderToolbarRight.svg` | `N/A` | Recurso interno - presenterscreen-BorderToolbarRight | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderToolbarTop.svg` | `sd/res/presenterscreen-BorderToolbarTop.svg` | `N/A` | Recurso interno - presenterscreen-BorderToolbarTop | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderToolbarTopLeft.svg` | `sd/res/presenterscreen-BorderToolbarTopLeft.svg` | `N/A` | Recurso interno - presenterscreen-BorderToolbarTopLeft | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderToolbarTopRight.svg` | `sd/res/presenterscreen-BorderToolbarTopRight.svg` | `N/A` | Recurso interno - presenterscreen-BorderToolbarTopRight | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderTop.svg` | `sd/res/presenterscreen-BorderTop.svg` | `N/A` | Recurso interno - presenterscreen-BorderTop | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderTopLeft.svg` | `sd/res/presenterscreen-BorderTopLeft.svg` | `N/A` | Recurso interno - presenterscreen-BorderTopLeft | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-BorderTopRight.svg` | `sd/res/presenterscreen-BorderTopRight.svg` | `N/A` | Recurso interno - presenterscreen-BorderTopRight | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonEffectNextDisabled.svg` | `sd/res/presenterscreen-ButtonEffectNextDisabled.svg` | `N/A` | Recurso interno - presenterscreen-ButtonEffectNextDisabled | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonEffectNextMouseOver.svg` | `sd/res/presenterscreen-ButtonEffectNextMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonEffectNextMouseOver | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonEffectNextNormal.svg` | `sd/res/presenterscreen-ButtonEffectNextNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonEffectNextNormal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonEffectNextSelected.svg` | `sd/res/presenterscreen-ButtonEffectNextSelected.svg` | `N/A` | Recurso interno - presenterscreen-ButtonEffectNextSelected | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonExitPresenterMouseOver.svg` | `sd/res/presenterscreen-ButtonExitPresenterMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonExitPresenterMouseOver | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonExitPresenterNormal.svg` | `sd/res/presenterscreen-ButtonExitPresenterNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonExitPresenterNormal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonFrameCenterMouseOver.svg` | `sd/res/presenterscreen-ButtonFrameCenterMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonFrameCenterMouseOver | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonFrameCenterNormal.svg` | `sd/res/presenterscreen-ButtonFrameCenterNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonFrameCenterNormal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonFrameLeftMouseOver.svg` | `sd/res/presenterscreen-ButtonFrameLeftMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonFrameLeftMouseOver | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonFrameLeftNormal.svg` | `sd/res/presenterscreen-ButtonFrameLeftNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonFrameLeftNormal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonFrameRightMouseOver.svg` | `sd/res/presenterscreen-ButtonFrameRightMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonFrameRightMouseOver | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonFrameRightNormal.svg` | `sd/res/presenterscreen-ButtonFrameRightNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonFrameRightNormal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonHelpDisabled.svg` | `sd/res/presenterscreen-ButtonHelpDisabled.svg` | `N/A` | Recurso interno - presenterscreen-ButtonHelpDisabled | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonHelpMouseOver.svg` | `sd/res/presenterscreen-ButtonHelpMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonHelpMouseOver | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonHelpNormal.svg` | `sd/res/presenterscreen-ButtonHelpNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonHelpNormal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonHelpSelected.svg` | `sd/res/presenterscreen-ButtonHelpSelected.svg` | `N/A` | Recurso interno - presenterscreen-ButtonHelpSelected | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonMinusDisabled.svg` | `sd/res/presenterscreen-ButtonMinusDisabled.svg` | `N/A` | Recurso interno - presenterscreen-ButtonMinusDisabled | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonMinusMouseOver.svg` | `sd/res/presenterscreen-ButtonMinusMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonMinusMouseOver | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonMinusNormal.svg` | `sd/res/presenterscreen-ButtonMinusNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonMinusNormal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonMinusSelected.svg` | `sd/res/presenterscreen-ButtonMinusSelected.svg` | `N/A` | Recurso interno - presenterscreen-ButtonMinusSelected | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonNotesDisabled.svg` | `sd/res/presenterscreen-ButtonNotesDisabled.svg` | `N/A` | Recurso interno - presenterscreen-ButtonNotesDisabled | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonNotesMouseOver.svg` | `sd/res/presenterscreen-ButtonNotesMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonNotesMouseOver | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonNotesNormal.svg` | `sd/res/presenterscreen-ButtonNotesNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonNotesNormal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonNotesSelected.svg` | `sd/res/presenterscreen-ButtonNotesSelected.svg` | `N/A` | Recurso interno - presenterscreen-ButtonNotesSelected | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonPauseTimerMouseOver.svg` | `sd/res/presenterscreen-ButtonPauseTimerMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonPauseTimerMouseOver | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonPauseTimerNormal.svg` | `sd/res/presenterscreen-ButtonPauseTimerNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonPauseTimerNormal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonPlusDisabled.svg` | `sd/res/presenterscreen-ButtonPlusDisabled.svg` | `N/A` | Recurso interno - presenterscreen-ButtonPlusDisabled | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonPlusMouseOver.svg` | `sd/res/presenterscreen-ButtonPlusMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonPlusMouseOver | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonPlusNormal.svg` | `sd/res/presenterscreen-ButtonPlusNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonPlusNormal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonPlusSelected.svg` | `sd/res/presenterscreen-ButtonPlusSelected.svg` | `N/A` | Recurso interno - presenterscreen-ButtonPlusSelected | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonRestartTimerMouseOver.svg` | `sd/res/presenterscreen-ButtonRestartTimerMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonRestartTimerMouseOver | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonRestartTimerNormal.svg` | `sd/res/presenterscreen-ButtonRestartTimerNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonRestartTimerNormal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonResumeTimerMouseOver.svg` | `sd/res/presenterscreen-ButtonResumeTimerMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonResumeTimerMouseOver | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonResumeTimerNormal.svg` | `sd/res/presenterscreen-ButtonResumeTimerNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonResumeTimerNormal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonSlideNextDisabled.svg` | `sd/res/presenterscreen-ButtonSlideNextDisabled.svg` | `N/A` | Recurso interno - presenterscreen-ButtonSlideNextDisabled | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonSlideNextMouseOver.svg` | `sd/res/presenterscreen-ButtonSlideNextMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonSlideNextMouseOver | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonSlideNextNormal.svg` | `sd/res/presenterscreen-ButtonSlideNextNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonSlideNextNormal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonSlidePreviousDisabled.svg` | `sd/res/presenterscreen-ButtonSlidePreviousDisabled.svg` | `N/A` | Recurso interno - presenterscreen-ButtonSlidePreviousDisabled | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonSlidePreviousMouseOver.svg` | `sd/res/presenterscreen-ButtonSlidePreviousMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonSlidePreviousMouseOver | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonSlidePreviousNormal.svg` | `sd/res/presenterscreen-ButtonSlidePreviousNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonSlidePreviousNormal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonSlidePreviousSelected.svg` | `sd/res/presenterscreen-ButtonSlidePreviousSelected.svg` | `N/A` | Recurso interno - presenterscreen-ButtonSlidePreviousSelected | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonSlideSorterDisabled.svg` | `sd/res/presenterscreen-ButtonSlideSorterDisabled.svg` | `N/A` | Recurso interno - presenterscreen-ButtonSlideSorterDisabled | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonSlideSorterMouseOver.svg` | `sd/res/presenterscreen-ButtonSlideSorterMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonSlideSorterMouseOver | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonSlideSorterNormal.svg` | `sd/res/presenterscreen-ButtonSlideSorterNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonSlideSorterNormal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonSlideSorterSelected.svg` | `sd/res/presenterscreen-ButtonSlideSorterSelected.svg` | `N/A` | Recurso interno - presenterscreen-ButtonSlideSorterSelected | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonSwitchMonitorMouseOver.svg` | `sd/res/presenterscreen-ButtonSwitchMonitorMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ButtonSwitchMonitorMouseOver | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ButtonSwitchMonitorNormal.svg` | `sd/res/presenterscreen-ButtonSwitchMonitorNormal.svg` | `N/A` | Recurso interno - presenterscreen-ButtonSwitchMonitorNormal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-LabelMouseOverCenter.svg` | `sd/res/presenterscreen-LabelMouseOverCenter.svg` | `N/A` | Recurso interno - presenterscreen-LabelMouseOverCenter | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-LabelMouseOverLeft.svg` | `sd/res/presenterscreen-LabelMouseOverLeft.svg` | `N/A` | Recurso interno - presenterscreen-LabelMouseOverLeft | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-LabelMouseOverRight.svg` | `sd/res/presenterscreen-LabelMouseOverRight.svg` | `N/A` | Recurso interno - presenterscreen-LabelMouseOverRight | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ScrollbarArrowDownDisabled.svg` | `sd/res/presenterscreen-ScrollbarArrowDownDisabled.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarArrowDownDisabled | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ScrollbarArrowDownMouseOver.svg` | `sd/res/presenterscreen-ScrollbarArrowDownMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarArrowDownMouseOver | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ScrollbarArrowDownNormal.svg` | `sd/res/presenterscreen-ScrollbarArrowDownNormal.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarArrowDownNormal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ScrollbarArrowDownSelected.svg` | `sd/res/presenterscreen-ScrollbarArrowDownSelected.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarArrowDownSelected | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ScrollbarArrowUpDisabled.svg` | `sd/res/presenterscreen-ScrollbarArrowUpDisabled.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarArrowUpDisabled | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ScrollbarArrowUpMouseOver.svg` | `sd/res/presenterscreen-ScrollbarArrowUpMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarArrowUpMouseOver | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ScrollbarArrowUpNormal.svg` | `sd/res/presenterscreen-ScrollbarArrowUpNormal.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarArrowUpNormal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ScrollbarArrowUpSelected.svg` | `sd/res/presenterscreen-ScrollbarArrowUpSelected.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarArrowUpSelected | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ScrollbarPagerMiddleMouseOver.svg` | `sd/res/presenterscreen-ScrollbarPagerMiddleMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarPagerMiddleMouseOver | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ScrollbarPagerMiddleNormal.svg` | `sd/res/presenterscreen-ScrollbarPagerMiddleNormal.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarPagerMiddleNormal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ScrollbarThumbBottomDisabled.svg` | `sd/res/presenterscreen-ScrollbarThumbBottomDisabled.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarThumbBottomDisabled | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ScrollbarThumbBottomMouseOver.svg` | `sd/res/presenterscreen-ScrollbarThumbBottomMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarThumbBottomMouseOver | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ScrollbarThumbBottomNormal.svg` | `sd/res/presenterscreen-ScrollbarThumbBottomNormal.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarThumbBottomNormal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ScrollbarThumbBottomSelected.svg` | `sd/res/presenterscreen-ScrollbarThumbBottomSelected.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarThumbBottomSelected | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ScrollbarThumbMiddleDisabled.svg` | `sd/res/presenterscreen-ScrollbarThumbMiddleDisabled.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarThumbMiddleDisabled | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ScrollbarThumbMiddleMouseOver.svg` | `sd/res/presenterscreen-ScrollbarThumbMiddleMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarThumbMiddleMouseOver | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ScrollbarThumbMiddleNormal.svg` | `sd/res/presenterscreen-ScrollbarThumbMiddleNormal.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarThumbMiddleNormal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ScrollbarThumbMiddleSelected.svg` | `sd/res/presenterscreen-ScrollbarThumbMiddleSelected.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarThumbMiddleSelected | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ScrollbarThumbTopDisabled.svg` | `sd/res/presenterscreen-ScrollbarThumbTopDisabled.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarThumbTopDisabled | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ScrollbarThumbTopMouseOver.svg` | `sd/res/presenterscreen-ScrollbarThumbTopMouseOver.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarThumbTopMouseOver | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ScrollbarThumbTopNormal.svg` | `sd/res/presenterscreen-ScrollbarThumbTopNormal.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarThumbTopNormal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ScrollbarThumbTopSelected.svg` | `sd/res/presenterscreen-ScrollbarThumbTopSelected.svg` | `N/A` | Recurso interno - presenterscreen-ScrollbarThumbTopSelected | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-Separator.svg` | `sd/res/presenterscreen-Separator.svg` | `N/A` | Recurso interno - presenterscreen-Separator | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-Transition.svg` | `sd/res/presenterscreen-Transition.svg` | `N/A` | Recurso interno - presenterscreen-Transition | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `presenterscreen-ViewBackground.svg` | `sd/res/presenterscreen-ViewBackground.svg` | `N/A` | Recurso interno - presenterscreen-ViewBackground | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `preview_large.svg` | `svtools/res/preview_large.svg` | `N/A` | Recurso interno - preview_large | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `preview_small.svg` | `svtools/res/preview_small.svg` | `N/A` | Recurso interno - preview_small | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `previousannotation.svg` | `cmd/32/previousannotation.svg` | `N/A` | Recurso interno - previousannotation | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `previoustrackedchange.svg` | `cmd/32/previoustrackedchange.svg` | `N/A` | Recurso interno - previoustrackedchange | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `prevrecord.svg` | `cmd/32/prevrecord.svg` | `N/A` | Recurso interno - prevrecord | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `prevslide_extralarge.svg` | `sd/res/prevslide_extralarge.svg` | `N/A` | Recurso interno - prevslide_extralarge | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `prevslide_large.svg` | `sd/res/prevslide_large.svg` | `N/A` | Recurso interno - prevslide_large | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `prevslide_small.svg` | `sd/res/prevslide_small.svg` | `N/A` | Recurso interno - prevslide_small | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `print.svg` | `cmd/32/print.svg` | `N/A` | Recurso interno - print | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `printdefault.svg` | `cmd/32/printdefault.svg` | `N/A` | Recurso interno - printdefault | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `printeradmin_16.svg` | `res/printeradmin_16.svg` | `N/A` | Recurso interno - printeradmin_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `printeradmin_32.svg` | `res/printeradmin_32.svg` | `N/A` | Recurso interno - printeradmin_32 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `printersetup.svg` | `cmd/32/printersetup.svg` | `N/A` | Recurso interno - printersetup | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `printlayout.svg` | `cmd/32/printlayout.svg` | `N/A` | Recurso interno - printlayout | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `printpreview.svg` | `cmd/32/printpreview.svg` | `N/A` | Recurso interno - printpreview | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `prnfont.svg` | `svtools/res/prnfont.svg` | `N/A` | Recurso interno - prnfont | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `progressbar.svg` | `cmd/32/progressbar.svg` | `N/A` | Recurso interno - progressbar | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `protect.svg` | `cmd/32/protect.svg` | `N/A` | Recurso interno - protect | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `protectbookmarks.svg` | `cmd/32/protectbookmarks.svg` | `N/A` | Recurso interno - protectbookmarks | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `protectfields.svg` | `cmd/32/protectfields.svg` | `N/A` | Recurso interno - protectfields | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `protecttracechangemode.svg` | `cmd/32/protecttracechangemode.svg` | `N/A` | Recurso interno - protecttracechangemode | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pushbutton.svg` | `cmd/32/pushbutton.svg` | `N/A` | Recurso interno - pushbutton | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pyramind_52x60.svg` | `chart2/res/pyramind_52x60.svg` | `N/A` | Recurso interno - pyramind_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pyraminddeep_52x60.svg` | `chart2/res/pyraminddeep_52x60.svg` | `N/A` | Recurso interno - pyraminddeep_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pyramindhori_52x60.svg` | `chart2/res/pyramindhori_52x60.svg` | `N/A` | Recurso interno - pyramindhori_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pyramindhorideep_52x60.svg` | `chart2/res/pyramindhorideep_52x60.svg` | `N/A` | Recurso interno - pyramindhorideep_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pyramindhoripercent_52x60.svg` | `chart2/res/pyramindhoripercent_52x60.svg` | `N/A` | Recurso interno - pyramindhoripercent_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pyramindhoristack_52x60.svg` | `chart2/res/pyramindhoristack_52x60.svg` | `N/A` | Recurso interno - pyramindhoristack_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pyramindpercent_52x60.svg` | `chart2/res/pyramindpercent_52x60.svg` | `N/A` | Recurso interno - pyramindpercent_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `pyramindstack_52x60.svg` | `chart2/res/pyramindstack_52x60.svg` | `N/A` | Recurso interno - pyramindstack_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `querybox.svg` | `vcl/res/querybox.svg` | `N/A` | Recurso interno - querybox | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `quit.svg` | `cmd/32/quit.svg` | `N/A` | Recurso interno - quit | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `quotecharstyle.svg` | `cmd/32/quotecharstyle.svg` | `N/A` | Recurso interno - quotecharstyle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `quoteparastyle.svg` | `cmd/32/quoteparastyle.svg` | `N/A` | Recurso interno - quoteparastyle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `radial.svg` | `svx/res/symphony/radial.svg` | `N/A` | Recurso interno - radial | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `radio1.svg` | `vcl/res/radio1.svg` | `N/A` | Recurso interno - radio1 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `radio2.svg` | `vcl/res/radio2.svg` | `N/A` | Recurso interno - radio2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `radio3.svg` | `vcl/res/radio3.svg` | `N/A` | Recurso interno - radio3 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `radio4.svg` | `vcl/res/radio4.svg` | `N/A` | Recurso interno - radio4 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `radio5.svg` | `vcl/res/radio5.svg` | `N/A` | Recurso interno - radio5 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `radio6.svg` | `vcl/res/radio6.svg` | `N/A` | Recurso interno - radio6 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `radiobutton.svg` | `cmd/32/radiobutton.svg` | `N/A` | Recurso interno - radiobutton | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `radiomono1.svg` | `vcl/res/radiomono1.svg` | `N/A` | Recurso interno - radiomono1 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `radiomono2.svg` | `vcl/res/radiomono2.svg` | `N/A` | Recurso interno - radiomono2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `radiomono3.svg` | `vcl/res/radiomono3.svg` | `N/A` | Recurso interno - radiomono3 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `radiomono4.svg` | `vcl/res/radiomono4.svg` | `N/A` | Recurso interno - radiomono4 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `radiomono5.svg` | `vcl/res/radiomono5.svg` | `N/A` | Recurso interno - radiomono5 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `radiomono6.svg` | `vcl/res/radiomono6.svg` | `N/A` | Recurso interno - radiomono6 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `re01.svg` | `sw/res/re01.svg` | `N/A` | Recurso interno - re01 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `re02.svg` | `sw/res/re02.svg` | `N/A` | Recurso interno - re02 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `re03.svg` | `sw/res/re03.svg` | `N/A` | Recurso interno - re03 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `re04.svg` | `sw/res/re04.svg` | `N/A` | Recurso interno - re04 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `recalcpivottable.svg` | `cmd/32/recalcpivottable.svg` | `N/A` | Recurso interno - recalcpivottable | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `recent-documents.svg` | `framework/res/recent-documents.svg` | `N/A` | Recurso interno - recent-documents | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `recentdoc_pin.svg` | `res/recentdoc_pin.svg` | `N/A` | Recurso interno - recentdoc_pin | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `recentdoc_pin_highlighted.svg` | `res/recentdoc_pin_highlighted.svg` | `N/A` | Recurso interno - recentdoc_pin_highlighted | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `recentdoc_remove.svg` | `res/recentdoc_remove.svg` | `N/A` | Recurso interno - recentdoc_remove | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `recentdoc_remove_highlighted.svg` | `res/recentdoc_remove_highlighted.svg` | `N/A` | Recurso interno - recentdoc_remove_highlighted | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `recentfilelist.svg` | `cmd/32/recentfilelist.svg` | `N/A` | Recurso interno - recentfilelist | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `recsave.svg` | `cmd/32/ar/recsave.svg` | `N/A` | Recurso interno - recsave | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `recsave.svg` | `cmd/32/recsave.svg` | `N/A` | Recurso interno - recsave | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `recsearch.svg` | `cmd/32/recsearch.svg` | `N/A` | Recurso interno - recsearch | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `rect.svg` | `cmd/32/rect.svg` | `N/A` | Recurso interno - rect | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `rect_rounded.svg` | `cmd/32/rect_rounded.svg` | `N/A` | Recurso interno - rect_rounded | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `rect_rounded_unfilled.svg` | `cmd/32/rect_rounded_unfilled.svg` | `N/A` | Recurso interno - rect_rounded_unfilled | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `rect_unfilled.svg` | `cmd/32/rect_unfilled.svg` | `N/A` | Recurso interno - rect_unfilled | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `rectbtns.svg` | `svx/res/rectbtns.svg` | `N/A` | Recurso interno - rectbtns | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `redactdoc.svg` | `cmd/32/redactdoc.svg` | `N/A` | Recurso interno - redactdoc | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `redactedexportblack.svg` | `cmd/32/redactedexportblack.svg` | `N/A` | Recurso interno - redactedexportblack | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `redactedexportwhite.svg` | `cmd/32/redactedexportwhite.svg` | `N/A` | Recurso interno - redactedexportwhite | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `redline_deleted.svg` | `sw/res/redline_deleted.svg` | `N/A` | Recurso interno - redline_deleted | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `redline_fmtcollset.svg` | `sw/res/redline_fmtcollset.svg` | `N/A` | Recurso interno - redline_fmtcollset | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `redline_formatted.svg` | `sw/res/redline_formatted.svg` | `N/A` | Recurso interno - redline_formatted | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `redline_inserted.svg` | `sw/res/redline_inserted.svg` | `N/A` | Recurso interno - redline_inserted | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `redline_tablechg.svg` | `sw/res/redline_tablechg.svg` | `N/A` | Recurso interno - redline_tablechg | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `redo.svg` | `cmd/32/redo.svg` | `N/A` | Recurso interno - redo | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `refinp1.svg` | `formula/res/refinp1.svg` | `N/A` | Recurso interno - refinp1 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `refinp2.svg` | `formula/res/refinp2.svg` | `N/A` | Recurso interno - refinp2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `refreshformcontrol.svg` | `cmd/32/refreshformcontrol.svg` | `N/A` | Recurso interno - refreshformcontrol | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `regavg.svg` | `chart2/res/regavg.svg` | `N/A` | Recurso interno - regavg | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `regexp.svg` | `chart2/res/regexp.svg` | `N/A` | Recurso interno - regexp | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `reglin.svg` | `chart2/res/reglin.svg` | `N/A` | Recurso interno - reglin | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `reglog.svg` | `chart2/res/reglog.svg` | `N/A` | Recurso interno - reglog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `regno.svg` | `chart2/res/regno.svg` | `N/A` | Recurso interno - regno | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `regpoly.svg` | `chart2/res/regpoly.svg` | `N/A` | Recurso interno - regpoly | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `regpow.svg` | `chart2/res/regpow.svg` | `N/A` | Recurso interno - regpow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `rehearsetimings.svg` | `cmd/32/rehearsetimings.svg` | `N/A` | Recurso interno - rehearsetimings | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `rejectalltrackedchanges.svg` | `cmd/32/rejectalltrackedchanges.svg` | `N/A` | Recurso interno - rejectalltrackedchanges | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `rejecttrackedchange.svg` | `cmd/32/rejecttrackedchange.svg` | `N/A` | Recurso interno - rejecttrackedchange | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `rejecttrackedchangetonext.svg` | `cmd/32/rejecttrackedchangetonext.svg` | `N/A` | Recurso interno - rejecttrackedchangetonext | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `reload.svg` | `cmd/32/reload.svg` | `N/A` | Recurso interno - reload | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `remote-documents.svg` | `framework/res/remote-documents.svg` | `N/A` | Recurso interno - remote-documents | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `remove.svg` | `cmd/32/remove.svg` | `N/A` | Recurso interno - remove | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `removebullets.svg` | `cmd/32/removebullets.svg` | `N/A` | Recurso interno - removebullets | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `removebullets.svg` | `cmd/rltb/32/removebullets.svg` | `N/A` | Recurso interno - removebullets | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `removefiltersort.svg` | `cmd/32/removefiltersort.svg` | `N/A` | Recurso interno - removefiltersort | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `removehyperlink.svg` | `cmd/32/removehyperlink.svg` | `N/A` | Recurso interno - removehyperlink | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `removetableof.svg` | `cmd/32/removetableof.svg` | `N/A` | Recurso interno - removetableof | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `renamemasterpage.svg` | `cmd/32/renamemasterpage.svg` | `N/A` | Recurso interno - renamemasterpage | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `renameobject.svg` | `cmd/32/renameobject.svg` | `N/A` | Recurso interno - renameobject | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `renamepage.svg` | `cmd/32/renamepage.svg` | `N/A` | Recurso interno - renamepage | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `renameslide.svg` | `cmd/32/renameslide.svg` | `N/A` | Recurso interno - renameslide | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `repeat.svg` | `cmd/32/repeat.svg` | `N/A` | Recurso interno - repeat | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `replac3d.svg` | `svx/res/replac3d.svg` | `N/A` | Recurso interno - replac3d | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `replycomment.svg` | `cmd/32/replycomment.svg` | `N/A` | Recurso interno - replycomment | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `reportnavigator.svg` | `cmd/32/reportnavigator.svg` | `N/A` | Recurso interno - reportnavigator | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `resetattributes.svg` | `cmd/32/ko/resetattributes.svg` | `N/A` | Recurso interno - resetattributes | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `resetattributes.svg` | `cmd/32/resetattributes.svg` | `N/A` | Recurso interno - resetattributes | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `reverseorder.svg` | `cmd/32/reverseorder.svg` | `N/A` | Recurso interno - reverseorder | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `romanliststyle.svg` | `cmd/32/ar/romanliststyle.svg` | `N/A` | Recurso interno - romanliststyle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `romanliststyle.svg` | `cmd/32/romanliststyle.svg` | `N/A` | Recurso interno - romanliststyle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `romanlowliststyle.svg` | `cmd/32/ar/romanlowliststyle.svg` | `N/A` | Recurso interno - romanlowliststyle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `romanlowliststyle.svg` | `cmd/32/romanlowliststyle.svg` | `N/A` | Recurso interno - romanlowliststyle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `rotate.svg` | `vcl/res/rotate.svg` | `N/A` | Recurso interno - rotate | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `rotate_left.svg` | `svx/res/symphony/rotate_left.svg` | `N/A` | Recurso interno - rotate_left | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `rotate_right.svg` | `svx/res/symphony/rotate_right.svg` | `N/A` | Recurso interno - rotate_right | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `rotateleft.svg` | `cmd/32/rotateleft.svg` | `N/A` | Recurso interno - rotateleft | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `rotateright.svg` | `cmd/32/rotateright.svg` | `N/A` | Recurso interno - rotateright | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ruler.svg` | `cmd/32/ruler.svg` | `N/A` | Recurso interno - ruler | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `runbasic.svg` | `cmd/32/runbasic.svg` | `N/A` | Recurso interno - runbasic | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `runmacro.svg` | `cmd/32/runmacro.svg` | `N/A` | Recurso interno - runmacro | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `samples.svg` | `svtools/res/samples.svg` | `N/A` | Recurso interno - samples | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `save.svg` | `cmd/32/save.svg` | `N/A` | Recurso interno - save | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `saveacopy.svg` | `cmd/32/saveacopy.svg` | `N/A` | Recurso interno - saveacopy | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `saveall.svg` | `cmd/32/saveall.svg` | `N/A` | Recurso interno - saveall | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `saveas.svg` | `cmd/32/saveas.svg` | `N/A` | Recurso interno - saveas | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `saveasremote.svg` | `cmd/32/saveasremote.svg` | `N/A` | Recurso interno - saveasremote | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `saveastemplate.svg` | `cmd/32/saveastemplate.svg` | `N/A` | Recurso interno - saveastemplate | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `savebackground.svg` | `cmd/32/savebackground.svg` | `N/A` | Recurso interno - savebackground | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `savebasicas.svg` | `cmd/32/savebasicas.svg` | `N/A` | Recurso interno - savebasicas | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `savemodified_extralarge.svg` | `res/savemodified_extralarge.svg` | `N/A` | Recurso interno - savemodified_extralarge | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `savemodified_large.svg` | `res/savemodified_large.svg` | `N/A` | Recurso interno - savemodified_large | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `savemodified_small.svg` | `res/savemodified_small.svg` | `N/A` | Recurso interno - savemodified_small | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sbaexecutesql.svg` | `cmd/32/sbaexecutesql.svg` | `N/A` | Recurso interno - sbaexecutesql | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sbanativesql.svg` | `cmd/32/sbanativesql.svg` | `N/A` | Recurso interno - sbanativesql | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sc039.svg` | `dbaccess/res/sc039.svg` | `N/A` | Recurso interno - sc039 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sc040.svg` | `dbaccess/res/sc040.svg` | `N/A` | Recurso interno - sc040 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sc06303.svg` | `res/sc06303.svg` | `N/A` | Recurso interno - sc06303 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sc10224.svg` | `res/sc10224.svg` | `N/A` | Recurso interno - sc10224 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sc20171.svg` | `sw/res/sc20171.svg` | `N/A` | Recurso interno - sc20171 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sc20172.svg` | `sw/res/sc20172.svg` | `N/A` | Recurso interno - sc20172 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sc20173.svg` | `sw/res/sc20173.svg` | `N/A` | Recurso interno - sc20173 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sc20174.svg` | `sw/res/sc20174.svg` | `N/A` | Recurso interno - sc20174 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sc20234.svg` | `sw/res/sc20234.svg` | `N/A` | Recurso interno - sc20234 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sc20236.svg` | `sw/res/sc20236.svg` | `N/A` | Recurso interno - sc20236 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sc20244.svg` | `sw/res/sc20244.svg` | `N/A` | Recurso interno - sc20244 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sc20245.svg` | `sw/res/sc20245.svg` | `N/A` | Recurso interno - sc20245 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sc20246.svg` | `sw/res/sc20246.svg` | `N/A` | Recurso interno - sc20246 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sc20248.svg` | `sw/res/sc20248.svg` | `N/A` | Recurso interno - sc20248 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sc26049.svg` | `sc/res/sc26049.svg` | `N/A` | Recurso interno - sc26049 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
 | `sc_about.svg` | `cmd/sc_about.svg` | `.uno:about` | about | Comando .uno:about (ver código fuente) |
 | `sc_absoluterecord.svg` | `cmd/ar/sc_absoluterecord.svg` | `.uno:absoluterecord` | absoluterecord | Comando .uno:absoluterecord (ver código fuente) |
 | `sc_absoluterecord.svg` | `cmd/sc_absoluterecord.svg` | `.uno:absoluterecord` | absoluterecord | Comando .uno:absoluterecord (ver código fuente) |
@@ -3425,7 +3425,7 @@ These icons are distributed under the Mozilla Public License 2.0 (MPL-2.0), the 
 | `sc_closepreview.svg` | `cmd/sc_closepreview.svg` | `.uno:closepreview` | closepreview | Comando .uno:closepreview (ver código fuente) |
 | `sc_color.svg` | `cmd/ko/sc_color.svg` | `.uno:color` | color | Comando .uno:color (ver código fuente) |
 | `sc_color.svg` | `cmd/sc_color.svg` | `.uno:color` | color | Comando .uno:color (ver código fuente) |
-| `sc_color.svg` | `svx/res/symphony/sc_color.svg` | `N/A` | Recurso interno - sc_color | Requiere revisión en código fuente C++ |
+| `sc_color.svg` | `svx/res/symphony/sc_color.svg` | `N/A` | Recurso interno - sc_color | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
 | `sc_colorscaleformatdialog.svg` | `cmd/sc_colorscaleformatdialog.svg` | `.uno:colorscaleformatdialog` | colorscaleformatdialog | Comando .uno:colorscaleformatdialog (ver código fuente) |
 | `sc_colorsettings.svg` | `cmd/sc_colorsettings.svg` | `.uno:colorsettings` | colorsettings | Comando .uno:colorsettings (ver código fuente) |
 | `sc_combine.svg` | `cmd/sc_combine.svg` | `.uno:combine` | combine | Comando .uno:combine (ver código fuente) |
@@ -4368,548 +4368,548 @@ These icons are distributed under the Mozilla Public License 2.0 (MPL-2.0), the 
 | `sc_zoompagewidth.svg` | `cmd/sc_zoompagewidth.svg` | `.uno:zoompagewidth` | zoompagewidth | Comando .uno:zoompagewidth (ver código fuente) |
 | `sc_zoompanning.svg` | `cmd/sc_zoompanning.svg` | `.uno:zoompanning` | zoompanning | Comando .uno:zoompanning (ver código fuente) |
 | `sc_zoomprevious.svg` | `cmd/sc_zoomprevious.svg` | `.uno:zoomprevious` | zoomprevious | Comando .uno:zoomprevious (ver código fuente) |
-| `scaletext.svg` | `cmd/32/ko/scaletext.svg` | `N/A` | Recurso interno - scaletext | Requiere revisión en código fuente C++ |
-| `scaletext.svg` | `cmd/32/scaletext.svg` | `N/A` | Recurso interno - scaletext | Requiere revisión en código fuente C++ |
-| `scalfont.svg` | `svtools/res/scalfont.svg` | `N/A` | Recurso interno - scalfont | Requiere revisión en código fuente C++ |
-| `scan.svg` | `cmd/32/scan.svg` | `N/A` | Recurso interno - scan | Requiere revisión en código fuente C++ |
-| `scrbmp.svg` | `vcl/res/scrbmp.svg` | `N/A` | Recurso interno - scrbmp | Requiere revisión en código fuente C++ |
-| `script.svg` | `res/script.svg` | `N/A` | Recurso interno - script | Requiere revisión en código fuente C++ |
-| `scriptorganizer.svg` | `cmd/32/scriptorganizer.svg` | `N/A` | Recurso interno - scriptorganizer | Requiere revisión en código fuente C++ |
-| `scrmsk.svg` | `vcl/res/scrmsk.svg` | `N/A` | Recurso interno - scrmsk | Requiere revisión en código fuente C++ |
-| `scrollbar.svg` | `cmd/32/scrollbar.svg` | `N/A` | Recurso interno - scrollbar | Requiere revisión en código fuente C++ |
-| `scrollh.svg` | `vcl/res/scrollh.svg` | `N/A` | Recurso interno - scrollh | Requiere revisión en código fuente C++ |
-| `scrollv.svg` | `vcl/res/scrollv.svg` | `N/A` | Recurso interno - scrollv | Requiere revisión en código fuente C++ |
-| `scrollvh.svg` | `vcl/res/scrollvh.svg` | `N/A` | Recurso interno - scrollvh | Requiere revisión en código fuente C++ |
-| `searchdialog.svg` | `cmd/32/searchdialog.svg` | `N/A` | Recurso interno - searchdialog | Requiere revisión en código fuente C++ |
-| `sectionshrink.svg` | `cmd/32/sectionshrink.svg` | `N/A` | Recurso interno - sectionshrink | Requiere revisión en código fuente C++ |
-| `sectionshrinkbottom.svg` | `cmd/32/sectionshrinkbottom.svg` | `N/A` | Recurso interno - sectionshrinkbottom | Requiere revisión en código fuente C++ |
-| `sectionshrinktop.svg` | `cmd/32/sectionshrinktop.svg` | `N/A` | Recurso interno - sectionshrinktop | Requiere revisión en código fuente C++ |
-| `selectall.svg` | `cmd/32/selectall.svg` | `N/A` | Recurso interno - selectall | Requiere revisión en código fuente C++ |
-| `selectbackground.svg` | `cmd/32/selectbackground.svg` | `N/A` | Recurso interno - selectbackground | Requiere revisión en código fuente C++ |
-| `selectdb.svg` | `cmd/32/selectdb.svg` | `N/A` | Recurso interno - selectdb | Requiere revisión en código fuente C++ |
-| `selected-line1.svg` | `svx/res/symphony/selected-line1.svg` | `N/A` | Recurso interno - selected-line1 | Requiere revisión en código fuente C++ |
-| `selected-line10.svg` | `svx/res/symphony/selected-line10.svg` | `N/A` | Recurso interno - selected-line10 | Requiere revisión en código fuente C++ |
-| `selected-line2.svg` | `svx/res/symphony/selected-line2.svg` | `N/A` | Recurso interno - selected-line2 | Requiere revisión en código fuente C++ |
-| `selected-line3.svg` | `svx/res/symphony/selected-line3.svg` | `N/A` | Recurso interno - selected-line3 | Requiere revisión en código fuente C++ |
-| `selected-line4.svg` | `svx/res/symphony/selected-line4.svg` | `N/A` | Recurso interno - selected-line4 | Requiere revisión en código fuente C++ |
-| `selected-line5.svg` | `svx/res/symphony/selected-line5.svg` | `N/A` | Recurso interno - selected-line5 | Requiere revisión en código fuente C++ |
-| `selected-line6.svg` | `svx/res/symphony/selected-line6.svg` | `N/A` | Recurso interno - selected-line6 | Requiere revisión en código fuente C++ |
-| `selected-line7.svg` | `svx/res/symphony/selected-line7.svg` | `N/A` | Recurso interno - selected-line7 | Requiere revisión en código fuente C++ |
-| `selected-line8.svg` | `svx/res/symphony/selected-line8.svg` | `N/A` | Recurso interno - selected-line8 | Requiere revisión en código fuente C++ |
-| `selected-line9.svg` | `svx/res/symphony/selected-line9.svg` | `N/A` | Recurso interno - selected-line9 | Requiere revisión en código fuente C++ |
-| `selection_10x22.svg` | `svx/res/selection_10x22.svg` | `N/A` | Recurso interno - selection_10x22 | Requiere revisión en código fuente C++ |
-| `selectobject.svg` | `cmd/32/selectobject.svg` | `N/A` | Recurso interno - selectobject | Requiere revisión en código fuente C++ |
-| `selecttable.svg` | `cmd/32/selecttable.svg` | `N/A` | Recurso interno - selecttable | Requiere revisión en código fuente C++ |
-| `selecttables.svg` | `cmd/32/selecttables.svg` | `N/A` | Recurso interno - selecttables | Requiere revisión en código fuente C++ |
-| `sendfax.svg` | `cmd/32/sendfax.svg` | `N/A` | Recurso interno - sendfax | Requiere revisión en código fuente C++ |
-| `sendmail.svg` | `cmd/32/sendmail.svg` | `N/A` | Recurso interno - sendmail | Requiere revisión en código fuente C++ |
-| `sendtoback.svg` | `cmd/32/sendtoback.svg` | `N/A` | Recurso interno - sendtoback | Requiere revisión en código fuente C++ |
-| `sesize.svg` | `vcl/res/sesize.svg` | `N/A` | Recurso interno - sesize | Requiere revisión en código fuente C++ |
-| `setborderstyle.svg` | `cmd/32/setborderstyle.svg` | `N/A` | Recurso interno - setborderstyle | Requiere revisión en código fuente C++ |
-| `setdocumentproperties.svg` | `cmd/32/setdocumentproperties.svg` | `N/A` | Recurso interno - setdocumentproperties | Requiere revisión en código fuente C++ |
-| `setminimalcolumnwidth.svg` | `cmd/32/setminimalcolumnwidth.svg` | `N/A` | Recurso interno - setminimalcolumnwidth | Requiere revisión en código fuente C++ |
-| `setminimalrowheight.svg` | `cmd/32/setminimalrowheight.svg` | `N/A` | Recurso interno - setminimalrowheight | Requiere revisión en código fuente C++ |
-| `setobjecttobackground.svg` | `cmd/32/setobjecttobackground.svg` | `N/A` | Recurso interno - setobjecttobackground | Requiere revisión en código fuente C++ |
-| `setobjecttoforeground.svg` | `cmd/32/setobjecttoforeground.svg` | `N/A` | Recurso interno - setobjecttoforeground | Requiere revisión en código fuente C++ |
-| `setoptimalcolumnwidth.svg` | `cmd/32/setoptimalcolumnwidth.svg` | `N/A` | Recurso interno - setoptimalcolumnwidth | Requiere revisión en código fuente C++ |
-| `setoptimalrowheight.svg` | `cmd/32/setoptimalrowheight.svg` | `N/A` | Recurso interno - setoptimalrowheight | Requiere revisión en código fuente C++ |
-| `setoutline.svg` | `cmd/32/setoutline.svg` | `N/A` | Recurso interno - setoutline | Requiere revisión en código fuente C++ |
-| `setoutline.svg` | `cmd/rltb/32/setoutline.svg` | `N/A` | Recurso interno - setoutline | Requiere revisión en código fuente C++ |
-| `setreminder.svg` | `cmd/32/setreminder.svg` | `N/A` | Recurso interno - setreminder | Requiere revisión en código fuente C++ |
-| `sf01.svg` | `sc/res/sf01.svg` | `N/A` | Recurso interno - sf01 | Requiere revisión en código fuente C++ |
-| `sf01.svg` | `sd/res/sf01.svg` | `N/A` | Recurso interno - sf01 | Requiere revisión en código fuente C++ |
-| `sf01.svg` | `sw/res/sf01.svg` | `N/A` | Recurso interno - sf01 | Requiere revisión en código fuente C++ |
-| `sf02.svg` | `sc/res/sf02.svg` | `N/A` | Recurso interno - sf02 | Requiere revisión en código fuente C++ |
-| `sf03.svg` | `sw/res/sf03.svg` | `N/A` | Recurso interno - sf03 | Requiere revisión en código fuente C++ |
-| `sf05.svg` | `sw/res/sf05.svg` | `N/A` | Recurso interno - sf05 | Requiere revisión en código fuente C++ |
-| `sh01.svg` | `svx/res/sh01.svg` | `N/A` | Recurso interno - sh01 | Requiere revisión en código fuente C++ |
-| `sh02.svg` | `svx/res/sh02.svg` | `N/A` | Recurso interno - sh02 | Requiere revisión en código fuente C++ |
-| `sh03.svg` | `svx/res/sh03.svg` | `N/A` | Recurso interno - sh03 | Requiere revisión en código fuente C++ |
-| `sh04.svg` | `svx/res/sh04.svg` | `N/A` | Recurso interno - sh04 | Requiere revisión en código fuente C++ |
-| `sh05.svg` | `svx/res/sh05.svg` | `N/A` | Recurso interno - sh05 | Requiere revisión en código fuente C++ |
-| `shadow3d.svg` | `svx/res/shadow3d.svg` | `N/A` | Recurso interno - shadow3d | Requiere revisión en código fuente C++ |
-| `shadow_bottom_left_32.svg` | `svx/res/shadow_bottom_left_32.svg` | `N/A` | Recurso interno - shadow_bottom_left_32 | Requiere revisión en código fuente C++ |
-| `shadow_bottom_right_32.svg` | `svx/res/shadow_bottom_right_32.svg` | `N/A` | Recurso interno - shadow_bottom_right_32 | Requiere revisión en código fuente C++ |
-| `shadow_none_32.svg` | `svx/res/shadow_none_32.svg` | `N/A` | Recurso interno - shadow_none_32 | Requiere revisión en código fuente C++ |
-| `shadow_top_left_32.svg` | `svx/res/shadow_top_left_32.svg` | `N/A` | Recurso interno - shadow_top_left_32 | Requiere revisión en código fuente C++ |
-| `shadow_top_right_32.svg` | `svx/res/shadow_top_right_32.svg` | `N/A` | Recurso interno - shadow_top_right_32 | Requiere revisión en código fuente C++ |
-| `shadowcursor.svg` | `cmd/32/shadowcursor.svg` | `N/A` | Recurso interno - shadowcursor | Requiere revisión en código fuente C++ |
-| `shadowed.svg` | `cmd/32/ko/shadowed.svg` | `N/A` | Recurso interno - shadowed | Requiere revisión en código fuente C++ |
-| `shadowed.svg` | `cmd/32/shadowed.svg` | `N/A` | Recurso interno - shadowed | Requiere revisión en código fuente C++ |
-| `shared_16.svg` | `desktop/res/shared_16.svg` | `N/A` | Recurso interno - shared_16 | Requiere revisión en código fuente C++ |
-| `sharedocument.svg` | `cmd/32/sharedocument.svg` | `N/A` | Recurso interno - sharedocument | Requiere revisión en código fuente C++ |
-| `shear.svg` | `cmd/32/shear.svg` | `N/A` | Recurso interno - shear | Requiere revisión en código fuente C++ |
-| `shell3d.svg` | `cmd/32/shell3d.svg` | `N/A` | Recurso interno - shell3d | Requiere revisión en código fuente C++ |
-| `shortcutkeysdialog.svg` | `cmd/32/shortcutkeysdialog.svg` | `N/A` | Recurso interno - shortcutkeysdialog | Requiere revisión en código fuente C++ |
-| `show.svg` | `cmd/32/show.svg` | `N/A` | Recurso interno - show | Requiere revisión en código fuente C++ |
-| `show_whitespace.svg` | `vcl/res/show_whitespace.svg` | `N/A` | Recurso interno - show_whitespace | Requiere revisión en código fuente C++ |
-| `showannotations.svg` | `cmd/32/showannotations.svg` | `N/A` | Recurso interno - showannotations | Requiere revisión en código fuente C++ |
-| `showbookview.svg` | `cmd/32/showbookview.svg` | `N/A` | Recurso interno - showbookview | Requiere revisión en código fuente C++ |
-| `showcolumn.svg` | `cmd/32/showcolumn.svg` | `N/A` | Recurso interno - showcolumn | Requiere revisión en código fuente C++ |
-| `showdatanavigator.svg` | `cmd/32/showdatanavigator.svg` | `N/A` | Recurso interno - showdatanavigator | Requiere revisión en código fuente C++ |
-| `showdependents.svg` | `cmd/32/showdependents.svg` | `N/A` | Recurso interno - showdependents | Requiere revisión en código fuente C++ |
-| `showdetail.svg` | `cmd/32/showdetail.svg` | `N/A` | Recurso interno - showdetail | Requiere revisión en código fuente C++ |
-| `showerrors.svg` | `cmd/32/showerrors.svg` | `N/A` | Recurso interno - showerrors | Requiere revisión en código fuente C++ |
-| `showfmexplorer.svg` | `cmd/32/showfmexplorer.svg` | `N/A` | Recurso interno - showfmexplorer | Requiere revisión en código fuente C++ |
-| `showinvalid.svg` | `cmd/32/showinvalid.svg` | `N/A` | Recurso interno - showinvalid | Requiere revisión en código fuente C++ |
-| `showmultiplepages.svg` | `cmd/32/showmultiplepages.svg` | `N/A` | Recurso interno - showmultiplepages | Requiere revisión en código fuente C++ |
-| `shownote.svg` | `cmd/32/shownote.svg` | `N/A` | Recurso interno - shownote | Requiere revisión en código fuente C++ |
-| `showprecedents.svg` | `cmd/32/showprecedents.svg` | `N/A` | Recurso interno - showprecedents | Requiere revisión en código fuente C++ |
-| `showrow.svg` | `cmd/32/showrow.svg` | `N/A` | Recurso interno - showrow | Requiere revisión en código fuente C++ |
-| `showsinglepage.svg` | `cmd/32/showsinglepage.svg` | `N/A` | Recurso interno - showsinglepage | Requiere revisión en código fuente C++ |
-| `showslide.svg` | `cmd/32/showslide.svg` | `N/A` | Recurso interno - showslide | Requiere revisión en código fuente C++ |
-| `showtoolbar.svg` | `cmd/32/showtoolbar.svg` | `N/A` | Recurso interno - showtoolbar | Requiere revisión en código fuente C++ |
-| `showtrackedchanges.svg` | `cmd/32/showtrackedchanges.svg` | `N/A` | Recurso interno - showtrackedchanges | Requiere revisión en código fuente C++ |
-| `showtwopages.svg` | `cmd/32/showtwopages.svg` | `N/A` | Recurso interno - showtwopages | Requiere revisión en código fuente C++ |
-| `showwhitespace.svg` | `cmd/32/showwhitespace.svg` | `N/A` | Recurso interno - showwhitespace | Requiere revisión en código fuente C++ |
-| `shrink.svg` | `cmd/32/ko/shrink.svg` | `N/A` | Recurso interno - shrink | Requiere revisión en código fuente C++ |
-| `shrink.svg` | `cmd/32/shrink.svg` | `N/A` | Recurso interno - shrink | Requiere revisión en código fuente C++ |
-| `sidebar-a11y-large.svg` | `sfx2/res/symphony/sidebar-a11y-large.svg` | `N/A` | Recurso interno - sidebar-a11y-large | Requiere revisión en código fuente C++ |
-| `sidebar.svg` | `cmd/32/sidebar.svg` | `N/A` | Recurso interno - sidebar | Requiere revisión en código fuente C++ |
-| `signature.svg` | `cmd/32/signature.svg` | `N/A` | Recurso interno - signature | Requiere revisión en código fuente C++ |
-| `signaturelinedialog.svg` | `cmd/32/signaturelinedialog.svg` | `N/A` | Recurso interno - signaturelinedialog | Requiere revisión en código fuente C++ |
-| `signet.svg` | `sfx2/res/signet.svg` | `N/A` | Recurso interno - signet | Requiere revisión en código fuente C++ |
-| `signet_11x16.svg` | `xmlsecurity/res/signet_11x16.svg` | `N/A` | Recurso interno - signet_11x16 | Requiere revisión en código fuente C++ |
-| `signpdf.svg` | `cmd/32/signpdf.svg` | `N/A` | Recurso interno - signpdf | Requiere revisión en código fuente C++ |
-| `slide_sorter_focus_border.svg` | `sd/res/slide_sorter_focus_border.svg` | `N/A` | Recurso interno - slide_sorter_focus_border | Requiere revisión en código fuente C++ |
-| `slide_sorter_hide_slide_overlay.svg` | `sd/res/slide_sorter_hide_slide_overlay.svg` | `N/A` | Recurso interno - slide_sorter_hide_slide_overlay | Requiere revisión en código fuente C++ |
-| `slide_sorter_insert_shadow.svg` | `sd/res/slide_sorter_insert_shadow.svg` | `N/A` | Recurso interno - slide_sorter_insert_shadow | Requiere revisión en código fuente C++ |
-| `slide_sorter_shadow.svg` | `sd/res/slide_sorter_shadow.svg` | `N/A` | Recurso interno - slide_sorter_shadow | Requiere revisión en código fuente C++ |
-| `slidechangewindow.svg` | `cmd/32/slidechangewindow.svg` | `N/A` | Recurso interno - slidechangewindow | Requiere revisión en código fuente C++ |
-| `slidemasterpage.svg` | `cmd/32/slidemasterpage.svg` | `N/A` | Recurso interno - slidemasterpage | Requiere revisión en código fuente C++ |
-| `slidesetup.svg` | `cmd/32/slidesetup.svg` | `N/A` | Recurso interno - slidesetup | Requiere revisión en código fuente C++ |
-| `slideshowmenu_extralarge.svg` | `sd/res/slideshowmenu_extralarge.svg` | `N/A` | Recurso interno - slideshowmenu_extralarge | Requiere revisión en código fuente C++ |
-| `slideshowmenu_large.svg` | `sd/res/slideshowmenu_large.svg` | `N/A` | Recurso interno - slideshowmenu_large | Requiere revisión en código fuente C++ |
-| `slideshowmenu_small.svg` | `sd/res/slideshowmenu_small.svg` | `N/A` | Recurso interno - slideshowmenu_small | Requiere revisión en código fuente C++ |
-| `slidezoombutton_10.svg` | `svx/res/slidezoombutton_10.svg` | `N/A` | Recurso interno - slidezoombutton_10 | Requiere revisión en código fuente C++ |
-| `slidezoomin_10.svg` | `svx/res/slidezoomin_10.svg` | `N/A` | Recurso interno - slidezoomin_10 | Requiere revisión en código fuente C++ |
-| `slidezoomout_10.svg` | `svx/res/slidezoomout_10.svg` | `N/A` | Recurso interno - slidezoomout_10 | Requiere revisión en código fuente C++ |
-| `smallcaps.svg` | `cmd/32/smallcaps.svg` | `N/A` | Recurso interno - smallcaps | Requiere revisión en código fuente C++ |
-| `smallestheight.svg` | `cmd/32/smallestheight.svg` | `N/A` | Recurso interno - smallestheight | Requiere revisión en código fuente C++ |
-| `smallestwidth.svg` | `cmd/32/smallestwidth.svg` | `N/A` | Recurso interno - smallestwidth | Requiere revisión en código fuente C++ |
-| `snapborder.svg` | `cmd/32/snapborder.svg` | `N/A` | Recurso interno - snapborder | Requiere revisión en código fuente C++ |
-| `snapframe.svg` | `cmd/32/snapframe.svg` | `N/A` | Recurso interno - snapframe | Requiere revisión en código fuente C++ |
-| `snappoints.svg` | `cmd/32/snappoints.svg` | `N/A` | Recurso interno - snappoints | Requiere revisión en código fuente C++ |
-| `solidcreate.svg` | `cmd/32/solidcreate.svg` | `N/A` | Recurso interno - solidcreate | Requiere revisión en código fuente C++ |
-| `soliline.svg` | `res/soliline.svg` | `N/A` | Recurso interno - soliline | Requiere revisión en código fuente C++ |
-| `solverdialog.svg` | `cmd/32/solverdialog.svg` | `N/A` | Recurso interno - solverdialog | Requiere revisión en código fuente C++ |
-| `sortascending.svg` | `cmd/32/ko/sortascending.svg` | `N/A` | Recurso interno - sortascending | Requiere revisión en código fuente C++ |
-| `sortascending.svg` | `cmd/32/sortascending.svg` | `N/A` | Recurso interno - sortascending | Requiere revisión en código fuente C++ |
-| `sortdescending.svg` | `cmd/32/ko/sortdescending.svg` | `N/A` | Recurso interno - sortdescending | Requiere revisión en código fuente C++ |
-| `sortdescending.svg` | `cmd/32/sortdescending.svg` | `N/A` | Recurso interno - sortdescending | Requiere revisión en código fuente C++ |
-| `sourcecharstyle.svg` | `cmd/32/sourcecharstyle.svg` | `N/A` | Recurso interno - sourcecharstyle | Requiere revisión en código fuente C++ |
-| `spacepara1.svg` | `cmd/32/spacepara1.svg` | `N/A` | Recurso interno - spacepara1 | Requiere revisión en código fuente C++ |
-| `spacepara15.svg` | `cmd/32/spacepara15.svg` | `N/A` | Recurso interno - spacepara15 | Requiere revisión en código fuente C++ |
-| `spacepara2.svg` | `cmd/32/spacepara2.svg` | `N/A` | Recurso interno - spacepara2 | Requiere revisión en código fuente C++ |
-| `spacing.svg` | `cmd/32/spacing.svg` | `N/A` | Recurso interno - spacing | Requiere revisión en código fuente C++ |
-| `spacing1.svg` | `svx/res/symphony/spacing1.svg` | `N/A` | Recurso interno - spacing1 | Requiere revisión en código fuente C++ |
-| `spacing2.svg` | `svx/res/symphony/spacing2.svg` | `N/A` | Recurso interno - spacing2 | Requiere revisión en código fuente C++ |
-| `spacing_loose.svg` | `svx/res/symphony/spacing_loose.svg` | `N/A` | Recurso interno - spacing_loose | Requiere revisión en código fuente C++ |
-| `spacing_loose_s.svg` | `svx/res/symphony/spacing_loose_s.svg` | `N/A` | Recurso interno - spacing_loose_s | Requiere revisión en código fuente C++ |
-| `spacing_normal.svg` | `svx/res/symphony/spacing_normal.svg` | `N/A` | Recurso interno - spacing_normal | Requiere revisión en código fuente C++ |
-| `spacing_normal_s.svg` | `svx/res/symphony/spacing_normal_s.svg` | `N/A` | Recurso interno - spacing_normal_s | Requiere revisión en código fuente C++ |
-| `spacing_tight.svg` | `svx/res/symphony/spacing_tight.svg` | `N/A` | Recurso interno - spacing_tight | Requiere revisión en código fuente C++ |
-| `spacing_tight_s.svg` | `svx/res/symphony/spacing_tight_s.svg` | `N/A` | Recurso interno - spacing_tight_s | Requiere revisión en código fuente C++ |
-| `spacing_very_loose.svg` | `svx/res/symphony/spacing_very_loose.svg` | `N/A` | Recurso interno - spacing_very_loose | Requiere revisión en código fuente C++ |
-| `spacing_very_loose_s.svg` | `svx/res/symphony/spacing_very_loose_s.svg` | `N/A` | Recurso interno - spacing_very_loose_s | Requiere revisión en código fuente C++ |
-| `spacing_very_tight.svg` | `svx/res/symphony/spacing_very_tight.svg` | `N/A` | Recurso interno - spacing_very_tight | Requiere revisión en código fuente C++ |
-| `spacing_very_tight_s.svg` | `svx/res/symphony/spacing_very_tight_s.svg` | `N/A` | Recurso interno - spacing_very_tight_s | Requiere revisión en código fuente C++ |
-| `spelling.svg` | `cmd/32/spelling.svg` | `N/A` | Recurso interno - spelling | Requiere revisión en código fuente C++ |
-| `spellonline.svg` | `cmd/32/spellonline.svg` | `N/A` | Recurso interno - spellonline | Requiere revisión en código fuente C++ |
-| `sphere.svg` | `cmd/32/sphere.svg` | `N/A` | Recurso interno - sphere | Requiere revisión en código fuente C++ |
-| `sphere3d.svg` | `svx/res/sphere3d.svg` | `N/A` | Recurso interno - sphere3d | Requiere revisión en código fuente C++ |
-| `spinbutton.svg` | `cmd/32/spinbutton.svg` | `N/A` | Recurso interno - spinbutton | Requiere revisión en código fuente C++ |
-| `spinner-16-01.svg` | `vcl/res/spinner-16-01.svg` | `N/A` | Recurso interno - spinner-16-01 | Requiere revisión en código fuente C++ |
-| `spinner-16-02.svg` | `vcl/res/spinner-16-02.svg` | `N/A` | Recurso interno - spinner-16-02 | Requiere revisión en código fuente C++ |
-| `spinner-16-03.svg` | `vcl/res/spinner-16-03.svg` | `N/A` | Recurso interno - spinner-16-03 | Requiere revisión en código fuente C++ |
-| `spinner-16-04.svg` | `vcl/res/spinner-16-04.svg` | `N/A` | Recurso interno - spinner-16-04 | Requiere revisión en código fuente C++ |
-| `spinner-16-05.svg` | `vcl/res/spinner-16-05.svg` | `N/A` | Recurso interno - spinner-16-05 | Requiere revisión en código fuente C++ |
-| `spinner-16-06.svg` | `vcl/res/spinner-16-06.svg` | `N/A` | Recurso interno - spinner-16-06 | Requiere revisión en código fuente C++ |
-| `spinner-32-01.svg` | `vcl/res/spinner-32-01.svg` | `N/A` | Recurso interno - spinner-32-01 | Requiere revisión en código fuente C++ |
-| `spinner-32-02.svg` | `vcl/res/spinner-32-02.svg` | `N/A` | Recurso interno - spinner-32-02 | Requiere revisión en código fuente C++ |
-| `spinner-32-03.svg` | `vcl/res/spinner-32-03.svg` | `N/A` | Recurso interno - spinner-32-03 | Requiere revisión en código fuente C++ |
-| `spinner-32-04.svg` | `vcl/res/spinner-32-04.svg` | `N/A` | Recurso interno - spinner-32-04 | Requiere revisión en código fuente C++ |
-| `spinner-32-05.svg` | `vcl/res/spinner-32-05.svg` | `N/A` | Recurso interno - spinner-32-05 | Requiere revisión en código fuente C++ |
-| `spinner-32-06.svg` | `vcl/res/spinner-32-06.svg` | `N/A` | Recurso interno - spinner-32-06 | Requiere revisión en código fuente C++ |
-| `spinner-32-07.svg` | `vcl/res/spinner-32-07.svg` | `N/A` | Recurso interno - spinner-32-07 | Requiere revisión en código fuente C++ |
-| `spinner-32-08.svg` | `vcl/res/spinner-32-08.svg` | `N/A` | Recurso interno - spinner-32-08 | Requiere revisión en código fuente C++ |
-| `spinner-32-09.svg` | `vcl/res/spinner-32-09.svg` | `N/A` | Recurso interno - spinner-32-09 | Requiere revisión en código fuente C++ |
-| `spinner-32-10.svg` | `vcl/res/spinner-32-10.svg` | `N/A` | Recurso interno - spinner-32-10 | Requiere revisión en código fuente C++ |
-| `spinner-32-11.svg` | `vcl/res/spinner-32-11.svg` | `N/A` | Recurso interno - spinner-32-11 | Requiere revisión en código fuente C++ |
-| `spinner-32-12.svg` | `vcl/res/spinner-32-12.svg` | `N/A` | Recurso interno - spinner-32-12 | Requiere revisión en código fuente C++ |
-| `spinner-64-01.svg` | `vcl/res/spinner-64-01.svg` | `N/A` | Recurso interno - spinner-64-01 | Requiere revisión en código fuente C++ |
-| `spinner-64-02.svg` | `vcl/res/spinner-64-02.svg` | `N/A` | Recurso interno - spinner-64-02 | Requiere revisión en código fuente C++ |
-| `spinner-64-03.svg` | `vcl/res/spinner-64-03.svg` | `N/A` | Recurso interno - spinner-64-03 | Requiere revisión en código fuente C++ |
-| `spinner-64-04.svg` | `vcl/res/spinner-64-04.svg` | `N/A` | Recurso interno - spinner-64-04 | Requiere revisión en código fuente C++ |
-| `spinner-64-05.svg` | `vcl/res/spinner-64-05.svg` | `N/A` | Recurso interno - spinner-64-05 | Requiere revisión en código fuente C++ |
-| `spinner-64-06.svg` | `vcl/res/spinner-64-06.svg` | `N/A` | Recurso interno - spinner-64-06 | Requiere revisión en código fuente C++ |
-| `spinner-64-07.svg` | `vcl/res/spinner-64-07.svg` | `N/A` | Recurso interno - spinner-64-07 | Requiere revisión en código fuente C++ |
-| `spinner-64-08.svg` | `vcl/res/spinner-64-08.svg` | `N/A` | Recurso interno - spinner-64-08 | Requiere revisión en código fuente C++ |
-| `spinner-64-09.svg` | `vcl/res/spinner-64-09.svg` | `N/A` | Recurso interno - spinner-64-09 | Requiere revisión en código fuente C++ |
-| `spinner-64-10.svg` | `vcl/res/spinner-64-10.svg` | `N/A` | Recurso interno - spinner-64-10 | Requiere revisión en código fuente C++ |
-| `spinner-64-11.svg` | `vcl/res/spinner-64-11.svg` | `N/A` | Recurso interno - spinner-64-11 | Requiere revisión en código fuente C++ |
-| `spinner-64-12.svg` | `vcl/res/spinner-64-12.svg` | `N/A` | Recurso interno - spinner-64-12 | Requiere revisión en código fuente C++ |
-| `splharw.svg` | `vcl/res/splharw.svg` | `N/A` | Recurso interno - splharw | Requiere revisión en código fuente C++ |
-| `splhpin.svg` | `vcl/res/splhpin.svg` | `N/A` | Recurso interno - splhpin | Requiere revisión en código fuente C++ |
-| `splitcell.svg` | `cmd/32/splitcell.svg` | `N/A` | Recurso interno - splitcell | Requiere revisión en código fuente C++ |
-| `splittable.svg` | `cmd/32/splittable.svg` | `N/A` | Recurso interno - splittable | Requiere revisión en código fuente C++ |
-| `splitwindow.svg` | `cmd/32/splitwindow.svg` | `N/A` | Recurso interno - splitwindow | Requiere revisión en código fuente C++ |
-| `splvarw.svg` | `vcl/res/splvarw.svg` | `N/A` | Recurso interno - splvarw | Requiere revisión en código fuente C++ |
-| `splvpin.svg` | `vcl/res/splvpin.svg` | `N/A` | Recurso interno - splvpin | Requiere revisión en código fuente C++ |
-| `square.svg` | `cmd/32/square.svg` | `N/A` | Recurso interno - square | Requiere revisión en código fuente C++ |
-| `square_rounded.svg` | `cmd/32/square_rounded.svg` | `N/A` | Recurso interno - square_rounded | Requiere revisión en código fuente C++ |
-| `square_rounded_unfilled.svg` | `cmd/32/square_rounded_unfilled.svg` | `N/A` | Recurso interno - square_rounded_unfilled | Requiere revisión en código fuente C++ |
-| `square_unfilled.svg` | `cmd/32/square_unfilled.svg` | `N/A` | Recurso interno - square_unfilled | Requiere revisión en código fuente C++ |
-| `sr20012.svg` | `sw/res/sr20012.svg` | `N/A` | Recurso interno - sr20012 | Requiere revisión en código fuente C++ |
-| `sr20018.svg` | `sw/res/sr20018.svg` | `N/A` | Recurso interno - sr20018 | Requiere revisión en código fuente C++ |
-| `sr20019.svg` | `sw/res/sr20019.svg` | `N/A` | Recurso interno - sr20019 | Requiere revisión en código fuente C++ |
-| `stackdirect3d_52x60.svg` | `chart2/res/stackdirect3d_52x60.svg` | `N/A` | Recurso interno - stackdirect3d_52x60 | Requiere revisión en código fuente C++ |
-| `stackdirectboth_52x60.svg` | `chart2/res/stackdirectboth_52x60.svg` | `N/A` | Recurso interno - stackdirectboth_52x60 | Requiere revisión en código fuente C++ |
-| `stackdirectlines_52x60.svg` | `chart2/res/stackdirectlines_52x60.svg` | `N/A` | Recurso interno - stackdirectlines_52x60 | Requiere revisión en código fuente C++ |
-| `stackdirectpoints_52x60.svg` | `chart2/res/stackdirectpoints_52x60.svg` | `N/A` | Recurso interno - stackdirectpoints_52x60 | Requiere revisión en código fuente C++ |
-| `stacksmooth3d_52x60.svg` | `chart2/res/stacksmooth3d_52x60.svg` | `N/A` | Recurso interno - stacksmooth3d_52x60 | Requiere revisión en código fuente C++ |
-| `stacksmoothboth_52x60.svg` | `chart2/res/stacksmoothboth_52x60.svg` | `N/A` | Recurso interno - stacksmoothboth_52x60 | Requiere revisión en código fuente C++ |
-| `stacksmoothlines_52x60.svg` | `chart2/res/stacksmoothlines_52x60.svg` | `N/A` | Recurso interno - stacksmoothlines_52x60 | Requiere revisión en código fuente C++ |
-| `stackstepped3d_52x60.svg` | `chart2/res/stackstepped3d_52x60.svg` | `N/A` | Recurso interno - stackstepped3d_52x60 | Requiere revisión en código fuente C++ |
-| `stacksteppedboth_52x60.svg` | `chart2/res/stacksteppedboth_52x60.svg` | `N/A` | Recurso interno - stacksteppedboth_52x60 | Requiere revisión en código fuente C++ |
-| `stacksteppedlines_52x60.svg` | `chart2/res/stacksteppedlines_52x60.svg` | `N/A` | Recurso interno - stacksteppedlines_52x60 | Requiere revisión en código fuente C++ |
-| `stacksteppedpoints_52x60.svg` | `chart2/res/stacksteppedpoints_52x60.svg` | `N/A` | Recurso interno - stacksteppedpoints_52x60 | Requiere revisión en código fuente C++ |
-| `stackwindow.svg` | `cmd/32/stackwindow.svg` | `N/A` | Recurso interno - stackwindow | Requiere revisión en código fuente C++ |
-| `standard-selection.svg` | `svx/res/standard-selection.svg` | `N/A` | Recurso interno - standard-selection | Requiere revisión en código fuente C++ |
-| `starshapes.bang.svg` | `cmd/32/starshapes.bang.svg` | `N/A` | Recurso interno - starshapes.bang | Requiere revisión en código fuente C++ |
-| `starshapes.concave-star6.svg` | `cmd/32/starshapes.concave-star6.svg` | `N/A` | Recurso interno - starshapes.concave-star6 | Requiere revisión en código fuente C++ |
-| `starshapes.doorplate.svg` | `cmd/32/starshapes.doorplate.svg` | `N/A` | Recurso interno - starshapes.doorplate | Requiere revisión en código fuente C++ |
-| `starshapes.horizontal-scroll.svg` | `cmd/32/starshapes.horizontal-scroll.svg` | `N/A` | Recurso interno - starshapes.horizontal-scroll | Requiere revisión en código fuente C++ |
-| `starshapes.signet.svg` | `cmd/32/starshapes.signet.svg` | `N/A` | Recurso interno - starshapes.signet | Requiere revisión en código fuente C++ |
-| `starshapes.star12.svg` | `cmd/32/starshapes.star12.svg` | `N/A` | Recurso interno - starshapes.star12 | Requiere revisión en código fuente C++ |
-| `starshapes.star24.svg` | `cmd/32/starshapes.star24.svg` | `N/A` | Recurso interno - starshapes.star24 | Requiere revisión en código fuente C++ |
-| `starshapes.star4.svg` | `cmd/32/starshapes.star4.svg` | `N/A` | Recurso interno - starshapes.star4 | Requiere revisión en código fuente C++ |
-| `starshapes.star5.svg` | `cmd/32/starshapes.star5.svg` | `N/A` | Recurso interno - starshapes.star5 | Requiere revisión en código fuente C++ |
-| `starshapes.star6.svg` | `cmd/32/starshapes.star6.svg` | `N/A` | Recurso interno - starshapes.star6 | Requiere revisión en código fuente C++ |
-| `starshapes.star8.svg` | `cmd/32/starshapes.star8.svg` | `N/A` | Recurso interno - starshapes.star8 | Requiere revisión en código fuente C++ |
-| `starshapes.svg` | `cmd/32/starshapes.svg` | `N/A` | Recurso interno - starshapes | Requiere revisión en código fuente C++ |
-| `starshapes.vertical-scroll.svg` | `cmd/32/starshapes.vertical-scroll.svg` | `N/A` | Recurso interno - starshapes.vertical-scroll | Requiere revisión en código fuente C++ |
-| `statisticsmenu.svg` | `cmd/32/statisticsmenu.svg` | `N/A` | Recurso interno - statisticsmenu | Requiere revisión en código fuente C++ |
-| `step_center_x_30.svg` | `chart2/res/step_center_x_30.svg` | `N/A` | Recurso interno - step_center_x_30 | Requiere revisión en código fuente C++ |
-| `step_center_y_30.svg` | `chart2/res/step_center_y_30.svg` | `N/A` | Recurso interno - step_center_y_30 | Requiere revisión en código fuente C++ |
-| `step_end_30.svg` | `chart2/res/step_end_30.svg` | `N/A` | Recurso interno - step_end_30 | Requiere revisión en código fuente C++ |
-| `step_start_30.svg` | `chart2/res/step_start_30.svg` | `N/A` | Recurso interno - step_start_30 | Requiere revisión en código fuente C++ |
-| `stock_52x60.svg` | `chart2/res/stock_52x60.svg` | `N/A` | Recurso interno - stock_52x60 | Requiere revisión en código fuente C++ |
-| `stockblock_52x60.svg` | `chart2/res/stockblock_52x60.svg` | `N/A` | Recurso interno - stockblock_52x60 | Requiere revisión en código fuente C++ |
-| `stockcolumns_52x60.svg` | `chart2/res/stockcolumns_52x60.svg` | `N/A` | Recurso interno - stockcolumns_52x60 | Requiere revisión en código fuente C++ |
-| `stockcolumnsattach_52x60.svg` | `chart2/res/stockcolumnsattach_52x60.svg` | `N/A` | Recurso interno - stockcolumnsattach_52x60 | Requiere revisión en código fuente C++ |
-| `strikeout.svg` | `cmd/32/ko/strikeout.svg` | `N/A` | Recurso interno - strikeout | Requiere revisión en código fuente C++ |
-| `strikeout.svg` | `cmd/32/strikeout.svg` | `N/A` | Recurso interno - strikeout | Requiere revisión en código fuente C++ |
-| `strongemphasischarstyle.svg` | `cmd/32/strongemphasischarstyle.svg` | `N/A` | Recurso interno - strongemphasischarstyle | Requiere revisión en código fuente C++ |
-| `styleapply.svg` | `cmd/32/styleapply.svg` | `N/A` | Recurso interno - styleapply | Requiere revisión en código fuente C++ |
-| `stylenewbyexample.svg` | `cmd/32/ko/stylenewbyexample.svg` | `N/A` | Recurso interno - stylenewbyexample | Requiere revisión en código fuente C++ |
-| `stylenewbyexample.svg` | `cmd/32/stylenewbyexample.svg` | `N/A` | Recurso interno - stylenewbyexample | Requiere revisión en código fuente C++ |
-| `styleupdatebyexample.svg` | `cmd/32/ko/styleupdatebyexample.svg` | `N/A` | Recurso interno - styleupdatebyexample | Requiere revisión en código fuente C++ |
-| `styleupdatebyexample.svg` | `cmd/32/styleupdatebyexample.svg` | `N/A` | Recurso interno - styleupdatebyexample | Requiere revisión en código fuente C++ |
-| `subscript.svg` | `cmd/32/subscript.svg` | `N/A` | Recurso interno - subscript | Requiere revisión en código fuente C++ |
-| `substract.svg` | `cmd/32/substract.svg` | `N/A` | Recurso interno - substract | Requiere revisión en código fuente C++ |
-| `subtitleparastyle.svg` | `cmd/32/subtitleparastyle.svg` | `N/A` | Recurso interno - subtitleparastyle | Requiere revisión en código fuente C++ |
-| `successbox.svg` | `vcl/res/successbox.svg` | `N/A` | Recurso interno - successbox | Requiere revisión en código fuente C++ |
-| `superscript.svg` | `cmd/32/superscript.svg` | `N/A` | Recurso interno - superscript | Requiere revisión en código fuente C++ |
-| `switchcontroldesignmode.svg` | `cmd/32/switchcontroldesignmode.svg` | `N/A` | Recurso interno - switchcontroldesignmode | Requiere revisión en código fuente C++ |
-| `switchxformsdesignmode.svg` | `cmd/32/switchxformsdesignmode.svg` | `N/A` | Recurso interno - switchxformsdesignmode | Requiere revisión en código fuente C++ |
-| `swsize.svg` | `vcl/res/swsize.svg` | `N/A` | Recurso interno - swsize | Requiere revisión en código fuente C++ |
-| `sx03123.svg` | `res/sx03123.svg` | `N/A` | Recurso interno - sx03123 | Requiere revisión en código fuente C++ |
-| `sx03125.svg` | `res/sx03125.svg` | `N/A` | Recurso interno - sx03125 | Requiere revisión en código fuente C++ |
-| `sx03126.svg` | `res/sx03126.svg` | `N/A` | Recurso interno - sx03126 | Requiere revisión en código fuente C++ |
-| `sx03127.svg` | `res/sx03127.svg` | `N/A` | Recurso interno - sx03127 | Requiere revisión en código fuente C++ |
-| `sx03129.svg` | `res/sx03129.svg` | `N/A` | Recurso interno - sx03129 | Requiere revisión en código fuente C++ |
-| `sx03130.svg` | `res/sx03130.svg` | `N/A` | Recurso interno - sx03130 | Requiere revisión en código fuente C++ |
-| `sx03162.svg` | `res/sx03162.svg` | `N/A` | Recurso interno - sx03162 | Requiere revisión en código fuente C++ |
-| `sx03163.svg` | `res/sx03163.svg` | `N/A` | Recurso interno - sx03163 | Requiere revisión en código fuente C++ |
-| `sx03166.svg` | `res/sx03166.svg` | `N/A` | Recurso interno - sx03166 | Requiere revisión en código fuente C++ |
-| `sx03187.svg` | `res/sx03187.svg` | `N/A` | Recurso interno - sx03187 | Requiere revisión en código fuente C++ |
-| `sx03201.svg` | `res/sx03201.svg` | `N/A` | Recurso interno - sx03201 | Requiere revisión en código fuente C++ |
-| `sx03226.svg` | `res/sx03226.svg` | `N/A` | Recurso interno - sx03226 | Requiere revisión en código fuente C++ |
-| `sx10454.svg` | `reportdesign/res/sx10454.svg` | `N/A` | Recurso interno - sx10454 | Requiere revisión en código fuente C++ |
-| `sx10928.svg` | `reportdesign/res/sx10928.svg` | `N/A` | Recurso interno - sx10928 | Requiere revisión en código fuente C++ |
-| `sx10929.svg` | `reportdesign/res/sx10929.svg` | `N/A` | Recurso interno - sx10929 | Requiere revisión en código fuente C++ |
-| `sx12452.svg` | `reportdesign/res/sx12452.svg` | `N/A` | Recurso interno - sx12452 | Requiere revisión en código fuente C++ |
-| `sx12453.svg` | `reportdesign/res/sx12453.svg` | `N/A` | Recurso interno - sx12453 | Requiere revisión en código fuente C++ |
-| `sx12466.svg` | `reportdesign/res/sx12466.svg` | `N/A` | Recurso interno - sx12466 | Requiere revisión en código fuente C++ |
-| `sx12468.svg` | `reportdesign/res/sx12468.svg` | `N/A` | Recurso interno - sx12468 | Requiere revisión en código fuente C++ |
-| `sx12603.svg` | `reportdesign/res/sx12603.svg` | `N/A` | Recurso interno - sx12603 | Requiere revisión en código fuente C++ |
-| `sx16670.svg` | `res/sx16670.svg` | `N/A` | Recurso interno - sx16670 | Requiere revisión en código fuente C++ |
-| `sx18013.svg` | `res/sx18013.svg` | `N/A` | Recurso interno - sx18013 | Requiere revisión en código fuente C++ |
-| `sx18027.svg` | `res/sx18027.svg` | `N/A` | Recurso interno - sx18027 | Requiere revisión en código fuente C++ |
-| `symbolshapes.brace-pair.svg` | `cmd/32/symbolshapes.brace-pair.svg` | `N/A` | Recurso interno - symbolshapes.brace-pair | Requiere revisión en código fuente C++ |
-| `symbolshapes.bracket-pair.svg` | `cmd/32/symbolshapes.bracket-pair.svg` | `N/A` | Recurso interno - symbolshapes.bracket-pair | Requiere revisión en código fuente C++ |
-| `symbolshapes.cloud.svg` | `cmd/32/symbolshapes.cloud.svg` | `N/A` | Recurso interno - symbolshapes.cloud | Requiere revisión en código fuente C++ |
-| `symbolshapes.diamond-bevel.svg` | `cmd/32/symbolshapes.diamond-bevel.svg` | `N/A` | Recurso interno - symbolshapes.diamond-bevel | Requiere revisión en código fuente C++ |
-| `symbolshapes.flower.svg` | `cmd/32/symbolshapes.flower.svg` | `N/A` | Recurso interno - symbolshapes.flower | Requiere revisión en código fuente C++ |
-| `symbolshapes.forbidden.svg` | `cmd/32/symbolshapes.forbidden.svg` | `N/A` | Recurso interno - symbolshapes.forbidden | Requiere revisión en código fuente C++ |
-| `symbolshapes.heart.svg` | `cmd/32/symbolshapes.heart.svg` | `N/A` | Recurso interno - symbolshapes.heart | Requiere revisión en código fuente C++ |
-| `symbolshapes.left-brace.svg` | `cmd/32/symbolshapes.left-brace.svg` | `N/A` | Recurso interno - symbolshapes.left-brace | Requiere revisión en código fuente C++ |
-| `symbolshapes.left-bracket.svg` | `cmd/32/symbolshapes.left-bracket.svg` | `N/A` | Recurso interno - symbolshapes.left-bracket | Requiere revisión en código fuente C++ |
-| `symbolshapes.lightning.svg` | `cmd/32/symbolshapes.lightning.svg` | `N/A` | Recurso interno - symbolshapes.lightning | Requiere revisión en código fuente C++ |
-| `symbolshapes.moon.svg` | `cmd/32/symbolshapes.moon.svg` | `N/A` | Recurso interno - symbolshapes.moon | Requiere revisión en código fuente C++ |
-| `symbolshapes.octagon-bevel.svg` | `cmd/32/symbolshapes.octagon-bevel.svg` | `N/A` | Recurso interno - symbolshapes.octagon-bevel | Requiere revisión en código fuente C++ |
-| `symbolshapes.puzzle.svg` | `cmd/32/symbolshapes.puzzle.svg` | `N/A` | Recurso interno - symbolshapes.puzzle | Requiere revisión en código fuente C++ |
-| `symbolshapes.quad-bevel.svg` | `cmd/32/symbolshapes.quad-bevel.svg` | `N/A` | Recurso interno - symbolshapes.quad-bevel | Requiere revisión en código fuente C++ |
-| `symbolshapes.right-brace.svg` | `cmd/32/symbolshapes.right-brace.svg` | `N/A` | Recurso interno - symbolshapes.right-brace | Requiere revisión en código fuente C++ |
-| `symbolshapes.right-bracket.svg` | `cmd/32/symbolshapes.right-bracket.svg` | `N/A` | Recurso interno - symbolshapes.right-bracket | Requiere revisión en código fuente C++ |
-| `symbolshapes.sun.svg` | `cmd/32/symbolshapes.sun.svg` | `N/A` | Recurso interno - symbolshapes.sun | Requiere revisión en código fuente C++ |
-| `symbolshapes.svg` | `cmd/32/symbolshapes.svg` | `N/A` | Recurso interno - symbolshapes | Requiere revisión en código fuente C++ |
-| `tab_select_e.svg` | `vcl/res/tab_select_e.svg` | `N/A` | Recurso interno - tab_select_e | Requiere revisión en código fuente C++ |
-| `tab_select_s.svg` | `vcl/res/tab_select_s.svg` | `N/A` | Recurso interno - tab_select_s | Requiere revisión en código fuente C++ |
-| `tab_select_se.svg` | `vcl/res/tab_select_se.svg` | `N/A` | Recurso interno - tab_select_se | Requiere revisión en código fuente C++ |
-| `tab_select_sw.svg` | `vcl/res/tab_select_sw.svg` | `N/A` | Recurso interno - tab_select_sw | Requiere revisión en código fuente C++ |
-| `tab_select_w.svg` | `vcl/res/tab_select_w.svg` | `N/A` | Recurso interno - tab_select_w | Requiere revisión en código fuente C++ |
-| `tabdialog.svg` | `cmd/32/tabdialog.svg` | `N/A` | Recurso interno - tabdialog | Requiere revisión en código fuente C++ |
-| `table.svg` | `sd/res/table.svg` | `N/A` | Recurso interno - table | Requiere revisión en código fuente C++ |
-| `tabledeselectall.svg` | `cmd/32/tabledeselectall.svg` | `N/A` | Recurso interno - tabledeselectall | Requiere revisión en código fuente C++ |
-| `tabledesign.svg` | `cmd/32/tabledesign.svg` | `N/A` | Recurso interno - tabledesign | Requiere revisión en código fuente C++ |
-| `tabledialog.svg` | `cmd/32/tabledialog.svg` | `N/A` | Recurso interno - tabledialog | Requiere revisión en código fuente C++ |
-| `tablemodefix.svg` | `cmd/32/tablemodefix.svg` | `N/A` | Recurso interno - tablemodefix | Requiere revisión en código fuente C++ |
-| `tablemodefixprop.svg` | `cmd/32/tablemodefixprop.svg` | `N/A` | Recurso interno - tablemodefixprop | Requiere revisión en código fuente C++ |
-| `tablemodevariable.svg` | `cmd/32/tablemodevariable.svg` | `N/A` | Recurso interno - tablemodevariable | Requiere revisión en código fuente C++ |
-| `tablenumberformatdialog.svg` | `cmd/32/tablenumberformatdialog.svg` | `N/A` | Recurso interno - tablenumberformatdialog | Requiere revisión en código fuente C++ |
-| `tableselectall.svg` | `cmd/32/tableselectall.svg` | `N/A` | Recurso interno - tableselectall | Requiere revisión en código fuente C++ |
-| `target.svg` | `res/target.svg` | `N/A` | Recurso interno - target | Requiere revisión en código fuente C++ |
-| `tb01.svg` | `res/tb01.svg` | `N/A` | Recurso interno - tb01 | Requiere revisión en código fuente C++ |
-| `tb02.svg` | `res/tb02.svg` | `N/A` | Recurso interno - tb02 | Requiere revisión en código fuente C++ |
-| `tb03.svg` | `res/tb03.svg` | `N/A` | Recurso interno - tb03 | Requiere revisión en código fuente C++ |
-| `tb04.svg` | `res/tb04.svg` | `N/A` | Recurso interno - tb04 | Requiere revisión en código fuente C++ |
-| `tb05.svg` | `res/tb05.svg` | `N/A` | Recurso interno - tb05 | Requiere revisión en código fuente C++ |
-| `templatemanager.svg` | `cmd/32/templatemanager.svg` | `N/A` | Recurso interno - templatemanager | Requiere revisión en código fuente C++ |
-| `templatestar.svg` | `res/templatestar.svg` | `N/A` | Recurso interno - templatestar | Requiere revisión en código fuente C++ |
-| `testmode.svg` | `cmd/32/testmode.svg` | `N/A` | Recurso interno - testmode | Requiere revisión en código fuente C++ |
-| `text.svg` | `cmd/32/ko/text.svg` | `N/A` | Recurso interno - text | Requiere revisión en código fuente C++ |
-| `text.svg` | `cmd/32/text.svg` | `N/A` | Recurso interno - text | Requiere revisión en código fuente C++ |
-| `text_marquee.svg` | `cmd/32/ko/text_marquee.svg` | `N/A` | Recurso interno - text_marquee | Requiere revisión en código fuente C++ |
-| `text_marquee.svg` | `cmd/32/text_marquee.svg` | `N/A` | Recurso interno - text_marquee | Requiere revisión en código fuente C++ |
-| `text_vertical.svg` | `vcl/res/text_vertical.svg` | `N/A` | Recurso interno - text_vertical | Requiere revisión en código fuente C++ |
-| `textbodyparastyle.svg` | `cmd/32/textbodyparastyle.svg` | `N/A` | Recurso interno - textbodyparastyle | Requiere revisión en código fuente C++ |
-| `textdirectionlefttoright.svg` | `cmd/32/ko/textdirectionlefttoright.svg` | `N/A` | Recurso interno - textdirectionlefttoright | Requiere revisión en código fuente C++ |
-| `textdirectionlefttoright.svg` | `cmd/32/textdirectionlefttoright.svg` | `N/A` | Recurso interno - textdirectionlefttoright | Requiere revisión en código fuente C++ |
-| `textdirectiontoptobottom.svg` | `cmd/32/ko/textdirectiontoptobottom.svg` | `N/A` | Recurso interno - textdirectiontoptobottom | Requiere revisión en código fuente C++ |
-| `textdirectiontoptobottom.svg` | `cmd/32/textdirectiontoptobottom.svg` | `N/A` | Recurso interno - textdirectiontoptobottom | Requiere revisión en código fuente C++ |
-| `texttocolumns.svg` | `cmd/32/texttocolumns.svg` | `N/A` | Recurso interno - texttocolumns | Requiere revisión en código fuente C++ |
-| `thesaurus.svg` | `cmd/32/thesaurus.svg` | `N/A` | Recurso interno - thesaurus | Requiere revisión en código fuente C++ |
-| `timefield.svg` | `cmd/32/timefield.svg` | `N/A` | Recurso interno - timefield | Requiere revisión en código fuente C++ |
-| `tip.svg` | `help/tip.svg` | `N/A` | Recurso interno - tip | Requiere revisión en código fuente C++ |
-| `tip.svg` | `res/helpimg/tip.svg` | `N/A` | Recurso interno - tip | Requiere revisión en código fuente C++ |
-| `tip_small.svg` | `help/tip_small.svg` | `N/A` | Recurso interno - tip_small | Requiere revisión en código fuente C++ |
-| `tipoftheday.svg` | `res/tipoftheday.svg` | `N/A` | Recurso interno - tipoftheday | Requiere revisión en código fuente C++ |
-| `tipoftheday_c.svg` | `res/tipoftheday_c.svg` | `N/A` | Recurso interno - tipoftheday_c | Requiere revisión en código fuente C++ |
-| `tipoftheday_d.svg` | `res/tipoftheday_d.svg` | `N/A` | Recurso interno - tipoftheday_d | Requiere revisión en código fuente C++ |
-| `tipoftheday_i.svg` | `res/tipoftheday_i.svg` | `N/A` | Recurso interno - tipoftheday_i | Requiere revisión en código fuente C++ |
-| `tipoftheday_w.svg` | `res/tipoftheday_w.svg` | `N/A` | Recurso interno - tipoftheday_w | Requiere revisión en código fuente C++ |
-| `titlepagedialog.svg` | `cmd/32/titlepagedialog.svg` | `N/A` | Recurso interno - titlepagedialog | Requiere revisión en código fuente C++ |
-| `titleparastyle.svg` | `cmd/32/titleparastyle.svg` | `N/A` | Recurso interno - titleparastyle | Requiere revisión en código fuente C++ |
-| `toggleanchortype.svg` | `cmd/32/toggleanchortype.svg` | `N/A` | Recurso interno - toggleanchortype | Requiere revisión en código fuente C++ |
-| `toggleaxistitle.svg` | `cmd/32/toggleaxistitle.svg` | `N/A` | Recurso interno - toggleaxistitle | Requiere revisión en código fuente C++ |
-| `togglebreakpoint.svg` | `cmd/32/togglebreakpoint.svg` | `N/A` | Recurso interno - togglebreakpoint | Requiere revisión en código fuente C++ |
-| `toggleformula.svg` | `cmd/32/toggleformula.svg` | `N/A` | Recurso interno - toggleformula | Requiere revisión en código fuente C++ |
-| `togglegridhorizontal.svg` | `cmd/32/togglegridhorizontal.svg` | `N/A` | Recurso interno - togglegridhorizontal | Requiere revisión en código fuente C++ |
-| `togglegridvertical.svg` | `cmd/32/togglegridvertical.svg` | `N/A` | Recurso interno - togglegridvertical | Requiere revisión en código fuente C++ |
-| `togglelegend.svg` | `cmd/32/togglelegend.svg` | `N/A` | Recurso interno - togglelegend | Requiere revisión en código fuente C++ |
-| `togglemergecells.svg` | `cmd/32/togglemergecells.svg` | `N/A` | Recurso interno - togglemergecells | Requiere revisión en código fuente C++ |
-| `toggleobjectbeziermode.svg` | `cmd/32/toggleobjectbeziermode.svg` | `N/A` | Recurso interno - toggleobjectbeziermode | Requiere revisión en código fuente C++ |
-| `toggleobjectrotatemode.svg` | `cmd/32/toggleobjectrotatemode.svg` | `N/A` | Recurso interno - toggleobjectrotatemode | Requiere revisión en código fuente C++ |
-| `togglesheetgrid.svg` | `cmd/32/togglesheetgrid.svg` | `N/A` | Recurso interno - togglesheetgrid | Requiere revisión en código fuente C++ |
-| `toggletabbarvisibility.svg` | `cmd/32/toggletabbarvisibility.svg` | `N/A` | Recurso interno - toggletabbarvisibility | Requiere revisión en código fuente C++ |
-| `toggletitle.svg` | `cmd/32/toggletitle.svg` | `N/A` | Recurso interno - toggletitle | Requiere revisión en código fuente C++ |
-| `toolbarmode.svg` | `cmd/32/toolbarmode.svg` | `N/A` | Recurso interno - toolbarmode | Requiere revisión en código fuente C++ |
-| `toolprotectiondocument.svg` | `cmd/32/toolprotectiondocument.svg` | `N/A` | Recurso interno - toolprotectiondocument | Requiere revisión en código fuente C++ |
-| `topdown.svg` | `sc/res/topdown.svg` | `N/A` | Recurso interno - topdown | Requiere revisión en código fuente C++ |
-| `torus.svg` | `cmd/32/torus.svg` | `N/A` | Recurso interno - torus | Requiere revisión en código fuente C++ |
-| `trackchanges.svg` | `cmd/32/trackchanges.svg` | `N/A` | Recurso interno - trackchanges | Requiere revisión en código fuente C++ |
-| `trackchangesbar.svg` | `cmd/32/trackchangesbar.svg` | `N/A` | Recurso interno - trackchangesbar | Requiere revisión en código fuente C++ |
-| `transformdialog.svg` | `cmd/32/transformdialog.svg` | `N/A` | Recurso interno - transformdialog | Requiere revisión en código fuente C++ |
-| `transition-box.svg` | `sd/cmd/transition-box.svg` | `N/A` | Recurso interno - transition-box | Requiere revisión en código fuente C++ |
-| `transition-checkerboard.svg` | `sd/cmd/transition-checkerboard.svg` | `N/A` | Recurso interno - transition-checkerboard | Requiere revisión en código fuente C++ |
-| `transition-comb.svg` | `sd/cmd/transition-comb.svg` | `N/A` | Recurso interno - transition-comb | Requiere revisión en código fuente C++ |
-| `transition-cover.svg` | `sd/cmd/transition-cover.svg` | `N/A` | Recurso interno - transition-cover | Requiere revisión en código fuente C++ |
-| `transition-cube-turning.svg` | `sd/cmd/transition-cube-turning.svg` | `N/A` | Recurso interno - transition-cube-turning | Requiere revisión en código fuente C++ |
-| `transition-cut.svg` | `sd/cmd/transition-cut.svg` | `N/A` | Recurso interno - transition-cut | Requiere revisión en código fuente C++ |
-| `transition-diagonal-squares.svg` | `sd/cmd/transition-diagonal-squares.svg` | `N/A` | Recurso interno - transition-diagonal-squares | Requiere revisión en código fuente C++ |
-| `transition-dissolve.svg` | `sd/cmd/transition-dissolve.svg` | `N/A` | Recurso interno - transition-dissolve | Requiere revisión en código fuente C++ |
-| `transition-fade.svg` | `sd/cmd/transition-fade.svg` | `N/A` | Recurso interno - transition-fade | Requiere revisión en código fuente C++ |
-| `transition-fall.svg` | `sd/cmd/transition-fall.svg` | `N/A` | Recurso interno - transition-fall | Requiere revisión en código fuente C++ |
-| `transition-finedissolve.svg` | `sd/cmd/transition-finedissolve.svg` | `N/A` | Recurso interno - transition-finedissolve | Requiere revisión en código fuente C++ |
-| `transition-glitter.svg` | `sd/cmd/transition-glitter.svg` | `N/A` | Recurso interno - transition-glitter | Requiere revisión en código fuente C++ |
-| `transition-honeycomb.svg` | `sd/cmd/transition-honeycomb.svg` | `N/A` | Recurso interno - transition-honeycomb | Requiere revisión en código fuente C++ |
-| `transition-iris.svg` | `sd/cmd/transition-iris.svg` | `N/A` | Recurso interno - transition-iris | Requiere revisión en código fuente C++ |
-| `transition-newsflash.svg` | `sd/cmd/transition-newsflash.svg` | `N/A` | Recurso interno - transition-newsflash | Requiere revisión en código fuente C++ |
-| `transition-none.svg` | `sd/cmd/transition-none.svg` | `N/A` | Recurso interno - transition-none | Requiere revisión en código fuente C++ |
-| `transition-push.svg` | `sd/cmd/transition-push.svg` | `N/A` | Recurso interno - transition-push | Requiere revisión en código fuente C++ |
-| `transition-random-bars.svg` | `sd/cmd/transition-random-bars.svg` | `N/A` | Recurso interno - transition-random-bars | Requiere revisión en código fuente C++ |
-| `transition-random.svg` | `sd/cmd/transition-random.svg` | `N/A` | Recurso interno - transition-random | Requiere revisión en código fuente C++ |
-| `transition-revolving-circles.svg` | `sd/cmd/transition-revolving-circles.svg` | `N/A` | Recurso interno - transition-revolving-circles | Requiere revisión en código fuente C++ |
-| `transition-ripple.svg` | `sd/cmd/transition-ripple.svg` | `N/A` | Recurso interno - transition-ripple | Requiere revisión en código fuente C++ |
-| `transition-rochade.svg` | `sd/cmd/transition-rochade.svg` | `N/A` | Recurso interno - transition-rochade | Requiere revisión en código fuente C++ |
-| `transition-shape.svg` | `sd/cmd/transition-shape.svg` | `N/A` | Recurso interno - transition-shape | Requiere revisión en código fuente C++ |
-| `transition-split.svg` | `sd/cmd/transition-split.svg` | `N/A` | Recurso interno - transition-split | Requiere revisión en código fuente C++ |
-| `transition-static.svg` | `sd/cmd/transition-static.svg` | `N/A` | Recurso interno - transition-static | Requiere revisión en código fuente C++ |
-| `transition-tile-flip.svg` | `sd/cmd/transition-tile-flip.svg` | `N/A` | Recurso interno - transition-tile-flip | Requiere revisión en código fuente C++ |
-| `transition-turn-around.svg` | `sd/cmd/transition-turn-around.svg` | `N/A` | Recurso interno - transition-turn-around | Requiere revisión en código fuente C++ |
-| `transition-turn-down.svg` | `sd/cmd/transition-turn-down.svg` | `N/A` | Recurso interno - transition-turn-down | Requiere revisión en código fuente C++ |
-| `transition-turning-helix.svg` | `sd/cmd/transition-turning-helix.svg` | `N/A` | Recurso interno - transition-turning-helix | Requiere revisión en código fuente C++ |
-| `transition-uncover.svg` | `sd/cmd/transition-uncover.svg` | `N/A` | Recurso interno - transition-uncover | Requiere revisión en código fuente C++ |
-| `transition-venetian-blinds-3d.svg` | `sd/cmd/transition-venetian-blinds-3d.svg` | `N/A` | Recurso interno - transition-venetian-blinds-3d | Requiere revisión en código fuente C++ |
-| `transition-venetian-blinds.svg` | `sd/cmd/transition-venetian-blinds.svg` | `N/A` | Recurso interno - transition-venetian-blinds | Requiere revisión en código fuente C++ |
-| `transition-vortex.svg` | `sd/cmd/transition-vortex.svg` | `N/A` | Recurso interno - transition-vortex | Requiere revisión en código fuente C++ |
-| `transition-wedge.svg` | `sd/cmd/transition-wedge.svg` | `N/A` | Recurso interno - transition-wedge | Requiere revisión en código fuente C++ |
-| `transition-wheel.svg` | `sd/cmd/transition-wheel.svg` | `N/A` | Recurso interno - transition-wheel | Requiere revisión en código fuente C++ |
-| `transition-wipe.svg` | `sd/cmd/transition-wipe.svg` | `N/A` | Recurso interno - transition-wipe | Requiere revisión en código fuente C++ |
-| `triangle_down.svg` | `svtools/res/triangle_down.svg` | `N/A` | Recurso interno - triangle_down | Requiere revisión en código fuente C++ |
-| `triangle_right.svg` | `svtools/res/triangle_right.svg` | `N/A` | Recurso interno - triangle_right | Requiere revisión en código fuente C++ |
-| `twopages.svg` | `sw/res/twopages.svg` | `N/A` | Recurso interno - twopages | Requiere revisión en código fuente C++ |
-| `twopages_a.svg` | `sw/res/twopages_a.svg` | `N/A` | Recurso interno - twopages_a | Requiere revisión en código fuente C++ |
-| `typearea_16.svg` | `chart2/res/typearea_16.svg` | `N/A` | Recurso interno - typearea_16 | Requiere revisión en código fuente C++ |
-| `typebar_16.svg` | `chart2/res/typebar_16.svg` | `N/A` | Recurso interno - typebar_16 | Requiere revisión en código fuente C++ |
-| `typebubble_16.svg` | `chart2/res/typebubble_16.svg` | `N/A` | Recurso interno - typebubble_16 | Requiere revisión en código fuente C++ |
-| `typecolumn_16.svg` | `chart2/res/typecolumn_16.svg` | `N/A` | Recurso interno - typecolumn_16 | Requiere revisión en código fuente C++ |
-| `typecolumnline_16.svg` | `chart2/res/typecolumnline_16.svg` | `N/A` | Recurso interno - typecolumnline_16 | Requiere revisión en código fuente C++ |
-| `typecorrelationcircle_16.svg` | `chart2/res/typecorrelationcircle_16.svg` | `N/A` | Recurso interno - typecorrelationcircle_16 | Requiere revisión en código fuente C++ |
-| `typefunnel_16.svg` | `chart2/res/typefunnel_16.svg` | `N/A` | Recurso interno - typefunnel_16 | Requiere revisión en código fuente C++ |
-| `typenet_16.svg` | `chart2/res/typenet_16.svg` | `N/A` | Recurso interno - typenet_16 | Requiere revisión en código fuente C++ |
-| `typeofpie_16.svg` | `chart2/res/typeofpie_16.svg` | `N/A` | Recurso interno - typeofpie_16 | Requiere revisión en código fuente C++ |
-| `typepie_16.svg` | `chart2/res/typepie_16.svg` | `N/A` | Recurso interno - typepie_16 | Requiere revisión en código fuente C++ |
-| `typepointline_16.svg` | `chart2/res/typepointline_16.svg` | `N/A` | Recurso interno - typepointline_16 | Requiere revisión en código fuente C++ |
-| `typestock_16.svg` | `chart2/res/typestock_16.svg` | `N/A` | Recurso interno - typestock_16 | Requiere revisión en código fuente C++ |
-| `typexy_16.svg` | `chart2/res/typexy_16.svg` | `N/A` | Recurso interno - typexy_16 | Requiere revisión en código fuente C++ |
-| `un21201.svg` | `starmath/res/un21201.svg` | `N/A` | Recurso interno - un21201 | Requiere revisión en código fuente C++ |
-| `un21202.svg` | `starmath/res/un21202.svg` | `N/A` | Recurso interno - un21202 | Requiere revisión en código fuente C++ |
-| `un21203.svg` | `starmath/res/un21203.svg` | `N/A` | Recurso interno - un21203 | Requiere revisión en código fuente C++ |
-| `un21204.svg` | `starmath/res/un21204.svg` | `N/A` | Recurso interno - un21204 | Requiere revisión en código fuente C++ |
-| `un21205.svg` | `starmath/res/un21205.svg` | `N/A` | Recurso interno - un21205 | Requiere revisión en código fuente C++ |
-| `un21206.svg` | `starmath/res/un21206.svg` | `N/A` | Recurso interno - un21206 | Requiere revisión en código fuente C++ |
-| `un21207.svg` | `starmath/res/un21207.svg` | `N/A` | Recurso interno - un21207 | Requiere revisión en código fuente C++ |
-| `un21208.svg` | `starmath/res/un21208.svg` | `N/A` | Recurso interno - un21208 | Requiere revisión en código fuente C++ |
-| `un21209.svg` | `starmath/res/un21209.svg` | `N/A` | Recurso interno - un21209 | Requiere revisión en código fuente C++ |
-| `un21210.svg` | `starmath/res/un21210.svg` | `N/A` | Recurso interno - un21210 | Requiere revisión en código fuente C++ |
-| `un21211.svg` | `starmath/res/un21211.svg` | `N/A` | Recurso interno - un21211 | Requiere revisión en código fuente C++ |
-| `un21212.svg` | `starmath/res/un21212.svg` | `N/A` | Recurso interno - un21212 | Requiere revisión en código fuente C++ |
-| `un21213.svg` | `starmath/res/un21213.svg` | `N/A` | Recurso interno - un21213 | Requiere revisión en código fuente C++ |
-| `un21214.svg` | `starmath/res/un21214.svg` | `N/A` | Recurso interno - un21214 | Requiere revisión en código fuente C++ |
-| `un21215.svg` | `starmath/res/un21215.svg` | `N/A` | Recurso interno - un21215 | Requiere revisión en código fuente C++ |
-| `un21221.svg` | `starmath/res/un21221.svg` | `N/A` | Recurso interno - un21221 | Requiere revisión en código fuente C++ |
-| `underline.svg` | `cmd/32/es/underline.svg` | `N/A` | Recurso interno - underline | Requiere revisión en código fuente C++ |
-| `underline.svg` | `cmd/32/hu/underline.svg` | `N/A` | Recurso interno - underline | Requiere revisión en código fuente C++ |
-| `underline.svg` | `cmd/32/km/underline.svg` | `N/A` | Recurso interno - underline | Requiere revisión en código fuente C++ |
-| `underline.svg` | `cmd/32/ko/underline.svg` | `N/A` | Recurso interno - underline | Requiere revisión en código fuente C++ |
-| `underline.svg` | `cmd/32/nl/underline.svg` | `N/A` | Recurso interno - underline | Requiere revisión en código fuente C++ |
-| `underline.svg` | `cmd/32/pl/underline.svg` | `N/A` | Recurso interno - underline | Requiere revisión en código fuente C++ |
-| `underline.svg` | `cmd/32/ru/underline.svg` | `N/A` | Recurso interno - underline | Requiere revisión en código fuente C++ |
-| `underline.svg` | `cmd/32/underline.svg` | `N/A` | Recurso interno - underline | Requiere revisión en código fuente C++ |
-| `underlinedouble.svg` | `cmd/32/es/underlinedouble.svg` | `N/A` | Recurso interno - underlinedouble | Requiere revisión en código fuente C++ |
-| `underlinedouble.svg` | `cmd/32/hu/underlinedouble.svg` | `N/A` | Recurso interno - underlinedouble | Requiere revisión en código fuente C++ |
-| `underlinedouble.svg` | `cmd/32/km/underlinedouble.svg` | `N/A` | Recurso interno - underlinedouble | Requiere revisión en código fuente C++ |
-| `underlinedouble.svg` | `cmd/32/ko/underlinedouble.svg` | `N/A` | Recurso interno - underlinedouble | Requiere revisión en código fuente C++ |
-| `underlinedouble.svg` | `cmd/32/nl/underlinedouble.svg` | `N/A` | Recurso interno - underlinedouble | Requiere revisión en código fuente C++ |
-| `underlinedouble.svg` | `cmd/32/pl/underlinedouble.svg` | `N/A` | Recurso interno - underlinedouble | Requiere revisión en código fuente C++ |
-| `underlinedouble.svg` | `cmd/32/ru/underlinedouble.svg` | `N/A` | Recurso interno - underlinedouble | Requiere revisión en código fuente C++ |
-| `underlinedouble.svg` | `cmd/32/underlinedouble.svg` | `N/A` | Recurso interno - underlinedouble | Requiere revisión en código fuente C++ |
-| `undo.svg` | `cmd/32/undo.svg` | `N/A` | Recurso interno - undo | Requiere revisión en código fuente C++ |
-| `ungroup.svg` | `cmd/32/ungroup.svg` | `N/A` | Recurso interno - ungroup | Requiere revisión en código fuente C++ |
-| `unhainframes.svg` | `cmd/32/unhainframes.svg` | `N/A` | Recurso interno - unhainframes | Requiere revisión en código fuente C++ |
-| `unlocked.svg` | `res/unlocked.svg` | `N/A` | Recurso interno - unlocked | Requiere revisión en código fuente C++ |
-| `unsetcellsreadonly.svg` | `cmd/32/unsetcellsreadonly.svg` | `N/A` | Recurso interno - unsetcellsreadonly | Requiere revisión en código fuente C++ |
-| `up_large.svg` | `svtools/res/up_large.svg` | `N/A` | Recurso interno - up_large | Requiere revisión en código fuente C++ |
-| `up_small.svg` | `svtools/res/up_small.svg` | `N/A` | Recurso interno - up_small | Requiere revisión en código fuente C++ |
-| `updatecurindex.svg` | `cmd/32/updatecurindex.svg` | `N/A` | Recurso interno - updatecurindex | Requiere revisión en código fuente C++ |
-| `upsearch.svg` | `cmd/32/upsearch.svg` | `N/A` | Recurso interno - upsearch | Requiere revisión en código fuente C++ |
-| `urlbutton.svg` | `cmd/32/urlbutton.svg` | `N/A` | Recurso interno - urlbutton | Requiere revisión en código fuente C++ |
-| `v_shear.svg` | `vcl/res/v_shear.svg` | `N/A` | Recurso interno - v_shear | Requiere revisión en código fuente C++ |
-| `validation.svg` | `cmd/32/validation.svg` | `N/A` | Recurso interno - validation | Requiere revisión en código fuente C++ |
-| `valueaxisdirect3d_52x60.svg` | `chart2/res/valueaxisdirect3d_52x60.svg` | `N/A` | Recurso interno - valueaxisdirect3d_52x60 | Requiere revisión en código fuente C++ |
-| `valueaxisdirectboth_52x60.svg` | `chart2/res/valueaxisdirectboth_52x60.svg` | `N/A` | Recurso interno - valueaxisdirectboth_52x60 | Requiere revisión en código fuente C++ |
-| `valueaxisdirectlines_52x60.svg` | `chart2/res/valueaxisdirectlines_52x60.svg` | `N/A` | Recurso interno - valueaxisdirectlines_52x60 | Requiere revisión en código fuente C++ |
-| `valueaxisdirectpoints_52x60.svg` | `chart2/res/valueaxisdirectpoints_52x60.svg` | `N/A` | Recurso interno - valueaxisdirectpoints_52x60 | Requiere revisión en código fuente C++ |
-| `valueaxissmooth3d_52x60.svg` | `chart2/res/valueaxissmooth3d_52x60.svg` | `N/A` | Recurso interno - valueaxissmooth3d_52x60 | Requiere revisión en código fuente C++ |
-| `valueaxissmoothboth_52x60.svg` | `chart2/res/valueaxissmoothboth_52x60.svg` | `N/A` | Recurso interno - valueaxissmoothboth_52x60 | Requiere revisión en código fuente C++ |
-| `valueaxissmoothlines_52x60.svg` | `chart2/res/valueaxissmoothlines_52x60.svg` | `N/A` | Recurso interno - valueaxissmoothlines_52x60 | Requiere revisión en código fuente C++ |
-| `valueaxisstepped3d_52x60.svg` | `chart2/res/valueaxisstepped3d_52x60.svg` | `N/A` | Recurso interno - valueaxisstepped3d_52x60 | Requiere revisión en código fuente C++ |
-| `valueaxissteppedboth_52x60.svg` | `chart2/res/valueaxissteppedboth_52x60.svg` | `N/A` | Recurso interno - valueaxissteppedboth_52x60 | Requiere revisión en código fuente C++ |
-| `valueaxissteppedlines_52x60.svg` | `chart2/res/valueaxissteppedlines_52x60.svg` | `N/A` | Recurso interno - valueaxissteppedlines_52x60 | Requiere revisión en código fuente C++ |
-| `vendor01.svg` | `sfx2/res/vendor01.svg` | `N/A` | Recurso interno - vendor01 | Requiere revisión en código fuente C++ |
-| `versiondialog.svg` | `cmd/32/versiondialog.svg` | `N/A` | Recurso interno - versiondialog | Requiere revisión en código fuente C++ |
-| `versionwarning.svg` | `res/versionwarning.svg` | `N/A` | Recurso interno - versionwarning | Requiere revisión en código fuente C++ |
-| `verticalcaption.svg` | `cmd/32/verticalcaption.svg` | `N/A` | Recurso interno - verticalcaption | Requiere revisión en código fuente C++ |
-| `verticaltext.svg` | `cmd/32/ko/verticaltext.svg` | `N/A` | Recurso interno - verticaltext | Requiere revisión en código fuente C++ |
-| `verticaltext.svg` | `cmd/32/verticaltext.svg` | `N/A` | Recurso interno - verticaltext | Requiere revisión en código fuente C++ |
-| `verticaltextfittosizetool.svg` | `cmd/32/verticaltextfittosizetool.svg` | `N/A` | Recurso interno - verticaltextfittosizetool | Requiere revisión en código fuente C++ |
-| `vfixedline.svg` | `cmd/32/vfixedline.svg` | `N/A` | Recurso interno - vfixedline | Requiere revisión en código fuente C++ |
-| `viewdatasourcebrowser.svg` | `cmd/32/viewdatasourcebrowser.svg` | `N/A` | Recurso interno - viewdatasourcebrowser | Requiere revisión en código fuente C++ |
-| `viewformasgrid.svg` | `cmd/32/viewformasgrid.svg` | `N/A` | Recurso interno - viewformasgrid | Requiere revisión en código fuente C++ |
-| `viewrowcolumnheaders.svg` | `cmd/32/viewrowcolumnheaders.svg` | `N/A` | Recurso interno - viewrowcolumnheaders | Requiere revisión en código fuente C++ |
-| `viewvaluehighlighting.svg` | `cmd/32/viewvaluehighlighting.svg` | `N/A` | Recurso interno - viewvaluehighlighting | Requiere revisión en código fuente C++ |
-| `vruler.svg` | `cmd/32/vruler.svg` | `N/A` | Recurso interno - vruler | Requiere revisión en código fuente C++ |
-| `wait.svg` | `vcl/res/wait.svg` | `N/A` | Recurso interno - wait | Requiere revisión en código fuente C++ |
-| `warning.svg` | `help/warning.svg` | `N/A` | Recurso interno - warning | Requiere revisión en código fuente C++ |
-| `warning.svg` | `res/helpimg/warning.svg` | `N/A` | Recurso interno - warning | Requiere revisión en código fuente C++ |
-| `warning.svg` | `vcl/res/warning.svg` | `N/A` | Recurso interno - warning | Requiere revisión en código fuente C++ |
-| `warning_small.svg` | `help/warning_small.svg` | `N/A` | Recurso interno - warning_small | Requiere revisión en código fuente C++ |
-| `warningbox.svg` | `vcl/res/warningbox.svg` | `N/A` | Recurso interno - warningbox | Requiere revisión en código fuente C++ |
-| `watchwindow.svg` | `cmd/32/watchwindow.svg` | `N/A` | Recurso interno - watchwindow | Requiere revisión en código fuente C++ |
-| `watermark.svg` | `cmd/32/watermark.svg` | `N/A` | Recurso interno - watermark | Requiere revisión en código fuente C++ |
-| `wheelh.svg` | `vcl/res/wheelh.svg` | `N/A` | Recurso interno - wheelh | Requiere revisión en código fuente C++ |
-| `wheelv.svg` | `vcl/res/wheelv.svg` | `N/A` | Recurso interno - wheelv | Requiere revisión en código fuente C++ |
-| `wheelvh.svg` | `vcl/res/wheelvh.svg` | `N/A` | Recurso interno - wheelvh | Requiere revisión en código fuente C++ |
-| `width1.svg` | `svx/res/symphony/width1.svg` | `N/A` | Recurso interno - width1 | Requiere revisión en código fuente C++ |
-| `width2.svg` | `svx/res/symphony/width2.svg` | `N/A` | Recurso interno - width2 | Requiere revisión en código fuente C++ |
-| `width3.svg` | `svx/res/symphony/width3.svg` | `N/A` | Recurso interno - width3 | Requiere revisión en código fuente C++ |
-| `width4.svg` | `svx/res/symphony/width4.svg` | `N/A` | Recurso interno - width4 | Requiere revisión en código fuente C++ |
-| `width5.svg` | `svx/res/symphony/width5.svg` | `N/A` | Recurso interno - width5 | Requiere revisión en código fuente C++ |
-| `width6.svg` | `svx/res/symphony/width6.svg` | `N/A` | Recurso interno - width6 | Requiere revisión en código fuente C++ |
-| `width7.svg` | `svx/res/symphony/width7.svg` | `N/A` | Recurso interno - width7 | Requiere revisión en código fuente C++ |
-| `width8.svg` | `svx/res/symphony/width8.svg` | `N/A` | Recurso interno - width8 | Requiere revisión en código fuente C++ |
-| `window3d.svg` | `cmd/32/window3d.svg` | `N/A` | Recurso interno - window3d | Requiere revisión en código fuente C++ |
-| `window_nesize.svg` | `vcl/res/window_nesize.svg` | `N/A` | Recurso interno - window_nesize | Requiere revisión en código fuente C++ |
-| `window_nwsize.svg` | `vcl/res/window_nwsize.svg` | `N/A` | Recurso interno - window_nwsize | Requiere revisión en código fuente C++ |
-| `window_sesize.svg` | `vcl/res/window_sesize.svg` | `N/A` | Recurso interno - window_sesize | Requiere revisión en código fuente C++ |
-| `window_swsize.svg` | `vcl/res/window_swsize.svg` | `N/A` | Recurso interno - window_swsize | Requiere revisión en código fuente C++ |
-| `wireframe_16.svg` | `svx/res/wireframe_16.svg` | `N/A` | Recurso interno - wireframe_16 | Requiere revisión en código fuente C++ |
-| `wordcountdialog.svg` | `cmd/32/wordcountdialog.svg` | `N/A` | Recurso interno - wordcountdialog | Requiere revisión en código fuente C++ |
-| `wr01.svg` | `sw/res/wr01.svg` | `N/A` | Recurso interno - wr01 | Requiere revisión en código fuente C++ |
-| `wr010.svg` | `sw/res/wr010.svg` | `N/A` | Recurso interno - wr010 | Requiere revisión en código fuente C++ |
-| `wr011.svg` | `sw/res/wr011.svg` | `N/A` | Recurso interno - wr011 | Requiere revisión en código fuente C++ |
-| `wr02.svg` | `sw/res/wr02.svg` | `N/A` | Recurso interno - wr02 | Requiere revisión en código fuente C++ |
-| `wr03.svg` | `sw/res/wr03.svg` | `N/A` | Recurso interno - wr03 | Requiere revisión en código fuente C++ |
-| `wr04.svg` | `sw/res/wr04.svg` | `N/A` | Recurso interno - wr04 | Requiere revisión en código fuente C++ |
-| `wr05.svg` | `sw/res/wr05.svg` | `N/A` | Recurso interno - wr05 | Requiere revisión en código fuente C++ |
-| `wr06.svg` | `sw/res/wr06.svg` | `N/A` | Recurso interno - wr06 | Requiere revisión en código fuente C++ |
-| `wr07.svg` | `sw/res/wr07.svg` | `N/A` | Recurso interno - wr07 | Requiere revisión en código fuente C++ |
-| `wr08.svg` | `sw/res/wr08.svg` | `N/A` | Recurso interno - wr08 | Requiere revisión en código fuente C++ |
-| `wr09.svg` | `sw/res/wr09.svg` | `N/A` | Recurso interno - wr09 | Requiere revisión en código fuente C++ |
-| `wrapcontour.svg` | `cmd/32/wrapcontour.svg` | `N/A` | Recurso interno - wrapcontour | Requiere revisión en código fuente C++ |
-| `wrapideal.svg` | `cmd/32/wrapideal.svg` | `N/A` | Recurso interno - wrapideal | Requiere revisión en código fuente C++ |
-| `wrapleft.svg` | `cmd/32/wrapleft.svg` | `N/A` | Recurso interno - wrapleft | Requiere revisión en código fuente C++ |
-| `wrapoff.svg` | `cmd/32/wrapoff.svg` | `N/A` | Recurso interno - wrapoff | Requiere revisión en código fuente C++ |
-| `wrapon.svg` | `cmd/32/wrapon.svg` | `N/A` | Recurso interno - wrapon | Requiere revisión en código fuente C++ |
-| `wrapright.svg` | `cmd/32/wrapright.svg` | `N/A` | Recurso interno - wrapright | Requiere revisión en código fuente C++ |
-| `wraptext.svg` | `cmd/32/wraptext.svg` | `N/A` | Recurso interno - wraptext | Requiere revisión en código fuente C++ |
-| `wrapthrough.svg` | `cmd/32/wrapthrough.svg` | `N/A` | Recurso interno - wrapthrough | Requiere revisión en código fuente C++ |
-| `writer128.svg` | `res/writer128.svg` | `N/A` | Recurso interno - writer128 | Requiere revisión en código fuente C++ |
-| `writer32.svg` | `res/writer32.svg` | `N/A` | Recurso interno - writer32 | Requiere revisión en código fuente C++ |
-| `xlinecolor.svg` | `cmd/32/xlinecolor.svg` | `N/A` | Recurso interno - xlinecolor | Requiere revisión en código fuente C++ |
-| `xml_16.svg` | `res/xml_16.svg` | `N/A` | Recurso interno - xml_16 | Requiere revisión en código fuente C++ |
-| `xml_attribute.svg` | `sc/res/xml_attribute.svg` | `N/A` | Recurso interno - xml_attribute | Requiere revisión en código fuente C++ |
-| `xml_element.svg` | `sc/res/xml_element.svg` | `N/A` | Recurso interno - xml_element | Requiere revisión en código fuente C++ |
-| `xml_element_repeat.svg` | `sc/res/xml_element_repeat.svg` | `N/A` | Recurso interno - xml_element_repeat | Requiere revisión en código fuente C++ |
-| `zetlhor2.svg` | `svx/res/zetlhor2.svg` | `N/A` | Recurso interno - zetlhor2 | Requiere revisión en código fuente C++ |
-| `zetlver2.svg` | `svx/res/zetlver2.svg` | `N/A` | Recurso interno - zetlver2 | Requiere revisión en código fuente C++ |
-| `zoom.svg` | `cmd/32/zoom.svg` | `N/A` | Recurso interno - zoom | Requiere revisión en código fuente C++ |
-| `zoom100percent.svg` | `cmd/32/zoom100percent.svg` | `N/A` | Recurso interno - zoom100percent | Requiere revisión en código fuente C++ |
-| `zoom100percent.svg` | `cmd/zoom100percent.svg` | `N/A` | Recurso interno - zoom100percent | Requiere revisión en código fuente C++ |
-| `zoom_page_statusbar.svg` | `svx/res/zoom_page_statusbar.svg` | `N/A` | Recurso interno - zoom_page_statusbar | Requiere revisión en código fuente C++ |
-| `zoomin.svg` | `cmd/32/zoomin.svg` | `N/A` | Recurso interno - zoomin | Requiere revisión en código fuente C++ |
-| `zoommode.svg` | `cmd/32/zoommode.svg` | `N/A` | Recurso interno - zoommode | Requiere revisión en código fuente C++ |
-| `zoomnext.svg` | `cmd/32/zoomnext.svg` | `N/A` | Recurso interno - zoomnext | Requiere revisión en código fuente C++ |
-| `zoomobjects.svg` | `cmd/32/zoomobjects.svg` | `N/A` | Recurso interno - zoomobjects | Requiere revisión en código fuente C++ |
-| `zoomoptimal.svg` | `cmd/32/zoomoptimal.svg` | `N/A` | Recurso interno - zoomoptimal | Requiere revisión en código fuente C++ |
-| `zoomout.svg` | `cmd/32/zoomout.svg` | `N/A` | Recurso interno - zoomout | Requiere revisión en código fuente C++ |
-| `zoompage.svg` | `cmd/32/zoompage.svg` | `N/A` | Recurso interno - zoompage | Requiere revisión en código fuente C++ |
-| `zoompagewidth.svg` | `cmd/32/zoompagewidth.svg` | `N/A` | Recurso interno - zoompagewidth | Requiere revisión en código fuente C++ |
-| `zoompanning.svg` | `cmd/32/zoompanning.svg` | `N/A` | Recurso interno - zoompanning | Requiere revisión en código fuente C++ |
-| `zoomprevious.svg` | `cmd/32/zoomprevious.svg` | `N/A` | Recurso interno - zoomprevious | Requiere revisión en código fuente C++ |
+| `scaletext.svg` | `cmd/32/ko/scaletext.svg` | `N/A` | Recurso interno - scaletext | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `scaletext.svg` | `cmd/32/scaletext.svg` | `N/A` | Recurso interno - scaletext | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `scalfont.svg` | `svtools/res/scalfont.svg` | `N/A` | Recurso interno - scalfont | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `scan.svg` | `cmd/32/scan.svg` | `N/A` | Recurso interno - scan | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `scrbmp.svg` | `vcl/res/scrbmp.svg` | `N/A` | Recurso interno - scrbmp | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `script.svg` | `res/script.svg` | `N/A` | Recurso interno - script | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `scriptorganizer.svg` | `cmd/32/scriptorganizer.svg` | `N/A` | Recurso interno - scriptorganizer | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `scrmsk.svg` | `vcl/res/scrmsk.svg` | `N/A` | Recurso interno - scrmsk | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `scrollbar.svg` | `cmd/32/scrollbar.svg` | `N/A` | Recurso interno - scrollbar | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `scrollh.svg` | `vcl/res/scrollh.svg` | `N/A` | Recurso interno - scrollh | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `scrollv.svg` | `vcl/res/scrollv.svg` | `N/A` | Recurso interno - scrollv | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `scrollvh.svg` | `vcl/res/scrollvh.svg` | `N/A` | Recurso interno - scrollvh | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `searchdialog.svg` | `cmd/32/searchdialog.svg` | `N/A` | Recurso interno - searchdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sectionshrink.svg` | `cmd/32/sectionshrink.svg` | `N/A` | Recurso interno - sectionshrink | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sectionshrinkbottom.svg` | `cmd/32/sectionshrinkbottom.svg` | `N/A` | Recurso interno - sectionshrinkbottom | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sectionshrinktop.svg` | `cmd/32/sectionshrinktop.svg` | `N/A` | Recurso interno - sectionshrinktop | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `selectall.svg` | `cmd/32/selectall.svg` | `N/A` | Recurso interno - selectall | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `selectbackground.svg` | `cmd/32/selectbackground.svg` | `N/A` | Recurso interno - selectbackground | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `selectdb.svg` | `cmd/32/selectdb.svg` | `N/A` | Recurso interno - selectdb | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `selected-line1.svg` | `svx/res/symphony/selected-line1.svg` | `N/A` | Recurso interno - selected-line1 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `selected-line10.svg` | `svx/res/symphony/selected-line10.svg` | `N/A` | Recurso interno - selected-line10 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `selected-line2.svg` | `svx/res/symphony/selected-line2.svg` | `N/A` | Recurso interno - selected-line2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `selected-line3.svg` | `svx/res/symphony/selected-line3.svg` | `N/A` | Recurso interno - selected-line3 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `selected-line4.svg` | `svx/res/symphony/selected-line4.svg` | `N/A` | Recurso interno - selected-line4 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `selected-line5.svg` | `svx/res/symphony/selected-line5.svg` | `N/A` | Recurso interno - selected-line5 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `selected-line6.svg` | `svx/res/symphony/selected-line6.svg` | `N/A` | Recurso interno - selected-line6 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `selected-line7.svg` | `svx/res/symphony/selected-line7.svg` | `N/A` | Recurso interno - selected-line7 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `selected-line8.svg` | `svx/res/symphony/selected-line8.svg` | `N/A` | Recurso interno - selected-line8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `selected-line9.svg` | `svx/res/symphony/selected-line9.svg` | `N/A` | Recurso interno - selected-line9 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `selection_10x22.svg` | `svx/res/selection_10x22.svg` | `N/A` | Recurso interno - selection_10x22 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `selectobject.svg` | `cmd/32/selectobject.svg` | `N/A` | Recurso interno - selectobject | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `selecttable.svg` | `cmd/32/selecttable.svg` | `N/A` | Recurso interno - selecttable | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `selecttables.svg` | `cmd/32/selecttables.svg` | `N/A` | Recurso interno - selecttables | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sendfax.svg` | `cmd/32/sendfax.svg` | `N/A` | Recurso interno - sendfax | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sendmail.svg` | `cmd/32/sendmail.svg` | `N/A` | Recurso interno - sendmail | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sendtoback.svg` | `cmd/32/sendtoback.svg` | `N/A` | Recurso interno - sendtoback | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sesize.svg` | `vcl/res/sesize.svg` | `N/A` | Recurso interno - sesize | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `setborderstyle.svg` | `cmd/32/setborderstyle.svg` | `N/A` | Recurso interno - setborderstyle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `setdocumentproperties.svg` | `cmd/32/setdocumentproperties.svg` | `N/A` | Recurso interno - setdocumentproperties | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `setminimalcolumnwidth.svg` | `cmd/32/setminimalcolumnwidth.svg` | `N/A` | Recurso interno - setminimalcolumnwidth | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `setminimalrowheight.svg` | `cmd/32/setminimalrowheight.svg` | `N/A` | Recurso interno - setminimalrowheight | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `setobjecttobackground.svg` | `cmd/32/setobjecttobackground.svg` | `N/A` | Recurso interno - setobjecttobackground | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `setobjecttoforeground.svg` | `cmd/32/setobjecttoforeground.svg` | `N/A` | Recurso interno - setobjecttoforeground | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `setoptimalcolumnwidth.svg` | `cmd/32/setoptimalcolumnwidth.svg` | `N/A` | Recurso interno - setoptimalcolumnwidth | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `setoptimalrowheight.svg` | `cmd/32/setoptimalrowheight.svg` | `N/A` | Recurso interno - setoptimalrowheight | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `setoutline.svg` | `cmd/32/setoutline.svg` | `N/A` | Recurso interno - setoutline | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `setoutline.svg` | `cmd/rltb/32/setoutline.svg` | `N/A` | Recurso interno - setoutline | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `setreminder.svg` | `cmd/32/setreminder.svg` | `N/A` | Recurso interno - setreminder | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sf01.svg` | `sc/res/sf01.svg` | `N/A` | Recurso interno - sf01 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sf01.svg` | `sd/res/sf01.svg` | `N/A` | Recurso interno - sf01 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sf01.svg` | `sw/res/sf01.svg` | `N/A` | Recurso interno - sf01 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sf02.svg` | `sc/res/sf02.svg` | `N/A` | Recurso interno - sf02 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sf03.svg` | `sw/res/sf03.svg` | `N/A` | Recurso interno - sf03 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sf05.svg` | `sw/res/sf05.svg` | `N/A` | Recurso interno - sf05 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sh01.svg` | `svx/res/sh01.svg` | `N/A` | Recurso interno - sh01 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sh02.svg` | `svx/res/sh02.svg` | `N/A` | Recurso interno - sh02 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sh03.svg` | `svx/res/sh03.svg` | `N/A` | Recurso interno - sh03 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sh04.svg` | `svx/res/sh04.svg` | `N/A` | Recurso interno - sh04 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sh05.svg` | `svx/res/sh05.svg` | `N/A` | Recurso interno - sh05 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `shadow3d.svg` | `svx/res/shadow3d.svg` | `N/A` | Recurso interno - shadow3d | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `shadow_bottom_left_32.svg` | `svx/res/shadow_bottom_left_32.svg` | `N/A` | Recurso interno - shadow_bottom_left_32 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `shadow_bottom_right_32.svg` | `svx/res/shadow_bottom_right_32.svg` | `N/A` | Recurso interno - shadow_bottom_right_32 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `shadow_none_32.svg` | `svx/res/shadow_none_32.svg` | `N/A` | Recurso interno - shadow_none_32 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `shadow_top_left_32.svg` | `svx/res/shadow_top_left_32.svg` | `N/A` | Recurso interno - shadow_top_left_32 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `shadow_top_right_32.svg` | `svx/res/shadow_top_right_32.svg` | `N/A` | Recurso interno - shadow_top_right_32 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `shadowcursor.svg` | `cmd/32/shadowcursor.svg` | `N/A` | Recurso interno - shadowcursor | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `shadowed.svg` | `cmd/32/ko/shadowed.svg` | `N/A` | Recurso interno - shadowed | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `shadowed.svg` | `cmd/32/shadowed.svg` | `N/A` | Recurso interno - shadowed | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `shared_16.svg` | `desktop/res/shared_16.svg` | `N/A` | Recurso interno - shared_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sharedocument.svg` | `cmd/32/sharedocument.svg` | `N/A` | Recurso interno - sharedocument | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `shear.svg` | `cmd/32/shear.svg` | `N/A` | Recurso interno - shear | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `shell3d.svg` | `cmd/32/shell3d.svg` | `N/A` | Recurso interno - shell3d | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `shortcutkeysdialog.svg` | `cmd/32/shortcutkeysdialog.svg` | `N/A` | Recurso interno - shortcutkeysdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `show.svg` | `cmd/32/show.svg` | `N/A` | Recurso interno - show | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `show_whitespace.svg` | `vcl/res/show_whitespace.svg` | `N/A` | Recurso interno - show_whitespace | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `showannotations.svg` | `cmd/32/showannotations.svg` | `N/A` | Recurso interno - showannotations | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `showbookview.svg` | `cmd/32/showbookview.svg` | `N/A` | Recurso interno - showbookview | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `showcolumn.svg` | `cmd/32/showcolumn.svg` | `N/A` | Recurso interno - showcolumn | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `showdatanavigator.svg` | `cmd/32/showdatanavigator.svg` | `N/A` | Recurso interno - showdatanavigator | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `showdependents.svg` | `cmd/32/showdependents.svg` | `N/A` | Recurso interno - showdependents | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `showdetail.svg` | `cmd/32/showdetail.svg` | `N/A` | Recurso interno - showdetail | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `showerrors.svg` | `cmd/32/showerrors.svg` | `N/A` | Recurso interno - showerrors | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `showfmexplorer.svg` | `cmd/32/showfmexplorer.svg` | `N/A` | Recurso interno - showfmexplorer | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `showinvalid.svg` | `cmd/32/showinvalid.svg` | `N/A` | Recurso interno - showinvalid | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `showmultiplepages.svg` | `cmd/32/showmultiplepages.svg` | `N/A` | Recurso interno - showmultiplepages | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `shownote.svg` | `cmd/32/shownote.svg` | `N/A` | Recurso interno - shownote | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `showprecedents.svg` | `cmd/32/showprecedents.svg` | `N/A` | Recurso interno - showprecedents | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `showrow.svg` | `cmd/32/showrow.svg` | `N/A` | Recurso interno - showrow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `showsinglepage.svg` | `cmd/32/showsinglepage.svg` | `N/A` | Recurso interno - showsinglepage | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `showslide.svg` | `cmd/32/showslide.svg` | `N/A` | Recurso interno - showslide | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `showtoolbar.svg` | `cmd/32/showtoolbar.svg` | `N/A` | Recurso interno - showtoolbar | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `showtrackedchanges.svg` | `cmd/32/showtrackedchanges.svg` | `N/A` | Recurso interno - showtrackedchanges | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `showtwopages.svg` | `cmd/32/showtwopages.svg` | `N/A` | Recurso interno - showtwopages | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `showwhitespace.svg` | `cmd/32/showwhitespace.svg` | `N/A` | Recurso interno - showwhitespace | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `shrink.svg` | `cmd/32/ko/shrink.svg` | `N/A` | Recurso interno - shrink | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `shrink.svg` | `cmd/32/shrink.svg` | `N/A` | Recurso interno - shrink | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sidebar-a11y-large.svg` | `sfx2/res/symphony/sidebar-a11y-large.svg` | `N/A` | Recurso interno - sidebar-a11y-large | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sidebar.svg` | `cmd/32/sidebar.svg` | `N/A` | Recurso interno - sidebar | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `signature.svg` | `cmd/32/signature.svg` | `N/A` | Recurso interno - signature | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `signaturelinedialog.svg` | `cmd/32/signaturelinedialog.svg` | `N/A` | Recurso interno - signaturelinedialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `signet.svg` | `sfx2/res/signet.svg` | `N/A` | Recurso interno - signet | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `signet_11x16.svg` | `xmlsecurity/res/signet_11x16.svg` | `N/A` | Recurso interno - signet_11x16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `signpdf.svg` | `cmd/32/signpdf.svg` | `N/A` | Recurso interno - signpdf | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `slide_sorter_focus_border.svg` | `sd/res/slide_sorter_focus_border.svg` | `N/A` | Recurso interno - slide_sorter_focus_border | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `slide_sorter_hide_slide_overlay.svg` | `sd/res/slide_sorter_hide_slide_overlay.svg` | `N/A` | Recurso interno - slide_sorter_hide_slide_overlay | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `slide_sorter_insert_shadow.svg` | `sd/res/slide_sorter_insert_shadow.svg` | `N/A` | Recurso interno - slide_sorter_insert_shadow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `slide_sorter_shadow.svg` | `sd/res/slide_sorter_shadow.svg` | `N/A` | Recurso interno - slide_sorter_shadow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `slidechangewindow.svg` | `cmd/32/slidechangewindow.svg` | `N/A` | Recurso interno - slidechangewindow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `slidemasterpage.svg` | `cmd/32/slidemasterpage.svg` | `N/A` | Recurso interno - slidemasterpage | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `slidesetup.svg` | `cmd/32/slidesetup.svg` | `N/A` | Recurso interno - slidesetup | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `slideshowmenu_extralarge.svg` | `sd/res/slideshowmenu_extralarge.svg` | `N/A` | Recurso interno - slideshowmenu_extralarge | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `slideshowmenu_large.svg` | `sd/res/slideshowmenu_large.svg` | `N/A` | Recurso interno - slideshowmenu_large | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `slideshowmenu_small.svg` | `sd/res/slideshowmenu_small.svg` | `N/A` | Recurso interno - slideshowmenu_small | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `slidezoombutton_10.svg` | `svx/res/slidezoombutton_10.svg` | `N/A` | Recurso interno - slidezoombutton_10 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `slidezoomin_10.svg` | `svx/res/slidezoomin_10.svg` | `N/A` | Recurso interno - slidezoomin_10 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `slidezoomout_10.svg` | `svx/res/slidezoomout_10.svg` | `N/A` | Recurso interno - slidezoomout_10 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `smallcaps.svg` | `cmd/32/smallcaps.svg` | `N/A` | Recurso interno - smallcaps | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `smallestheight.svg` | `cmd/32/smallestheight.svg` | `N/A` | Recurso interno - smallestheight | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `smallestwidth.svg` | `cmd/32/smallestwidth.svg` | `N/A` | Recurso interno - smallestwidth | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `snapborder.svg` | `cmd/32/snapborder.svg` | `N/A` | Recurso interno - snapborder | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `snapframe.svg` | `cmd/32/snapframe.svg` | `N/A` | Recurso interno - snapframe | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `snappoints.svg` | `cmd/32/snappoints.svg` | `N/A` | Recurso interno - snappoints | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `solidcreate.svg` | `cmd/32/solidcreate.svg` | `N/A` | Recurso interno - solidcreate | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `soliline.svg` | `res/soliline.svg` | `N/A` | Recurso interno - soliline | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `solverdialog.svg` | `cmd/32/solverdialog.svg` | `N/A` | Recurso interno - solverdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sortascending.svg` | `cmd/32/ko/sortascending.svg` | `N/A` | Recurso interno - sortascending | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sortascending.svg` | `cmd/32/sortascending.svg` | `N/A` | Recurso interno - sortascending | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sortdescending.svg` | `cmd/32/ko/sortdescending.svg` | `N/A` | Recurso interno - sortdescending | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sortdescending.svg` | `cmd/32/sortdescending.svg` | `N/A` | Recurso interno - sortdescending | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sourcecharstyle.svg` | `cmd/32/sourcecharstyle.svg` | `N/A` | Recurso interno - sourcecharstyle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spacepara1.svg` | `cmd/32/spacepara1.svg` | `N/A` | Recurso interno - spacepara1 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spacepara15.svg` | `cmd/32/spacepara15.svg` | `N/A` | Recurso interno - spacepara15 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spacepara2.svg` | `cmd/32/spacepara2.svg` | `N/A` | Recurso interno - spacepara2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spacing.svg` | `cmd/32/spacing.svg` | `N/A` | Recurso interno - spacing | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spacing1.svg` | `svx/res/symphony/spacing1.svg` | `N/A` | Recurso interno - spacing1 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spacing2.svg` | `svx/res/symphony/spacing2.svg` | `N/A` | Recurso interno - spacing2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spacing_loose.svg` | `svx/res/symphony/spacing_loose.svg` | `N/A` | Recurso interno - spacing_loose | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spacing_loose_s.svg` | `svx/res/symphony/spacing_loose_s.svg` | `N/A` | Recurso interno - spacing_loose_s | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spacing_normal.svg` | `svx/res/symphony/spacing_normal.svg` | `N/A` | Recurso interno - spacing_normal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spacing_normal_s.svg` | `svx/res/symphony/spacing_normal_s.svg` | `N/A` | Recurso interno - spacing_normal_s | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spacing_tight.svg` | `svx/res/symphony/spacing_tight.svg` | `N/A` | Recurso interno - spacing_tight | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spacing_tight_s.svg` | `svx/res/symphony/spacing_tight_s.svg` | `N/A` | Recurso interno - spacing_tight_s | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spacing_very_loose.svg` | `svx/res/symphony/spacing_very_loose.svg` | `N/A` | Recurso interno - spacing_very_loose | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spacing_very_loose_s.svg` | `svx/res/symphony/spacing_very_loose_s.svg` | `N/A` | Recurso interno - spacing_very_loose_s | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spacing_very_tight.svg` | `svx/res/symphony/spacing_very_tight.svg` | `N/A` | Recurso interno - spacing_very_tight | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spacing_very_tight_s.svg` | `svx/res/symphony/spacing_very_tight_s.svg` | `N/A` | Recurso interno - spacing_very_tight_s | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spelling.svg` | `cmd/32/spelling.svg` | `N/A` | Recurso interno - spelling | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spellonline.svg` | `cmd/32/spellonline.svg` | `N/A` | Recurso interno - spellonline | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sphere.svg` | `cmd/32/sphere.svg` | `N/A` | Recurso interno - sphere | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sphere3d.svg` | `svx/res/sphere3d.svg` | `N/A` | Recurso interno - sphere3d | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinbutton.svg` | `cmd/32/spinbutton.svg` | `N/A` | Recurso interno - spinbutton | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-16-01.svg` | `vcl/res/spinner-16-01.svg` | `N/A` | Recurso interno - spinner-16-01 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-16-02.svg` | `vcl/res/spinner-16-02.svg` | `N/A` | Recurso interno - spinner-16-02 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-16-03.svg` | `vcl/res/spinner-16-03.svg` | `N/A` | Recurso interno - spinner-16-03 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-16-04.svg` | `vcl/res/spinner-16-04.svg` | `N/A` | Recurso interno - spinner-16-04 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-16-05.svg` | `vcl/res/spinner-16-05.svg` | `N/A` | Recurso interno - spinner-16-05 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-16-06.svg` | `vcl/res/spinner-16-06.svg` | `N/A` | Recurso interno - spinner-16-06 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-32-01.svg` | `vcl/res/spinner-32-01.svg` | `N/A` | Recurso interno - spinner-32-01 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-32-02.svg` | `vcl/res/spinner-32-02.svg` | `N/A` | Recurso interno - spinner-32-02 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-32-03.svg` | `vcl/res/spinner-32-03.svg` | `N/A` | Recurso interno - spinner-32-03 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-32-04.svg` | `vcl/res/spinner-32-04.svg` | `N/A` | Recurso interno - spinner-32-04 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-32-05.svg` | `vcl/res/spinner-32-05.svg` | `N/A` | Recurso interno - spinner-32-05 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-32-06.svg` | `vcl/res/spinner-32-06.svg` | `N/A` | Recurso interno - spinner-32-06 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-32-07.svg` | `vcl/res/spinner-32-07.svg` | `N/A` | Recurso interno - spinner-32-07 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-32-08.svg` | `vcl/res/spinner-32-08.svg` | `N/A` | Recurso interno - spinner-32-08 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-32-09.svg` | `vcl/res/spinner-32-09.svg` | `N/A` | Recurso interno - spinner-32-09 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-32-10.svg` | `vcl/res/spinner-32-10.svg` | `N/A` | Recurso interno - spinner-32-10 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-32-11.svg` | `vcl/res/spinner-32-11.svg` | `N/A` | Recurso interno - spinner-32-11 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-32-12.svg` | `vcl/res/spinner-32-12.svg` | `N/A` | Recurso interno - spinner-32-12 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-64-01.svg` | `vcl/res/spinner-64-01.svg` | `N/A` | Recurso interno - spinner-64-01 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-64-02.svg` | `vcl/res/spinner-64-02.svg` | `N/A` | Recurso interno - spinner-64-02 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-64-03.svg` | `vcl/res/spinner-64-03.svg` | `N/A` | Recurso interno - spinner-64-03 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-64-04.svg` | `vcl/res/spinner-64-04.svg` | `N/A` | Recurso interno - spinner-64-04 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-64-05.svg` | `vcl/res/spinner-64-05.svg` | `N/A` | Recurso interno - spinner-64-05 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-64-06.svg` | `vcl/res/spinner-64-06.svg` | `N/A` | Recurso interno - spinner-64-06 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-64-07.svg` | `vcl/res/spinner-64-07.svg` | `N/A` | Recurso interno - spinner-64-07 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-64-08.svg` | `vcl/res/spinner-64-08.svg` | `N/A` | Recurso interno - spinner-64-08 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-64-09.svg` | `vcl/res/spinner-64-09.svg` | `N/A` | Recurso interno - spinner-64-09 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-64-10.svg` | `vcl/res/spinner-64-10.svg` | `N/A` | Recurso interno - spinner-64-10 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-64-11.svg` | `vcl/res/spinner-64-11.svg` | `N/A` | Recurso interno - spinner-64-11 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `spinner-64-12.svg` | `vcl/res/spinner-64-12.svg` | `N/A` | Recurso interno - spinner-64-12 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `splharw.svg` | `vcl/res/splharw.svg` | `N/A` | Recurso interno - splharw | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `splhpin.svg` | `vcl/res/splhpin.svg` | `N/A` | Recurso interno - splhpin | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `splitcell.svg` | `cmd/32/splitcell.svg` | `N/A` | Recurso interno - splitcell | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `splittable.svg` | `cmd/32/splittable.svg` | `N/A` | Recurso interno - splittable | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `splitwindow.svg` | `cmd/32/splitwindow.svg` | `N/A` | Recurso interno - splitwindow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `splvarw.svg` | `vcl/res/splvarw.svg` | `N/A` | Recurso interno - splvarw | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `splvpin.svg` | `vcl/res/splvpin.svg` | `N/A` | Recurso interno - splvpin | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `square.svg` | `cmd/32/square.svg` | `N/A` | Recurso interno - square | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `square_rounded.svg` | `cmd/32/square_rounded.svg` | `N/A` | Recurso interno - square_rounded | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `square_rounded_unfilled.svg` | `cmd/32/square_rounded_unfilled.svg` | `N/A` | Recurso interno - square_rounded_unfilled | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `square_unfilled.svg` | `cmd/32/square_unfilled.svg` | `N/A` | Recurso interno - square_unfilled | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sr20012.svg` | `sw/res/sr20012.svg` | `N/A` | Recurso interno - sr20012 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sr20018.svg` | `sw/res/sr20018.svg` | `N/A` | Recurso interno - sr20018 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sr20019.svg` | `sw/res/sr20019.svg` | `N/A` | Recurso interno - sr20019 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `stackdirect3d_52x60.svg` | `chart2/res/stackdirect3d_52x60.svg` | `N/A` | Recurso interno - stackdirect3d_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `stackdirectboth_52x60.svg` | `chart2/res/stackdirectboth_52x60.svg` | `N/A` | Recurso interno - stackdirectboth_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `stackdirectlines_52x60.svg` | `chart2/res/stackdirectlines_52x60.svg` | `N/A` | Recurso interno - stackdirectlines_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `stackdirectpoints_52x60.svg` | `chart2/res/stackdirectpoints_52x60.svg` | `N/A` | Recurso interno - stackdirectpoints_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `stacksmooth3d_52x60.svg` | `chart2/res/stacksmooth3d_52x60.svg` | `N/A` | Recurso interno - stacksmooth3d_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `stacksmoothboth_52x60.svg` | `chart2/res/stacksmoothboth_52x60.svg` | `N/A` | Recurso interno - stacksmoothboth_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `stacksmoothlines_52x60.svg` | `chart2/res/stacksmoothlines_52x60.svg` | `N/A` | Recurso interno - stacksmoothlines_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `stackstepped3d_52x60.svg` | `chart2/res/stackstepped3d_52x60.svg` | `N/A` | Recurso interno - stackstepped3d_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `stacksteppedboth_52x60.svg` | `chart2/res/stacksteppedboth_52x60.svg` | `N/A` | Recurso interno - stacksteppedboth_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `stacksteppedlines_52x60.svg` | `chart2/res/stacksteppedlines_52x60.svg` | `N/A` | Recurso interno - stacksteppedlines_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `stacksteppedpoints_52x60.svg` | `chart2/res/stacksteppedpoints_52x60.svg` | `N/A` | Recurso interno - stacksteppedpoints_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `stackwindow.svg` | `cmd/32/stackwindow.svg` | `N/A` | Recurso interno - stackwindow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `standard-selection.svg` | `svx/res/standard-selection.svg` | `N/A` | Recurso interno - standard-selection | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `starshapes.bang.svg` | `cmd/32/starshapes.bang.svg` | `N/A` | Recurso interno - starshapes.bang | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `starshapes.concave-star6.svg` | `cmd/32/starshapes.concave-star6.svg` | `N/A` | Recurso interno - starshapes.concave-star6 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `starshapes.doorplate.svg` | `cmd/32/starshapes.doorplate.svg` | `N/A` | Recurso interno - starshapes.doorplate | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `starshapes.horizontal-scroll.svg` | `cmd/32/starshapes.horizontal-scroll.svg` | `N/A` | Recurso interno - starshapes.horizontal-scroll | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `starshapes.signet.svg` | `cmd/32/starshapes.signet.svg` | `N/A` | Recurso interno - starshapes.signet | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `starshapes.star12.svg` | `cmd/32/starshapes.star12.svg` | `N/A` | Recurso interno - starshapes.star12 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `starshapes.star24.svg` | `cmd/32/starshapes.star24.svg` | `N/A` | Recurso interno - starshapes.star24 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `starshapes.star4.svg` | `cmd/32/starshapes.star4.svg` | `N/A` | Recurso interno - starshapes.star4 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `starshapes.star5.svg` | `cmd/32/starshapes.star5.svg` | `N/A` | Recurso interno - starshapes.star5 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `starshapes.star6.svg` | `cmd/32/starshapes.star6.svg` | `N/A` | Recurso interno - starshapes.star6 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `starshapes.star8.svg` | `cmd/32/starshapes.star8.svg` | `N/A` | Recurso interno - starshapes.star8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `starshapes.svg` | `cmd/32/starshapes.svg` | `N/A` | Recurso interno - starshapes | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `starshapes.vertical-scroll.svg` | `cmd/32/starshapes.vertical-scroll.svg` | `N/A` | Recurso interno - starshapes.vertical-scroll | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `statisticsmenu.svg` | `cmd/32/statisticsmenu.svg` | `N/A` | Recurso interno - statisticsmenu | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `step_center_x_30.svg` | `chart2/res/step_center_x_30.svg` | `N/A` | Recurso interno - step_center_x_30 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `step_center_y_30.svg` | `chart2/res/step_center_y_30.svg` | `N/A` | Recurso interno - step_center_y_30 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `step_end_30.svg` | `chart2/res/step_end_30.svg` | `N/A` | Recurso interno - step_end_30 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `step_start_30.svg` | `chart2/res/step_start_30.svg` | `N/A` | Recurso interno - step_start_30 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `stock_52x60.svg` | `chart2/res/stock_52x60.svg` | `N/A` | Recurso interno - stock_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `stockblock_52x60.svg` | `chart2/res/stockblock_52x60.svg` | `N/A` | Recurso interno - stockblock_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `stockcolumns_52x60.svg` | `chart2/res/stockcolumns_52x60.svg` | `N/A` | Recurso interno - stockcolumns_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `stockcolumnsattach_52x60.svg` | `chart2/res/stockcolumnsattach_52x60.svg` | `N/A` | Recurso interno - stockcolumnsattach_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `strikeout.svg` | `cmd/32/ko/strikeout.svg` | `N/A` | Recurso interno - strikeout | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `strikeout.svg` | `cmd/32/strikeout.svg` | `N/A` | Recurso interno - strikeout | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `strongemphasischarstyle.svg` | `cmd/32/strongemphasischarstyle.svg` | `N/A` | Recurso interno - strongemphasischarstyle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `styleapply.svg` | `cmd/32/styleapply.svg` | `N/A` | Recurso interno - styleapply | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `stylenewbyexample.svg` | `cmd/32/ko/stylenewbyexample.svg` | `N/A` | Recurso interno - stylenewbyexample | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `stylenewbyexample.svg` | `cmd/32/stylenewbyexample.svg` | `N/A` | Recurso interno - stylenewbyexample | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `styleupdatebyexample.svg` | `cmd/32/ko/styleupdatebyexample.svg` | `N/A` | Recurso interno - styleupdatebyexample | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `styleupdatebyexample.svg` | `cmd/32/styleupdatebyexample.svg` | `N/A` | Recurso interno - styleupdatebyexample | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `subscript.svg` | `cmd/32/subscript.svg` | `N/A` | Recurso interno - subscript | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `substract.svg` | `cmd/32/substract.svg` | `N/A` | Recurso interno - substract | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `subtitleparastyle.svg` | `cmd/32/subtitleparastyle.svg` | `N/A` | Recurso interno - subtitleparastyle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `successbox.svg` | `vcl/res/successbox.svg` | `N/A` | Recurso interno - successbox | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `superscript.svg` | `cmd/32/superscript.svg` | `N/A` | Recurso interno - superscript | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `switchcontroldesignmode.svg` | `cmd/32/switchcontroldesignmode.svg` | `N/A` | Recurso interno - switchcontroldesignmode | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `switchxformsdesignmode.svg` | `cmd/32/switchxformsdesignmode.svg` | `N/A` | Recurso interno - switchxformsdesignmode | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `swsize.svg` | `vcl/res/swsize.svg` | `N/A` | Recurso interno - swsize | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sx03123.svg` | `res/sx03123.svg` | `N/A` | Recurso interno - sx03123 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sx03125.svg` | `res/sx03125.svg` | `N/A` | Recurso interno - sx03125 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sx03126.svg` | `res/sx03126.svg` | `N/A` | Recurso interno - sx03126 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sx03127.svg` | `res/sx03127.svg` | `N/A` | Recurso interno - sx03127 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sx03129.svg` | `res/sx03129.svg` | `N/A` | Recurso interno - sx03129 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sx03130.svg` | `res/sx03130.svg` | `N/A` | Recurso interno - sx03130 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sx03162.svg` | `res/sx03162.svg` | `N/A` | Recurso interno - sx03162 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sx03163.svg` | `res/sx03163.svg` | `N/A` | Recurso interno - sx03163 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sx03166.svg` | `res/sx03166.svg` | `N/A` | Recurso interno - sx03166 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sx03187.svg` | `res/sx03187.svg` | `N/A` | Recurso interno - sx03187 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sx03201.svg` | `res/sx03201.svg` | `N/A` | Recurso interno - sx03201 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sx03226.svg` | `res/sx03226.svg` | `N/A` | Recurso interno - sx03226 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sx10454.svg` | `reportdesign/res/sx10454.svg` | `N/A` | Recurso interno - sx10454 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sx10928.svg` | `reportdesign/res/sx10928.svg` | `N/A` | Recurso interno - sx10928 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sx10929.svg` | `reportdesign/res/sx10929.svg` | `N/A` | Recurso interno - sx10929 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sx12452.svg` | `reportdesign/res/sx12452.svg` | `N/A` | Recurso interno - sx12452 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sx12453.svg` | `reportdesign/res/sx12453.svg` | `N/A` | Recurso interno - sx12453 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sx12466.svg` | `reportdesign/res/sx12466.svg` | `N/A` | Recurso interno - sx12466 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sx12468.svg` | `reportdesign/res/sx12468.svg` | `N/A` | Recurso interno - sx12468 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sx12603.svg` | `reportdesign/res/sx12603.svg` | `N/A` | Recurso interno - sx12603 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sx16670.svg` | `res/sx16670.svg` | `N/A` | Recurso interno - sx16670 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sx18013.svg` | `res/sx18013.svg` | `N/A` | Recurso interno - sx18013 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `sx18027.svg` | `res/sx18027.svg` | `N/A` | Recurso interno - sx18027 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `symbolshapes.brace-pair.svg` | `cmd/32/symbolshapes.brace-pair.svg` | `N/A` | Recurso interno - symbolshapes.brace-pair | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `symbolshapes.bracket-pair.svg` | `cmd/32/symbolshapes.bracket-pair.svg` | `N/A` | Recurso interno - symbolshapes.bracket-pair | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `symbolshapes.cloud.svg` | `cmd/32/symbolshapes.cloud.svg` | `N/A` | Recurso interno - symbolshapes.cloud | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `symbolshapes.diamond-bevel.svg` | `cmd/32/symbolshapes.diamond-bevel.svg` | `N/A` | Recurso interno - symbolshapes.diamond-bevel | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `symbolshapes.flower.svg` | `cmd/32/symbolshapes.flower.svg` | `N/A` | Recurso interno - symbolshapes.flower | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `symbolshapes.forbidden.svg` | `cmd/32/symbolshapes.forbidden.svg` | `N/A` | Recurso interno - symbolshapes.forbidden | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `symbolshapes.heart.svg` | `cmd/32/symbolshapes.heart.svg` | `N/A` | Recurso interno - symbolshapes.heart | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `symbolshapes.left-brace.svg` | `cmd/32/symbolshapes.left-brace.svg` | `N/A` | Recurso interno - symbolshapes.left-brace | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `symbolshapes.left-bracket.svg` | `cmd/32/symbolshapes.left-bracket.svg` | `N/A` | Recurso interno - symbolshapes.left-bracket | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `symbolshapes.lightning.svg` | `cmd/32/symbolshapes.lightning.svg` | `N/A` | Recurso interno - symbolshapes.lightning | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `symbolshapes.moon.svg` | `cmd/32/symbolshapes.moon.svg` | `N/A` | Recurso interno - symbolshapes.moon | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `symbolshapes.octagon-bevel.svg` | `cmd/32/symbolshapes.octagon-bevel.svg` | `N/A` | Recurso interno - symbolshapes.octagon-bevel | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `symbolshapes.puzzle.svg` | `cmd/32/symbolshapes.puzzle.svg` | `N/A` | Recurso interno - symbolshapes.puzzle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `symbolshapes.quad-bevel.svg` | `cmd/32/symbolshapes.quad-bevel.svg` | `N/A` | Recurso interno - symbolshapes.quad-bevel | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `symbolshapes.right-brace.svg` | `cmd/32/symbolshapes.right-brace.svg` | `N/A` | Recurso interno - symbolshapes.right-brace | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `symbolshapes.right-bracket.svg` | `cmd/32/symbolshapes.right-bracket.svg` | `N/A` | Recurso interno - symbolshapes.right-bracket | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `symbolshapes.sun.svg` | `cmd/32/symbolshapes.sun.svg` | `N/A` | Recurso interno - symbolshapes.sun | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `symbolshapes.svg` | `cmd/32/symbolshapes.svg` | `N/A` | Recurso interno - symbolshapes | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `tab_select_e.svg` | `vcl/res/tab_select_e.svg` | `N/A` | Recurso interno - tab_select_e | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `tab_select_s.svg` | `vcl/res/tab_select_s.svg` | `N/A` | Recurso interno - tab_select_s | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `tab_select_se.svg` | `vcl/res/tab_select_se.svg` | `N/A` | Recurso interno - tab_select_se | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `tab_select_sw.svg` | `vcl/res/tab_select_sw.svg` | `N/A` | Recurso interno - tab_select_sw | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `tab_select_w.svg` | `vcl/res/tab_select_w.svg` | `N/A` | Recurso interno - tab_select_w | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `tabdialog.svg` | `cmd/32/tabdialog.svg` | `N/A` | Recurso interno - tabdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `table.svg` | `sd/res/table.svg` | `N/A` | Recurso interno - table | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `tabledeselectall.svg` | `cmd/32/tabledeselectall.svg` | `N/A` | Recurso interno - tabledeselectall | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `tabledesign.svg` | `cmd/32/tabledesign.svg` | `N/A` | Recurso interno - tabledesign | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `tabledialog.svg` | `cmd/32/tabledialog.svg` | `N/A` | Recurso interno - tabledialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `tablemodefix.svg` | `cmd/32/tablemodefix.svg` | `N/A` | Recurso interno - tablemodefix | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `tablemodefixprop.svg` | `cmd/32/tablemodefixprop.svg` | `N/A` | Recurso interno - tablemodefixprop | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `tablemodevariable.svg` | `cmd/32/tablemodevariable.svg` | `N/A` | Recurso interno - tablemodevariable | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `tablenumberformatdialog.svg` | `cmd/32/tablenumberformatdialog.svg` | `N/A` | Recurso interno - tablenumberformatdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `tableselectall.svg` | `cmd/32/tableselectall.svg` | `N/A` | Recurso interno - tableselectall | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `target.svg` | `res/target.svg` | `N/A` | Recurso interno - target | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `tb01.svg` | `res/tb01.svg` | `N/A` | Recurso interno - tb01 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `tb02.svg` | `res/tb02.svg` | `N/A` | Recurso interno - tb02 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `tb03.svg` | `res/tb03.svg` | `N/A` | Recurso interno - tb03 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `tb04.svg` | `res/tb04.svg` | `N/A` | Recurso interno - tb04 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `tb05.svg` | `res/tb05.svg` | `N/A` | Recurso interno - tb05 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `templatemanager.svg` | `cmd/32/templatemanager.svg` | `N/A` | Recurso interno - templatemanager | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `templatestar.svg` | `res/templatestar.svg` | `N/A` | Recurso interno - templatestar | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `testmode.svg` | `cmd/32/testmode.svg` | `N/A` | Recurso interno - testmode | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `text.svg` | `cmd/32/ko/text.svg` | `N/A` | Recurso interno - text | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `text.svg` | `cmd/32/text.svg` | `N/A` | Recurso interno - text | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `text_marquee.svg` | `cmd/32/ko/text_marquee.svg` | `N/A` | Recurso interno - text_marquee | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `text_marquee.svg` | `cmd/32/text_marquee.svg` | `N/A` | Recurso interno - text_marquee | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `text_vertical.svg` | `vcl/res/text_vertical.svg` | `N/A` | Recurso interno - text_vertical | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `textbodyparastyle.svg` | `cmd/32/textbodyparastyle.svg` | `N/A` | Recurso interno - textbodyparastyle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `textdirectionlefttoright.svg` | `cmd/32/ko/textdirectionlefttoright.svg` | `N/A` | Recurso interno - textdirectionlefttoright | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `textdirectionlefttoright.svg` | `cmd/32/textdirectionlefttoright.svg` | `N/A` | Recurso interno - textdirectionlefttoright | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `textdirectiontoptobottom.svg` | `cmd/32/ko/textdirectiontoptobottom.svg` | `N/A` | Recurso interno - textdirectiontoptobottom | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `textdirectiontoptobottom.svg` | `cmd/32/textdirectiontoptobottom.svg` | `N/A` | Recurso interno - textdirectiontoptobottom | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `texttocolumns.svg` | `cmd/32/texttocolumns.svg` | `N/A` | Recurso interno - texttocolumns | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `thesaurus.svg` | `cmd/32/thesaurus.svg` | `N/A` | Recurso interno - thesaurus | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `timefield.svg` | `cmd/32/timefield.svg` | `N/A` | Recurso interno - timefield | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `tip.svg` | `help/tip.svg` | `N/A` | Recurso interno - tip | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `tip.svg` | `res/helpimg/tip.svg` | `N/A` | Recurso interno - tip | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `tip_small.svg` | `help/tip_small.svg` | `N/A` | Recurso interno - tip_small | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `tipoftheday.svg` | `res/tipoftheday.svg` | `N/A` | Recurso interno - tipoftheday | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `tipoftheday_c.svg` | `res/tipoftheday_c.svg` | `N/A` | Recurso interno - tipoftheday_c | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `tipoftheday_d.svg` | `res/tipoftheday_d.svg` | `N/A` | Recurso interno - tipoftheday_d | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `tipoftheday_i.svg` | `res/tipoftheday_i.svg` | `N/A` | Recurso interno - tipoftheday_i | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `tipoftheday_w.svg` | `res/tipoftheday_w.svg` | `N/A` | Recurso interno - tipoftheday_w | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `titlepagedialog.svg` | `cmd/32/titlepagedialog.svg` | `N/A` | Recurso interno - titlepagedialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `titleparastyle.svg` | `cmd/32/titleparastyle.svg` | `N/A` | Recurso interno - titleparastyle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `toggleanchortype.svg` | `cmd/32/toggleanchortype.svg` | `N/A` | Recurso interno - toggleanchortype | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `toggleaxistitle.svg` | `cmd/32/toggleaxistitle.svg` | `N/A` | Recurso interno - toggleaxistitle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `togglebreakpoint.svg` | `cmd/32/togglebreakpoint.svg` | `N/A` | Recurso interno - togglebreakpoint | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `toggleformula.svg` | `cmd/32/toggleformula.svg` | `N/A` | Recurso interno - toggleformula | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `togglegridhorizontal.svg` | `cmd/32/togglegridhorizontal.svg` | `N/A` | Recurso interno - togglegridhorizontal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `togglegridvertical.svg` | `cmd/32/togglegridvertical.svg` | `N/A` | Recurso interno - togglegridvertical | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `togglelegend.svg` | `cmd/32/togglelegend.svg` | `N/A` | Recurso interno - togglelegend | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `togglemergecells.svg` | `cmd/32/togglemergecells.svg` | `N/A` | Recurso interno - togglemergecells | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `toggleobjectbeziermode.svg` | `cmd/32/toggleobjectbeziermode.svg` | `N/A` | Recurso interno - toggleobjectbeziermode | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `toggleobjectrotatemode.svg` | `cmd/32/toggleobjectrotatemode.svg` | `N/A` | Recurso interno - toggleobjectrotatemode | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `togglesheetgrid.svg` | `cmd/32/togglesheetgrid.svg` | `N/A` | Recurso interno - togglesheetgrid | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `toggletabbarvisibility.svg` | `cmd/32/toggletabbarvisibility.svg` | `N/A` | Recurso interno - toggletabbarvisibility | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `toggletitle.svg` | `cmd/32/toggletitle.svg` | `N/A` | Recurso interno - toggletitle | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `toolbarmode.svg` | `cmd/32/toolbarmode.svg` | `N/A` | Recurso interno - toolbarmode | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `toolprotectiondocument.svg` | `cmd/32/toolprotectiondocument.svg` | `N/A` | Recurso interno - toolprotectiondocument | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `topdown.svg` | `sc/res/topdown.svg` | `N/A` | Recurso interno - topdown | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `torus.svg` | `cmd/32/torus.svg` | `N/A` | Recurso interno - torus | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `trackchanges.svg` | `cmd/32/trackchanges.svg` | `N/A` | Recurso interno - trackchanges | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `trackchangesbar.svg` | `cmd/32/trackchangesbar.svg` | `N/A` | Recurso interno - trackchangesbar | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transformdialog.svg` | `cmd/32/transformdialog.svg` | `N/A` | Recurso interno - transformdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-box.svg` | `sd/cmd/transition-box.svg` | `N/A` | Recurso interno - transition-box | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-checkerboard.svg` | `sd/cmd/transition-checkerboard.svg` | `N/A` | Recurso interno - transition-checkerboard | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-comb.svg` | `sd/cmd/transition-comb.svg` | `N/A` | Recurso interno - transition-comb | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-cover.svg` | `sd/cmd/transition-cover.svg` | `N/A` | Recurso interno - transition-cover | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-cube-turning.svg` | `sd/cmd/transition-cube-turning.svg` | `N/A` | Recurso interno - transition-cube-turning | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-cut.svg` | `sd/cmd/transition-cut.svg` | `N/A` | Recurso interno - transition-cut | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-diagonal-squares.svg` | `sd/cmd/transition-diagonal-squares.svg` | `N/A` | Recurso interno - transition-diagonal-squares | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-dissolve.svg` | `sd/cmd/transition-dissolve.svg` | `N/A` | Recurso interno - transition-dissolve | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-fade.svg` | `sd/cmd/transition-fade.svg` | `N/A` | Recurso interno - transition-fade | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-fall.svg` | `sd/cmd/transition-fall.svg` | `N/A` | Recurso interno - transition-fall | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-finedissolve.svg` | `sd/cmd/transition-finedissolve.svg` | `N/A` | Recurso interno - transition-finedissolve | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-glitter.svg` | `sd/cmd/transition-glitter.svg` | `N/A` | Recurso interno - transition-glitter | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-honeycomb.svg` | `sd/cmd/transition-honeycomb.svg` | `N/A` | Recurso interno - transition-honeycomb | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-iris.svg` | `sd/cmd/transition-iris.svg` | `N/A` | Recurso interno - transition-iris | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-newsflash.svg` | `sd/cmd/transition-newsflash.svg` | `N/A` | Recurso interno - transition-newsflash | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-none.svg` | `sd/cmd/transition-none.svg` | `N/A` | Recurso interno - transition-none | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-push.svg` | `sd/cmd/transition-push.svg` | `N/A` | Recurso interno - transition-push | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-random-bars.svg` | `sd/cmd/transition-random-bars.svg` | `N/A` | Recurso interno - transition-random-bars | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-random.svg` | `sd/cmd/transition-random.svg` | `N/A` | Recurso interno - transition-random | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-revolving-circles.svg` | `sd/cmd/transition-revolving-circles.svg` | `N/A` | Recurso interno - transition-revolving-circles | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-ripple.svg` | `sd/cmd/transition-ripple.svg` | `N/A` | Recurso interno - transition-ripple | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-rochade.svg` | `sd/cmd/transition-rochade.svg` | `N/A` | Recurso interno - transition-rochade | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-shape.svg` | `sd/cmd/transition-shape.svg` | `N/A` | Recurso interno - transition-shape | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-split.svg` | `sd/cmd/transition-split.svg` | `N/A` | Recurso interno - transition-split | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-static.svg` | `sd/cmd/transition-static.svg` | `N/A` | Recurso interno - transition-static | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-tile-flip.svg` | `sd/cmd/transition-tile-flip.svg` | `N/A` | Recurso interno - transition-tile-flip | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-turn-around.svg` | `sd/cmd/transition-turn-around.svg` | `N/A` | Recurso interno - transition-turn-around | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-turn-down.svg` | `sd/cmd/transition-turn-down.svg` | `N/A` | Recurso interno - transition-turn-down | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-turning-helix.svg` | `sd/cmd/transition-turning-helix.svg` | `N/A` | Recurso interno - transition-turning-helix | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-uncover.svg` | `sd/cmd/transition-uncover.svg` | `N/A` | Recurso interno - transition-uncover | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-venetian-blinds-3d.svg` | `sd/cmd/transition-venetian-blinds-3d.svg` | `N/A` | Recurso interno - transition-venetian-blinds-3d | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-venetian-blinds.svg` | `sd/cmd/transition-venetian-blinds.svg` | `N/A` | Recurso interno - transition-venetian-blinds | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-vortex.svg` | `sd/cmd/transition-vortex.svg` | `N/A` | Recurso interno - transition-vortex | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-wedge.svg` | `sd/cmd/transition-wedge.svg` | `N/A` | Recurso interno - transition-wedge | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-wheel.svg` | `sd/cmd/transition-wheel.svg` | `N/A` | Recurso interno - transition-wheel | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `transition-wipe.svg` | `sd/cmd/transition-wipe.svg` | `N/A` | Recurso interno - transition-wipe | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `triangle_down.svg` | `svtools/res/triangle_down.svg` | `N/A` | Recurso interno - triangle_down | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `triangle_right.svg` | `svtools/res/triangle_right.svg` | `N/A` | Recurso interno - triangle_right | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `twopages.svg` | `sw/res/twopages.svg` | `N/A` | Recurso interno - twopages | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `twopages_a.svg` | `sw/res/twopages_a.svg` | `N/A` | Recurso interno - twopages_a | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `typearea_16.svg` | `chart2/res/typearea_16.svg` | `N/A` | Recurso interno - typearea_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `typebar_16.svg` | `chart2/res/typebar_16.svg` | `N/A` | Recurso interno - typebar_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `typebubble_16.svg` | `chart2/res/typebubble_16.svg` | `N/A` | Recurso interno - typebubble_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `typecolumn_16.svg` | `chart2/res/typecolumn_16.svg` | `N/A` | Recurso interno - typecolumn_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `typecolumnline_16.svg` | `chart2/res/typecolumnline_16.svg` | `N/A` | Recurso interno - typecolumnline_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `typecorrelationcircle_16.svg` | `chart2/res/typecorrelationcircle_16.svg` | `N/A` | Recurso interno - typecorrelationcircle_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `typefunnel_16.svg` | `chart2/res/typefunnel_16.svg` | `N/A` | Recurso interno - typefunnel_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `typenet_16.svg` | `chart2/res/typenet_16.svg` | `N/A` | Recurso interno - typenet_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `typeofpie_16.svg` | `chart2/res/typeofpie_16.svg` | `N/A` | Recurso interno - typeofpie_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `typepie_16.svg` | `chart2/res/typepie_16.svg` | `N/A` | Recurso interno - typepie_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `typepointline_16.svg` | `chart2/res/typepointline_16.svg` | `N/A` | Recurso interno - typepointline_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `typestock_16.svg` | `chart2/res/typestock_16.svg` | `N/A` | Recurso interno - typestock_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `typexy_16.svg` | `chart2/res/typexy_16.svg` | `N/A` | Recurso interno - typexy_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `un21201.svg` | `starmath/res/un21201.svg` | `N/A` | Recurso interno - un21201 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `un21202.svg` | `starmath/res/un21202.svg` | `N/A` | Recurso interno - un21202 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `un21203.svg` | `starmath/res/un21203.svg` | `N/A` | Recurso interno - un21203 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `un21204.svg` | `starmath/res/un21204.svg` | `N/A` | Recurso interno - un21204 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `un21205.svg` | `starmath/res/un21205.svg` | `N/A` | Recurso interno - un21205 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `un21206.svg` | `starmath/res/un21206.svg` | `N/A` | Recurso interno - un21206 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `un21207.svg` | `starmath/res/un21207.svg` | `N/A` | Recurso interno - un21207 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `un21208.svg` | `starmath/res/un21208.svg` | `N/A` | Recurso interno - un21208 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `un21209.svg` | `starmath/res/un21209.svg` | `N/A` | Recurso interno - un21209 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `un21210.svg` | `starmath/res/un21210.svg` | `N/A` | Recurso interno - un21210 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `un21211.svg` | `starmath/res/un21211.svg` | `N/A` | Recurso interno - un21211 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `un21212.svg` | `starmath/res/un21212.svg` | `N/A` | Recurso interno - un21212 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `un21213.svg` | `starmath/res/un21213.svg` | `N/A` | Recurso interno - un21213 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `un21214.svg` | `starmath/res/un21214.svg` | `N/A` | Recurso interno - un21214 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `un21215.svg` | `starmath/res/un21215.svg` | `N/A` | Recurso interno - un21215 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `un21221.svg` | `starmath/res/un21221.svg` | `N/A` | Recurso interno - un21221 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `underline.svg` | `cmd/32/es/underline.svg` | `N/A` | Recurso interno - underline | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `underline.svg` | `cmd/32/hu/underline.svg` | `N/A` | Recurso interno - underline | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `underline.svg` | `cmd/32/km/underline.svg` | `N/A` | Recurso interno - underline | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `underline.svg` | `cmd/32/ko/underline.svg` | `N/A` | Recurso interno - underline | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `underline.svg` | `cmd/32/nl/underline.svg` | `N/A` | Recurso interno - underline | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `underline.svg` | `cmd/32/pl/underline.svg` | `N/A` | Recurso interno - underline | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `underline.svg` | `cmd/32/ru/underline.svg` | `N/A` | Recurso interno - underline | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `underline.svg` | `cmd/32/underline.svg` | `N/A` | Recurso interno - underline | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `underlinedouble.svg` | `cmd/32/es/underlinedouble.svg` | `N/A` | Recurso interno - underlinedouble | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `underlinedouble.svg` | `cmd/32/hu/underlinedouble.svg` | `N/A` | Recurso interno - underlinedouble | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `underlinedouble.svg` | `cmd/32/km/underlinedouble.svg` | `N/A` | Recurso interno - underlinedouble | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `underlinedouble.svg` | `cmd/32/ko/underlinedouble.svg` | `N/A` | Recurso interno - underlinedouble | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `underlinedouble.svg` | `cmd/32/nl/underlinedouble.svg` | `N/A` | Recurso interno - underlinedouble | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `underlinedouble.svg` | `cmd/32/pl/underlinedouble.svg` | `N/A` | Recurso interno - underlinedouble | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `underlinedouble.svg` | `cmd/32/ru/underlinedouble.svg` | `N/A` | Recurso interno - underlinedouble | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `underlinedouble.svg` | `cmd/32/underlinedouble.svg` | `N/A` | Recurso interno - underlinedouble | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `undo.svg` | `cmd/32/undo.svg` | `N/A` | Recurso interno - undo | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `ungroup.svg` | `cmd/32/ungroup.svg` | `N/A` | Recurso interno - ungroup | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `unhainframes.svg` | `cmd/32/unhainframes.svg` | `N/A` | Recurso interno - unhainframes | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `unlocked.svg` | `res/unlocked.svg` | `N/A` | Recurso interno - unlocked | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `unsetcellsreadonly.svg` | `cmd/32/unsetcellsreadonly.svg` | `N/A` | Recurso interno - unsetcellsreadonly | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `up_large.svg` | `svtools/res/up_large.svg` | `N/A` | Recurso interno - up_large | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `up_small.svg` | `svtools/res/up_small.svg` | `N/A` | Recurso interno - up_small | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `updatecurindex.svg` | `cmd/32/updatecurindex.svg` | `N/A` | Recurso interno - updatecurindex | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `upsearch.svg` | `cmd/32/upsearch.svg` | `N/A` | Recurso interno - upsearch | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `urlbutton.svg` | `cmd/32/urlbutton.svg` | `N/A` | Recurso interno - urlbutton | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `v_shear.svg` | `vcl/res/v_shear.svg` | `N/A` | Recurso interno - v_shear | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `validation.svg` | `cmd/32/validation.svg` | `N/A` | Recurso interno - validation | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `valueaxisdirect3d_52x60.svg` | `chart2/res/valueaxisdirect3d_52x60.svg` | `N/A` | Recurso interno - valueaxisdirect3d_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `valueaxisdirectboth_52x60.svg` | `chart2/res/valueaxisdirectboth_52x60.svg` | `N/A` | Recurso interno - valueaxisdirectboth_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `valueaxisdirectlines_52x60.svg` | `chart2/res/valueaxisdirectlines_52x60.svg` | `N/A` | Recurso interno - valueaxisdirectlines_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `valueaxisdirectpoints_52x60.svg` | `chart2/res/valueaxisdirectpoints_52x60.svg` | `N/A` | Recurso interno - valueaxisdirectpoints_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `valueaxissmooth3d_52x60.svg` | `chart2/res/valueaxissmooth3d_52x60.svg` | `N/A` | Recurso interno - valueaxissmooth3d_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `valueaxissmoothboth_52x60.svg` | `chart2/res/valueaxissmoothboth_52x60.svg` | `N/A` | Recurso interno - valueaxissmoothboth_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `valueaxissmoothlines_52x60.svg` | `chart2/res/valueaxissmoothlines_52x60.svg` | `N/A` | Recurso interno - valueaxissmoothlines_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `valueaxisstepped3d_52x60.svg` | `chart2/res/valueaxisstepped3d_52x60.svg` | `N/A` | Recurso interno - valueaxisstepped3d_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `valueaxissteppedboth_52x60.svg` | `chart2/res/valueaxissteppedboth_52x60.svg` | `N/A` | Recurso interno - valueaxissteppedboth_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `valueaxissteppedlines_52x60.svg` | `chart2/res/valueaxissteppedlines_52x60.svg` | `N/A` | Recurso interno - valueaxissteppedlines_52x60 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `vendor01.svg` | `sfx2/res/vendor01.svg` | `N/A` | Recurso interno - vendor01 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `versiondialog.svg` | `cmd/32/versiondialog.svg` | `N/A` | Recurso interno - versiondialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `versionwarning.svg` | `res/versionwarning.svg` | `N/A` | Recurso interno - versionwarning | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `verticalcaption.svg` | `cmd/32/verticalcaption.svg` | `N/A` | Recurso interno - verticalcaption | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `verticaltext.svg` | `cmd/32/ko/verticaltext.svg` | `N/A` | Recurso interno - verticaltext | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `verticaltext.svg` | `cmd/32/verticaltext.svg` | `N/A` | Recurso interno - verticaltext | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `verticaltextfittosizetool.svg` | `cmd/32/verticaltextfittosizetool.svg` | `N/A` | Recurso interno - verticaltextfittosizetool | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `vfixedline.svg` | `cmd/32/vfixedline.svg` | `N/A` | Recurso interno - vfixedline | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `viewdatasourcebrowser.svg` | `cmd/32/viewdatasourcebrowser.svg` | `N/A` | Recurso interno - viewdatasourcebrowser | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `viewformasgrid.svg` | `cmd/32/viewformasgrid.svg` | `N/A` | Recurso interno - viewformasgrid | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `viewrowcolumnheaders.svg` | `cmd/32/viewrowcolumnheaders.svg` | `N/A` | Recurso interno - viewrowcolumnheaders | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `viewvaluehighlighting.svg` | `cmd/32/viewvaluehighlighting.svg` | `N/A` | Recurso interno - viewvaluehighlighting | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `vruler.svg` | `cmd/32/vruler.svg` | `N/A` | Recurso interno - vruler | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `wait.svg` | `vcl/res/wait.svg` | `N/A` | Recurso interno - wait | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `warning.svg` | `help/warning.svg` | `N/A` | Recurso interno - warning | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `warning.svg` | `res/helpimg/warning.svg` | `N/A` | Recurso interno - warning | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `warning.svg` | `vcl/res/warning.svg` | `N/A` | Recurso interno - warning | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `warning_small.svg` | `help/warning_small.svg` | `N/A` | Recurso interno - warning_small | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `warningbox.svg` | `vcl/res/warningbox.svg` | `N/A` | Recurso interno - warningbox | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `watchwindow.svg` | `cmd/32/watchwindow.svg` | `N/A` | Recurso interno - watchwindow | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `watermark.svg` | `cmd/32/watermark.svg` | `N/A` | Recurso interno - watermark | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `wheelh.svg` | `vcl/res/wheelh.svg` | `N/A` | Recurso interno - wheelh | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `wheelv.svg` | `vcl/res/wheelv.svg` | `N/A` | Recurso interno - wheelv | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `wheelvh.svg` | `vcl/res/wheelvh.svg` | `N/A` | Recurso interno - wheelvh | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `width1.svg` | `svx/res/symphony/width1.svg` | `N/A` | Recurso interno - width1 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `width2.svg` | `svx/res/symphony/width2.svg` | `N/A` | Recurso interno - width2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `width3.svg` | `svx/res/symphony/width3.svg` | `N/A` | Recurso interno - width3 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `width4.svg` | `svx/res/symphony/width4.svg` | `N/A` | Recurso interno - width4 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `width5.svg` | `svx/res/symphony/width5.svg` | `N/A` | Recurso interno - width5 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `width6.svg` | `svx/res/symphony/width6.svg` | `N/A` | Recurso interno - width6 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `width7.svg` | `svx/res/symphony/width7.svg` | `N/A` | Recurso interno - width7 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `width8.svg` | `svx/res/symphony/width8.svg` | `N/A` | Recurso interno - width8 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `window3d.svg` | `cmd/32/window3d.svg` | `N/A` | Recurso interno - window3d | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `window_nesize.svg` | `vcl/res/window_nesize.svg` | `N/A` | Recurso interno - window_nesize | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `window_nwsize.svg` | `vcl/res/window_nwsize.svg` | `N/A` | Recurso interno - window_nwsize | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `window_sesize.svg` | `vcl/res/window_sesize.svg` | `N/A` | Recurso interno - window_sesize | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `window_swsize.svg` | `vcl/res/window_swsize.svg` | `N/A` | Recurso interno - window_swsize | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `wireframe_16.svg` | `svx/res/wireframe_16.svg` | `N/A` | Recurso interno - wireframe_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `wordcountdialog.svg` | `cmd/32/wordcountdialog.svg` | `N/A` | Recurso interno - wordcountdialog | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `wr01.svg` | `sw/res/wr01.svg` | `N/A` | Recurso interno - wr01 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `wr010.svg` | `sw/res/wr010.svg` | `N/A` | Recurso interno - wr010 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `wr011.svg` | `sw/res/wr011.svg` | `N/A` | Recurso interno - wr011 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `wr02.svg` | `sw/res/wr02.svg` | `N/A` | Recurso interno - wr02 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `wr03.svg` | `sw/res/wr03.svg` | `N/A` | Recurso interno - wr03 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `wr04.svg` | `sw/res/wr04.svg` | `N/A` | Recurso interno - wr04 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `wr05.svg` | `sw/res/wr05.svg` | `N/A` | Recurso interno - wr05 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `wr06.svg` | `sw/res/wr06.svg` | `N/A` | Recurso interno - wr06 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `wr07.svg` | `sw/res/wr07.svg` | `N/A` | Recurso interno - wr07 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `wr08.svg` | `sw/res/wr08.svg` | `N/A` | Recurso interno - wr08 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `wr09.svg` | `sw/res/wr09.svg` | `N/A` | Recurso interno - wr09 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `wrapcontour.svg` | `cmd/32/wrapcontour.svg` | `N/A` | Recurso interno - wrapcontour | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `wrapideal.svg` | `cmd/32/wrapideal.svg` | `N/A` | Recurso interno - wrapideal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `wrapleft.svg` | `cmd/32/wrapleft.svg` | `N/A` | Recurso interno - wrapleft | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `wrapoff.svg` | `cmd/32/wrapoff.svg` | `N/A` | Recurso interno - wrapoff | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `wrapon.svg` | `cmd/32/wrapon.svg` | `N/A` | Recurso interno - wrapon | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `wrapright.svg` | `cmd/32/wrapright.svg` | `N/A` | Recurso interno - wrapright | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `wraptext.svg` | `cmd/32/wraptext.svg` | `N/A` | Recurso interno - wraptext | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `wrapthrough.svg` | `cmd/32/wrapthrough.svg` | `N/A` | Recurso interno - wrapthrough | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `writer128.svg` | `res/writer128.svg` | `N/A` | Recurso interno - writer128 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `writer32.svg` | `res/writer32.svg` | `N/A` | Recurso interno - writer32 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `xlinecolor.svg` | `cmd/32/xlinecolor.svg` | `N/A` | Recurso interno - xlinecolor | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `xml_16.svg` | `res/xml_16.svg` | `N/A` | Recurso interno - xml_16 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `xml_attribute.svg` | `sc/res/xml_attribute.svg` | `N/A` | Recurso interno - xml_attribute | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `xml_element.svg` | `sc/res/xml_element.svg` | `N/A` | Recurso interno - xml_element | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `xml_element_repeat.svg` | `sc/res/xml_element_repeat.svg` | `N/A` | Recurso interno - xml_element_repeat | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `zetlhor2.svg` | `svx/res/zetlhor2.svg` | `N/A` | Recurso interno - zetlhor2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `zetlver2.svg` | `svx/res/zetlver2.svg` | `N/A` | Recurso interno - zetlver2 | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `zoom.svg` | `cmd/32/zoom.svg` | `N/A` | Recurso interno - zoom | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `zoom100percent.svg` | `cmd/32/zoom100percent.svg` | `N/A` | Recurso interno - zoom100percent | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `zoom100percent.svg` | `cmd/zoom100percent.svg` | `N/A` | Recurso interno - zoom100percent | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `zoom_page_statusbar.svg` | `svx/res/zoom_page_statusbar.svg` | `N/A` | Recurso interno - zoom_page_statusbar | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `zoomin.svg` | `cmd/32/zoomin.svg` | `N/A` | Recurso interno - zoomin | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `zoommode.svg` | `cmd/32/zoommode.svg` | `N/A` | Recurso interno - zoommode | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `zoomnext.svg` | `cmd/32/zoomnext.svg` | `N/A` | Recurso interno - zoomnext | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `zoomobjects.svg` | `cmd/32/zoomobjects.svg` | `N/A` | Recurso interno - zoomobjects | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `zoomoptimal.svg` | `cmd/32/zoomoptimal.svg` | `N/A` | Recurso interno - zoomoptimal | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `zoomout.svg` | `cmd/32/zoomout.svg` | `N/A` | Recurso interno - zoomout | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `zoompage.svg` | `cmd/32/zoompage.svg` | `N/A` | Recurso interno - zoompage | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `zoompagewidth.svg` | `cmd/32/zoompagewidth.svg` | `N/A` | Recurso interno - zoompagewidth | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `zoompanning.svg` | `cmd/32/zoompanning.svg` | `N/A` | Recurso interno - zoompanning | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
+| `zoomprevious.svg` | `cmd/32/zoomprevious.svg` | `N/A` | Recurso interno - zoomprevious | See https://github.com/LibreOffice/core/tree/master/icon-themes for details++ |
 
 ---
 
@@ -4958,5 +4958,5 @@ When using these icons in your programs, you must:
 
 ## Source
 
-Icons extracted from: `/home/wachin/Dev4/LibreOffice-Dev/core/icon-themes/colibre_svg/`
+Icons extracted from: `https://github.com/LibreOffice/core/tree/master/icon-themes/colibre_svg/`
 Source repository: https://github.com/LibreOffice/core/tree/master/icon-themes
