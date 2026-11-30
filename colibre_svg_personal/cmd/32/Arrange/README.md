@@ -1,6 +1,6 @@
-# Organize Icon Set - PyQt6 Shape Organizer Logic
+# Arrange Icon Set - PyQt6 Shape Arranger Logic
 
-This folder contains SVG icons for the **Organize** toolbar/menu used in LibreOffice Draw for arranging images and shapes (z-order / stacking order). The icons have been extracted and adapted for use in a PyQt6 image-shape editor (e.g., for **ksnip**).
+This folder contains SVG icons for the **Arrange** toolbar/menu used in LibreOffice Draw for arranging images and shapes (z-order / stacking order). The icons have been extracted and adapted for use in a PyQt6 image-shape editor (e.g., for **ksnip**).
 
 ## Icon Files
 
@@ -18,7 +18,7 @@ This folder contains SVG icons for the **Organize** toolbar/menu used in LibreOf
 
 | File | Description |
 |------|-------------|
-| `menu-organize.svg` | A composite icon built from the individual organize icons above. It shows how LibreOffice combines them into a single menu/toolbar glyph. |
+| `menu-organize.svg` | A composite icon built from the individual arrange icons above. It shows how LibreOffice combines them into a single menu/toolbar glyph. |
 
 ## Visual Behavior in LibreOffice Draw (with screenshots)
 
@@ -38,11 +38,11 @@ The `Reverse` option appears **grayed out / disabled** because no objects are se
 
 ![Shape > Arrange menu in LibreOffice Draw 25.2.3.2 (text only, Reverse disabled)](menu-Form-Organize.png)
 
-### 2. Toolbar Split Button — Organize Dropdown
+### 2. Toolbar Split Button — Arrange Dropdown
 
-In the toolbar, the Organize button shows the default icon **Bring to Front** (`bringtofront.svg` with shortcut `Shift+Ctrl++`). Clicking the arrow opens a small dropdown window with all the other organize icons. When the mouse hovers over the icons, keyboard shortcuts appear in parentheses for the four options that have them.
+In the toolbar, the Arrange button shows the default icon **Bring to Front** (`bringtofront.svg` with shortcut `Shift+Ctrl++`). Clicking the arrow opens a small dropdown window with all the other arrange icons. When the mouse hovers over the icons, keyboard shortcuts appear in parentheses for the four options that have them.
 
-![Organize toolbar button with dropdown showing Bring to Front by default and hover shortcuts](menu-organize.png)
+![Arrange toolbar button with dropdown showing Bring to Front by default and hover shortcuts](menu-organize.png)
 
 ### 3. Two Objects Selected — Reverse Enabled
 
@@ -55,7 +55,7 @@ When the user selects **two objects** (holding Shift and clicking both), the `Re
 Load each SVG individually from this folder in your PyQt6 application:
 
 ```python
-ICON_DIR = "/home/wachin/Dev4/LibreOffice-Dev/libreoffice-icon-theme/colibre_svg_personal/cmd/32/Organize"
+ICON_DIR = "/home/wachin/Dev4/LibreOffice-Dev/libreoffice-icon-theme/colibre_svg_personal/cmd/32/Arrange"
 
 # Example QIcon usage:
 QIcon(f"{ICON_DIR}/bringtofront.svg")   # Bring To Front button
@@ -71,7 +71,7 @@ QIcon(f"{ICON_DIR}/reverseorder.svg")   # Reverse Order button (disabled unless 
 - Use `forward.svg` and `backward.svg` for step-by-step z-order adjustment.
 - Use `beforeobject.svg` and `behindobject.svg` for reference-object operations (these require the user to click a target object on the canvas first).
 - Use `reverseorder.svg` to invert the stack of the current selection. **Only enable this button when 2 or more objects are selected.**
-- Use `menu-organize.svg` as the icon for a dropdown or toggle button that groups all organize actions.
+- Use `menu-organize.svg` as the icon for a dropdown or toggle button that groups all arrange actions.
 
 
 ---
@@ -84,14 +84,14 @@ Below is the complete, self-contained PyQt6 logic extracted from LibreOffice cor
 
 Just like in LibreOffice Draw, the **Reverse Order** operation (`reverseorder.svg`) is disabled (grayed out) unless the user has selected **two or more objects**. The `can_reverse_order()` method returns `True` only when `len(selected_shapes()) >= 2`.
 
-### organize_shapes.py
+### arrange_shapes.py
 
 Save this file next to your main window code:
 
 ```python
-# organize_shapes.py
+# arrange_shapes.py
 # Z-order / stacking-order logic for image shapes,
-# inspired by LibreOffice Draw's Organize commands.
+# inspired by LibreOffice Draw's Arrange commands.
 # Adapted for PyQt6 (ksnip image shape editor).
 
 from __future__ import annotations
@@ -118,7 +118,7 @@ class UndoAction:
     new_z: int
 
 
-class ShapeOrganizer(QObject):
+class ShapeArranger(QObject):
     """
     Manages stacking order (z-order) of ImageShape objects.
 
@@ -166,7 +166,7 @@ class ShapeOrganizer(QObject):
         self.order_changed.emit()
 
     # ------------------------------------------------------------------ #
-    # Organize operations (mapped to LibreOffice .uno commands)
+    # Arrange operations (mapped to LibreOffice .uno commands)
     # ------------------------------------------------------------------ #
     def bring_to_front(self) -> None:
         """
@@ -353,14 +353,14 @@ from PyQt6.QtWidgets import (
 )
 from PyQt6.QtGui import QIcon, QAction
 from PyQt6.QtCore import QSize, Qt
-from organize_shapes import ShapeOrganizer, ImageShape
+from arrange_shapes import ShapeArranger, ImageShape
 
 
 class KsnipShapeEditor(QMainWindow):
     def __init__(self):
         super().__init__()
         # Absolute path to your icon folder
-        self.ICON_DIR = "/home/wachin/Dev4/LibreOffice-Dev/libreoffice-icon-theme/colibre_svg_personal/cmd/32/Organize"
+        self.ICON_DIR = "/home/wachin/Dev4/LibreOffice-Dev/libreoffice-icon-theme/colibre_svg_personal/cmd/32/Arrange"
 
         # Example image shapes on the canvas
         self.shapes = [
@@ -369,9 +369,9 @@ class KsnipShapeEditor(QMainWindow):
             ImageShape(id="img3", z_order=2, name="Image 3"),
         ]
 
-        self.organizer = ShapeOrganizer(self.shapes)
-        self.organizer.order_changed.connect(self.on_order_changed)
-        self.organizer.can_execute_changed.connect(self.update_button_states)
+        self.arranger = ShapeArranger(self.shapes)
+        self.arranger.order_changed.connect(self.on_order_changed)
+        self.arranger.can_execute_changed.connect(self.update_button_states)
 
         self._build_toolbar()
 
@@ -379,16 +379,16 @@ class KsnipShapeEditor(QMainWindow):
         return QIcon(f"{self.ICON_DIR}/{filename}")
 
     def _build_toolbar(self):
-        tb = QToolBar("Organize")
+        tb = QToolBar("Arrange")
         self.addToolBar(tb)
 
-        # Each button maps to an SVG icon file and an organizer method
+        # Each button maps to an SVG icon file and an arranger method
         actions = [
-            ("bringtofront.svg",  self.organizer.bring_to_front,  self.organizer.can_bring_to_front),
-            ("sendtoback.svg",    self.organizer.send_to_back,    self.organizer.can_send_to_back),
-            ("forward.svg",       self.organizer.bring_forward,   self.organizer.can_bring_forward),
-            ("backward.svg",      self.organizer.send_backward,   self.organizer.can_send_backward),
-            ("reverseorder.svg",  self.organizer.reverse_order,   self.organizer.can_reverse_order),
+            ("bringtofront.svg",  self.arranger.bring_to_front,  self.arranger.can_bring_to_front),
+            ("sendtoback.svg",    self.arranger.send_to_back,    self.arranger.can_send_to_back),
+            ("forward.svg",       self.arranger.bring_forward,   self.arranger.can_bring_forward),
+            ("backward.svg",      self.arranger.send_backward,   self.arranger.can_send_backward),
+            ("reverseorder.svg",  self.arranger.reverse_order,   self.arranger.can_reverse_order),
         ]
 
         self.buttons = {}
@@ -415,18 +415,18 @@ class KsnipShapeEditor(QMainWindow):
 
     def update_button_states(self):
         mapping = {
-            "bringtofront.svg":  self.organizer.can_bring_to_front,
-            "sendtoback.svg":    self.organizer.can_send_to_back,
-            "forward.svg":       self.organizer.can_bring_forward,
-            "backward.svg":      self.organizer.can_send_backward,
-            "reverseorder.svg":  self.organizer.can_reverse_order,
+            "bringtofront.svg":  self.arranger.can_bring_to_front,
+            "sendtoback.svg":    self.arranger.can_send_to_back,
+            "forward.svg":       self.arranger.can_bring_forward,
+            "backward.svg":      self.arranger.can_send_backward,
+            "reverseorder.svg":  self.arranger.can_reverse_order,
         }
         for filename, btn in self.buttons.items():
             btn.setEnabled(mapping[filename]())
 
     def on_order_changed(self):
         self.update_button_states()
-        print("New order:", [(s.id, s.z_order) for s in self.organizer.all_shapes()])
+        print("New order:", [(s.id, s.z_order) for s in self.arranger.all_shapes()])
 
     def _pick_reference(self, mode: str):
         """
