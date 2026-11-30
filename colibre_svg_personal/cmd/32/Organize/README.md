@@ -18,13 +18,13 @@ This folder contains SVG icons for the **Organize** toolbar/menu used in LibreOf
 
 | File | Description |
 |------|-------------|
-| `menu-organize.svg` | A composite icon built from the individual organize icons above. It shows how LibreOffice combines them into a single menu/toolbar glyph. It can be used as a reference for designing a unified "Organize" button in your PyQt6 interface. |
+| `menu-organize.svg` | A composite icon built from the individual organize icons above. It shows how LibreOffice combines them into a single menu/toolbar glyph. |
 
-## How It Works in LibreOffice Draw (Visual Behavior)
+## Visual Behavior in LibreOffice Draw (with screenshots)
 
-### Default State (no selection)
+### 1. Default State — Shape > Arrange Menu (text only)
 
-In the **Shape > Arrange** menu, all options appear as text-only items:
+When no objects are selected, the **Shape > Arrange** menu shows all options as text-only items:
 
 - Shape > Arrange > Bring to Front        Shift+Ctrl++
 - Shape > Arrange > Bring Forward                  Ctrl++
@@ -34,23 +34,21 @@ In the **Shape > Arrange** menu, all options appear as text-only items:
 - Shape > Arrange > Behind Object
 - Shape > Arrange > Reverse
 
-The `Reverse` option (icon `reverseorder.svg`) appears **grayed out / disabled** because no objects are selected.
+The `Reverse` option appears **grayed out / disabled** because no objects are selected yet.
 
-### Toolbar Split Button
+![Shape > Arrange menu in LibreOffice Draw 25.2.3.2 (text only, Reverse disabled)](menu-Form-Organize.png)
+
+### 2. Toolbar Split Button — Organize Dropdown
 
 In the toolbar, the Organize button shows the default icon **Bring to Front** (`bringtofront.svg` with shortcut `Shift+Ctrl++`). Clicking the arrow opens a small dropdown window with all the other organize icons. When the mouse hovers over the icons, keyboard shortcuts appear in parentheses for the four options that have them.
 
-### Two Objects Selected
+![Organize toolbar button with dropdown showing Bring to Front by default and hover shortcuts](menu-organize.png)
+
+### 3. Two Objects Selected — Reverse Enabled
 
 When the user selects **two objects** (holding Shift and clicking both), the `Reverse` option becomes enabled. The `reverseorder.svg` icon is no longer grayed out and appears clearly in both the menu and the toolbar.
 
-This behavior is documented in the included screenshots:
-
-| Screenshot File | Description |
-|-----------------|-------------|
-| `menu-Form-Organize.png` | The **Shape > Arrange** menu in LibreOffice Draw 25.2.3.2, showing all options as text-only items (no icons). |
-| `menu-organize.png` | The Organize toolbar button with dropdown, showing the Bring to Front icon by default and the other icons in the fly-out. Hovering reveals keyboard shortcuts in parentheses. |
-| `menu-organize-by-selecting-two-objects.png` | Two objects selected (Shift+click); the **Reverse** icon (`reverseorder.svg`) is now visible and enabled, no longer grayed out. |
+![Two objects selected with Shift+click — Reverse icon (reverseorder.svg) is now enabled and visible](menu-organize-by-selecting-two-objects.png)
 
 ## Where Each File Goes in the PyQt6 Interface
 
