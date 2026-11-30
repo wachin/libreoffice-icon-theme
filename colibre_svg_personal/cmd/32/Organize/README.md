@@ -11,7 +11,7 @@ This folder contains SVG icons for the **Organize** toolbar/menu used in LibreOf
 | `behindobject.svg` | `SID_BEHIND_OBJ` | `send_behind(reference_id)` | Place selected objects immediately **behind** (below) a reference object. |
 | `bringtofront.svg` | `.uno:BringToFront` | `bring_to_front()` | Move selected objects to the very front (top of the stack). |
 | `forward.svg` | `.uno:ObjectForwardOne` | `bring_forward()` | Move selected objects one level forward (up in the stack). |
-| `reverseorder.svg` | `SID_REVERSE_ORDER` | `reverse_order()` | Reverse the stacking order of all selected objects. |
+| `reverseorder.svg` | `SID_REVERSE_ORDER` | `reverse_order()` | Reverse the stacking order of all selected objects. **Disabled (grayed out) unless two or more objects are selected.** |
 | `sendtoback.svg` | `.uno:SendToBack` | `send_to_back()` | Move selected objects to the very back (bottom of the stack). |
 
 ### Composite / Menu Icon
@@ -19,6 +19,38 @@ This folder contains SVG icons for the **Organize** toolbar/menu used in LibreOf
 | File | Description |
 |------|-------------|
 | `menu-organize.svg` | A composite icon built from the individual organize icons above. It shows how LibreOffice combines them into a single menu/toolbar glyph. It can be used as a reference for designing a unified "Organize" button in your PyQt6 interface. |
+
+## How It Works in LibreOffice Draw (Visual Behavior)
+
+### Default State (no selection)
+
+In the **Shape > Arrange** menu, all options appear as text-only items:
+
+- Shape > Arrange > Bring to Front        Shift+Ctrl++
+- Shape > Arrange > Bring Forward                  Ctrl++
+- Shape > Arrange > Send Backward                Ctrl+-
+- Shape > Arrange > Send to Back          Shift+Ctrl+-
+- Shape > Arrange > In Front of Object
+- Shape > Arrange > Behind Object
+- Shape > Arrange > Reverse
+
+The `Reverse` option (icon `reverseorder.svg`) appears **grayed out / disabled** because no objects are selected.
+
+### Toolbar Split Button
+
+In the toolbar, the Organize button shows the default icon **Bring to Front** (`bringtofront.svg` with shortcut `Shift+Ctrl++`). Clicking the arrow opens a small dropdown window with all the other organize icons. When the mouse hovers over the icons, keyboard shortcuts appear in parentheses for the four options that have them.
+
+### Two Objects Selected
+
+When the user selects **two objects** (holding Shift and clicking both), the `Reverse` option becomes enabled. The `reverseorder.svg` icon is no longer grayed out and appears clearly in both the menu and the toolbar.
+
+This behavior is documented in the included screenshots:
+
+| Screenshot File | Description |
+|-----------------|-------------|
+| `menu-Form-Organize.png` | The **Shape > Arrange** menu in LibreOffice Draw 25.2.3.2, showing all options as text-only items (no icons). |
+| `menu-organize.png` | The Organize toolbar button with dropdown, showing the Bring to Front icon by default and the other icons in the fly-out. Hovering reveals keyboard shortcuts in parentheses. |
+| `menu-organize-by-selecting-two-objects.png` | Two objects selected (Shift+click); the **Reverse** icon (`reverseorder.svg`) is now visible and enabled, no longer grayed out. |
 
 ## Where Each File Goes in the PyQt6 Interface
 
@@ -34,13 +66,13 @@ QIcon(f"{ICON_DIR}/forward.svg")        # Bring Forward button
 QIcon(f"{ICON_DIR}/backward.svg")       # Send Backward button
 QIcon(f"{ICON_DIR}/beforeobject.svg")   # In Front Of object button
 QIcon(f"{ICON_DIR}/behindobject.svg")   # Behind object button
-QIcon(f"{ICON_DIR}/reverseorder.svg")   # Reverse Order button
+QIcon(f"{ICON_DIR}/reverseorder.svg")   # Reverse Order button (disabled unless 2+ objects selected)
 ```
 
 - Use `bringtofront.svg` and `sendtoback.svg` for the main "to front" / "to back" toolbar buttons.
 - Use `forward.svg` and `backward.svg` for step-by-step z-order adjustment.
 - Use `beforeobject.svg` and `behindobject.svg` for reference-object operations (these require the user to click a target object on the canvas first).
-- Use `reverseorder.svg` to invert the stack of the current selection.
+- Use `reverseorder.svg` to invert the stack of the current selection. **Only enable this button when 2 or more objects are selected.**
 - Use `menu-organize.svg` as the icon for a dropdown or toggle button that groups all organize actions.
 
 
@@ -48,7 +80,11 @@ QIcon(f"{ICON_DIR}/reverseorder.svg")   # Reverse Order button
 
 ## PyQt6 Implementation
 
-Below is the complete, self-contained PyQt6 logic extracted from LibreOffice core and adapted for ksnip's image shape editor.
+Below is the complete, self-contained PyQt6 logic extracted from LibreOffice core (`core/svx/source/svdraw/svdedtv2.cxx`, `core/sd/source/ui/func/fudspord.cxx`, `core/sd/source/ui/view/drviews2.cxx`) and adapted for ksnip's image shape editor.
+
+### Key Behavior: Reverse Order Requires 2+ Selected Objects
+
+Just like in LibreOffice Draw, the **Reverse Order** operation (`reverseorder.svg`) is disabled (grayed out) unless the user has selected **two or more objects**. The `can_reverse_order()` method returns `True` only when `len(selected_shapes()) >= 2`.
 
 ### organize_shapes.py
 
@@ -250,9 +286,10 @@ class ShapeOrganizer(QObject):
         """
         Reverse Order (SID_REVERSE_ORDER).
         Icon: reverseorder.svg
+        Requires: 2 or more objects selected (disabled otherwise).
         """
         sel = self.selected_shapes()
-        if len(sel) <= 1:
+        if len(sel) < 2:
             return
         z_values = sorted([s.z_order for s in sel])
         mapping = {}
@@ -299,7 +336,13 @@ class ShapeOrganizer(QObject):
         return any((s.z_order - 1) not in all_z or s.z_order > min_z for s in sel)
 
     def can_reverse_order(self) -> bool:
-        return len(self.selected_shapes()) > 1
+        """
+        Reverse Order is only enabled when 2 or more objects are selected.
+        This matches LibreOffice Draw behavior where the Reverse icon
+        (reverseorder.svg) appears grayed out unless at least two objects
+        are selected (e.g. Shift+click on two shapes).
+        """
+        return len(self.selected_shapes()) >= 2
 ```
 
 ### Example usage in your PyQt6 main window
@@ -415,8 +458,8 @@ if __name__ == "__main__":
 - **Send To Back**: Move selected shapes to the minimum `z_order - 1`.
 - **Bring Forward / Send Backward**: Shift selected shapes by ±1 level, avoiding collisions.
 - **In Front Of / Behind**: Place selected shapes immediately above/below a user-picked reference object.
-- **Reverse Order**: Invert the relative z-order of all selected shapes within their container.
-- **Button states**: Use `can_*` methods to enable/disable toolbar buttons depending on whether the operation is possible (e.g., cannot bring to front if already at the top).
+- **Reverse Order**: Invert the relative z-order of all selected shapes within their container. **Requires 2+ selected objects.**
+- **Button states**: Use `can_*` methods to enable/disable toolbar buttons depending on whether the operation is possible (e.g., cannot bring to front if already at the top; reverse order is disabled with fewer than 2 selected objects).
 
 ---
 
